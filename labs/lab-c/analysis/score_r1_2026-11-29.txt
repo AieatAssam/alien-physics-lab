@@ -1,0 +1,31 @@
+ run     r0      dt    T     n      t_c      s05  last_t verdict
+ 001  2.250  0.0030  2.5   834   0.7784    4.045   2.499 ejected
+ 002  2.251  0.0030  2.5   834   0.7841    3.086   2.499 ejected
+ 003  2.252  0.0030  2.5   834   0.7798    1.306   2.499 bound
+ 004  2.253  0.0030  2.5   834   0.7851    0.471   2.499 bound
+ 005  2.254  0.0030  2.5   834   0.7769    1.127   2.499 bound
+ 006  2.255  0.0030  2.5   834   0.7869    4.635   2.499 ejected
+ 007  2.256  0.0030  2.5   834   0.7738    3.533   2.499 ejected
+ 008  2.257  0.0030  2.5   834   0.7863    2.202   2.499 intermediate
+ 009  2.250  0.0045  2.5   556   0.7812    0.579   2.497 bound
+ 010  2.252  0.0045  2.5   556   0.7853    6.041   2.497 ejected
+ 011  2.254  0.0045  2.5   556   0.7828    4.368   2.497 ejected
+ 012  2.256  0.0045  2.5   556   0.7753    1.551   2.497 intermediate
+
+Series A (dt 0.003), adjacent-step s05 jumps (H-mech needs > 0.5 or a verdict flip):
+  001->002: s05 4.045 -> 3.086, |jump| 0.959, verdict ejected -> ejected  <-- H-mech signal
+  002->003: s05 3.086 -> 1.306, |jump| 1.780, verdict ejected -> bound  <-- H-mech signal
+  003->004: s05 1.306 -> 0.471, |jump| 0.835, verdict bound -> bound  <-- H-mech signal
+  004->005: s05 0.471 -> 1.127, |jump| 0.656, verdict bound -> bound  <-- H-mech signal
+  005->006: s05 1.127 -> 4.635, |jump| 3.508, verdict bound -> ejected  <-- H-mech signal
+  006->007: s05 4.635 -> 3.533, |jump| 1.102, verdict ejected -> ejected  <-- H-mech signal
+  007->008: s05 3.533 -> 2.202, |jump| 1.331, verdict ejected -> intermediate  <-- H-mech signal
+  series A range of s05: 0.471 .. 4.635
+  series A all ejected: False
+
+Series B (dt 0.0045), predicted all bound (s05 < 1.5):
+  009 r0 2.250: s05 0.579, verdict bound, last_t 2.497
+  010 r0 2.252: s05 6.041, verdict ejected, last_t 2.497
+  011 r0 2.254: s05 4.368, verdict ejected, last_t 2.497
+  012 r0 2.256: s05 1.551, verdict intermediate, last_t 2.497
+  series B all bound: False

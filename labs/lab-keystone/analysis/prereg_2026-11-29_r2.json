@@ -1,0 +1,24 @@
+{
+ "lab": "lab-keystone",
+ "date": "2026-11-29",
+ "filed_in": "round 2 (requests 2026-11-29/r2/lab-keystone/001 and 002, research account); written before the runs",
+ "model": "A-A pair sum, P-0029 table with flat clamp below r = 5 (P-0036 K, q_A = 1, m_A = 1), RK4 h = 1e-3, specular walls; single scale s fitted by chi2 (sigma 0.05 per coordinate), grid 0.94 to 1.10 (score_r3_2026_11_29.py, scale_fit_2026_11_28.py).",
+ "results_before_filing": "2026-11-28 r3 scored today (score_r3_2026_11_29.py): r0 3.5 vertical s = 1.034 +/- 0.017 (003); r0 3.5 horizontal at y 2.0 s = 1.025 +/- 0.017 (004); r0 3.0 horizontal s = 0.998 +/- 0.009 (005). Earlier r0 3.5 runs: r1/002 s = 1.055, r2/001 s = 1.041. The 3.5 offset is not seen at r0 3.0 (005 excludes 1.045 at about 4.5 sigma).",
+ "contact_check": "model min separation over T = 1: 2.16 (r0 3.25) and 3.04 (r0 3.75), at s = 1.00 and 1.04. T = 2 A-A pairs at r0 3.25 to 3.75 reach contact in the model (design_r3_followup_2026_11_29.py), so T = 1 only.",
+ "reason": "The offset is in r0 3.5 runs (four layouts, s about 1.03 to 1.05) and absent at r0 3.0 (s = 0.998). The two hypotheses differ on where the change happens: H-local (offset confined near 3.5) or H-ramp (correction grows with r between 3.0 and 3.5 and beyond). Runs at r0 3.25 and 3.75 map it.",
+ "predictions": [
+  {
+   "request": "2026-11-29/r2/lab-keystone/001",
+   "setup": "A-A r0 3.25 horizontal, centred (x 3.375 and 6.625), T 1, tracker",
+   "prediction": "H-local: s = 1.00 +/- 0.012. H-ramp: s about 1.02 +/- 0.012.",
+   "decision": "s < 1.01: favours H-local (offset not present at 3.25). s in [1.01, 1.03]: intermediate, record as ramp-consistent but not resolved. s > 1.03: offset present at 3.25 (contradicts the 3.0 result; check model form)."
+  },
+  {
+   "request": "2026-11-29/r2/lab-keystone/002",
+   "setup": "A-A r0 3.75 horizontal, centred (x 3.125 and 6.875), T 1, tracker",
+   "prediction": "H-local: s = 1.00 +/- 0.012. H-ramp: s about 1.05 +/- 0.012.",
+   "decision": "s < 1.02: offset not present at 3.75 (offset confined to near 3.5). s in [1.02, 1.08]: offset extends to 3.75 (consistent with a ramp or a flat factor for r 3.5 to 4.5). Outside [0.94, 1.10]: model form wrong at 3.75."
+  }
+ ],
+ "falsifier": "Any single run with s outside [0.94, 1.10] at its own chi2 minimum, or a chi2/dof above 1.5 at the minimum, means the A-A model form is wrong at that r and no offset claim is made from it."
+}

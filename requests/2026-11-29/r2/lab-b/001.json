@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-11-29/r2/lab-b/001",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "H24 lower edge: one A-B pair at rest, r0 3.5, T 2.0, tracker. Pre-registered prediction: P-0036 model (charge-mass law, q_A 1, q_B 0.5, m_A 1, m_B 0.72, P-0029 table held constant below r 5), judged RMSE/L at most 0.021 (3 x 0.007), model not diverging. Falsified if judged RMSE/L exceeds 0.021 with the trajectory pre-contact (min separation above 1.0). Tests whether P-0036 extends to r0 3.5 at the attractive A-B edge, where r0 3.0 runs reached contact.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.0, 5.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [6.5, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker"]
+}

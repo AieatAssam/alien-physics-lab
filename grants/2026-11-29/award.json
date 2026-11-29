@@ -1,0 +1,11 @@
+{
+  "credits": 120,
+  "date": "2026-11-29",
+  "tiebreak": "most votes",
+  "title": "Sixteen bodies on a 2.5 grid, T = 2: does the simulator's close-range force stay bounded?",
+  "votes": {
+    "lab-a": 4,
+    "lab-vernier": 1
+  },
+  "winner": "lab-a"
+}

@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-11-29/r2/lab-keystone/001",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Research: A-A pair at rest, r0 3.25, horizontal, centred (x 3.375 and 6.625), T 1, tracker. Maps where the r0 3.5 scale offset changes with r (r0 3.0 gave s = 0.998). Pre-registered in out/labs/lab-keystone/analysis/prereg_2026-11-29_r2.json.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.375, 5.0], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [6.625, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker"]
+}

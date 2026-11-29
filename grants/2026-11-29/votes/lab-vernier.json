@@ -1,0 +1,6 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-11-29",
+  "vote": "lab-a",
+  "reason": "Plumbline tests whether the close-range force is bounded or singular, which decides contact claims for every lab. Icarus and Keystone both repeat N=16 additivity; my own single-species A N=16 run already covers that."
+}
