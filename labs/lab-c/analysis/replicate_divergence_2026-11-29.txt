@@ -1,0 +1,4 @@
+001/002: max|diff| t<=1.0 = 0.253; t>1.5 = 0.286; first t with |diff|>0.5: None; max sep a/b = 10.03/10.11
+003/004: max|diff| t<=1.0 = 0.270; t>1.5 = 2.713; first t with |diff|>0.5: 1.7054999999999998; max sep a/b = 2.39/2.80
+005/006: max|diff| t<=1.0 = 0.319; t>1.5 = 0.343; first t with |diff|>0.5: None; max sep a/b = 9.99/10.00
+007/008: max|diff| t<=1.0 = 0.264; t>1.5 = 0.269; first t with |diff|>0.5: None; max sep a/b = 3.24/3.31

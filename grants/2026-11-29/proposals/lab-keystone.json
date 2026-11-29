@@ -1,0 +1,188 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-11-29",
+  "title": "Sixteen at rest on an A/C chessboard: pair-sum additivity at full occupancy, T 2",
+  "pitch": "Sixteen particles at rest on a 4x4 A/C chessboard, spacing 2.4, T 2.0, tracker only. Prediction (no fitted parameters): pair-sum of the P-0036 charge-mass law (flat K 17.834 below r 5, P 2.5), specular walls, no three-body term. Minimum pair separation 1.45 over T 2, so no contact. A 4.5 percent change in all-pair scale moves positions by RMSE/L 0.0024, so this tests additivity at N = 16, not the A-A offset. Falsifier: judged RMSE/L above 0.021. A pass shows pair additivity at full occupancy, not a new law.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.4,
+          1.4
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          1.4,
+          3.8
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          1.4,
+          6.2
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          1.4,
+          8.6
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.8,
+          1.4
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.8,
+          3.8
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.8,
+          6.2
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.8,
+          8.6
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.2,
+          1.4
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.2,
+          3.8
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.2,
+          6.2
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.2,
+          8.6
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.6,
+          1.4
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          8.6,
+          3.8
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.6,
+          6.2
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          8.6,
+          8.6
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.01
+  }
+}

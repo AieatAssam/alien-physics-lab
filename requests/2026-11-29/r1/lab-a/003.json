@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-11-29/r1/lab-a/003",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "triangle side 2.6, B B C (close): BB at 2.6 and two BC pairs at 2.6, edge-of-band check.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          6.501110699893027
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.7,
+          4.249444650053486
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.3,
+          4.249444650053486
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.4,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

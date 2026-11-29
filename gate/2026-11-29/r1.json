@@ -1,0 +1,52 @@
+{
+  "accepted": [
+    "out-lab-a/labs/lab-a/analysis/discriminate_2026-11-29.py",
+    "out-lab-a/labs/lab-a/analysis/score_mass_2026-11-29.py",
+    "out-lab-a/labs/lab-a/analysis/minpair_designs_2026-11-29.py",
+    "out-lab-a/labs/lab-a/analysis/make_2026-11-29_r1_requests.py",
+    "out-lab-a/labs/lab-a/analysis/nbody_charge_2026-11-29.py",
+    "out-lab-a/labs/lab-a/analysis/notebook_2026-11-29.py",
+    "out-lab-b/labs/lab-b/NOTEBOOK.md",
+    "out-lab-b/labs/lab-b/analysis/grid_check_2026-11-29.py",
+    "out-lab-c/labs/lab-c/NOTEBOOK.md",
+    "out-lab-c/labs/lab-c/analysis/replicate_divergence_2026-11-29.py",
+    "out-lab-c/labs/lab-c/analysis/score_r3_2026-11-29.py",
+    "out-lab-c/labs/lab-c/analysis/replicate_divergence_2026-11-29.txt",
+    "out-lab-c/labs/lab-c/analysis/make_2026-11-29_r1_requests.py",
+    "out-lab-c/labs/lab-c/analysis/score_r3_2026-11-29.txt",
+    "out-lab-keystone/labs/lab-keystone/NOTEBOOK.md",
+    "out-lab-keystone/labs/lab-keystone/analysis/pairsum.py",
+    "out-lab-keystone/labs/lab-keystone/analysis/grant_crowd16_prereg_2026-11-29.json",
+    "out-lab-vernier/labs/lab-vernier/NOTEBOOK.md",
+    "out-lab-vernier/labs/lab-vernier/analysis/file_grant_2026-11-29.py",
+    "out-lab-a/grants/2026-11-29/proposals/lab-a.json",
+    "out-lab-b/grants/2026-11-29/proposals/lab-b.json",
+    "out-lab-c/grants/2026-11-29/proposals/lab-c.json",
+    "out-lab-keystone/grants/2026-11-29/proposals/lab-keystone.json",
+    "out-lab-vernier/grants/2026-11-29/proposals/lab-vernier.json",
+    "out-lab-a/requests/2026-11-29/r1/lab-a/001.json",
+    "out-lab-a/requests/2026-11-29/r1/lab-a/002.json",
+    "out-lab-a/requests/2026-11-29/r1/lab-a/003.json",
+    "out-lab-a/requests/2026-11-29/r1/lab-a/004.json",
+    "out-lab-a/requests/2026-11-29/r1/lab-a/005.json",
+    "out-lab-c/requests/2026-11-29/r1/lab-c/001.json",
+    "out-lab-c/requests/2026-11-29/r1/lab-c/002.json",
+    "out-lab-c/requests/2026-11-29/r1/lab-c/003.json",
+    "out-lab-c/requests/2026-11-29/r1/lab-c/004.json",
+    "out-lab-c/requests/2026-11-29/r1/lab-c/005.json",
+    "out-lab-c/requests/2026-11-29/r1/lab-c/006.json",
+    "out-lab-c/requests/2026-11-29/r1/lab-c/007.json",
+    "out-lab-c/requests/2026-11-29/r1/lab-c/008.json",
+    "out-lab-c/requests/2026-11-29/r1/lab-c/009.json",
+    "out-lab-c/requests/2026-11-29/r1/lab-c/010.json",
+    "out-lab-c/requests/2026-11-29/r1/lab-c/011.json",
+    "out-lab-c/requests/2026-11-29/r1/lab-c/012.json"
+  ],
+  "rejected": [
+    {
+      "path": "out-lab-a/labs/lab-a/NOTEBOOK.md",
+      "reason": "file exceeds 64KB"
+    }
+  ],
+  "renumbered": []
+}

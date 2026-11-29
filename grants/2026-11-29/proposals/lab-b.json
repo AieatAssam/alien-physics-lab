@@ -1,0 +1,188 @@
+{
+  "lab": "lab-b",
+  "date": "2026-11-29",
+  "title": "Sixteen A on a full 4x4 grid (spacing 3.3): pair-sum additivity with no pair inside 3.0",
+  "pitch": "Fills the chamber with the largest grid 16 bodies allow (spacing 3.3, edges at 0.05 and 9.95). T 0.5 keeps every nearest pair at or above about 3.1, inside the measured A-A range (P-0034, r0 3.0 to 3.5). Prediction, no fitted parameters: pair-sum of the A-A table (P-0034 for 3.0 to 3.5, P-0037 to 9), no three-body term, specular walls. Pairs beyond 9 are extrapolated but contribute under noise. Falsified if judged RMSE/L exceeds 0.021 (3 x 0.007) and the model does not diverge. A pass shows additivity at N = 16 on a packed chamber, not a new law.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          0.05,
+          0.05
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          0.05,
+          3.35
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          0.05,
+          6.65
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          0.05,
+          9.95
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.35,
+          0.05
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.35,
+          3.35
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.35,
+          6.65
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.35,
+          9.95
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.65,
+          0.05
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.65,
+          3.35
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.65,
+          6.65
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.65,
+          9.95
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          9.95,
+          0.05
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          9.95,
+          3.35
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          9.95,
+          6.65
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          9.95,
+          9.95
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.5,
+    "sample_dt": 0.01
+  }
+}

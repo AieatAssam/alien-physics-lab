@@ -1,0 +1,59 @@
+{
+  "request_id": "2026-11-29/r1/lab-a/001",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "square side 3.0, B C B C (alternating corners): BB and CC on the diagonals (4.24), BC on the sides (3.0).",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.5,
+          3.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.5,
+          3.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.5,
+          6.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.5,
+          6.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

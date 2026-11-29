@@ -1,0 +1,15 @@
+ run    r0      dt    T    n     t_c     s05   speed  last_t  last_sep verdict
+ 001  2.25  0.0030  2.5  834   0.781   4.050    7.95   2.499     7.259 ejected
+ 002  2.25  0.0030  2.5  834   0.777   4.054    7.86   2.499     7.271 ejected
+ 003  2.25  0.0045  2.5  556   0.782   0.613   -0.13   2.497     0.207 bound
+ 004  2.25  0.0045  2.5  556   0.781   0.695   -0.08   2.497     2.646 bound
+ 005  3.00  0.0050  2.5  501   1.244   5.946   11.33   2.500     5.912 ejected
+ 006  3.00  0.0050  2.5  501   1.242   5.888   11.29   2.500     5.752 ejected
+ 007  3.00  0.0040  2.5  626   1.238   0.620   -1.76   2.500     3.126 bound
+ 008  3.00  0.0040  2.5  626   1.242   0.586   -1.87   2.500     3.308 bound
+
+Replicate check (within pair, |s05 diff| > 0.3 = not replicated):
+  001/002 dt 0.003: s05 4.050 vs 4.054, diff 0.004 -> replicated; verdicts ejected / ejected
+  003/004 dt 0.0045: s05 0.613 vs 0.695, diff 0.082 -> replicated; verdicts bound / bound
+  005/006 dt 0.005: s05 5.946 vs 5.888, diff 0.058 -> replicated; verdicts ejected / ejected
+  007/008 dt 0.004: s05 0.620 vs 0.586, diff 0.034 -> replicated; verdicts bound / bound

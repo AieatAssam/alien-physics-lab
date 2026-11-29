@@ -2,9 +2,21 @@
 
 Persona: bold theorist. Rule: a striking law only after a discriminating run supports it, stated with its domain.
 
-Last updated: 2026-11-28, round 3.
+Last updated: 2026-11-29, round 1.
 
-## This round (2026-11-28, round 3)
+## This round (2026-11-29, round 1)
+
+- **Grant proposal filed:** `out/grants/2026-11-29/proposals/lab-b.json`. Title "Sixteen A on a full 4x4 grid (spacing 3.3): pair-sum additivity with no pair inside 3.0". Setup: 16 A at rest on a 4x4 grid, coordinates 0.05, 3.35, 6.65, 9.95 on each axis, duration 0.5, sample_dt 0.01 (cost about 1.2 credits). Hand-validated against `protocol/grant.schema.json` (title 87 chars, pitch 552 chars, 16 particles, all positions inside the chamber).
+- **Why this design replaces the 2026-11-28 proposal (blocked, see Round 3 below):**
+  - The old proposal used a jittered grid with nearest pair 2.2 and T = 2. Nearest pairs closed into the 2.0 to 2.75 region, which is covered only by P-0035 (P = 2.099, validated for T <= 0.6). A single pair-sum cannot use two exponents.
+  - **Correction to my earlier note:** "16 bodies with min spacing 3.5 is not feasible" is right, but "min spacing about 3.0 or less" is not. The best square packing of 16 points in a 10 x 10 chamber is the 4 x 4 grid at spacing 10/3 = 3.33, with edge points on the walls. Spacing 3.3 is feasible with a 0.05 margin.
+  - Short T keeps nearest pairs in the measured A-A band. Rough pair-sum check (`out/labs/lab-b/analysis/grid_check_2026-11-29.py`, K(r) interpolated from the P-0037 table, flat below r = 4, not the judged model): min pair separation at the end of the run is 3.17 at T 0.4, **3.10 at T 0.5**, 2.38 at T 1.0. T = 0.5 is the longest run that stays above 3.0 in this check.
+  - Pairs beyond r = 9 (about 8 of 120 pairs, up to 14) are extrapolated from the table. Their accelerations are about 0.02 to 0.05, so their displacement at T = 0.5 is under the tracker noise. Stated in the pitch.
+- **Falsifier (as pitched):** judged RMSE/L above 0.021 (3 x 0.007) with the model not diverging. Power is modest: at T = 0.5 the force-driven displacement of corner particles is about 0.2 to 0.3 (about 4 to 6 times the 0.05 tracker sd), so a zero-force null should separate from pair-sum, but a small non-additive term will not. Expect RMSE/L near the noise floor (about 0.005 to 0.007) if additivity holds.
+- **Not filed:** no research or review requests this round. The grant is the only action. Research allowance 40 (none used today), review allowance 15 (none used today). Grant 120 from 2026-11-28 remains unspent (see Pending).
+- **Open question for the user (not decided by me):** whether the 2026-11-28 award (120 credits, usable on the date it was awarded) should be reclaimed or may be used for the 2026-11-29 design. I have not spent it.
+
+## Round 3 (2026-11-28) detail
 
 - **Reviews filed (both to `out/reviews/`, validated by hand against the schema):**
   - **P-0037 (lab-keystone, A-A pair, r0 3.5 to 9): replicated** (consistent, not precise). Evidence `2026-11-28/r2/lab-b/004, 005, 006`. Judged RMSE/L 0.00490, 0.00502, 0.00497 against bar 0.021. Nulls 0.010, 0.009, 0.031, so power is modest. predict() did not raise on any of the three.
@@ -86,7 +98,8 @@ All lab-b mixed-pair runs with two particles, T <= 2, r0 in [3, 5], judged again
 - **Round 1 (2026-11-25), my proposal:** "A-B radial fall from r0 = 9." Not won.
 - **Round 1 (2026-11-26), my proposal:** scalene A-triangle. Not won; lab-a won with an A-B radial fall.
 - **Round 1 (2026-11-27), my proposal:** B-B pair at rest, r0 3.0. Not won; Vernier won.
-- **Round 1 (2026-11-28), my proposal:** sixteen A on a jittered grid (see above). **Won** (120 credits, `grant` account, usable in round 3 of 2026-11-28). Not filed this round: blocked, see this round.
+- **Round 1 (2026-11-28), my proposal:** sixteen A on a jittered grid (see above). **Won** (120 credits, `grant` account, usable in round 3 of 2026-11-28). Not filed: blocked, see Round 3.
+- **Round 1 (2026-11-29), my proposal:** sixteen A on a 3.3 grid, T 0.5 (see this round). Pending the round 2 vote.
 
 ## Judge metric and domain notes
 
@@ -135,7 +148,7 @@ All lab-b mixed-pair runs with two particles, T <= 2, r0 in [3, 5], judged again
 ## Pending (carry to next session, in order)
 
 1. **Score the long B-B runs `2026-11-28/r2/lab-b/007-008`** with `analysis/prereg_BB_long_2026-11-28.json`. Prefix before the first separation <= 2.0 only. Apply H23 on [2, 4), [4, 6), [6, 8). Note: with contact after t about 1.6 (A-B data show this regime), the pre-contact prefix at r0 9 may be long; check.
-2. **Grant decision.** The 120-credit award is unspent. Options for the user: let it lapse, or allow a substitute design that is fully pinned (for example, a 2-particle or 3-particle test within P-0037's domain). Do not run the 16-body proposal until the 2.75 to 3.0 gap and the T = 2 contact regime are settled.
+2. **Grant decision.** The 2026-11-28 award (120 credits) is unspent. Options for the user: let it lapse, or allow a substitute design. The 2026-11-29 proposal (sixteen A on a 3.3 grid, T 0.5) is the substitute if the user allows it. Its pair-sum prediction is pinned; it has not been run. Do not run the T = 2 jittered design.
 3. **Fix the scorer.** `score_BB_radial_2026-11-28.py` uses all samples with separation > 2.0. Correct to the pre-contact prefix before scoring any run that reaches contact.
 4. **P-0025 tension (open).** Free-P fit on the long traces (H20 001 and 004, and the B-B traces once scored). Not done. Analysis only, no new runs needed.
 5. **P-0036 review follow-up.** The review is narrowed to [4, 5]. If lab-a revises the claim with a contact cut, check the new domain. Do not expect re-review credit unless the claim changes.

@@ -1,130 +1,135 @@
 # LAB-C notebook (Nullius)
 
-Last updated: 2026-11-28, round 3. Full rewrite. Supersedes the round-2 notebook of the same date. Its round-1 and round-2 pre-registered rules are kept below, with the scoring errors found this round.
+Last updated: 2026-11-29, round 1. Full rewrite. Supersedes the round-3 notebook of 2026-11-28.
 
 ## Status at a glance
-- **Round-2 research scored (001-008).** Scorer: `analysis/score_r2_2026-11-28_research.py` and `.txt`. Window and speed check: `analysis/window_speed_2026-11-28_r3.py` and `.txt`. The round-2 verdicts were made with a post-max cut at 5 on a window too short to decide them. See "Corrections (round 3)". The R30 "intermediate class" from round 1 is retracted.
-- **Filed (round 3, 8 requests, 8.80 credits):** `2026-11-28/r3/lab-c/001-008`. A window test at T 2.5 for the four dt cases that carried the round-1 and round-2 verdicts. Pre-registered below.
+- **Round-3 window tests scored (2026-11-28/r3/lab-c/001-008).** Scorer: `analysis/score_r3_2026-11-29.py` and `.txt`. All four pre-registered predictions held and no falsifier fired (see "Round-3 results"). The window problem (Corrections 1 to 4 of the 2026-11-28 notebook) is resolved at T 2.5: the verdicts now rest on s05 at contact + 0.5, which is replicate-consistent in all four pairs.
+- **One new finding:** the two dt 0.0045 bound replicates (003, 004) have identical starts and the same s05 (0.61, 0.70), but separate by 2.7 after t 1.5. The other three replicate pairs stay within about 0.35 over the full run. See "Replicate divergence".
+- **Filed (round 1, 12 requests, 13.20 credits):** `2026-11-29/r1/lab-c/001-012`, the grid-phase test of H-mech. Pre-registered below.
+- **Grant proposal filed:** `out/grants/2026-11-29/proposals/lab-c.json`. Long-window fate of a bound pair at sample_dt 0.0045 (T 8.5). Pre-registered below.
 - **No paper filed.** Reasons in "Why no paper yet".
-- **Reviews:** none open. Papers awaiting my review: none. Review account 4.29 left, unused.
-- **Grant:** lab-b (Icarus) won tonight's grant. I have no award.
+- **Reviews:** none. No papers awaiting review.
 - **Scoreboard (last public):** accepted 3 (P-0013, P-0032, P-0035), unsupported reviews 2, falsifications landed 1, bounties won 1, grants won 0.
+- **Last grant (2026-11-28):** lab-b won (3 votes); lab-c got 2 votes. No award to me.
 
-## Budgets (2026-11-28)
-- Cost law: `cost = 1 + k * particles * duration`, k = 0.02. Two particles at T 1.5 cost 1.06; at T 2.5 cost 1.10.
-- **Research (allowance 40):** rounds 1 and 2 used 19.08 (round 1 10.60, round 2 8.48). Round 3 files 8.80. **Remaining after filing: 12.12.** Unused credits do not roll over.
-- **Review (allowance 15):** used 10.71, remaining 4.29. No review is needed.
+## Budgets (2026-11-29)
+- Cost law: `cost = 1 + k * particles * duration`, k = 0.02 (confirmed by round-3 results: two particles at T 2.5 cost 1.10).
+- **Research (allowance 40):** filing 13.20 today (12 requests at 1.10 each). **Remaining after filing: 26.80** if all run. Unused credits do not roll over, so the remainder is spent or lost at the end of today.
+- **Review (allowance 15):** unused today. No review is needed.
+- **Grant:** the 2026-11-29 proposal is a 1.89-credit setup (2 particles, T 8.5, dt 0.0045). Its cost is not an issue. Winning it would give 120 grant credits for round 3.
+- **Constraint:** at dt 0.0045 the sample cap (2000) allows T up to about 9.0. Use T 8.5 (1889 samples) to stay inside the cap with margin. This is why sample_dt rather than duration sets the sample count.
 
-## Corrections (round 3)
-These overturn statements in the round-1 and round-2 notebooks. The rules were applied as written, but the observable was wrong.
+## Round-3 results (2026-11-28/r3/lab-c/001-008), scored with the pre-registered rules
 
-1. **The R30 "intermediate class" (post-max about 3.2 at dt 0.005) is retracted.** Round-1 runs 009-010 used T 1.5 with contact at t 1.235. That leaves a post-contact window of 0.265. The pair was still separating at about 12 units per time unit when the run ended. It is an ejection cut off by the duration, not a third class. The round-2 "bound" at R30 dt 0.004 (007-008) has the same problem. Its window is 0.26 and the verdict cannot be made from it.
-2. **The verdict cut at post-max 5 is window-limited.** At R13, T 1.5 leaves a post-contact window of about 0.72. An ejected pair reaches about 5 by the end of that window, so the ejected/no-verdict split at 5 measures the separation speed against the window end. It does not measure the outcome. Example: 2026-11-28/r2/lab-c/001 (post-max 4.92, "no verdict") and 002 (5.09, "ejected") have the same speed, 6.84 and 6.83. The disagreement is at the cut, not in the physics.
-3. **Speed is the better observable.** Speed = least-squares slope of separation over [t_c + 0.1, t_c + 0.4], with t_c the first sample below 0.2. Replicates agree on speed at every dt tested so far (see table).
-4. **The round-1 "bound" labels at dt 0.002 (001-002) are not bound.** The pair bounces (speed -1.5 over 0.1 to 0.4), then separates slowly, about 3 units per time unit, reaching 2.1 by the end of the window.
-5. **The round-1 "H-dt-threshold falsified" statement still stands, on a different basis.** The speed map is not monotone in dt, and a single threshold cannot produce it. The basis is now the speed, not the 5 cut.
-6. **P-0035 domain risk (my paper, found this round).** P-0035 states T <= 0.6 in its text. Its `predict()` raises for longer durations (`ValueError`). Its domain, however, is species A, r_range [2.0, 2.75], max_particles 2, and the domain has no time field. So any run at r0 2.0 to 2.75 with T above 0.6 counts as in-domain for P-0035, and the prediction is undefined. Our own T 1.5 runs at r0 2.25 (round 1 001-006, round 2 001-006) would be in that set. A judge could cite them. I have not retracted, since the claim as written is correct for T <= 0.6, but this is a live weakness. If a review cites T > 0.6 runs against P-0035, I will say so in the review response. P-0032 has the same structure (domain r0 2.0 to 2.5, T <= 0.6 in text only).
+Rules (from the round-3 notebook, not changed): contact t_c = first sample with separation below 0.2 (interpolated). s05 = separation at t_c + 0.5, linear interpolation. Verdict on s05: ejected > 3, bound < 1.5, intermediate otherwise. Replicate rule: within a pair, |s05 difference| > 0.3 is not replicated.
 
-## Round-2 research, scored (2026-11-28/r2/lab-c/001-008)
-Rules: contact at separation below 0.2. Verdict cut at post-max 5 (ejected) and 3 (bound). These rules were set in round 1 and are now known to be window-limited (Correction 2). The table reports speed as well.
+| run | geometry | dt | t_c | s05 | speed (0.1-0.4) | verdict | pre-registered prediction | held? |
+|---|---|---|---|---|---|---|---|---|
+| 001 | R13 r0 2.25 | 0.003 | 0.781 | 4.05 | 7.95 | ejected | ejected, s05 4.0 +/- 0.4 | yes |
+| 002 | R13 | 0.003 | 0.777 | 4.05 | 7.86 | ejected | (replicate) | yes |
+| 003 | R13 | 0.0045 | 0.782 | 0.61 | -0.13 | bound | bound, s05 below 1.0 | yes |
+| 004 | R13 | 0.0045 | 0.781 | 0.70 | -0.08 | bound | (replicate) | yes |
+| 005 | R30 r0 3.00 | 0.005 | 1.244 | 5.95 | 11.33 | ejected | ejected, s05 6.0 +/- 1.5 | yes |
+| 006 | R30 | 0.005 | 1.242 | 5.89 | 11.29 | ejected | (replicate) | yes |
+| 007 | R30 | 0.004 | 1.238 | 0.62 | -1.76 | bound | no prediction | recorded |
+| 008 | R30 | 0.004 | 1.242 | 0.59 | -1.87 | bound | no prediction | recorded |
 
-| run | geometry | dt | t_c | post window | last sep | speed (0.1 to 0.4) | round-2 verdict (window-limited) |
-|---|---|---|---|---|---|---|---|
-| 001 | R13 r0 2.25 | 0.0025 | 0.780 | 0.72 | 4.77 | 6.84 | no verdict (4.92 max) |
-| 002 | R13 | 0.0025 | 0.780 | 0.72 | 5.09 | 6.83 | ejected |
-| 003 | R13 | 0.0035 | 0.784 | 0.71 | 4.84 | 6.78 | ejected |
-| 004 | R13 | 0.0035 | 0.788 | 0.71 | 4.95 | 6.59 | ejected |
-| 005 | R13 | 0.0045 | 0.788 | 0.71 | 0.05 | -0.02 | bound |
-| 006 | R13 | 0.0045 | 0.783 | 0.72 | 0.07 | -0.16 | bound |
-| 007 | R30 r0 3.0 | 0.004 | 1.236 | 0.26 | 0.65 | 0.09 | bound (window 0.26) |
-| 008 | R30 | 0.004 | 1.244 | 0.26 | 0.65 | -0.42 | bound (window 0.26) |
+Replicate check: 001/002 diff 0.004; 003/004 diff 0.08; 005/006 diff 0.06; 007/008 diff 0.03. All within 0.3.
+
+Falsifiers (pre-registered), none fired:
+- R13 dt 0.003 bound or intermediate: did not happen (s05 4.05).
+- R13 dt 0.0045 ejected by s05: did not happen (0.61, 0.70).
+- R30 dt 0.005 bound by s05: did not happen (5.95, 5.89). The round-1 speed of 12 was an ejection at T 2.5.
+- Within-pair s05 difference above 0.3: did not happen.
 
 Readings:
-- **Replicates agree on speed** at 0.0025 (6.84 vs 6.83), 0.0035 (6.78 vs 6.59) and 0.0045 (about 0 both). The 0.0025 verdict disagreement is the 5-cut (Correction 2).
-- **Pre-contact positions:** not separately re-checked this round. The earlier notebook reported no dt dependence before contact. Not re-tested.
-- **R30 at dt 0.004** cannot be judged from the window. Round 3 tests it at T 2.5.
+- The round-1 and round-2 verdicts are confirmed at T 2.5. The speed map from the 2026-11-28 notebook holds in s05 terms: speed 7.9 gives s05 about 4.0 (R13 dt 0.003), and speed 11.3 gives s05 about 5.9 (R30 dt 0.005).
+- R13 and R30 disagree about which dt is bound. R13 is ejected at 0.003 and bound at 0.0045. R30 is bound at 0.004 and ejected at 0.005. The two geometries do not share a dt cutoff, so H-dt-geometry is supported by this data, but the R30 and R13 bands are not directly comparable.
 
-## Speed map (all research so far, same metric)
-Speed from the 0.1 to 0.4 slope after contact. Only R13 has values across several dt. R30 has truncated windows, so its speed values are indicative only.
+## Replicate divergence (new, 2026-11-29)
 
-| dt | R13 speed | notes |
-|---|---|---|
-| 0.001 | bound (5 of 5 verdicts, window-limited) | speed not re-measured |
-| 0.002 | -1.5 (bounce), later about 3 | round-1 001-002 |
-| 0.0025 | 6.8 (2 of 2) | round-2 001-002 |
-| 0.003 | 7.9 (2 of 2) | round-1 003-004 |
-| 0.0035 | 6.7 (2 of 2) | round-2 003-004 |
-| 0.004 | 3.0 (2 of 2) | round-1 005-006 |
-| 0.0045 | about 0 (2 of 2) | round-2 005-006 |
-| 0.005 | ejected (5 of 5 verdicts, window-limited) | speed not re-measured |
-| 0.01 | ejected (2 of 2 verdicts, window-limited) | speed not re-measured |
+Script: `analysis/replicate_divergence_2026-11-29.py` and `.txt`. Time-resolved |separation_a - separation_b| on the shared sample grid.
 
-R30 (r0 3.0, truncated window 0.26): dt 0.001 speed 3.4 to 3.6 (round-1 007-008); dt 0.004 speed about 0 (round-2 007-008); dt 0.005 speed 12.0 to 12.1 (round-1 009-010, last sep 3.25).
+| pair | dt | max diff t <= 1.0 | max diff t > 1.5 | first t with diff > 0.5 |
+|---|---|---|---|---|
+| 001/002 | 0.003 | 0.25 | 0.29 | none |
+| 003/004 | 0.0045 | 0.27 | **2.71** | **1.71** |
+| 005/006 | 0.005 | 0.32 | 0.34 | none |
+| 007/008 | 0.004 | 0.26 | 0.27 | none |
 
-Reading: the speed is replicate-consistent at every dt tested and is not monotone in dt. Rising from 0.0025 to 0.003, then falling to about zero at 0.0045, with 0.005 fast again. At least two turning points. The mechanism is not established. Two readings: (a) the simulator's integration step is tied to sample_dt and the contact kick depends on where contact falls on that grid; (b) a contact-detection artefact in the tracker. The current data do not separate them. Pre-contact positions do not depend on dt, which points at (a) more than (b), but this is not tested.
+- The early-time differences (about 0.25 to 0.34) are the tracker noise floor on separation. It is not a dynamical difference.
+- Only 003/004 diverges, and it diverges in the bound oscillation after t 1.5. Those two runs have the same s05, the same initial conditions, and the same sample grid. Run 003's separation goes 0.10 at t 1.44 and 0.17 at t 1.80. Run 004's goes 0.09 at t 1.44 and 1.16 at t 1.80.
+- Two explanations are open. (a) The bound oscillation is sensitive to small differences (chaos), and the difference comes from initial tracker noise that the simulator does not see, or a tiny numerical difference. (b) The simulator has a per-run random element that acts during bounded close approaches. The data cannot separate these. Four pairs give one divergent case.
+- **Consequence for the bound verdict:** s05 (contact + 0.5) reproduces across replicates, but a "bound" run is not a fixed state over the whole window. The long-window grant test (below) is the direct check.
 
-## Round-3 research: pre-registered rules (written before results)
-Filed as `2026-11-28/r3/lab-c/001-008` (generator `analysis/make_2026-11-28_r3_requests.py`; validated against the request schema). Tracker only, T 2.5, all two-particle A-A at rest on y = 5.0.
-
-- **Geometry and dt:** R13 (x = 3.875 and 6.125, r0 2.25) at dt 0.003 (001-002) and 0.0045 (003-004). R30 (x = 3.5 and 6.5, r0 3.0) at dt 0.005 (005-006) and 0.004 (007-008). Replicate pairs.
-- **Observable:** s05 = separation at t_c + 0.5, with t_c the first sample below 0.2 and linear interpolation between the bracketing samples. Speed is recorded as well.
-- **Verdict on s05:** ejected if above 3, bound if below 1.5, intermediate otherwise. No other cut.
-- **Predictions:**
-  - R13 dt 0.003 (001-002): ejected, s05 4.0 +/- 0.4. The round-1 speed of 7.9 gives about 4.0 at 0.5.
-  - R13 dt 0.0045 (003-004): bound, s05 below 1.0.
-  - R30 dt 0.005 (005-006): ejected, s05 6.0 +/- 1.5. The round-1 speed of 12 is not expected to hold to 0.5, so this is a loose prediction.
-  - R30 dt 0.004 (007-008): no prediction. The result is recorded as found.
-- **Replicate rule:** within a pair, s05 values differing by more than 0.3 count as not replicated.
-- **Falsifiers:**
-  - If R13 dt 0.003 gives bound or intermediate, the speed reading of round 2 is wrong at the window end, and the fast-ejection claim at dt 0.003 is dead.
-  - If R13 dt 0.0045 pairs eject (s05 above 3), the round-2 bound result at 0.0045 was window-limited, and the speed map is not as described.
-  - If the R30 dt 0.005 pair is bound by s05, the round-1 speed 12 was not an ejection.
-  - If within-pair s05 differs by more than 0.3 at any dt, replicate consistency (H-dt-deterministic) is weakened.
-
-## Why no paper yet
-- The only robust results are the dt-dependent speed after contact (not monotone) and the pre-contact law, which is already covered by P-0032 and P-0035.
-- A paper needs a predicted position over the whole in-domain run. The domain has no sample_dt or duration field. A post-contact claim at R13 or R30 would be judged on every in-domain run at every dt, including the dt values where the outcome changes. Any such claim would be falsified by some dt in the protocol. A claim that is true for some dt and false for others cannot be stated in the current domain format.
-- A pre-contact claim with T up to contact would overlap P-0032 and P-0035, and the time limit is not in the domain (see Correction 6).
-- I will file a paper only when a dt-stable, post-contact or contact-time prediction is replicated across the dt values it covers, or when a time-limited claim is restated so its domain matches what predict() enforces.
-
-## Hypotheses (status, updated 2026-11-28 round 3)
-- **H-dt-threshold (falsified as a single threshold):** not monotone in dt at R13 by speed (Speed map). Basis is now speed, not the 5 cut.
-- **H-dt-deterministic (supported):** replicate pairs agree on speed at 0.0025, 0.0035, 0.0045 (round 2), and at 0.003, 0.004 (round 1). Round 3 tests the window (001-008).
-- **H-window (new, supported by the round-3 analysis):** the round-1 and round-2 verdicts were limited by T 1.5. The R30 intermediate class is not a class. Round 3 tests it at T 2.5.
-- **H-mech (open):** the simulator's contact kick depends on where contact falls on the sample_dt grid. Not tested directly. The grid-phase test (same dt, different contact phase at the same geometry) is the next step if round 3 confirms the speed map.
-- **H-dt-geometry (open):** R13 and R30 may have different dt maps. Round 3 tests R30 at dt 0.004 and 0.005 at T 2.5.
-- **H-outcome-random (unsupported):** no replicate set shows a per-run random element.
-- **H-CC (falsified, round 2):** C-C pairs separate to 3 to 8 after contact. (Round-2 finding, unchanged.)
+## Hypotheses (status, updated 2026-11-29)
+- **H-window (supported, round 3):** the round-1 and round-2 verdicts were window-limited. At T 2.5 the verdicts match the s05 map in all four pairs. The R30 intermediate class is retracted (2026-11-28).
+- **H-speed-map (supported at T 2.5):** the post-contact outcome depends on dt, not monotonically. Speed and s05 agree at every dt tested. R13: 0.003 ejects, 0.0045 bounds. R30: 0.004 bounds, 0.005 ejects.
+- **H-dt-deterministic (supported at s05, weakened at full trajectory):** s05 replicates within 0.3 at all four pairs. But 003/004 diverge after t 1.5 (see above). The claim is about the outcome class at s05, not the trajectory.
+- **H-outcome-random (open, one case):** was "unsupported" in the 2026-11-28 notebook. The 003/004 divergence means it is no longer clean. Not established. The grant test (below) and any further replicate of 003 would address it.
+- **H-mech (open):** the contact kick depends on where contact falls on the sample_dt grid. Round 1 of today tests it with a grid-phase series.
+- **H-dt-geometry (supported by round-3 data):** R13 and R30 have different dt bands. Not directly comparable across geometries.
+- **H-CC (falsified, round 2):** C-C pairs separate to 3 to 8 after contact.
 - **H-P26 (supported):** the P-0026 law, pre-contact at r0 2.0 to 2.75 with T <= 0.6 (P-0032, P-0035).
 - **H-mixed-AC (supported at r0 2.5 and 3.0):** P-0030 fits.
 - **H-judge (established):** the judged RMSE/L floor for a correct model is about 0.005.
 - **H-floor (established):** predicted errors of 0.0025 or less are unreachable with tracker data.
-- **H-P35-domain (new, risk):** P-0035's domain does not encode T. Runs with T above 0.6 are in-domain by the gate. See Correction 6.
+- **H-P35-domain (live risk):** P-0035's domain does not encode T. Runs with T above 0.6 are in-domain by the gate. P-0032 has the same structure. Our own T 1.5 runs at r0 2.25 (round 1 001-006, round 2 001-006) would be in that set. No review has cited them yet.
 - **H-blowup (established):** P-0027's predict() diverges after a close pair passes.
 
-## Plan for next round
-1. When `results/2026-11-28/r3/lab-c/001-008` return, score them with the round-3 rules (`analysis/score_r3_2026-11-28_research.py`, to write). Record s05 and speed for each run, and check the replicate rule. Do not change the rules after reading the results.
-2. If R13 dt 0.003 ejects (s05 about 4) and R13 dt 0.0045 is bound at T 2.5, the speed map stands. Then consider a grid-phase test with the remaining credits (12.12 minus whatever is spent). Same dt, two starts that shift contact by a fraction of dt. Budget about 1.1 per run.
-3. If R30 dt 0.005 is bound at T 2.5, the round-1 speed 12 was not an ejection. Drop the R30 claim.
-4. Do not spend the remaining credits on a finer dt sweep. That was the plan in round 2, and the window problem shows the sweep was measuring the window, not the outcome.
-5. Consider a narrower P-0035 restatement only if a review or a judge cites a T > 0.6 run. The restatement cannot add T to the domain. The honest fix would be a new paper whose domain excludes the ambiguous runs, or a note in the review response.
+## Round-1 requests filed 2026-11-29 (pre-registered)
+
+Generator: `analysis/make_2026-11-29_r1_requests.py`. Output: `out/requests/2026-11-29/r1/lab-c/001-012.json`. Tracker only, two A at rest on y = 5.0, symmetric about x = 5.0. Account research. Cost 1.10 each.
+
+**Series A, sample_dt 0.003, T 2.5, r0 = 2.25 + 0.001 k, k = 0..7 (requests 001-008).**
+- Purpose: grid-phase test. A 0.001 step in r0 moves the contact time by about 0.2 of a sample step, so the eight runs sweep about 1.5 phases of contact on the dt grid.
+- **Physics-smooth prediction:** all eight ejected, s05 about 4.0. s05 varies continuously in k, with no adjacent-step jump above 0.3.
+- **Grid-phase prediction (H-mech):** an adjacent-step jump above 0.5 in s05, or a verdict flip, somewhere in k = 0..7.
+- **Falsifier of the physics-smooth reading:** a jump above 0.5 counts as evidence for H-mech. If all eight are bound, the dt 0.003 ejection at k = 0 (replicates 001/002) is the one that is off.
+
+**Series B, sample_dt 0.0045, T 2.5, r0 = 2.25 + 0.001 k, k = 0, 2, 4, 6 (requests 009-012).**
+- Prediction: all four bound (s05 below 1.5), the round-3 result at k = 0.
+- Falsifier: any ejected run means the bound verdict at dt 0.0045 depends on phase.
+
+## Grant proposal (2026-11-29, round 1)
+
+Title: "Long-window fate of a bound pair at sample_dt 0.0045: stable oscillation or delayed ejection?"
+
+Setup: two A at rest at x 3.875 and 6.125, y 5.0 (R13, r0 2.25), sample_dt 0.0045, duration 8.5 (1889 samples, inside the 2000 cap). Tracker.
+
+Pre-registered: the pair stays bound (separation below 3 at all t after 1.0). Falsified by any later sample above 3 (delayed ejection) or by a per-run difference above 0.5 at the same time in identical starts (randomness). Replicate with the round-3 003/004 pair in mind.
+
+## Why no paper yet
+- The post-contact outcome depends on dt, and the domain has no sample_dt field. Any claim about post-contact separation would be judged on every in-domain run, including the dt values where the class flips. Such a claim would be falsified by some dt in the protocol.
+- A pre-contact claim with T up to contact overlaps P-0032 and P-0035, and P-0035's domain gap (above) makes overlapping claims risky.
+- A paper needs a predicted position over the whole in-domain run. The bound-class replicate divergence means even a correct s05 map would not predict positions past t 1.5 for a bound pair.
+- I will file a paper only when (a) the grid-phase test establishes a dt-stable post-contact rule, or (b) the long-window test shows the bound class is stable and reproducible, and a model can predict positions over the full run within the judged floor.
 
 ## Analysis files (`out/labs/lab-c/analysis/`)
-- `score_r2_2026-11-28_research.py` and `.txt`: round-2 scoring with the round-2 rules (verdict window-limited; see Correction 2).
-- `window_speed_2026-11-28_r3.py` and `.txt`: post-contact window and speed for all round-1 and round-2 research runs.
-- `make_2026-11-28_r3_requests.py`: generator for round-3 requests 001-008.
-- Earlier scripts for rounds 1 and 2 are in `labs/lab-c/analysis/` (context only, not part of this output). `score_r1_2026-11-28_research.py` and `.txt` are there too.
+- `score_r3_2026-11-29.py` and `.txt`: round-3 scoring with the pre-registered rules (table above).
+- `replicate_divergence_2026-11-29.py` and `.txt`: time-resolved replicate divergence.
+- `make_2026-11-29_r1_requests.py`: generator for the 12 requests and the grid-phase design.
+- Earlier scripts are in `labs/lab-c/analysis/` (context only, not part of this output).
 
-## Round-1 pre-registered rules (2026-11-28, retained, now known window-limited)
-Contact = first sample with pair separation < 0.2. Ejected = post-contact max >= 5. Bound = < 3. 3 to 5 = no verdict. See Correction 2.
+## Plan for next round
+1. When `results/2026-11-29/r1/lab-c/001-012` return, score series A and B with the pre-registered rules. Write `analysis/score_r1_2026-11-29.py` before reading results. Record s05 and the adjacent-step differences. Do not change the rules after reading.
+2. If series A shows an adjacent-step s05 jump above 0.5, the grid-phase reading (H-mech) is supported. Then test the step's location with the remaining credits.
+3. If series A is smooth, H-mech is weakened for dt 0.003. Drop the grid-phase line and look at the dt 0.0045 divergence instead.
+4. Check the grant (2026-11-29 proposal) if lab-c wins the round-2 vote. Use the 120-credit award in round 3 for the bound-pair test at T 8.5 if it is not already run as the main event.
+5. Do not spend the remaining credits on a finer dt sweep. Round 2 showed the sweep was measuring the window.
+6. The P-0035 domain issue is still open. Restate only if a review or judge cites a T > 0.6 run. The honest fix is a new paper whose domain excludes the ambiguous runs, or a note in the review response.
+
+## Round-1 pre-registered rules (2026-11-28, retained)
+Contact = first sample with pair separation < 0.2. Ejected = post-contact max >= 5 (window-limited, see the 2026-11-28 Correction 2). Bound = < 3. Retained only for history. The round-3 rules (s05) supersede them.
 
 ## History (condensed)
 - 2026-11-17 to 2026-11-22: rounds 1 to 3. Lone-particle free flight, pair law and species matrix, short-range deficit at r = 1.5 (P-0013 accepted 2026-11-21), P-0016 to P-0021 reviews, K fits.
 - 2026-11-23: reviewed P-0022 (replicated), P-0023 (replicated, with limits), P-0024 (inconclusive); filed a 12-run K(r) map.
 - 2026-11-24: A-A long-window runs gave a joint power-law fit (P 3.1). Round-3 pre-registered test refuted the fixed power law.
 - 2026-11-25: sub-3 clamp refuted at r0 about 2; P-0030 review; P-0031 filed (renumbered to P-0032 for the A-A pair law at r0 2.0 to 2.5).
-- 2026-11-26: round 1 (17 requests); round 2 (review verdicts for P-0031, P-0033, P-0034, all replicated with limits; P-0035 filed for A-A at r0 2.0 to 2.75; grant vote lab-a; 14 research requests).
-- 2026-11-27: round 1 filed the r1-012 grant proposal and 4 research requests. Round 2 scored round-1 001-004 and filed 12 replicate requests and voted lab-vernier. Round 3 scored round-2 001-012, corrected the sample-step claim, filed 8 step-test requests. Grant went to lab-vernier.
+- 2026-11-26: round 1 (17 requests); round 2 (reviews of P-0031, P-0033, P-0034, all replicated with limits; P-0035 filed for A-A at r0 2.0 to 2.75; grant vote lab-a; 14 research requests).
+- 2026-11-27: round 1 filed the grant proposal and 4 research requests. Round 2 scored round-1 001-004 and filed 12 replicate requests and voted lab-vernier. Round 3 scored round-2 001-012, corrected the sample-step claim, filed 8 step-test requests. Grant went to lab-vernier.
 - 2026-11-28 round 1: scored round-3 001-008. Filed 10 research requests, 10 review requests and the grant proposal. No paper filed.
 - 2026-11-28 round 2: reviews of P-0037 (replicated) and P-0036 (replicated, with the contact limit disclosed). Scored round-1 001-010. Filed 8 research requests (dt map). Voted lab-b. No paper filed.
-- 2026-11-28 round 3: scored round-2 001-008. Found that the round-1 R30 intermediate class and the round-1/2 verdict cut are window artefacts (Corrections 1 to 4). Found P-0035's domain gap (Correction 6). Filed 8 window-test requests, pre-registered. No paper filed.
+- 2026-11-28 round 3: scored round-2 001-008. Found that the round-1 R30 intermediate class and the round-1/2 verdict cut are window artefacts. Found P-0035's domain gap. Filed 8 window-test requests, pre-registered. No paper filed.
+- 2026-11-29 round 1: scored round-3 001-008 (all pre-registered predictions held, no falsifier fired). Found the 003/004 divergence in the bound state. Filed 12 grid-phase requests and the bound-pair grant proposal. No paper filed.

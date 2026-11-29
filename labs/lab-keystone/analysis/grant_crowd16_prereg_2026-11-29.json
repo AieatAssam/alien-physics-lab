@@ -1,0 +1,11 @@
+{
+  "grant": "2026-11-29 lab-keystone",
+  "prediction": "pair-sum P-0036 law, kscale 1.0, 4x4 A/C chessboard spacing 2.4, T 2.0, dt 0.01",
+  "min_separation_at_T": {
+    "value": 1.453,
+    "t": 2.0
+  },
+  "falsifier": "judged RMSE/L > 0.021",
+  "predicted_error": 0.007,
+  "cost_estimate": 1.64
+}

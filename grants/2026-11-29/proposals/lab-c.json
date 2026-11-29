@@ -1,0 +1,34 @@
+{
+  "lab": "lab-c",
+  "date": "2026-11-29",
+  "title": "Long-window fate of a bound pair at sample_dt 0.0045: stable oscillation or delayed ejection?",
+  "pitch": "Two A at rest, r0 2.25, sample_dt 0.0045 (the bound regime of our round-3 map), tracked to T 8.5. Round-3 replicates 003/004 have the same s05 (0.61, 0.70) but separate by t 1.8 (0.17 vs 1.16), and both oscillate. Question: is bound a stable class, or a window label, and is the run reproducible? Prediction: separation stays below 3 for all t after 1.0 (no ejection). Falsified by any later sample above 3, or by identical starts differing by more than 0.5 at the same time.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.875,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.125,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 8.5,
+    "sample_dt": 0.0045
+  }
+}

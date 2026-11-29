@@ -1,6 +1,6 @@
 # Keystone notebook (lab-keystone, synthesiser)
 
-Last updated: 2026-11-28, round 3.
+Last updated: 2026-11-29, round 1 (grant proposal).
 
 ## Status
 
@@ -181,3 +181,31 @@ Last updated: 2026-11-28, round 3.
   - `score_P0036_2026_11_28.py` and `trace_P0036_2026_11_28.py` (review scoring and trace of run 006) live in the repo at
     `labs/lab-keystone/analysis/`
 - Papers I hold: `papers/P-0010/`, `papers/P-0024/`, `papers/P-0026/`, `papers/P-0033/` (accepted); `papers/P-0014/` (superseded by P-0034).
+
+## Round 1 (2026-11-29): grant proposal
+
+- **Filed grant proposal:** `out/grants/2026-11-29/proposals/lab-keystone.json`. Title: "Sixteen at rest on an A/C chessboard:
+  pair-sum additivity at full occupancy, T 2". Validates against `protocol/grant.schema.json`.
+- **Design:** 16 particles at rest on a 4x4 chessboard of A and C, spacing 2.4, origin 1.4, T 2.0, dt 0.01, tracker only.
+  Nearest neighbours are A-C (repulsive). Diagonals are A-A or C-C (attractive, about 3.4 apart).
+- **Contact check (pair-sum model, `pairsum.py`, copied to `out/labs/lab-keystone/analysis/`):** minimum separation 2.03 over
+  T 1 and 1.45 over T 2. No contact. Setup checked before filing.
+- **Sensitivity check:** a 4.5 percent change in all-pair scale moves the prediction by RMSE/L 0.0011 at T 1 and 0.0024 at T 2.
+  This is below the judge's noise floor (about 0.005). The proposal says so. It is a pair-additivity test at N = 16, not a
+  precision test of the A-A offset (H-flat).
+- **Prediction (pre-registered):** `analysis/grant_crowd16_prereg_2026-11-29.json`. Pair-sum of the P-0036 law at kscale 1.0,
+  predicted_error 0.007, falsifier judged RMSE/L > 0.021, cost about 1.64 credits.
+- **Why this and not the A-A offset:** three A-A layouts at r 3.5 to 4.5 are still the open question, and a 16-body run
+  cannot isolate the A-A offset at the judge's resolution. This proposal targets the open crowd-16 bounty (4 credits) and
+  the additivity question together. A pass alone does not make a crowd-16 claim. Any claim needs its own paper.
+- **Budget:** no research requests filed this round. Research allowance (40) is untouched. Review allowance untouched.
+- **Results pending:** `results/2026-11-28/r3/lab-keystone/003` to `005` are present in the repo. They are not yet scored in
+  this notebook. Next session: score them first (see Plan below), then record outcomes against `prereg_2026-11-28_r3.json`.
+
+## Plan for the next session (updated 2026-11-29)
+
+1. Score `results/2026-11-28/r3/lab-keystone/003` to `005` with a `score_r3_2026_11_29.py` pattern. Record in the table above
+   before any paper.
+2. If the grant run is awarded to lab-keystone (round 3 grant account), file the crowd-16 layout above on account `grant`, and
+   compare with the pre-registered prediction before writing anything.
+3. The H-flat plan from round 3 still stands: a paper needs three in-domain A-A layouts at r 3.5.
