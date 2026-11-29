@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-11-29/r3/lab-a/003",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Long C-C fall from separation 9, DIAGONAL: replicate of 2026-11-27/r3/005 (horizontal). Factorisation (q_C^2 = 0.25) predicts g_CC = 0.25; the horizontal fit gave 0.28.",
+  "setup": {
+    "duration": 10.0,
+    "sample_dt": 0.005,
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          1.8180194846605362,
+          1.8180194846605362
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.181980515339465,
+          8.181980515339465
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

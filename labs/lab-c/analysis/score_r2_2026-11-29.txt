@@ -1,0 +1,43 @@
+Round-2 replicate test, pre-registered rules (see notebook round 2).
+
+== dt 0.0045 group: 6 runs, identical inputs (checked in request files): True
+  pairs, t >= 1.5:
+    11-28/r3/003 vs 11-28/r3/004             n= 222 span=(0.000,2.497) max|dsep|  2.713  max|dpos|  1.496
+    11-28/r3/003 vs 11-29/r1/009             n= 222 span=(0.000,2.497) max|dsep|  1.628  max|dpos|  1.155
+    11-28/r3/003 vs 11-29/r2/001             n= 222 span=(0.000,2.497) max|dsep|  0.250  max|dpos|  0.264
+    11-28/r3/003 vs 11-29/r2/002             n= 222 span=(0.000,2.497) max|dsep|  0.277  max|dpos|  0.293
+    11-28/r3/003 vs 11-29/r2/003             n= 222 span=(0.000,2.497) max|dsep|  1.950  max|dpos|  1.518
+    11-28/r3/004 vs 11-29/r1/009             n= 222 span=(0.000,2.497) max|dsep|  2.263  max|dpos|  2.262
+    11-28/r3/004 vs 11-29/r2/001             n= 222 span=(0.000,2.497) max|dsep|  2.654  max|dpos|  1.513
+    11-28/r3/004 vs 11-29/r2/002             n= 222 span=(0.000,2.497) max|dsep|  2.773  max|dpos|  1.497
+    11-28/r3/004 vs 11-29/r2/003             n= 222 span=(0.000,2.497) max|dsep|  1.616  max|dpos|  2.270
+    11-29/r1/009 vs 11-29/r2/001             n= 222 span=(0.000,2.497) max|dsep|  1.630  max|dpos|  1.092
+    11-29/r1/009 vs 11-29/r2/002             n= 222 span=(0.000,2.497) max|dsep|  1.626  max|dpos|  1.210
+    11-29/r1/009 vs 11-29/r2/003             n= 222 span=(0.000,2.497) max|dsep|  2.059  max|dpos|  1.232
+    11-29/r2/001 vs 11-29/r2/002             n= 222 span=(0.000,2.497) max|dsep|  0.267  max|dpos|  0.264
+    11-29/r2/001 vs 11-29/r2/003             n= 222 span=(0.000,2.497) max|dsep|  2.024  max|dpos|  1.500
+    11-29/r2/002 vs 11-29/r2/003             n= 222 span=(0.000,2.497) max|dsep|  2.024  max|dpos|  1.594
+  H-replicate-dt0045 prediction (some new pair > 1.0 at t >= 1.5): HOLDS  (2/3 new pairs > 1.0)
+  non-reproducibility falsifier (all six agree within 0.5 for t >= 1.5): not met: claim survives
+
+== dt 0.003 group: 4 runs, identical inputs (checked in request files): True
+  pairs, t >= 1.0:
+    11-28/r3/001 vs 11-29/r1/001             n= 500 span=(0.000,2.499) max|dsep|  0.383  max|dpos|  0.268
+    11-28/r3/001 vs 11-29/r2/004             n= 500 span=(0.000,2.499) max|dsep|  0.332  max|dpos|  0.244
+    11-28/r3/001 vs 11-29/r2/005             n= 500 span=(0.000,2.499) max|dsep|  0.346  max|dpos|  0.251
+    11-29/r1/001 vs 11-29/r2/004             n= 500 span=(0.000,2.499) max|dsep|  0.370  max|dpos|  0.309
+    11-29/r1/001 vs 11-29/r2/005             n= 500 span=(0.000,2.499) max|dsep|  0.341  max|dpos|  0.279
+    11-29/r2/004 vs 11-29/r2/005             n= 500 span=(0.000,2.499) max|dsep|  0.383  max|dpos|  0.274
+  H-replicate-dt003 prediction (every pair within 1.0 for t >= 1.0): HOLDS  (0 pairs > 1.0)
+
+Late separation at t in [1.5, 2.5] (for info), per run:
+  11-28/r3/003: min 0.033, max 1.063, final 0.207
+  11-28/r3/004: min 0.033, max 2.797, final 2.646
+  11-29/r1/009: min 0.009, max 1.807, final 1.807
+  11-29/r2/001: min 0.017, max 1.030, final 0.258
+  11-29/r2/002: min 0.008, max 1.087, final 0.288
+  11-29/r2/003: min 1.189, max 2.160, final 1.189
+  11-28/r3/001: min 5.604, max 10.034, final 7.259
+  11-29/r1/001: min 5.618, max 10.080, final 7.386
+  11-29/r2/004: min 5.676, max 10.073, final 7.230
+  11-29/r2/005: min 5.689, max 10.032, final 7.045

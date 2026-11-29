@@ -1,0 +1,37 @@
+{
+ "request_id": "2026-11-29/r3/lab-keystone/005",
+ "lab": "lab-keystone",
+ "account": "research",
+ "purpose": "Research: A-A pair at rest, r0 4.50, horizontal, centred, T 1, tracker, sample_dt 0.0005 (2000 samples). Maps the r0 scale offset with 20x the samples of r2/001-002. Pre-registered in prereg_2026-11-29_r3.json.",
+ "setup": {
+  "particles": [
+   {
+    "species": "A",
+    "pos": [
+     2.75,
+     5.0
+    ],
+    "vel": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "species": "A",
+    "pos": [
+     7.25,
+     5.0
+    ],
+    "vel": [
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "duration": 1.0,
+  "sample_dt": 0.0005
+ },
+ "instruments": [
+  "tracker"
+ ]
+}

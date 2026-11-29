@@ -1,0 +1,91 @@
+{
+ "lab": "lab-keystone",
+ "date": "2026-11-29",
+ "round": 3,
+ "filed_in": "round 3 (requests 2026-11-29/r3/lab-keystone/001 to 006, research account); written before the runs",
+ "model": "A-A pair sum, P-0029 table with flat clamp below r = 5, RK4 h = 1e-3, specular walls; single scale s by chi2 (sigma 0.05 per coordinate), grid 0.94 to 1.10 (scale_fit_2026_11_28.fit).",
+ "sampling": "sample_dt 0.0005, duration 1.0 (2000 samples). Residual check: white, sd 0.05 (resid_whiteness_2026_11_29.py).",
+ "expected_sigma_s": "about 0.22 x the 101-sample sigma: r0 3.0 0.002, r0 3.25 0.003, r0 3.5 0.004, r0 3.75 0.005, r0 4.5 0.008.",
+ "hypotheses": {
+  "H-local": "offset confined near r0 3.5: s = 1.00 at 3.0, 3.25, 3.75, 4.5; 1.04 at 3.5.",
+  "H-ramp": "s rises from 1.00 at 3.0 to 1.04 at 3.5 and keeps rising: 1.02 at 3.25, 1.05 at 3.75 and 4.5.",
+  "flat-1.04": "constant offset for r >= 3.25 (already excluded at 3.0 by round-3 run 005, kept as a control)."
+ },
+ "decision": "For each run, compare s with each hypothesis. A point decides for a hypothesis only if it lies more than 2 sigma from the others. Do not stack a fitted slope on the 6 points without a fit that states its own sigma.",
+ "contact_check": "min separation over T = 1 at s = 0.94 and 1.10 must stay above 1.0 (recorded below).",
+ "falsifier": "chi2/dof above 1.5 at the minimum, or residual sd far from 0.05, means the model form or sigma is wrong. Make no claim from that run.",
+ "runs": [
+  {
+   "request": "2026-11-29/r3/lab-keystone/001",
+   "layout": "horizontal",
+   "r0": 3.0,
+   "predictions": {
+    "H-local": 1.0,
+    "H-ramp": 1.0,
+    "flat-1.04": 1.04
+   },
+   "min_sep_s094": 1.677,
+   "min_sep_s110": 1.358
+  },
+  {
+   "request": "2026-11-29/r3/lab-keystone/002",
+   "layout": "horizontal",
+   "r0": 3.25,
+   "predictions": {
+    "H-local": 1.0,
+    "H-ramp": 1.02,
+    "flat-1.04": 1.04
+   },
+   "min_sep_s094": 2.236,
+   "min_sep_s110": 2.024
+  },
+  {
+   "request": "2026-11-29/r3/lab-keystone/003",
+   "layout": "horizontal",
+   "r0": 3.5,
+   "predictions": {
+    "H-local": 1.04,
+    "H-ramp": 1.04,
+    "flat-1.04": 1.04
+   },
+   "min_sep_s094": 2.69,
+   "min_sep_s110": 2.531
+  },
+  {
+   "request": "2026-11-29/r3/lab-keystone/004",
+   "layout": "horizontal",
+   "r0": 3.75,
+   "predictions": {
+    "H-local": 1.0,
+    "H-ramp": 1.05,
+    "flat-1.04": 1.04
+   },
+   "min_sep_s094": 3.085,
+   "min_sep_s110": 2.96
+  },
+  {
+   "request": "2026-11-29/r3/lab-keystone/005",
+   "layout": "horizontal",
+   "r0": 4.5,
+   "predictions": {
+    "H-local": 1.0,
+    "H-ramp": 1.05,
+    "flat-1.04": 1.04
+   },
+   "min_sep_s094": 4.094,
+   "min_sep_s110": 4.022
+  },
+  {
+   "request": "2026-11-29/r3/lab-keystone/006",
+   "layout": "vertical",
+   "r0": 3.5,
+   "predictions": {
+    "H-local": 1.04,
+    "H-ramp": 1.04,
+    "flat-1.04": 1.04
+   },
+   "min_sep_s094": 2.69,
+   "min_sep_s110": 2.531
+  }
+ ]
+}

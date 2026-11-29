@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-11-29/r3/lab-b/002",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "H23 held-out: B-B pair at rest at 30 degrees, initial separation 4.0, centred (5,5). Pre-registered in analysis/prereg_BB_heldout_2026-11-29.json: prediction rho = 0.3505 x P-0037 A-A shape; pass if |rho_hat - 0.3505| <= 0.015 and RMS <= 0.10 on the pre-contact prefix.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.2679,
+          4.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.7321,
+          6.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 8.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

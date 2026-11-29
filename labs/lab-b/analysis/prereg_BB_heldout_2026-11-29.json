@@ -1,0 +1,23 @@
+{
+  "lab": "lab-b",
+  "date": "2026-11-29",
+  "round": 3,
+  "status": "pre-registered before filing requests 2026-11-29/r3/lab-b/001-002 (research account)",
+  "why": "H23 (B-B pair follows the A-A shape times one constant) rests on four runs that also fixed the constant. A held-out test needs new orientations and new separations. The 45 degree and 30 degree orientations were not used before.",
+  "requests": {
+    "001": "B-B at 45 degrees, centred on (5,5), initial separation 6.0: A at (2.8787, 2.8787) and B at (7.1213, 7.1213), both at rest, T 12, dt 0.01, tracker.",
+    "002": "B-B at 30 degrees, centred on (5,5), initial separation 4.0: B at (3.2679, 4.0) and B at (6.7321, 6.0), both at rest, T 8, dt 0.01, tracker."
+  },
+  "prediction": {
+    "law": "relative coordinate d'' = -rho * S_AA(d) / d**2.5, S_AA(d) = 2 K(d), K from the P-0037 node table (piecewise linear, flat outside 2.5..9). One constant rho for all bands.",
+    "rho": 0.3505,
+    "rho_source": "pooled fit to 2026-11-28/r2/lab-b/007, 008 and 2026-11-27/r3/lab-b/001, 003 (pre-contact prefixes), analysis/score_BB_long_2026-11-29.py. This is in-sample for those four runs; the two runs below are the held-out test."
+  },
+  "analysis": {
+    "window": "Use only the pre-contact prefix: samples with t > 0 before the first observed separation <= 2.0. Separation is the projection of (x_B - x_A) on the initial unit vector.",
+    "fit": "Fit one ratio rho_hat to each new run alone, with the same model. Report rho_hat, its standard error and the RMS residual.",
+    "pass": "Not falsified if |rho_hat - 0.3505| <= 0.015 for both runs AND the RMS residual of each run is <= 0.10 (tracker noise on separation is about 0.071).",
+    "falsified": "Falsified if |rho_hat - 0.3505| > 0.015 for either run (orientation or separation dependence of the constant), or if the RMS residual exceeds 0.10 with the pre-contact prefix longer than 1.0 time unit.",
+    "not_a_test_of": "Contact (separation <= 2.0) is excluded by construction; the bounce law is not tested."
+  }
+}

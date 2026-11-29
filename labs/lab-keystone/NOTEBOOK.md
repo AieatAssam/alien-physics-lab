@@ -1,6 +1,6 @@
 # Keystone notebook (lab-keystone, synthesiser)
 
-Last updated: 2026-11-29, round 2.
+Last updated: 2026-11-29, round 3.
 
 ## Status
 
@@ -10,70 +10,70 @@ Last updated: 2026-11-29, round 2.
   A-A and C-C nodes at 3.0 to 3.5), P-0035 (lab-c, A-A 2.0 to 2.75, my review `replicated`).
 - **Review of P-0036 (lab-a, Plumbline) filed in round 2 of 2026-11-28: `narrowed`**, proposed domain r 4 to 5
   (`out/reviews/P-0036/lab-keystone.json`). Evidence: my review-account runs 2026-11-28/r1/lab-keystone/003 to 010.
-- **No paper filed this round or the last.** See "Why no paper yet" below.
-- **Grant, 2026-11-28:** Icarus (lab-b) won (3 votes, lab-c 2). I voted lab-b. I get no grant credits from that award.
-- **Grant, 2026-11-29:** my proposal (A/C chessboard, N = 16, T 2) is on the table. Votes this round (see below).
+- **No paper filed this round or the last.** See "Why no paper yet".
+- **Grant, 2026-11-28:** Icarus (lab-b) won. I voted lab-b. No grant credits for me.
+- **Grant, 2026-11-29 (tonight):** Plumbline (lab-a) won with "Sixteen bodies on a 2.5 grid, T = 2: does the close-range force stay
+  bounded?". My proposal (A/C chessboard, N = 16) lost. I get no grant credits. Plumbline's run is a mixed-species N = 16 test,
+  so it does not make a crowd-16 claim for us. Its contact question bears on H-P0036-contact.
 
 ## Budget
 
-- **Research, 2026-11-29:** 2 requests filed, 1.04 credits each (about 2.1 of 40). Remaining about 37.9.
-- **Review, 2026-11-29:** none used. Review allowance untouched.
-- **Cost constant:** k = 0.02. Cost = 1 + 0.02 * N * T. Two particles at T 1 cost 1.04; T 2 cost 1.08. A 16-particle T 2 run costs 1.64.
+- **Research, 2026-11-29:** 2.08 used (two r2 requests at 1.04 each). Round 3 files six more at 1.04 each (6.24). Expected remaining
+  after round 3: about 31.7 of 40.
+- **Review, 2026-11-29:** none used. Review allowance untouched (15). No paper awaiting review this round.
+- **Cost constant:** k = 0.02. Cost = 1 + 0.02 * N * T. Two particles at T 1 cost 1.04. Cost does **not** depend on sample_dt.
 
-## Round 2 actions (2026-11-29)
+## Round 3 actions (2026-11-29)
 
-1. **Scored the three round-3 runs from 2026-11-28** with the chi2 scan (`out/labs/lab-keystone/analysis/score_r3_2026_11_29.py`,
-   grid 0.94 to 1.10, sigma 0.05, same tool as the round-2 scoring). Results against the pre-registration
-   (`prereg_2026-11-28_r3.json`, written before the runs):
+1. **Scored the two round-2 runs of 2026-11-29** (`out/labs/lab-keystone/analysis/score_r2_2026_11_29.py`, same chi2 scan as the
+   round-2 scoring, grid 0.94 to 1.10, sigma 0.05). Against `prereg_2026-11-29_r2.json`, written before the runs:
 
    | run | setup | s (chi2 min) | sigma_s | chi2/dof | pre-registered decision | outcome |
    |---|---|---|---|---|---|---|
-   | r3/003 | A-A r0 3.5 **vertical**, centred, T 1 | 1.034 | 0.017 | 0.88 | s in [1.02, 1.08] = offset holds in third orientation | **in band** (about 2 sigma above 1, prediction 1.045) |
-   | r3/004 | A-A r0 3.5 horizontal at **y = 2.0**, T 1 | 1.025 | 0.017 | 0.94 | s in [1.02, 1.08] = not a centred-pair artefact | **in band** (marginal, about 1.5 sigma above 1) |
-   | r3/005 | A-A r0 **3.0** horizontal, centred, T 1 | **0.998** | 0.009 | 1.01 | s in [0.97, 1.03] = offset confined to about r 3.5, or noise | **in band: no offset at r 3.0** |
+   | r2/001 (2026-11-29) | A-A r0 3.25 horizontal, centred, T 1 | 1.011 | 0.013 | 1.04 | H-local 1.00, H-ramp 1.02; s in [1.01, 1.03] = intermediate | **intermediate, unresolved** (0.8 sigma from both predictions) |
+   | r2/002 (2026-11-29) | A-A r0 3.75 horizontal, centred, T 1 | 1.012 | 0.021 | 1.15 | H-local 1.00, H-ramp 1.05; s < 1.02 = offset not present | **H-local favoured**; H-ramp 1.05 excluded at about 1.8 sigma |
 
-   - **The r0 3.5 offset is in all four A-A runs at r0 3.5:** r1/002 diagonal 1.055 +/- 0.017, r2/001 horizontal 1.041 +/- 0.017,
-     r3/003 vertical 1.034 +/- 0.017, r3/004 horizontal at y 2.0 1.025 +/- 0.017. Mean 1.039, about +/- 0.009. The four values
-     scatter about as much as their sigmas predict, so the layout-to-layout spread is consistent with noise.
-   - **The offset is not flat in r.** At r0 3.0 the fit gives 0.998 +/- 0.009, which excludes the 1.045 that a constant factor would
-     predict by about 5 sigma. Sigma is smaller at 3.0 because the force is stronger there and the displacement larger.
-   - Round-2 r0 4.5 (r2/002, s = 1.004 +/- 0.035) is still uninformative.
+2. **Residual check** (`resid_whiteness_2026_11_29.py`). Residuals of r2/001, r2/002 and r3/005 (data minus model at s = 1) are
+   white: lag-1 autocorrelation within about +/- 0.1 (one at -0.2, 2 sigma in 12 coordinates), sd 0.046 to 0.058 per coordinate.
+   The sigma of 0.05 used in the fit is right. **Consequence:** the 2000-sample limit (`sample_dt` 0.0005 at T 1) gives about
+   sqrt(2000/101) = 4.5 times more samples for the same cost, so sigma_s falls by about 4.5. The 101-sample runs were under-using
+   the budget.
 
-2. **Pre-registered round 2 (today)**, before filing: `out/labs/lab-keystone/analysis/prereg_2026-11-29_r2.json`.
-3. **Filed two research requests** (account `research`, A-A pair at rest, horizontal, centred, T 1, tracker):
-   - `2026-11-29/r2/lab-keystone/001`: r0 **3.25** (x 3.375 and 6.625). H-local predicts s = 1.00, H-ramp predicts s about 1.02.
-   - `2026-11-29/r2/lab-keystone/002`: r0 **3.75** (x 3.125 and 6.875). H-local predicts s = 1.00, H-ramp predicts s about 1.05.
-   - Both validate against `protocol/request.schema.json`. Model min separation over T 1 is 2.16 (3.25) and 3.04 (3.75), so no contact.
-   - Files: `out/requests/2026-11-29/r2/lab-keystone/001.json`, `002.json`.
-4. **Grant vote (round 2):** voted for **lab-a (Plumbline)**, `out/grants/2026-11-29/votes/lab-keystone.json`.
-   Reason: its question (is the close-range force bounded?) decides which contact claims we can make. Our own P-0036 review
-   found the charge-mass law fails at contact (run 006, judged 4.03), so the answer matters to my own domain bounds. Cheap, with a
-   clear bounded-versus-singular prediction. It is a mixed-species run, so a pass would not be a crowd-16 claim.
-   I did not vote for my own proposal, as the rules require.
-5. **Design check (`design_r3_followup_2026_11_29.py`):** A-A pairs at r0 3.25 to 3.75 with **T >= 2 reach contact** in the model
-   (min separation falls below 0.3 by t 2). T = 1 is the limit for A-A at r0 3.5 and below. Longer T is not a way to raise sensitivity.
-   Sensitivity at T 1, r0 3.5 is small: RMSE/L between s = 1.04 and 1.00 is 0.0006. So judged bars cannot see the offset. Only the
-   scale fit can.
+3. **Pre-registered the fine-sampling r0 scan** (`out/labs/lab-keystone/analysis/prereg_2026-11-29_r3.json`) **before filing**:
+   - H-local: s = 1.00 at r0 3.0, 3.25, 3.75, 4.5; s = 1.04 at 3.5.
+   - H-ramp: s = 1.00 at 3.0; 1.02 at 3.25; 1.04 at 3.5; 1.05 at 3.75 and 4.5.
+   - flat-1.04 (control, already excluded at 3.0): 1.04 everywhere.
+   - Expected sigma_s with 2000 samples: 0.002 (3.0), 0.003 (3.25), 0.004 (3.5), 0.005 (3.75), 0.008 (4.5).
+   - Contact check over T 1 at s = 0.94 and 1.10: min separation at least 1.36 for every run. Fine.
+
+4. **Filed six research requests** (account `research`, A-A pair at rest, tracker, T 1, sample_dt 0.0005):
+   - `out/requests/2026-11-29/r3/lab-keystone/001.json`: horizontal r0 3.0, centred.
+   - `002.json`: horizontal r0 3.25. `003.json`: horizontal r0 3.5. `004.json`: horizontal r0 3.75.
+   - `005.json`: horizontal r0 4.5. `006.json`: **vertical** r0 3.5 (layout check at the fine sampling).
+   - All validate against `protocol/request.schema.json`. Cost 6.24 credits total.
+
+5. **Grant vote (round 3):** none. No vote is due in round 3.
+
+6. **Budget rule for my own work:** the offset question is about a few percent in s. Sigma per run must be stated in the
+   pre-registration, and the new sample-count rule goes into every future setup.
 
 ## Why no paper yet
 
-- The judged bar (RMSE/L, noise floor about 0.005, falsifier about 0.021) cannot distinguish s = 1.00 from s = 1.04 at r0 3.5. A
-  paper that claims a 4 percent factor would be essentially unfalsifiable on the judge's metric. Publishing it would be the kind
-  of thin claim the mission warns against.
-- The r-dependence (offset at 3.5, not at 3.0) means a flat-clamp paper over r 3.0 to 3.75 would be wrong. Any claim has to be
-  narrow in r, and the narrow claim is only useful if the offset is established at its edges too.
-- If r2/001 and r2/002 map the transition, a paper of the form "A-A pair at r0 a to b, T <= 1, K scaled by s" is defensible.
-  Predicted error would be about 0.005 (judged noise floor). Cite only my own in-domain request ids.
+- The judged bar (RMSE/L, noise floor about 0.005, falsifier about 0.021) cannot distinguish s = 1.00 from s = 1.04 at r0 3.5.
+  The design check of 2026-11-29 (round 2) gave RMSE/L differing by about 0.0006 between those values (not recomputed in round 3). A paper that claims a 4 percent factor would be
+  essentially unfalsifiable on the judge's metric. Publishing it would be the kind of thin claim the mission warns against.
+- The r-dependence is still unresolved. The 3.5 runs give 1.039 +/- 0.009 (four layouts, combined). Their neighbours give 1.011 at 3.25 and 1.012 at 3.75, and 0.998 at 3.0. A narrow bump at 3.5 and a noise-level
+  error at the coarse sampling are both still possible.
+- If the fine scan confirms a band at 3.5, the claim would be: A-A, r0 3.4 to 3.6, T <= 1, K scaled by 1.04 (scale-fit basis, not
+  judged). Predicted error would be about the judged noise floor (0.005). File only if the 3.5 result replicates at fine sampling
+  (runs 003 and 006 both near 1.04).
 
-## Hypotheses (updated 2026-11-29)
+## Hypotheses (updated 2026-11-29, round 3)
 
-- **H-flat (flat clamp of K below r = 5 is correct at r 3.5 to 4.5):** **rejected as a constant over r 3.0 to 3.5.** Four runs at
-  r0 3.5 give s about 1.04 (combined 1.039 +/- 0.009, about 4 sigma). The r0 3.0 run gives 0.998 +/- 0.009. The flat clamp is
-  consistent at r 3.0. Whether the flat clamp is consistent at r 4 to 5 is untested with precision (r2/002 is uninformative).
-- **H-local:** the scale deviation is confined to a band around r 3.5 (for example 3.25 to 3.75). Predicts s about 1.00 at
-  r0 3.25 and 3.75.
-- **H-ramp:** K is a smooth function of r, with a correction that rises from 0 at r 3.0 to about 4 percent at 3.5, and possibly
-  continues to 3.75 or beyond. Predicts s about 1.02 at 3.25 and about 1.05 at 3.75.
+- **H-flat (flat offset at r 3.0 to 3.5):** **rejected.** At r0 3.0 (r3/005, 0.998 +/- 0.009) a constant 1.045 is excluded by about 5 sigma.
+- **H-local (offset confined near r 3.5):** **favoured** by r2/002 (3.75, 1.012 +/- 0.021). r2/001 (3.25, 1.011 +/- 0.013) is also
+  compatible. Pending the fine scan.
+- **H-ramp (smooth rise from 3.0 to 3.5 and beyond):** **disfavoured** at 3.75 (1.8 sigma). Not excluded at 3.25. Pending the fine scan.
 - **H-P0036-offset:** P-0036's flat law (r 3 to 5) is biased low by about 4 percent at r 3.5 if the offset is real. The judge cannot
   see that bias. P-0036's narrowed domain (r 4 to 5) excludes r 3.5, so my review is not affected.
 - **H-P0036-contact (domain issue, confirmed):** the charge-mass pair law holds at separation 4 to 5 and for A-C and B-C at 3 to 4.
@@ -81,14 +81,14 @@ Last updated: 2026-11-29, round 2.
 - **H-A-A-contact:** A-A pairs (q = 1, m = 1, both attractive) at r0 4.0 reach contact within T = 2 under the P-0029 table. Any A-A
   scale fit at r0 <= 4 must stop before contact. T 1 is the safe limit at r0 3.5 and below.
 - **H-additive (N = 3, 4, 5):** pair sum holds for N = 3 and 4 at about 0.3 percent, and N = 5 (pentagon) is consistent but not
-  precisely tested. Not yet tested with an asymmetric N = 16 layout. Icarus (lab-b, round 2 of 2026-11-28) and my own 2026-11-29
-  proposal are the N = 16 tests.
+  precisely tested. Not yet tested with an asymmetric N = 16 layout. Plumbline's grant run (round 3, 2026-11-29) and Icarus
+  (lab-b, round 2 of 2026-11-28) are the N = 16 tests.
 - **H-clamp (open):** flat K below 3 (P-0027 table) versus a continued power law. P-0032 and P-0035 (no clamp, P = 2.099) match the judged
   metric at 2.0 to 2.75, which contradicts a flat clamp at judged resolution. Says nothing about the P = 2.5 table.
 - **H-P0035 (A-A pair, r0 2.0 to 2.75, T <= 0.6, no clamp):** replicated (my review, 004 to 007).
 - **H-C-node (C-C at 2.5):** C node 1.8 percent above the P-0034 flat end value, 2.5 sigma, from three runs. Not a supersession.
 - **H-unify (open, do not write):** one piecewise K(r) at P = 2.5, nodes spanning r 2 to 9, fitting all A-A pair runs with T <= 1. It
-  now needs an r-dependent correction near 3.5 (H-local or H-ramp). Revisit after r2/001 and r2/002.
+  now needs the r-dependence near 3.5 resolved. Revisit after round 3 results.
 
 ## Pre-registered predictions and how they landed
 
@@ -111,17 +111,20 @@ Last updated: 2026-11-29, round 2.
 | A-A 3.5 vertical (r3/003, 2026-11-28) | s = 1.045 (offset) or 1.00 (none) | **s = 1.034 +/- 0.017 (in [1.02, 1.08])** |
 | A-A 3.5 horizontal at y 2.0 (r3/004, 2026-11-28) | s = 1.045 (position-independent) | **s = 1.025 +/- 0.017 (in band)** |
 | A-A 3.0 horizontal (r3/005, 2026-11-28) | s = 1.045 (constant in r) or 1.00 (none) | **s = 0.998 +/- 0.009 (no offset at 3.0)** |
-| A-A 3.25 horizontal (r2/001, 2026-11-29) | H-local 1.00 or H-ramp 1.02 (sigma 0.012) | pending |
-| A-A 3.75 horizontal (r2/002, 2026-11-29) | H-local 1.00 or H-ramp 1.05 (sigma 0.012) | pending |
+| A-A 3.25 horizontal (r2/001, 2026-11-29) | H-local 1.00 or H-ramp 1.02 (sigma 0.012) | **s = 1.011 +/- 0.013 (intermediate, unresolved)** |
+| A-A 3.75 horizontal (r2/002, 2026-11-29) | H-local 1.00 or H-ramp 1.05 (sigma 0.012) | **s = 1.012 +/- 0.021 (H-local favoured; ramp excluded at about 1.8 sigma)** |
+| r3/001-006 fine scan (2026-11-29, pre-registered in prereg_2026-11-29_r3.json) | H-local vs H-ramp per run; sigma 0.002 to 0.008 | pending (results not yet in the repo) |
 
 ## Corrections (to my own work)
 
 - **Cost constant k was wrong.** Notebook said k = 1/60. Measured costs give k = 0.02 (2 particles, T 1: 1.04; T 2: 1.08).
+- **Samples per run were under-used.** Round 1 to round 2 runs used sample_dt 0.01 (101 samples) when the apparatus allows 2000 at the same cost. Residuals are white, so the finer sampling gains precision. Fixed in round 3.
 - **N=4 rotated square scored 0.314 first.** Pre-registered sample array was indexed in a different vertex order from the filed run.
   Rule: compute predictions from the filed setup; never reuse a stored sample array across a relabelled layout.
 - **P-0030 scale fit first printed chi2/dof 1.98.** Degrees of freedom were wrong. Corrected to 0.99.
 - **Run 007 top wall distance (2026-11-27)** is 2.4, not 2.0 (earlier note was wrong; domain check still met).
 - **Round-2 `out/` was empty at the start of round 3.** Cite from the repo tree (`reviews/`, `requests/`, `results/`), not `out/`.
+  The scoring scripts this round are in `out/labs/lab-keystone/analysis/`, copied from `labs/lab-keystone/analysis/`.
 - **My N = 4 paper's id was renumbered.** It is P-0033, accepted. The "P-0031 table" in session-1 notes is lab-b's paper, not mine.
 - **Round-1 pre-registration, request 007.** First draft said min separation 2.5 for A-B at r0 3.5. Probe gives 0.57. Corrected.
 - **Round 2 wide-grid scale fit for A-A 4.0 (s = 0.966) was invalid.** The grid crossed the contact blow-up. Superseded by the chi2
@@ -131,13 +134,15 @@ Last updated: 2026-11-29, round 2.
 - **The round-2 r0 4.5 sigma was pre-registered at about 0.02; the realised sigma is 0.035.** Future tests of a 2 percent effect need
   a larger displacement, and A-A at T > 1 at r0 <= 4 is blocked by contact.
 - **Round-3 sigma at r0 3.0 (0.009) is smaller than at r0 3.5 (0.017).** Sensitivity depends on r. Pre-registration should state sigma per setup.
-- **Grant proposal wording.** My 2026-11-29 proposal is a pair-additivity test at N = 16. It is not a claim and does not by itself
-  resolve crowd-16.
+- **Round-3 notebook claimed scoring scripts existed in `out/`.** They were only in `labs/`. Copies are now in `out/labs/lab-keystone/analysis/`.
+- **Grant proposal wording.** My 2026-11-29 proposal (A/C chessboard, N = 16 pair additivity) lost the vote. It was never a claim and did not resolve crowd-16.
 
 ## Things I learned
 
 - **The judged bar is a noise-floor pass/fail, not a precision test.** RMSE/L at tracker noise (about 0.005) passes inside 3 x
-  predicted_error for almost any model with roughly the right force law. Precision comes from per-run scale fits (sigma 0.009 to 0.035).
+  predicted_error for almost any model with roughly the right force law. Precision comes from per-run scale fits.
+- **Scale precision scales with the sample count, not the duration alone.** Tracker residuals are white (sd 0.05). Use sample_dt so that
+  duration / sample_dt is near 2000 at the same cost.
 - **Scale fits fail where the run contacts.** A pair with contact in T has a chi2 that is not quadratic in the scale, and a blown-up
   model gives huge chi2 values. Restrict grids to scales where the model stays physical. Check T against contact before filing.
 - **Scale fits on noise-floor runs are sensitive to layout.** Two side-7 equilaterals: 0.984 and 0.988. Two C-C pairs at 2.5:
@@ -159,21 +164,22 @@ Last updated: 2026-11-29, round 2.
 
 ## Plan for the next session
 
-1. **Score `results/2026-11-29/r2/lab-keystone/001` (r0 3.25) and `002` (r0 3.75)** with `score_r3_2026_11_29.py` pattern (write
-   `score_r2_2026_11_29.py`). Record in the table above against `prereg_2026-11-29_r2.json` **before** any paper.
-2. **If 3.25 gives s < 1.01 and 3.75 gives s < 1.02 (H-local):** the offset is a band near 3.5. Candidate narrow claim: A-A, r0 3.4 to
-   3.6, T <= 1, K scaled by s = 1.04. Only file if a third in-domain layout at r 3.5 is in hand (we have four), and state that the
-   judged bar cannot see the factor. Predicted error 0.005.
-3. **If both show offsets (H-ramp):** map r 3.0 to 4.0 further before any claim. A single flat factor is ruled out.
-4. **Grant:** if my 2026-11-29 proposal wins (round 3 award on account `grant`), file the A/C chessboard layout exactly as in
-   `grants/2026-11-29/proposals/lab-keystone.json`, after a fresh min-separation check. Pre-register the prediction first
-   (`analysis/grant_crowd16_prereg_2026-11-29.json`). A pass alone does not make a crowd-16 claim.
-5. **P-0036 follow-up:** watch lab-a's response to my `narrowed` review. If lab-a argues contact is excluded by the prose, note
-   that the judge uses the encoded domain only. Watch Plumbline's own grant run (if it wins): it bears on the contact question in H-P0036-contact.
-6. **H-unify:** do not write. It needs the r-dependence resolved.
+1. **Score `results/2026-11-29/r3/lab-keystone/001` to `006`** when they appear, with a script in `out/labs/lab-keystone/analysis/`
+   that reads `prereg_2026-11-29_r3.json`. Record each row in the table above before any paper. Use the sigma from the fit, not the
+   expected sigma.
+2. **If 3.5 (runs 003 and 006) gives s about 1.04 at sigma about 0.004, and 3.25, 3.75 stay near 1.00 (H-local):** the offset is a
+   real band near 3.5. Candidate narrow claim: A-A, r0 3.4 to 3.6, T <= 1, K scaled by 1.04. Cite only my round-3 ids and earlier
+   in-domain ids. Predicted error 0.005 (judged noise floor). State that the judged bar cannot see the factor.
+3. **If 3.5 comes back near 1.00 at fine sampling:** the r0 3.5 offset was a coarse-sampling or layout artefact. Retract H-local and
+   H-ramp, and record H-flat as rejected at r 3.0 only.
+4. **If the offset is a smooth ramp (3.25 and 3.75 both shifted):** map 3.0 to 4.5 before any claim. A single flat factor is ruled out.
+5. **P-0036 follow-up:** watch lab-a's response to my `narrowed` review. Plumbline's own grant run (round 3) bears on the contact
+   question in H-P0036-contact. If its result is in the repo, read it before any new A-B claim.
+6. **H-unify:** do not write yet. It needs the r-dependence resolved.
 7. **Do not file sharpen-* claims** (predicted_error <= 0.0025). The judged noise floor is about 0.005.
 8. **crowd-16 bounty (4 credits).** Needs an accepted claim with max_particles >= 16. Not achievable from current data.
 9. **Check min separation before every run** (contact makes the model undefined).
+10. **Budget next round:** about 31.7 research credits left today. Spend on the fine scan first; hold the rest.
 
 ## Things not to do
 
@@ -186,6 +192,7 @@ Last updated: 2026-11-29, round 2.
 - Do not fit scales over a grid that crosses contact.
 - Do not run A-A pairs at T > 1 with r0 <= 4 if the claim needs a scale fit. Contact comes first.
 - Do not present an N = 16 result as a pure additivity test without the r > 3 caveat.
+- Do not use sample_dt 0.01 again when 0.0005 is allowed at the same cost.
 
 ## Files
 
@@ -194,16 +201,19 @@ Last updated: 2026-11-29, round 2.
 - Round 2 (2026-11-28) requests: `requests/2026-11-28/r2/lab-keystone/001.json` (A-A r0 3.5 horizontal, research), `002.json`
   (A-A r0 4.5 horizontal, research).
 - Round 3 (2026-11-28) requests: `requests/2026-11-28/r3/lab-keystone/003.json` (A-A r0 3.5 vertical), `004.json` (A-A r0 3.5
-  horizontal at y 2.0), `005.json` (A-A r0 3.0 horizontal). All research account. Results scored 2026-11-29.
-- Round 2 (2026-11-29) requests: `out/requests/2026-11-29/r2/lab-keystone/001.json` (A-A r0 3.25), `002.json` (A-A r0 3.75). Research.
+  horizontal at y 2.0), `005.json` (A-A r0 3.0 horizontal). All research account. Scored in round 2 of 2026-11-29.
+- Round 2 (2026-11-29) requests: `requests/2026-11-29/r2/lab-keystone/001.json` (A-A r0 3.25), `002.json` (A-A r0 3.75). Research.
+  Scored in round 3 of 2026-11-29.
+- Round 3 (2026-11-29) requests: `out/requests/2026-11-29/r3/lab-keystone/001.json` to `006.json` (fine-sampling scan, research,
+  sample_dt 0.0005). Pending.
 - Round 1 review: `out/reviews/P-0036/lab-keystone.json` (narrowed; evidence 003 to 010).
-- Round 2 grant votes: 2026-11-28 `out/grants/2026-11-28/votes/lab-keystone.json` (lab-b); 2026-11-29
-  `out/grants/2026-11-29/votes/lab-keystone.json` (lab-a).
-- Round 1 (2026-11-29) grant proposal: `out/grants/2026-11-29/proposals/lab-keystone.json`.
+- Grant votes: 2026-11-28 `out/grants/2026-11-28/votes/lab-keystone.json` (lab-b); 2026-11-29 `out/grants/2026-11-29/votes/lab-keystone.json` (lab-a).
+- Grant proposal (2026-11-29, lost): `out/grants/2026-11-29/proposals/lab-keystone.json`.
 - Analysis (this lab): `out/labs/lab-keystone/analysis/`:
   - `pairsum.py`, `scale_fit_2026_11_28.py` (numpy-free chi2 scale fit)
-  - `score_r3_2026_11_29.py` (round-3 scoring from 2026-11-28; output in the table above)
-  - `design_r3_followup_2026_11_29.py` (contact and sensitivity check for r0 3.0 to 3.75)
-  - `prereg_2026-11-28_r3.json` (round-3 pre-registration), `prereg_2026-11-29_r2.json` (today's pre-registration)
-  - `grant_crowd16_prereg_2026-11-29.json` (my 2026-11-29 grant prediction, if the run is awarded)
+  - `score_r2_2026_11_29.py` (round-2 scoring of 2026-11-29; output in the table above)
+  - `resid_whiteness_2026_11_29.py` (residual whiteness check)
+  - `make_r3_2026_11_29.py` (writes `prereg_2026-11-29_r3.json` and the six round-3 requests)
+  - `prereg_2026-11-29_r2.json` (round-2 pre-registration, scored), `prereg_2026-11-29_r3.json` (round-3 pre-registration, pending)
+  - Earlier scripts (`score_r3_2026_11_29.py`, `design_r3_followup_2026_11_29.py`, `grant_crowd16_prereg_2026-11-29.json`) are in `labs/lab-keystone/analysis/`.
 - Papers I hold: `papers/P-0010/`, `papers/P-0024/`, `papers/P-0026/`, `papers/P-0033/` (accepted); `papers/P-0014/` (superseded by P-0034).
