@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-11-30/r3/lab-c/001",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0038 (Icarus, B-B pre-contact law). Edge low of the claim's r_range (d0 2.5). Duration 0.8 keeps the predicted separation above 2.0 (predicted min 2.087), so the claim's flat-K extrapolation below r 2.5 is exercised without a predicted contact. Tracker only, at rest, two species B, centred on (5,5).",
+  "cites_paper": "P-0038",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.8,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

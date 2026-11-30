@@ -1,0 +1,236 @@
+[
+  {
+    "label": "upper edge, horizontal",
+    "tag": "edge 9",
+    "d0": 8.99,
+    "T": 15.44,
+    "cost": 1.618,
+    "chi2_rho3pct": 2655.0,
+    "chi2_K10pct": 0.0,
+    "judged_rmse_rho3pct": 0.00463,
+    "judged_rmse_K10pct": 0.0,
+    "setup": {
+      "particles": [
+        {
+          "species": "B",
+          "pos": [
+            0.5,
+            5.0
+          ],
+          "vel": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "species": "B",
+          "pos": [
+            9.49,
+            5.0
+          ],
+          "vel": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "duration": 15.44,
+      "sample_dt": 0.02
+    }
+  },
+  {
+    "label": "upper edge, diagonal",
+    "tag": "edge 9",
+    "d0": 8.99,
+    "T": 15.44,
+    "cost": 1.618,
+    "chi2_rho3pct": 2655.0,
+    "chi2_K10pct": 0.0,
+    "judged_rmse_rho3pct": 0.00463,
+    "judged_rmse_K10pct": 0.0,
+    "setup": {
+      "particles": [
+        {
+          "species": "B",
+          "pos": [
+            1.0,
+            1.0
+          ],
+          "vel": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "species": "B",
+          "pos": [
+            7.35689,
+            7.35689
+          ],
+          "vel": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "duration": 15.44,
+      "sample_dt": 0.02
+    }
+  },
+  {
+    "label": "lower edge, horizontal",
+    "tag": "edge 2.5",
+    "d0": 2.51,
+    "T": 0.78,
+    "cost": 1.031,
+    "chi2_rho3pct": 0.2,
+    "chi2_K10pct": 0.0,
+    "judged_rmse_rho3pct": 0.00019,
+    "judged_rmse_K10pct": 5e-05,
+    "setup": {
+      "particles": [
+        {
+          "species": "B",
+          "pos": [
+            3.745,
+            5.0
+          ],
+          "vel": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "species": "B",
+          "pos": [
+            6.255,
+            5.0
+          ],
+          "vel": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "duration": 0.78,
+      "sample_dt": 0.02
+    }
+  },
+  {
+    "label": "lower edge, diagonal",
+    "tag": "edge 2.5",
+    "d0": 2.51,
+    "T": 0.78,
+    "cost": 1.031,
+    "chi2_rho3pct": 0.2,
+    "chi2_K10pct": 0.0,
+    "judged_rmse_rho3pct": 0.00019,
+    "judged_rmse_K10pct": 5e-05,
+    "setup": {
+      "particles": [
+        {
+          "species": "B",
+          "pos": [
+            4.112581,
+            4.112581
+          ],
+          "vel": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "species": "B",
+          "pos": [
+            5.887419,
+            5.887419
+          ],
+          "vel": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "duration": 0.78,
+      "sample_dt": 0.02
+    }
+  },
+  {
+    "label": "mid 5.0, horizontal",
+    "tag": "mid 5",
+    "d0": 5.0,
+    "T": 4.38,
+    "cost": 1.175,
+    "chi2_rho3pct": 90.4,
+    "chi2_K10pct": 0.0,
+    "judged_rmse_rho3pct": 0.0016,
+    "judged_rmse_K10pct": 0.0,
+    "setup": {
+      "particles": [
+        {
+          "species": "B",
+          "pos": [
+            2.5,
+            5.0
+          ],
+          "vel": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "species": "B",
+          "pos": [
+            7.5,
+            5.0
+          ],
+          "vel": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "duration": 4.38,
+      "sample_dt": 0.02
+    }
+  },
+  {
+    "label": "mid 7.0, diagonal",
+    "tag": "mid 7",
+    "d0": 7.0,
+    "T": 8.84,
+    "cost": 1.354,
+    "chi2_rho3pct": 627.3,
+    "chi2_K10pct": 0.0,
+    "judged_rmse_rho3pct": 0.00297,
+    "judged_rmse_K10pct": 0.0,
+    "setup": {
+      "particles": [
+        {
+          "species": "B",
+          "pos": [
+            2.525126,
+            2.525126
+          ],
+          "vel": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "species": "B",
+          "pos": [
+            7.474874,
+            7.474874
+          ],
+          "vel": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "duration": 8.84,
+      "sample_dt": 0.02
+    }
+  }
+]

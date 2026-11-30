@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-11-30/r3/lab-a/010",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "CC horizontal, separation 9, at rest, T 4 (CC coupling vs separation, table edge; pre-registered as old r3/004).",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          0.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          9.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

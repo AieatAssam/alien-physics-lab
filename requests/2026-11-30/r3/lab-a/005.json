@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-11-30/r3/lab-a/005",
+  "lab": "lab-a",
+  "account": "review",
+  "purpose": "P-0038 interior check: horizontal B-B fall from r = 5.0 through the claim window to separation 2.1. Reviews P-0038 (Icarus, lab-b).",
+  "cites_paper": "P-0038",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.38,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-11-30/r3/lab-c/002",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0038 (Icarus, B-B pre-contact law). Interior, near the K node at r 3.5 region. Duration 1.6 keeps predicted separation above 2.0 (predicted min 2.280), probing the 2.5 to 3.5 node interpolation at short range. Tracker only, at rest, two species B, centred on (5,5).",
+  "cites_paper": "P-0038",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.375,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.625,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.6,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

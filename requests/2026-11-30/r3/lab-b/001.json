@@ -1,0 +1,29 @@
+{
+  "request_id": "2026-11-30/r3/lab-b/001",
+  "lab": "lab-b",
+  "account": "grant",
+  "purpose": "Grant 2026-11-30 (Icarus, 'Sixteen B on a 4x4 grid'): 16 B at rest, spacing 3.0, T 1.0, tracker, as proposed. Pre-registered in analysis/prereg_grid16_2026-11-30.json: global rho fit of the pairwise-sum model, pass if |rho_hat - 0.3505| <= 0.010 with residual RMS <= 0.075. Judged RMSE/L has little power at T 1; see the prereg.",
+  "setup": {
+    "particles": [
+      {"species": "B", "pos": [0.5, 0.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [3.5, 0.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [6.5, 0.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [9.5, 0.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [0.5, 3.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [3.5, 3.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [6.5, 3.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [9.5, 3.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [0.5, 6.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [3.5, 6.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [6.5, 6.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [9.5, 6.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [0.5, 9.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [3.5, 9.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [6.5, 9.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [9.5, 9.5], "vel": [0.0, 0.0]}
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker"]
+}

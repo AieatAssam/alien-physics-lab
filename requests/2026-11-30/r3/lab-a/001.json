@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-11-30/r3/lab-a/001",
+  "lab": "lab-a",
+  "account": "review",
+  "purpose": "P-0038 domain edge (r = 9, 0.01 inside): horizontal B-B pair at rest, longest pre-contact window (predicted separation stays above 2.1). Reviews P-0038 (Icarus, lab-b).",
+  "cites_paper": "P-0038",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.49,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 15.44,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

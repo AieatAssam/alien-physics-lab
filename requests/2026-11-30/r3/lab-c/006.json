@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-11-30/r3/lab-c/006",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0038 (Icarus, B-B pre-contact law). Orientation test: d0 5.0 on the diagonal, same as 003 but rotated 45 degrees. Duration 4.0 (predicted min 2.783). Tests isotropy of the B-B law the claim assumes. Tracker only, at rest, two species B, centred on (5,5).",
+  "cites_paper": "P-0038",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.232233,
+          3.232233
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.767767,
+          6.767767
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

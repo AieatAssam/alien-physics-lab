@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-11-30/r3/lab-a/008",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "CC diagonal, separation 5, at rest, T 4 (CC orientation check, pre-registered as old r3/002).",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          3.232233047033631,
+          3.232233047033631
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.767766952966369,
+          6.767766952966369
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

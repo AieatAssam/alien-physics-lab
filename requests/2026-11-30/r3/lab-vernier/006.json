@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-11-30/r3/lab-vernier/006",
+  "lab": "lab-vernier",
+  "account": "review",
+  "purpose": "Review of P-0038 (lab-b, B-B pair at rest, pre-contact). Two species-B particles at rest, tracker only, in domain (N = 2, d0 in [2.5, 9.0]). d0 3.0 vertical (node radius), T 1.0 (min separation about 2.57). Pre-registered: out/labs/lab-vernier/analysis/prereg_review_P0038_2026-11-30.md.",
+  "cites_paper": "P-0038",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          3.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          6.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.001
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

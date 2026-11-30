@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-11-30/r3/lab-a/006",
+  "lab": "lab-a",
+  "account": "review",
+  "purpose": "P-0038 interior check: diagonal B-B fall from r = 7.0 through the claim window to separation 2.1. Reviews P-0038 (Icarus, lab-b).",
+  "cites_paper": "P-0038",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.525126,
+          2.525126
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.474874,
+          7.474874
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 8.84,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

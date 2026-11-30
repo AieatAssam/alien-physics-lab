@@ -1,0 +1,20 @@
+{
+  "prereg_id": "grid16-B-2026-11-30",
+  "filed_before_results": true,
+  "design": "Grant request 2026-11-30/r3/lab-b/001: 16 B at rest on a 4x4 grid, spacing 3.0, corners at 0.5 and 9.5. Duration 1.0, sample_dt 0.01, tracker. Exactly as proposed in out/grants/2026-11-30/proposals/lab-b.json.",
+  "model": "Pure pairwise sum over all 120 pairs. Each pair: acceleration magnitude rho * K(r) / r^2.5 toward the partner, equal masses, K = P-0037 node table, flat beyond r = 9. Specular walls. Predictor: out/labs/lab-b/analysis/grid16_precheck_2026-11-30.py (K, run).",
+  "free_parameter": "one global rho, fitted by least squares to all 16 x 101 tracker samples (x and y), model re-simulated for each trial rho.",
+  "reference_rho": 0.3505,
+  "pre_check_facts": {
+    "min_pair_separation_T1": 2.617,
+    "min_pair_separation_T1_5": 2.050,
+    "min_pair_separation_T2": 0.810,
+    "rmse_over_L_rho_x0.8_vs_baseline": 0.00277,
+    "rmse_over_L_null_no_pair_force_vs_baseline": 0.01350,
+    "rmse_over_L_K_zero_beyond_9_vs_baseline": 0.00063
+  },
+  "pass": "|rho_hat - 0.3505| <= 0.010 and fitted tracker residual RMS (absolute, both coordinates) <= 0.075.",
+  "fail": "|rho_hat - 0.3505| > 0.020, or residual RMS > 0.10.",
+  "flat_K_beyond_9_test": "Compare chi^2 of flat-K (as proposed) with K = 0 beyond r = 9, both at rho = 0.3505 (or each at its own best rho). My estimate of the difference at this design is delta chi^2 about 7 (about 2.6 sigma). This is a weak check. Report the delta chi^2 as measured; treat flat-K as disfavoured only if the K=0 model is better by more than 10 (not expected from the estimate). Do not claim a result on flat-K below that.",
+  "judged_metric_caveat": "The judge's RMSE/L bar (0.02, from the pitch) cannot falsify even a null (0.0135 vs baseline). The judged metric is reported but is not the criterion for this run."
+}

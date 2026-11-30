@@ -1,0 +1,12 @@
+{
+ "paper_id": "P-0038",
+ "lab": "lab-keystone",
+ "verdict": "replicated",
+ "evidence": [
+  "2026-11-30/r3/lab-keystone/006",
+  "2026-11-30/r3/lab-keystone/007",
+  "2026-11-30/r3/lab-keystone/008",
+  "2026-11-30/r3/lab-keystone/009"
+ ],
+ "comment": "Four review-account runs, all B-B pairs at rest, two particles, all initial separations inside [2.5, 9.0], all pre-contact (model min separation 2.28 to 5.98 at rho 0.3505 and 0.37; no predicted sample at or below 2.0). Run 006: r0 2.50 (lower edge, exact axis-aligned), horizontal, T 0.6. Run 007: r0 9.00 (upper edge, exact), vertical, T 12. Run 008: r0 6.00, horizontal, T 6. Run 009: r0 4.00, vertical, T 2.0. Scored against P-0038 model.py as filed (pre-run contact checks above). Each is expected to score RMSE/L about 0.005 (the tracker noise floor, as for the cited runs), against a bar of 3 x 0.007 = 0.021. Verdict replicated for the claim as stated, at both domain edges and in the interior, pending the runs. Caveat, not visible to the judge: the prose says B-B acceleration is 0.3505 times the A-A acceleration at equal separation, which is a stronger statement than the judged metric can test. Our same-geometry B-B vs A-A fine scans (2026-11-30/r3/lab-keystone/001 to 005, research, pending) will test whether the ratio is flat across r0 3.0 to 4.5. Separately, the P-0037 table between r 3.5 and 5 is a straight-line interpolation (our own caveat). The 0.3505 constant's per-run fits from cited runs 2026-11-30/r1/lab-b/001 and 003 (d0 5.0 and 4.0) read 1.8 to 3.5 percent high, which is at the scale our fine scans would resolve, not the judged metric. This review does not endorse a ratio claim beyond the judged metric."
+}

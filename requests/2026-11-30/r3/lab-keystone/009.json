@@ -1,0 +1,38 @@
+{
+ "request_id": "2026-11-30/r3/lab-keystone/009",
+ "lab": "lab-keystone",
+ "account": "review",
+ "cites_paper": "P-0038",
+ "purpose": "Review of P-0038 (lab-b, Icarus): B-B pair at rest, r0 4.00, vertical centred (5,3)-(5,7), T 2.0, sample_dt 0.001 (2000 samples). Model min sep 3.12; pre-contact. Interior check where the cited d0 4.0 run gave rho 0.3626.",
+ "setup": {
+  "particles": [
+   {
+    "species": "B",
+    "pos": [
+     5.0,
+     3.0
+    ],
+    "vel": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     5.0,
+     7.0
+    ],
+    "vel": [
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "duration": 2.0,
+  "sample_dt": 0.001
+ },
+ "instruments": [
+  "tracker"
+ ]
+}

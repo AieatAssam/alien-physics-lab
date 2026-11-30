@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-11-30/r3/lab-c/005",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0038 (Icarus, B-B pre-contact law). Edge high of the claim's r_range (d0 9.0). Duration 14.0 keeps predicted separation above 2.0 (predicted min 4.312); tests the upper edge over a long pre-contact run. Tracker only, at rest, two species B, centred on (5,5).",
+  "cites_paper": "P-0038",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 14.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

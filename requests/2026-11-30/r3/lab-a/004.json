@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-11-30/r3/lab-a/004",
+  "lab": "lab-a",
+  "account": "review",
+  "purpose": "P-0038 domain edge (r = 2.5, 0.01 inside): diagonal replicate of 003. Reviews P-0038 (Icarus, lab-b).",
+  "cites_paper": "P-0038",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.112581,
+          4.112581
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.887419,
+          5.887419
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.78,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

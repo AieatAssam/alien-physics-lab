@@ -1,0 +1,138 @@
+== edge-low: d0=2.5 orient=x
+   T=  0.5: min separation 2.3458 at t=0.50
+   T=  0.8: min separation 2.0868 at t=0.80
+   T=  1.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  1.2: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  1.4: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  1.6: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  1.8: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  2.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  2.5: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  3.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  3.5: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  4.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  5.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  6.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  7.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  8.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  9.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T= 10.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T= 12.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T= 14.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T= 15.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T= 20.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+== node-3.25: d0=3.25 orient=x
+   T=  0.5: min separation 3.1656 at t=0.50
+   T=  0.8: min separation 3.0301 at t=0.80
+   T=  1.0: min separation 2.9006 at t=1.00
+   T=  1.2: min separation 2.7361 at t=1.20
+   T=  1.4: min separation 2.5319 at t=1.40
+   T=  1.6: min separation 2.2804 at t=1.60
+   T=  1.8: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  2.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  2.5: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  3.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  3.5: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  4.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  5.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  6.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  7.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  8.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  9.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T= 10.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T= 12.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T= 14.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T= 15.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T= 20.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+== mid-5.0: d0=5.0 orient=x
+   T=  0.5: min separation 4.9720 at t=0.50
+   T=  0.8: min separation 4.9280 at t=0.80
+   T=  1.0: min separation 4.8871 at t=1.00
+   T=  1.2: min separation 4.8367 at t=1.20
+   T=  1.4: min separation 4.7765 at t=1.40
+   T=  1.6: min separation 4.7063 at t=1.60
+   T=  1.8: min separation 4.6256 at t=1.80
+   T=  2.0: min separation 4.5340 at t=2.00
+   T=  2.5: min separation 4.2529 at t=2.50
+   T=  3.0: min separation 3.8862 at t=3.00
+   T=  3.5: min separation 3.4110 at t=3.50
+   T=  4.0: min separation 2.7832 at t=4.00
+   T=  5.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  6.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  7.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  8.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  9.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T= 10.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T= 12.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T= 14.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T= 15.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T= 20.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+== mid-7.0: d0=7.0 orient=x
+   T=  0.5: min separation 6.9898 at t=0.50
+   T=  0.8: min separation 6.9738 at t=0.80
+   T=  1.0: min separation 6.9590 at t=1.00
+   T=  1.2: min separation 6.9409 at t=1.20
+   T=  1.4: min separation 6.9194 at t=1.40
+   T=  1.6: min separation 6.8945 at t=1.60
+   T=  1.8: min separation 6.8662 at t=1.80
+   T=  2.0: min separation 6.8344 at t=2.00
+   T=  2.5: min separation 6.7393 at t=2.50
+   T=  3.0: min separation 6.6212 at t=3.00
+   T=  3.5: min separation 6.4787 at t=3.50
+   T=  4.0: min separation 6.3100 at t=4.00
+   T=  5.0: min separation 5.8847 at t=5.00
+   T=  6.0: min separation 5.3179 at t=6.00
+   T=  7.0: min separation 4.5595 at t=7.00
+   T=  8.0: min separation 3.5046 at t=8.00
+   T=  9.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T= 10.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T= 12.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T= 14.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T= 15.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T= 20.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+== edge-high: d0=9.0 orient=x
+   T=  0.5: min separation 8.9958 at t=0.50
+   T=  0.8: min separation 8.9893 at t=0.80
+   T=  1.0: min separation 8.9832 at t=1.00
+   T=  1.2: min separation 8.9758 at t=1.20
+   T=  1.4: min separation 8.9671 at t=1.40
+   T=  1.6: min separation 8.9569 at t=1.60
+   T=  1.8: min separation 8.9455 at t=1.80
+   T=  2.0: min separation 8.9326 at t=2.00
+   T=  2.5: min separation 8.8944 at t=2.50
+   T=  3.0: min separation 8.8474 at t=3.00
+   T=  3.5: min separation 8.7915 at t=3.50
+   T=  4.0: min separation 8.7264 at t=4.00
+   T=  5.0: min separation 8.5675 at t=5.00
+   T=  6.0: min separation 8.3680 at t=6.00
+   T=  7.0: min separation 8.1243 at t=7.00
+   T=  8.0: min separation 7.8312 at t=8.00
+   T=  9.0: min separation 7.4818 at t=9.00
+   T= 10.0: min separation 7.0666 at t=10.00
+   T= 12.0: min separation 5.9758 at t=12.00
+   T= 14.0: min separation 4.3117 at t=14.00
+   T= 15.0: min separation 3.0284 at t=15.00
+   T= 20.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+== diag-5.0: d0=5.0 orient=d
+   T=  0.5: min separation 4.9720 at t=0.50
+   T=  0.8: min separation 4.9280 at t=0.80
+   T=  1.0: min separation 4.8871 at t=1.00
+   T=  1.2: min separation 4.8367 at t=1.20
+   T=  1.4: min separation 4.7765 at t=1.40
+   T=  1.6: min separation 4.7063 at t=1.60
+   T=  1.8: min separation 4.6256 at t=1.80
+   T=  2.0: min separation 4.5340 at t=2.00
+   T=  2.5: min separation 4.2529 at t=2.50
+   T=  3.0: min separation 3.8862 at t=3.00
+   T=  3.5: min separation 3.4110 at t=3.50
+   T=  4.0: min separation 2.7832 at t=4.00
+   T=  5.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  6.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  7.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  8.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T=  9.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T= 10.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T= 12.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T= 14.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T= 15.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)
+   T= 20.0: REFUSED (predicted contact (separation <= 2.0) inside the duration: outside the claim)

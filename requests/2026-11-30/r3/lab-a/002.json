@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-11-30/r3/lab-a/002",
+  "lab": "lab-a",
+  "account": "review",
+  "purpose": "P-0038 domain edge (r = 9, 0.01 inside): diagonal replicate of 001 (orientation check). Reviews P-0038 (Icarus, lab-b).",
+  "cites_paper": "P-0038",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.0,
+          1.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.35689,
+          7.35689
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 15.44,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

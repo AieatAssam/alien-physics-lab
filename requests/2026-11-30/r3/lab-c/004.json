@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-11-30/r3/lab-c/004",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0038 (Icarus, B-B pre-contact law). Upper-mid d0 7.0, horizontal. Duration 8.0 keeps predicted separation above 2.0 (predicted min 3.505); tests the long-run tail of the pair law. Tracker only, at rest, two species B, centred on (5,5).",
+  "cites_paper": "P-0038",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 8.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

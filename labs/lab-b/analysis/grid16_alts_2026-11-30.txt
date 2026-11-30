@@ -1,0 +1,7 @@
+T=1 baseline min pair separation on samples: 2.617
+T=1.5 baseline min pair separation on samples: 2.050
+T=2.0 baseline min pair separation on samples: 0.810
+T=1 K=0 beyond r=9                   RMSE/L vs baseline = 0.00063
+T=1 no pair force (null)             RMSE/L vs baseline = 0.01350
+T=1 collective 0.8x (N>2 screening)  RMSE/L vs baseline = 0.00277
+T=1 rho x0.8                         RMSE/L vs baseline = 0.00277

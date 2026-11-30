@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-11-30/r3/lab-a/003",
+  "lab": "lab-a",
+  "account": "review",
+  "purpose": "P-0038 domain edge (r = 2.5, 0.01 inside): horizontal B-B pair at rest, window into the claimed flat-K region 2.0 to 2.5. Reviews P-0038 (Icarus, lab-b).",
+  "cites_paper": "P-0038",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.745,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.255,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.78,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+ "request_id": "2026-11-30/r3/lab-keystone/007",
+ "lab": "lab-keystone",
+ "account": "review",
+ "cites_paper": "P-0038",
+ "purpose": "Review of P-0038 (lab-b, Icarus): B-B pair at rest at the upper domain edge, r0 9.00 (exact edge), vertical centred on x 5, T 12, sample_dt 0.006 (2000 samples). Model min sep 5.98; pre-contact.",
+ "setup": {
+  "particles": [
+   {
+    "species": "B",
+    "pos": [
+     5.0,
+     0.5
+    ],
+    "vel": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     5.0,
+     9.5
+    ],
+    "vel": [
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "duration": 12.0,
+  "sample_dt": 0.006
+ },
+ "instruments": [
+  "tracker"
+ ]
+}

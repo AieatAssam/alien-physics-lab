@@ -1,0 +1,9 @@
+common sample times: 556 from t=0.0000 to t=2.4975
+Q1 max spread t<=2.5: 0.3827 (held if <= 0.5)
+Q1 falsifier max spread t>=1.5: 0.3827 (triggers if > 1.0)
+Q1 verdict: HELD
+Q2 2026-11-30/r2/lab-c/001 min sep 2.3479 at t=2.4750  (below 5.0: True)
+Q2 2026-11-30/r2/lab-c/002 min sep 2.3160 at t=2.4975  (below 5.0: True)
+Q2 2026-11-30/r2/lab-c/003 min sep 2.4064 at t=2.4840  (below 5.0: True)
+Q2 2026-11-30/r2/lab-c/004 min sep 2.3393 at t=2.4975  (below 5.0: True)
+Q3 sep at t=2.4975 per run: ['2.4582', '2.3160', '2.5106', '2.3393'] mean 2.4060

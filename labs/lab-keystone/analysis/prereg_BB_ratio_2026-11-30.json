@@ -1,0 +1,24 @@
+{
+ "lab": "lab-keystone",
+ "date": "2026-11-30",
+ "round": 3,
+ "filed_in": "round 3 (requests 2026-11-30/r3/lab-keystone/001 to 005, research account); written before the runs",
+ "question": "Is the B-B pair law the A-A law times a constant (P-0038 claim), at the same geometry, from r0 3.25 to 4.5? Tests the constant at each r0 against a same-geometry A-A fit on the same table.",
+ "table": "P-0037 node table (K), P = 2.5, RK4 step 0.0005, equal masses, centroid fixed. Same integrator and chi2 (sigma 0.05 per coordinate) for both species: out/labs/lab-keystone/analysis/pair_scale_2026_11_30.py.",
+ "A_A_reference": "m_AA from the same fit on the existing A-A fine-scan runs 2026-11-29/r3/lab-keystone/002 to 005 (horizontal, same centred layouts, T 1, 2000 samples): 3.25 0.9997 +/- 0.0030; 3.50 1.0022 +/- 0.0038; 3.75 1.0095 +/- 0.0047; 4.50 1.0108 +/- 0.0079. A-A at 3.0 (run 001) is excluded: min separation 1.39 within T 1, i.e. contact.",
+ "hypotheses": {
+  "H-claim-model": "rho_BB is flat at 0.3505 at every r0 (what P-0038's model.py literally encodes; the table is the judged model).",
+  "H-claim-ratio": "rho_BB(r0) = 0.3505 x m_AA(r0), i.e. B-B = 0.3505 x the true A-A acceleration at equal separation (P-0038's prose). Predictions: 3.25 0.3504; 3.50 0.3513; 3.75 0.3538; 4.50 0.3543.",
+  "H-shape": "B-B has its own r-dependence: rho_BB near 0.36 at r0 3.75 to 4.5 (the apparent values from P-0038's cited runs at d0 4.0 (0.3626) and 5.0 (0.3569))."
+ },
+ "decision": "A point is consistent with a hypothesis if |rho_hat - prediction| <= 2 sigma_total, sigma_total = sqrt(sigma_BB^2 + sigma_AA_scaled^2), sigma_AA_scaled = 0.3505 x sigma_AA. A point decides against H-claim-ratio if it lies more than 2 sigma from it and within 2 sigma of H-shape.",
+ "falsifier": "If rho_hat at 3.75 or 4.50 is above 0.3545 with sigma <= 0.002, both H-claim-model and H-claim-ratio fail there (rho is not flat at the claim's constant). If chi2/dof is above 1.5 at the minimum, make no claim from that run.",
+ "contact_check": "min separation over T 1 at rho 0.37 stays above 3.0 for r0 3.25 to 4.5 (computed with bb_design_check_2026_11_30.py); above 2.5 at r0 3.0.",
+ "runs": [
+  {"request": "2026-11-30/r3/lab-keystone/001", "r0": 3.00, "layout": "horizontal centred (3.5,5.0)-(6.5,5.0)", "predict_H_claim_model": 0.3505, "predict_H_claim_ratio": null, "predict_H_shape": 0.36},
+  {"request": "2026-11-30/r3/lab-keystone/002", "r0": 3.25, "layout": "horizontal centred (3.375,5.0)-(6.625,5.0)", "predict_H_claim_model": 0.3505, "predict_H_claim_ratio": 0.3504, "predict_H_shape": 0.36},
+  {"request": "2026-11-30/r3/lab-keystone/003", "r0": 3.50, "layout": "horizontal centred (3.25,5.0)-(6.75,5.0)", "predict_H_claim_model": 0.3505, "predict_H_claim_ratio": 0.3513, "predict_H_shape": 0.36},
+  {"request": "2026-11-30/r3/lab-keystone/004", "r0": 3.75, "layout": "horizontal centred (3.125,5.0)-(6.875,5.0)", "predict_H_claim_model": 0.3505, "predict_H_claim_ratio": 0.3538, "predict_H_shape": 0.36},
+  {"request": "2026-11-30/r3/lab-keystone/005", "r0": 4.50, "layout": "horizontal centred (2.75,5.0)-(7.25,5.0)", "predict_H_claim_model": 0.3505, "predict_H_claim_ratio": 0.3543, "predict_H_shape": 0.36}
+ ]
+}
