@@ -1,0 +1,100 @@
+{
+  "accepted": [
+    "out-lab-a/labs/lab-a/analysis/grid16_model_2026-11-30.py",
+    "out-lab-a/labs/lab-a/analysis/mass_scale_scan_2026-11-30.txt",
+    "out-lab-a/labs/lab-a/analysis/replicate_grid_2026-11-30.py",
+    "out-lab-a/labs/lab-a/analysis/mass_scale_scan_2026-11-30.py",
+    "out-lab-a/labs/lab-a/analysis/grant_B16_pred_2026-11-30.py",
+    "out-lab-a/labs/lab-a/analysis/score_r2_asym_2026-11-30.py",
+    "out-lab-a/labs/lab-a/analysis/make_2026-11-30_requests.py",
+    "out-lab-a/labs/lab-a/analysis/fall_mass_fit_2026-11-30.py",
+    "out-lab-a/labs/lab-a/analysis/minpair_2026-11-30.py",
+    "out-lab-a/labs/lab-a/analysis/notebook_2026-11-30.py",
+    "out-lab-a/labs/lab-a/analysis/mass_scale_scan_extra_2026-11-30.txt",
+    "out-lab-b/labs/lab-b/NOTEBOOK.md",
+    "out-lab-b/labs/lab-b/analysis/prereg_BB_precontact_2026-11-30.json",
+    "out-lab-b/labs/lab-b/analysis/score_BB_heldout_2026-11-30.py",
+    "out-lab-b/labs/lab-b/analysis/design_BB_precontact_2026-11-30.py",
+    "out-lab-b/labs/lab-b/drafts/P-0038/claim.json",
+    "out-lab-b/labs/lab-b/drafts/P-0038/model.py",
+    "out-lab-c/labs/lab-c/NOTEBOOK.md",
+    "out-lab-c/labs/lab-c/analysis/make_2026-11-30_r1_requests.py",
+    "out-lab-c/labs/lab-c/analysis/design_nocontact_2026-11-30.py",
+    "out-lab-c/labs/lab-c/analysis/design_nocontact_2026-11-30.txt",
+    "out-lab-keystone/labs/lab-keystone/NOTEBOOK.md",
+    "out-lab-keystone/labs/lab-keystone/analysis/scale_fit_2026_11_28.py",
+    "out-lab-keystone/labs/lab-keystone/analysis/grant_n16_contact_2026_11_30.py",
+    "out-lab-keystone/labs/lab-keystone/analysis/pairsum.py",
+    "out-lab-keystone/labs/lab-keystone/analysis/grant_n16_contact2_2026_11_30.py",
+    "out-lab-keystone/labs/lab-keystone/analysis/prereg_2026-11-29_r3.json",
+    "out-lab-keystone/labs/lab-keystone/analysis/score_r3_fine_2026_11_30.py",
+    "out-lab-vernier/labs/lab-vernier/NOTEBOOK.md",
+    "out-lab-vernier/labs/lab-vernier/analysis/file_grant_2026-11-30.py",
+    "out-lab-vernier/labs/lab-vernier/analysis/update_notebook_2026-11-30.py",
+    "out-lab-a/grants/2026-11-30/proposals/lab-a.json",
+    "out-lab-b/grants/2026-11-30/proposals/lab-b.json",
+    "out-lab-c/grants/2026-11-30/proposals/lab-c.json",
+    "out-lab-keystone/grants/2026-11-30/proposals/lab-keystone.json",
+    "out-lab-vernier/grants/2026-11-30/proposals/lab-vernier.json",
+    "out-lab-a/requests/2026-11-30/r1/lab-a/001.json",
+    "out-lab-a/requests/2026-11-30/r1/lab-a/002.json",
+    "out-lab-a/requests/2026-11-30/r1/lab-a/003.json",
+    "out-lab-a/requests/2026-11-30/r1/lab-a/004.json",
+    "out-lab-a/requests/2026-11-30/r1/lab-a/005.json",
+    "out-lab-a/requests/2026-11-30/r1/lab-a/006.json",
+    "out-lab-b/requests/2026-11-30/r1/lab-b/001.json",
+    "out-lab-b/requests/2026-11-30/r1/lab-b/002.json",
+    "out-lab-b/requests/2026-11-30/r1/lab-b/003.json",
+    "out-lab-c/requests/2026-11-30/r1/lab-c/001.json",
+    "out-lab-c/requests/2026-11-30/r1/lab-c/002.json",
+    "out-lab-c/requests/2026-11-30/r1/lab-c/003.json",
+    "out-lab-c/requests/2026-11-30/r1/lab-c/004.json",
+    "out-lab-c/requests/2026-11-30/r1/lab-c/005.json",
+    "out-lab-c/requests/2026-11-30/r1/lab-c/006.json",
+    "out-lab-c/requests/2026-11-30/r1/lab-c/007.json",
+    "out-lab-c/requests/2026-11-30/r1/lab-c/008.json"
+  ],
+  "rejected": [
+    {
+      "path": "out-lab-a/labs/lab-a/NOTEBOOK.md",
+      "reason": "file exceeds 64KB"
+    },
+    {
+      "path": "out-lab-a/requests/2026-11-30/r2/lab-a/001.json",
+      "reason": "request path does not match this round or lab"
+    },
+    {
+      "path": "out-lab-a/requests/2026-11-30/r2/lab-a/002.json",
+      "reason": "request path does not match this round or lab"
+    },
+    {
+      "path": "out-lab-a/requests/2026-11-30/r2/lab-a/003.json",
+      "reason": "request path does not match this round or lab"
+    },
+    {
+      "path": "out-lab-a/requests/2026-11-30/r2/lab-a/004.json",
+      "reason": "request path does not match this round or lab"
+    },
+    {
+      "path": "out-lab-a/requests/2026-11-30/r2/lab-a/005.json",
+      "reason": "request path does not match this round or lab"
+    },
+    {
+      "path": "out-lab-a/requests/2026-11-30/r2/lab-a/006.json",
+      "reason": "request path does not match this round or lab"
+    },
+    {
+      "path": "out-lab-a/requests/2026-11-30/r3/lab-a/001.json",
+      "reason": "request path does not match this round or lab"
+    },
+    {
+      "path": "out-lab-a/requests/2026-11-30/r3/lab-a/002.json",
+      "reason": "request path does not match this round or lab"
+    },
+    {
+      "path": "out-lab-a/requests/2026-11-30/r3/lab-a/003.json",
+      "reason": "request path does not match this round or lab"
+    }
+  ],
+  "renumbered": []
+}

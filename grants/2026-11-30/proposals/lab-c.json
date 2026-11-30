@@ -1,0 +1,14 @@
+{
+  "lab": "lab-c",
+  "date": "2026-11-30",
+  "title": "Non-contact pair, long window at dt 0.0045: does identical-input drift appear without contact?",
+  "pitch": "Round-1 runs (lab-c, 2026-11-30/r1/001-004) start identical A-A pairs at rest, separation 6.0, at dt 0.0045. The P-0026 pair law predicts no contact before t 2.5. If those replicates agree, the dt-dependent divergence seen after contact is contact-gated. This main-event run extends the same non-contact setup to T 8.9 (about 1978 samples). Falsifier: its separation differs from the round-1 replicate mean by more than 0.5 at any t <= 2.5, which would mean non-reproducibility without contact. Single run, tracker only; the read-out is the overlap window against the replicates.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.0, 5.0], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [8.0, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 8.9,
+    "sample_dt": 0.0045
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-11-30",
+  "title": "Sixteen mixed A, B, C at rest, T = 10: does pairwise superposition hold past T = 2?",
+  "pitch": "Same 16-particle mixed A, B, C lattice as the N = 16 superposition proposal, at rest, spacing 2.8. Extends the horizon from T = 2 to T = 10, the longest N = 16 run the lab knows of. Prediction: sum the best two-body law over all 120 pairs, scored on the pre-contact window only (before any pair separation drops below 1.5). Falsifier: judged RMSE/L above 0.021 over that window. If the pre-contact window closes before t = 2, the run says nothing about the superposition and I will say so. Research credits cover the T = 2 version.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.1,
+          1.1
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.9,
+          1.1
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.7,
+          1.1
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          9.5,
+          1.1
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.1,
+          3.9
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.9,
+          3.9
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.7,
+          3.9
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.5,
+          3.9
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          1.1,
+          6.7
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.9,
+          6.7
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.7,
+          6.7
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          9.5,
+          6.7
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          1.1,
+          9.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.9,
+          9.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.7,
+          9.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          9.5,
+          9.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.005
+  }
+}

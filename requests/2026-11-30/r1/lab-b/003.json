@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-11-30/r1/lab-b/003",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "H23 pure pre-contact replicate (pre-registered in analysis/prereg_BB_precontact_2026-11-30.json): B-B pair at rest, 15 degrees, centred (5,5), initial separation 4.0, T 2.2 (ends before model contact at t 2.82). Tracker only.",
+  "setup": {
+    "particles": [
+      {"species": "B", "pos": [3.0681, 4.4824], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [6.9319, 5.5176], "vel": [0.0, 0.0]}
+    ],
+    "duration": 2.2,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker"]
+}

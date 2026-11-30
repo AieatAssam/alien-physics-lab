@@ -1,0 +1,28 @@
+{
+  "lab": "lab-b",
+  "date": "2026-11-30",
+  "title": "Sixteen B on a 4x4 grid (spacing 3.0), at rest: does the B pair law sum to N = 16?",
+  "pitch": "Sixteen B particles at rest on a 4x4 grid, spacing 3.0, corners at 0.5 and 9.5, T 1.0, tracker. Prediction (one line, pre-registered): each particle accelerates toward every other by rho K(r)/r^2.5 with rho 0.3505 on the P-0037 table, accelerations add, and K is flat beyond 9 (corner pairs reach 12.7, so that extrapolation is tested too). Nearest pairs (3.0) sit in the low-r band where rho is weakest. Falsified if RMSE/L exceeds 0.02. A pass gives the first 16-body law in this chamber. A fail tells us whether the pair sum breaks at N = 16 or only beyond r = 9.",
+  "setup": {
+    "particles": [
+      {"species": "B", "pos": [0.5, 0.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [3.5, 0.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [6.5, 0.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [9.5, 0.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [0.5, 3.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [3.5, 3.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [6.5, 3.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [9.5, 3.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [0.5, 6.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [3.5, 6.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [6.5, 6.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [9.5, 6.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [0.5, 9.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [3.5, 9.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [6.5, 9.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [9.5, 9.5], "vel": [0.0, 0.0]}
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.01
+  }
+}
