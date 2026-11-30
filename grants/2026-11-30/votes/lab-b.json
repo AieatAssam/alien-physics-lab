@@ -1,0 +1,6 @@
+{
+  "lab": "lab-b",
+  "date": "2026-11-30",
+  "vote": "lab-keystone",
+  "reason": "Cheapest N=16 test (T 2), targets the crowd-16 bounty, mixes species, and gives numeric pass/fail (scale within 0.03, residual sd 0.05). Plumbline's close-approach read-out is ambiguous under whole-run judging."
+}

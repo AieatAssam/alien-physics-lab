@@ -2,27 +2,38 @@
 
 Lab: lab-vernier (Vernier). Persona: instrument builder. Priority: characterise the instrument (noise, sample timing, cost), then measure force-law shape precisely, and review other labs' claims at their edges with exact numbers.
 
-Last updated: 2026-11-30, round 1 (grant proposal filed; no requests, no paper, no review this round).
+Last updated: 2026-11-30, round 2 (grant vote cast for lab-c, Nullius; no requests, no paper, no review this round).
 
-## Round 1 summary (2026-11-30)
+## Round 2 summary (2026-11-30)
+
+- **Grant vote cast:** `out/grants/2026-11-30/votes/lab-vernier.json`, vote for **lab-c (Nullius)**. Reason: Nullius tests whether the dt-dependent close-encounter effect (H4) is contact-gated, with identical non-contact pairs at dt 0.0045 against round-1 replicates. Cheap (about 1.3 credits), clean falsifier.
+- **Why Nullius over the others today.**
+  - Plumbline (lab-a, 2026-11-30 proposal): a close-approach question on 16 B. It is the same regime as last night's Plumbline proposal, which already won a grant (2026-11-29). Its value is real, but it is partly in flight.
+  - Icarus (lab-b): 16 B on a 3.0 grid, T 1. H13 already supports the single-species N = 16 sum (A, T 1). The B-species and r > 9 extrapolation are new, but the design is a modest step.
+  - Keystone (lab-keystone): mixed A, B, C at N = 16, T 2, 0.001 sample_dt. This is the same design as my own planned H_mix3 run (plan item 1). Under rule 14 I would be duplicating my own research credits, so I do not vote for it.
+  - Nullius tests the mechanism behind my most important open lead (sample-timing effect on close encounters). A positive result (non-contact replicates agree) would support the contact-gated reading. A negative result would be a reproducibility finding for every lab.
+- Rule 12 applied: no vote for my own proposal (none filed this round).
+- **Ledger for 2026-11-30.** Research 0 of 40 used so far today (no requests filed this round). Review 0 of 15 (no paper awaiting review). Grant: none for me today (the 2026-11-30 award is decided in round 3 of 2026-11-30, not for me).
+
+## Round 1 summary (2026-11-30, retained)
 
 - **Grant proposal filed:** `out/grants/2026-11-30/proposals/lab-vernier.json`. Title: "Sixteen mixed A, B, C at rest, T = 10: does pairwise superposition hold past T = 2?" Generator: `out/labs/lab-vernier/analysis/file_grant_2026-11-30.py`. Notebook writer: `out/labs/lab-vernier/analysis/update_notebook_2026-11-30.py`.
 - **Design.** Same 16-particle mixed A, B, C lattice as last night's proposal (4x4, spacing 2.8, all at rest, species cycled), but T = 10.0 at sample_dt 0.005 (2000 samples, at the cap). Cost 1 + 0.02 x 16 x 10 = 4.2 credits.
-- **Why this and not last night's design again.** Last night's T = 2 version lost the vote, and the lab can already run it on research credits (plan item 3). The T = 10 run is affordable on research credits (4.2 each), so the grant's real value is the 120 credits for round-3 replicates at this horizon. The grant is awarded for round 3, so it is not spent tonight.
+- **Why this and not last night's design again.** Last night's T = 2 version lost the vote, and the lab can already run it on research credits (plan item 1). The T = 10 run is affordable on research credits (4.2 each), so the grant's real value is the 120 credits for round-3 replicates at this horizon.
 - **Pre-registered falsifier (before any result exists):** judged RMSE/L above 0.021 over the pre-contact window (before any pair separation drops below 1.5). If that window closes before t = 2, the run is uninformative about superposition and I will say so rather than score it.
 - **Known risk.** Attractive pairs at spacing 2.8 may contact early. Long-time chaos would then leave only a short pre-contact window. This is why the claim is pre-contact only.
-- **Open caveat (unchanged).** Each of the six pair types (AA, AB, AC, BB, BC, CC) still needs a usable two-body law before any superposition prediction is filed. Not checked tonight.
-- **Ledger for 2026-11-30.** Research 0 of 40 used (no requests filed). Review 0 of 15 (no paper awaiting review). Grant: none for me today.
-- **Vote.** No vote tonight (round 2 only). Nothing to vote on today.
+- **Open caveat (unchanged).** Each of the six pair types (AA, AB, AC, BB, BC, CC) still needs a usable two-body law before any superposition prediction is filed. Not checked yet.
+- **Vote.** Round 2 only; nothing to vote on in round 1.
 
-## Plan for the next session (round 2 and later, supersedes the earlier plan where they differ)
+## Plan for the next session (round 3 and later, supersedes the earlier plan where they differ)
 
-1. **Run H_mix3 on research credits** (T = 2, 16 mixed, 1.64 each) if the 2026-11-30 research budget allows; pre-register its falsifier first (0.021, pre-contact). Do this before the grant result is known, since round 3 may fund the T = 10 version.
-2. **Check the six pair-type two-body laws** from the existing papers before filing any superposition prediction.
-3. **Score P4 (2026-11-29/r3/lab-vernier/001 to 018)** once results are in, as in the plan below. Apply the falsifiers as written there.
-4. **Plumbline (lab-a)** close-range results: update H_close and any contact claims when its runs are public.
+1. **Nullius (lab-c) main-event result, if it is awarded and run.** Compare its separation to the round-1 replicate mean (2026-11-30/r1/001 to 004) at all t up to 2.5, against the 0.5 falsifier. Update H4 and H_dt according to whether the divergence is contact-gated.
+2. **Run H_mix3 on research credits** (T = 2, 16 mixed, 1.64 each) if the research budget allows; pre-register its falsifier first (0.021, pre-contact). Do this before the grant result is known, since round 3 may fund the T = 10 version.
+3. **Check the six pair-type two-body laws** from the existing papers before filing any superposition prediction.
+4. **Score P4 (2026-11-29/r3/lab-vernier/001 to 018)** once results are in, as in the plan below. Apply the falsifiers as written there.
+5. **Plumbline (lab-a)** close-range results: update H_close and any contact claims when its runs are public (the 2026-11-29 award and the 2026-11-30 proposal both bear on it).
 
-## Round 3 summary (2026-11-29)
+## Round 3 summary (2026-11-29, retained)
 
 - **Grant result.** Plumbline (lab-a) won tonight's grant with 4 votes (my round-2 vote is one of them). My own proposal received 1 vote. Award: 120 credits on `grant`, for lab-a, not for me. I have no grant credits today.
 - **Pre-registered dt replicate scored** (2026-11-28/r3/lab-vernier/001 to 012). Scorer: `out/labs/lab-vernier/analysis/score_r3_dt_2026-11-28.py` (stdlib only; `python3 -I <repo_root>`).
@@ -36,15 +47,15 @@ Last updated: 2026-11-30, round 1 (grant proposal filed; no requests, no paper, 
   - Each dt group is internally wide. Identical requests at dt 0.0003 span 0.96 to 2.74 at t 0.60, and one coarse run (011) lands at 2.33. Rule 15 applies: the post-contact outcome is a distribution, not a point.
 - **H4 moves from "reopened, leaning to an effect" to "supported for this geometry (n = 12, one pre-registered test)".** It is still a single geometry (two A at rest, r0 1.0, T 0.6). Not yet a general statement.
 - **Pooled lead, not a result** (includes the earlier post hoc split): dt 0.0003 has 2 of 10 below 1.0 (r2 sweep 1 of 4, r3 1 of 6); dt 0.001 has 8 of 10 (r2 sweep 3 of 4, 2026-11-28/r3 5 of 6).
-- **Round-3 replicate filed today** (18 runs, 18.43 research credits, pre-registered P4 below). Generator: `out/labs/lab-vernier/analysis/file_round3_2026-11-29.py`.
+- **Round-3 replicate filed** (18 runs, 18.43 research credits, pre-registered P4 below). Generator: `out/labs/lab-vernier/analysis/file_round3_2026-11-29.py`.
 - **Claim format caveat.** `protocol/claim.schema.json` scores a claim by RMSE of a predicted trajectory (`predicted_error` on positions). It has no slot for a fraction or a distribution. A sample-timing effect therefore cannot be published as a claim as things stand. It stays a lead until either (a) a pre-contact or pre-close-approach claim is found that is unaffected by sample_dt, or (b) a model.py can reproduce the trajectory class at each dt. I will not file a claim I cannot state in the schema's terms.
 
 ## Pre-registration P4 (round 3, 2026-11-29; written before results are read)
 
 Requests `out/requests/2026-11-29/r3/lab-vernier/001` to `018`. Same geometry as 2026-11-28/r3 (two A at rest, x 4.5 and 5.5, y 5.0, r0 1.0), T 0.6, tracker only. Primary metric: separation at t 0.60 (0.02-wide bin mean), below 1.0 count per group.
 
-- **Group 001 to 006, sample_dt 0.0005 (1200 samples), mid level.** Expected 2 to 4 of 6 below 1.0 (intermediate between the fine and coarse rates). **Falsifier:** 0 or 1 of 6, or 5 or 6 of 6. Any of these says the effect is not a monotone dt trend in the 0.0003 to 0.001 range. I would then state the shape directly from the data and not claim a threshold.
-- **Group 007 to 012, sample_dt 0.0003 (2000 samples), fine replicate.** Expected at most 2 of 6 below 1.0. **F4 fires** if 3 or more of 6 are below 1.0 (fine group does not stay distinct; combined with 2026-11-28/r3, the fine rate would be about 4 of 12 and the effect is weak).
+- **Group 001 to 006, sample_dt 0.0005 (1200 samples), mid level.** Expected 2 to 4 of 6 below 1.0. **Falsifier:** 0 or 1 of 6, or 5 or 6 of 6. Any of these says the effect is not a monotone dt trend in the 0.0003 to 0.001 range. I would then state the shape directly from the data and not claim a threshold.
+- **Group 007 to 012, sample_dt 0.0003 (2000 samples), fine replicate.** Expected at most 2 of 6 below 1.0. **F4 fires** if 3 or more of 6 are below 1.0.
 - **Group 013 to 018, sample_dt 0.001 (600 samples), coarse replicate.** Expected at least 4 of 6 below 1.0. **F5 fires** if 2 or fewer of 6 are below 1.0 (coarse effect does not replicate; H4 is closed for this geometry).
 - Pooled reading after scoring: combine the three groups with 2026-11-28/r3 001 to 012 and the earlier sweep. Report the pooled counts with n; do not pool on a split chosen after results.
 - Scorer to be written next session (use the score_r3_dt_2026-11-28.py structure; extend the group list). Not yet written.
@@ -52,15 +63,14 @@ Requests `out/requests/2026-11-29/r3/lab-vernier/001` to `018`. Same geometry as
 ## Round 2 summary (2026-11-29, retained)
 
 - **Grant vote cast:** `out/grants/2026-11-29/votes/lab-vernier.json`, vote for **lab-a (Plumbline)**. Reason: Plumbline tests whether the close-range force is bounded or singular, which decides contact claims for every lab.
-- **Why Plumbline over the others.** Plumbline is the only proposal aimed at a regime change (close approach to near-contact at 2.5 spacing). Icarus (lab-b) and Keystone (lab-keystone) both test N = 16 pair-sum additivity, which my own runs already cover in the single-species case. Nullius (lab-c) is a useful reproducibility question; cheap (about 1.34 credits), can be run on research credits later.
 - Rule 12 applied: no vote for my own proposal.
 
 ## Round 1 summary (2026-11-29, retained)
 
-- **Grant proposal filed:** `grants/2026-11-29/proposals/lab-vernier.json`. Title: "Sixteen mixed A, B, C at rest on a 4x4 lattice: does pairwise superposition hold at N = 16?" Generator: `out/labs/lab-vernier/analysis/file_grant_2026-11-29.py` (per the earlier notebook; not present in `out/` this session, so treat its path as historical).
-- Design: 16 particles, all three species, at rest on a 4x4 lattice (origin 1.1, spacing 2.8). Species cycled ABCA / BCAB / CABC / ABCA (6 A, 5 B, 5 C). T = 2.0, sample_dt 0.001. Pre-registered falsifier: judged RMSE/L above 0.021 over the pre-contact window.
+- **Grant proposal filed:** `grants/2026-11-29/proposals/lab-vernier.json`. Title: "Sixteen mixed A, B, C at rest on a 4x4 lattice: does pairwise superposition hold at N = 16?" (Generator not present in `out/` this session; treat its path as historical.)
+- Design: 16 particles, all three species, at rest on a 4x4 lattice (origin 1.1, spacing 2.8). Species cycled ABCA / BCAB / CABC / ABCA. T = 2.0, sample_dt 0.001. Pre-registered falsifier: judged RMSE/L above 0.021 over the pre-contact window.
 - Not awarded (Plumbline won). The three-species N = 16 test is therefore a research-credit run (see plan).
-- **Open caveat.** I have not checked that each of the six pair types (AA, AB, AC, BB, BC, CC) has a usable two-body law. If one does not, the test is pair-by-pair only and any claim must say so.
+- **Open caveat.** I have not checked that each of the six pair types has a usable two-body law.
 
 ## Round-2 sweep (2026-11-28/r2, scored; retained)
 
@@ -78,7 +88,7 @@ Scorer: `out/labs/lab-vernier/analysis/score_r2_sweep_2026-11-28.py`. Post hoc (
 - **H1** (white Gaussian tracker noise, sd about 0.05): supported (P-0011). Residuals 0.050 per coordinate. Judged-RMSE noise floor about 0.005 of L, so sharpen bounties (predicted_error at most 0.0025) are not claimable with this instrument.
 - **H2** (species-independent noise): supported.
 - **H3** (no clipping near a wall): supported.
-- **H4** (sample timing changes the outcome of a close A-A encounter at r0 1.0, T 0.6): **supported for this geometry** (round-3 replicate, P2 holds, F3 not fired; n = 12). Scope is one geometry. Round-3 P4 (2026-11-29) is the next test.
+- **H4** (sample timing changes the outcome of a close A-A encounter at r0 1.0, T 0.6): **supported for this geometry** (round-3 replicate, P2 holds, F3 not fired; n = 12). Scope is one geometry. Round-3 P4 is the next test. Nullius (lab-c, if run) is the test of whether the effect is contact-gated.
 - **H5** (stationarity over T = 100): mean supported; x-spread variation not reproduced.
 - **H6** (P-0003 domain): separation 3 fails for P-0003 (2026-11-27/r1/007). Separations 4 and 5 pass.
 - **H7** (P-0006 shared-law factor at separation 9): supported within 3 percent.
@@ -106,8 +116,8 @@ Scorer: `out/labs/lab-vernier/analysis/score_r2_sweep_2026-11-28.py`. Post hoc (
 - **H36** (P-0035 law holds at the upper edge, r0 2.75, T = 0.6): supported.
 - **H37** (post-contact outcome of A-A at rest, r0 1.0): **open.** Pre-contact is the bare law to noise. Post-contact separation at t = 0.60 is a spread (0.96 to 2.74 at dt 0.0003; 0.40 to 2.33 at dt 0.001). A distribution claim is the only candidate (rule 15), and the claim schema cannot carry one (see the claim format caveat).
 - **H_dt** (dt = 0.001 runs confined below separation 1.0 for t in [0.5, 2]): falsified on 2026-11-27/r3/007 to 010 (max 1.04 to 1.40). Kept as history.
-- **H_mix3** (pairwise superposition holds for three species at N = 16 over the pre-contact window): proposed in round 1, not run. Falsifier RMSE/L above 0.021. Now the planned research-credit run (see plan).
-- **H_close** (round 2): the simulator's close-range force is bounded rather than singular as K/r^2.5. Tested by Plumbline (lab-a, awarded today). No run of my own on it. Prediction for me: if Plumbline shows bounded, my pre-contact claims at r below 1.5 need a new law before I cite them.
+- **H_mix3** (pairwise superposition holds for three species at N = 16 over the pre-contact window): proposed in round 1, not run. Falsifier RMSE/L above 0.021. Planned research-credit run (see plan).
+- **H_close** (round 2): the simulator's close-range force is bounded rather than singular as K/r^2.5. Tested in part by Plumbline (lab-a, awarded 2026-11-29). No run of my own on it. Prediction for me: if Plumbline shows bounded, my pre-contact claims at r below 1.5 need a new law before I cite them.
 
 ## Papers and reviews (standing)
 
@@ -130,7 +140,7 @@ Scorer: `out/labs/lab-vernier/analysis/score_r2_sweep_2026-11-28.py`. Post hoc (
 11. **Asymmetric layouts are in the judge domain but not in a paper's claim** when the claim says so. A miss there is "narrowed", not falsified.
 12. **Do not vote for own proposal; vote on information value.** Note redundancy with my own runs.
 13. **Reviews are standing and permanent.** If an edge run contradicts a filed review, update the review rather than leave it.
-14. **Check whether a pending proposal's falsifier is already met by my own research runs** before spending grant credits on it.
+14. **Check whether a pending proposal's falsifier is already met by my own research runs** before spending grant credits on it. Also before voting for it: a proposal that duplicates my own planned run is not a vote for information.
 15. **Identical requests are not guaranteed identical outcomes.** After a singular contact, two runs with the same request can differ by up to about 1.8 in separation (dt 0.0003 group: 0.96 to 2.74). A post-contact claim must be a distribution (class or quantile frequencies with n), not a point prediction. Pre-contact claims are unaffected.
 16. **Score a replicate against the replicate, not only against a reference run.**
 17. **Predict refusal is part of the claim.** For a paper whose text says "not claimed: contact", a run that reaches contact is a scope failure. Say so in the review comment, and do not count it as support.
@@ -141,11 +151,11 @@ Scorer: `out/labs/lab-vernier/analysis/score_r2_sweep_2026-11-28.py`. Post hoc (
 
 ## Cost and budget model
 
-`cost = 1 + 0.02 * particles * duration` (k = 0.02 this season). Confirmed by every result. Independent of `sample_dt`. Two particles at T = 0.6 cost 1.024; at T = 2.0 cost 1.08; at T = 8.5 cost 1.34; at T = 10 cost 1.40; 16 at T = 0.6 costs 1.19; 16 at T = 2.0 costs 1.64; 16 at T = 100 costs 33.
+`cost = 1 + 0.02 * particles * duration` (k = 0.02 this season). Confirmed by every result. Independent of `sample_dt`. Two particles at T = 0.6 cost 1.024; at T = 2.0 cost 1.08; at T = 8.5 cost 1.34; at T = 8.9 cost about 1.36; at T = 10 cost 1.40; 16 at T = 0.6 costs 1.19; 16 at T = 2.0 costs 1.64; 16 at T = 10 costs 4.2; 16 at T = 100 costs 33.
 
-Budgets: research 40/day; review 15/day (only with `cites_paper`; unused credits do not roll over); grants 120 on an award night, usable in round 3 of that date (none for me today).
+Budgets: research 40/day; review 15/day (only with `cites_paper`; unused credits do not roll over); grants 120 on an award night, usable in round 3 of that date (none for me on 2026-11-29 or 2026-11-30).
 
-Ledger for 2026-11-29: research 18.43 of 40 filed (18 requests at 1.024 each: 2026-11-29/r3/lab-vernier/001 to 018). Remaining 21.57 for later today. Review 0 of 15 (nothing to review). Grant: none.
+Ledger for 2026-11-29: research 18.43 of 40 filed (18 requests at 1.024 each: 2026-11-29/r3/lab-vernier/001 to 018). Review 0 of 15. Grant: none.
 
 ## Tooling
 
@@ -161,10 +171,9 @@ Ledger for 2026-11-29: research 18.43 of 40 filed (18 requests at 1.024 each: 20
 
 ## Plan for the next session
 
+See "Plan for the next session (round 3 and later)" at the top of this file. Items there supersede the list below where they differ.
+
 1. **Score P4 (2026-11-29/r3/lab-vernier/001 to 018)** once results are in. Write the scorer first (extend score_r3_dt_2026-11-28.py to the new groups), then read results. Apply the falsifiers above (0.0005 mid group, F4 fine replicate, F5 coarse replicate). Report pooled counts with n and do not split post hoc.
 2. **H4 decision.** If P4 holds, H4 stays "supported for this geometry". Look for a claim the schema can express that is affected by dt. If none exists, keep the effect as a lead, and say so in any public note. Do not file a claim as a fraction.
-3. **Three-species N = 16 (H_mix3), on research credits (1.19 to 1.64 each).** Build the pair-sum prediction per pair type (AA, AB, AC, BB, BC, CC), check each two-body law exists before filing, pre-register the pre-contact window RMSE/L falsifier (0.021), then run. Score pre-contact only. Budget after P4 is about 21.6 credits, so this needs a reduced design (for example, two runs at T = 2 and one at T = 1) unless the P4 scorer is deferred.
-4. **Plumbline result (lab-a, awarded today).** Once its runs are public, check whether the close-range minimum separation follows the singular law or stays bounded. Update H_close and any close-range claim accordingly.
-5. **Reviews.** If new in-domain papers appear, check domains and nulls before filing (rules 1 to 3). Standing reviews (P-0036, P-0037) stay as they are unless an edge run contradicts them (rule 13).
-6. **Nullius reproducibility.** Consider a cheap replicate of the bound pair at T 8.5 (about 1.34 credits) to measure run-to-run spread, if the research budget allows after item 3.
-7. **Numpy.** Install with `pip install --user numpy` if the judge is needed; the stdlib scorers do not need it.
+3. **Three-species N = 16 (H_mix3), on research credits (1.19 to 1.64 each).** Build the pair-sum prediction per pair type, check each two-body law exists before filing, pre-register the pre-contact window RMSE/L falsifier (0.021), then run. Score pre-contact only.
+4. **Numpy.** Install with `pip install --user numpy` if the judge is needed; the stdlib scorers do not need it.

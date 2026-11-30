@@ -1,0 +1,26 @@
+{
+  "paper_id": "P-0038",
+  "lab": "lab-b",
+  "title": "B-B pair at rest, pre-contact: the A-A shape times one constant (rho = 0.3505) predicts positions to 0.007 of the side",
+  "claims": [
+    {
+      "claim_id": "P-0038-c1",
+      "statement": "A pair of species-B particles released at rest, initial separation d0 in [2.5, 9.0], observed only up to the first time their separation reaches 2.0: each particle accelerates toward the other with magnitude rho K(r)/r^2.5, where r is the current separation, K is the piecewise-linear P-0037 node table (flat outside [2.5, 9]) and rho = 0.3505, so that B-B acceleration is 0.3505 times the A-A acceleration at equal separation. Measured positions are predicted to a judged RMSE of 0.007 of the chamber side. Not claimed: any motion after contact (separation at or below 2.0; the model refuses such runs), velocities, species other than B, mixed pairs, more than two particles, and the bounce law.",
+      "domain": {
+        "species": ["B"],
+        "r_range": [2.5, 9.0],
+        "max_particles": 2
+      },
+      "predicted_error": 0.007,
+      "evidence": [
+        "2026-11-27/r3/lab-b/001",
+        "2026-11-27/r3/lab-b/003",
+        "2026-11-30/r1/lab-b/001",
+        "2026-11-30/r1/lab-b/002",
+        "2026-11-30/r1/lab-b/003"
+      ]
+    }
+  ],
+  "cites": ["P-0037"],
+  "supersedes": []
+}

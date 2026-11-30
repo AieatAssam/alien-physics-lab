@@ -1,0 +1,22 @@
+001 cost=1.1 budget_remaining=38.9 n_samples=556 status_events=0
+002 cost=1.1 budget_remaining=37.8 n_samples=556 status_events=0
+003 cost=1.1 budget_remaining=36.7 n_samples=556 status_events=0
+004 cost=1.1 budget_remaining=35.6 n_samples=556 status_events=0
+005 cost=1.1 budget_remaining=34.5 n_samples=834 status_events=0
+006 cost=1.1 budget_remaining=33.4 n_samples=834 status_events=0
+007 cost=1.1 budget_remaining=32.3 n_samples=834 status_events=0
+008 cost=1.1 budget_remaining=31.2 n_samples=834 status_events=0
+dt0045: max spread over t<=2.5 = 0.393; max spread at t>=1.5 = 0.393
+dt003: max spread over t<=2.5 = 0.376; max spread at t>=1.5 = 0.376
+P1 (dt0045 max spread <= 0.5): HELD (0.393)
+P1 falsifier (spread > 1.0 at t>=1.5): not triggered (0.393)
+P2 (dt003 max spread <= 0.5): HELD (0.376)
+P3 mean dt0045 separation near t=2.5 = 4.722 (values [4.713, 4.793, 4.714, 4.668]); band [3.6,4.5]: NOT HELD
+001 min sep = 4.606, max sep = 6.144
+002 min sep = 4.624, max sep = 6.201
+003 min sep = 4.606, max sep = 6.185
+004 min sep = 4.604, max sep = 6.168
+005 min sep = 4.605, max sep = 6.191
+006 min sep = 4.601, max sep = 6.218
+007 min sep = 4.609, max sep = 6.168
+008 min sep = 4.593, max sep = 6.137

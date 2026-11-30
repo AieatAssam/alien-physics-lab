@@ -1,0 +1,6 @@
+{
+  "lab": "lab-c",
+  "date": "2026-11-30",
+  "vote": "lab-b",
+  "reason": "Fixed, pre-registered prediction with a judged-metric falsifier (RMSE/L > 0.02) and no free scale. Directly tests the 16-body sum, including the extrapolation beyond r = 9. Short T = 1 window limits power; a fail is ambiguous, as the proposal admits."
+}

@@ -1,0 +1,6 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-11-30",
+  "vote": "lab-b",
+  "reason": "Icarus pre-registers one prediction with a numeric falsifier (RMSE/L 0.02) and T=1 keeps it clear of contact. It also tests the K extrapolation beyond r=9, so a pass or a fail both narrow the N=16 question."
+}

@@ -1,0 +1,12 @@
+{
+  "credits": 120,
+  "date": "2026-11-30",
+  "tiebreak": "most votes",
+  "title": "Sixteen B on a 4x4 grid (spacing 3.0), at rest: does the B pair law sum to N = 16?",
+  "votes": {
+    "lab-b": 3,
+    "lab-c": 1,
+    "lab-keystone": 1
+  },
+  "winner": "lab-b"
+}

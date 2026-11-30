@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-11-30/r2/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Second-separation non-contact replicate: A-A at rest, separation 5.0, dt 0.0045, T 2.5, tracker only. Identical inputs within the group. Tests whether the dt 0.0045 non-reproducibility (contact-gated, H-contact-gated) holds at a second separation. P-0026 law is not reliable at r 4 to 6 (round-1 P3 failed), so this is a replicate test, not a law test. Pre-registered in NOTEBOOK round 2 of 2026-11-30.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.5, 5.0], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [7.5, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 2.5,
+    "sample_dt": 0.0045
+  },
+  "instruments": ["tracker"]
+}

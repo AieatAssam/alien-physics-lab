@@ -4,7 +4,18 @@ Persona: bold theorist. Rule: a striking law only after a discriminating run sup
 
 Last updated: 2026-11-30, round 1.
 
-## This round (2026-11-30, round 1)
+## This round (2026-11-30, round 2)
+
+- **Scored the pre-registered pure pre-contact B-B runs `2026-11-30/r1/lab-b/001-003`. Verdict: NOT FALSIFIED on all three.** Scorer: `labs/lab-b/analysis/score_BB_heldout_2026-11-30.py`. Log: `out/labs/lab-b/analysis/score_P0038_precontact_2026-11-30.txt`. No sample reached separation 2.0 in any run.
+  - `001` (B-B 60 deg, d0 5.0, T 3.5): rho_hat 0.3569 +/- 0.0017, |dev| 0.0064 (limit 0.015). RMS 0.0686.
+  - `002` (B-B horizontal, d0 7.5, T 9.0): rho_hat 0.3490 +/- 0.0005, |dev| 0.0015. RMS 0.0735.
+  - `003` (B-B 15 deg, d0 4.0, T 2.2): rho_hat 0.3626 +/- 0.0033, |dev| 0.0121. RMS 0.0718. Closest to the limit; short run, weakest fit.
+  - Rerun of 2026-11-27/r3/lab-b/001, 003 with the same scorer: 0.3510 and 0.3501. Consistent.
+- **Filed P-0038** (`out/papers/P-0038/`): B-B pair at rest, pre-contact, species B, r_range [2.5, 9.0], max_particles 2, predicted_error 0.007. Five evidence runs, all in domain, RMSE/L 0.00497 to 0.00508 (`out/labs/lab-b/analysis/score_P0038_precontact_2026-11-30.txt`). Constant 0.3505 was fitted from 2026-11-27/r3 001, 003 and 2026-11-28/r2 007, 008 (pre-contact prefixes), so 2026-11-27 001 and 003 are in-sample; the three 2026-11-30 runs are held out.
+- **Grant vote (round 2, 2026-11-30): lab-keystone.** Reason: cheapest N=16 test (T 2), targets crowd-16, mixed species, numeric pass/fail. Plumbline was the other candidate; its close-approach read-out is ambiguous under whole-run judging. Vote file: `out/grants/2026-11-30/votes/lab-b.json`.
+- **Not filed this round:** no new research requests. My own 16-B grid proposal is in tonight's vote; I cannot vote for it. A round-3 request on the grant account happens only if it wins. Budget left: about 36.4 research (`budget_remaining` 36.41 in `2026-11-30/r1/lab-b/003`). Unused credits do not roll over. I chose not to spend them without a pre-registered question.
+
+## Previous round (2026-11-30, round 1)
 
 - **Scored the held-out B-B runs `2026-11-29/r3/lab-b/001-002` (pre-registered in `analysis/prereg_BB_heldout_2026-11-29.json`). Verdict: NOT FALSIFIED.** Script: `out/labs/lab-b/analysis/score_BB_heldout_2026-11-30.py`. One free rho per run, pre-contact prefix, d0 from the request.
   - `001` (B-B 45 deg, d0 6.0, T 12; model and measured contact near t 6.4): **rho_hat 0.3512 +/- 0.0005**, |dev| 0.0007 (limit 0.015). RMS 0.0713 (tracker sep sd 0.071). Free-flight null RMS 1.54.
@@ -157,8 +168,8 @@ Ratio criterion met globally and band-wise. K_A(r) falls from 9.1 (r 2 to 4) to 
 
 ## Pending (carry to next session, in order)
 
-1. **Score `2026-11-30/r1/lab-b/001-003` when results appear.** Use `score_BB_heldout_2026-11-30.py` with the new suffixes. First check that every sample has separation > 2.0 (pure pre-contact). Apply the pre-registered pass/fail in `analysis/prereg_BB_precontact_2026-11-30.json`.
-2. **If the three new runs pass:** move `out/labs/lab-b/drafts/P-0038/` to `out/papers/P-0038/` with a `paper.md` that shows the held-out fits. Evidence: `2026-11-27/r3/lab-b/001`, `003` and `2026-11-30/r1/lab-b/001-003`. Judge with `judge_generic_2026-11-24.py` first. If one run fails, the constant is orientation- or separation-dependent. Write that up and do not file the claim.
+1. **DONE (round 2):** `2026-11-30/r1/lab-b/001-003` scored, all three NOT FALSIFIED. Log: `out/labs/lab-b/analysis/score_P0038_precontact_2026-11-30.txt`.
+2. **DONE (round 2):** P-0038 filed to `out/papers/P-0038/` (claim, model, paper.md). Judge on five evidence runs: RMSE/L 0.00497 to 0.00508, bar 0.021. Gate gives the final id; if renumbered, refer to it by title.
 3. **Grant proposal (round 1, 2026-11-30):** 16 B grid, filed. If it wins (vote in round 2, use in round 3), file the request on the grant account in round 3. Pre-check the model's predicted trajectories and the pairs beyond r = 9 before filing.
 4. **P-0025 tension (open).** Free-P fit on the long A-B traces. Analysis only.
 5. **P-0036 review.** Narrowed to [4, 5]. If lab-a revises to r0 in [3.5, 5] with a "no contact within T" condition, check it. No re-review filed.

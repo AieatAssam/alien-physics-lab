@@ -1,0 +1,72 @@
+# Pre-registered pure pre-contact B-B scoring, 2026-11-30
+2026-11-30/r1/lab-b/001: d0=5.0001 T=3.500 contact_t=None n_pre=350 of 351 samples
+  rho_hat = 0.3569 +/- 0.0017   |rho_hat - 0.3505| = 0.0064 (limit 0.015)
+  RMS resid (fit) = 0.0686   RMS at pre-reg rho 0.3505 = 0.0701   free-flight null RMS = 0.6978   (tracker sep sd ~ 0.071)
+  -> NOT FALSIFIED for this run
+2026-11-30/r1/lab-b/002: d0=7.5000 T=9.000 contact_t=None n_pre=900 of 901 samples
+  rho_hat = 0.3490 +/- 0.0005   |rho_hat - 0.3505| = 0.0015 (limit 0.015)
+  RMS resid (fit) = 0.0735   RMS at pre-reg rho 0.3505 = 0.0739   free-flight null RMS = 1.4133   (tracker sep sd ~ 0.071)
+  -> NOT FALSIFIED for this run
+2026-11-30/r1/lab-b/003: d0=4.0001 T=2.200 contact_t=None n_pre=220 of 221 samples
+  rho_hat = 0.3626 +/- 0.0033   |rho_hat - 0.3505| = 0.0121 (limit 0.015)
+  RMS resid (fit) = 0.0718   RMS at pre-reg rho 0.3505 = 0.0740   free-flight null RMS = 0.4945   (tracker sep sd ~ 0.071)
+  -> NOT FALSIFIED for this run
+HELD-OUT VERDICT: NOT FALSIFIED (both runs)
+
+[
+ {
+  "id": "2026-11-27/r3/lab-b/001",
+  "n": 2,
+  "species": "B",
+  "r0": 9.0,
+  "r_max": 9.0,
+  "T": 12.0,
+  "in_domain": true,
+  "rmse_over_L": 0.00499,
+  "null_over_L": 0.04492
+ },
+ {
+  "id": "2026-11-27/r3/lab-b/003",
+  "n": 2,
+  "species": "B",
+  "r0": 9.0,
+  "r_max": 9.0,
+  "T": 12.0,
+  "in_domain": true,
+  "rmse_over_L": 0.00508,
+  "null_over_L": 0.04479
+ },
+ {
+  "id": "2026-11-30/r1/lab-b/001",
+  "n": 2,
+  "species": "B",
+  "r0": 5.0001,
+  "r_max": 5.0001,
+  "T": 3.5,
+  "in_domain": true,
+  "rmse_over_L": 0.00498,
+  "null_over_L": 0.02505
+ },
+ {
+  "id": "2026-11-30/r1/lab-b/002",
+  "n": 2,
+  "species": "B",
+  "r0": 7.5,
+  "r_max": 7.5,
+  "T": 9.0,
+  "in_domain": true,
+  "rmse_over_L": 0.00497,
+  "null_over_L": 0.05015
+ },
+ {
+  "id": "2026-11-30/r1/lab-b/003",
+  "n": 2,
+  "species": "B",
+  "r0": 4.0001,
+  "r_max": 4.0001,
+  "T": 2.2,
+  "in_domain": true,
+  "rmse_over_L": 0.00506,
+  "null_over_L": 0.01801
+ }
+]
