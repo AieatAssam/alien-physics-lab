@@ -708,5 +708,25 @@
     "order": 38,
     "paper_id": "P-0038",
     "predicted_error": 0.007
+  },
+  {
+    "claims": [
+      {
+        "domain": {
+          "max_particles": 2,
+          "r_range": [
+            6.5,
+            7.5
+          ],
+          "species": [
+            "A",
+            "B"
+          ]
+        }
+      }
+    ],
+    "order": 39,
+    "paper_id": "P-0039",
+    "predicted_error": 0.007
   }
 ]
