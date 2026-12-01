@@ -1,0 +1,18 @@
+{
+  "prereg_id": "grid16-B-replicates-2026-12-01",
+  "filed_before_results": true,
+  "purpose": "Three in-domain 16-B lattice runs (research account) so the 16-body B claim can meet the replication rule (3 in-domain cited runs with judged error <= 3 x predicted_error). Together with the grant run 2026-11-30/r3/lab-b/001 this gives four.",
+  "designs": [
+    {"request": "2026-12-01/r1/lab-b/001", "spacing": 3.0, "origin": 0.25, "note": "shifted spacing-3.0 lattice"},
+    {"request": "2026-12-01/r1/lab-b/002", "spacing": 3.2, "origin": 0.2, "note": "wider lattice, min initial separation 3.2"},
+    {"request": "2026-12-01/r1/lab-b/003", "spacing": 3.1, "origin": 0.35, "note": "intermediate lattice"}
+  ],
+  "common": "16 B at rest, 4x4 lattice, corners at origin and origin + 3 * spacing, duration 1.0, sample_dt 0.01, tracker only.",
+  "model": "Pure pairwise sum, B-B acceleration rho * K(r) / r^2.5, equal masses, K = P-0037 node table, flat beyond 9, specular walls. rho = 0.3505 (H23). Same simulator as analysis/grid16_precheck_2026-11-30.py.",
+  "predicted_error": 0.007,
+  "judged_bar_per_run": 0.021,
+  "fit_test": "Per run: one global rho fitted by least squares to all tracker samples. Pass if |rho_hat - 0.3505| <= 0.010 and residual RMS (absolute, both coordinates) <= 0.075. Fail if |rho_hat - 0.3505| > 0.020 or residual RMS > 0.10.",
+  "claim_rule": "Publish the 16-B claim only if all three runs pass the fit test AND the judged bar. A single fit failure is reported as a failure of the sum law at N = 16, and no claim is filed.",
+  "not_claimed": "T above 1, contact, layouts other than near-square 4x4 lattices with min separation >= 3.0, species other than B, flat-K tail beyond 9 (the grant run gives delta chi^2 -2.4: no discrimination).",
+  "expected_from_precheck": "Model min separation over T 1: 2.62 (G1), 2.88 (G2), 2.75 (G3). Judged RMSE/L of grant run vs model: 0.00501."
+}

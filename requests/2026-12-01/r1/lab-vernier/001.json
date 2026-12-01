@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-01/r1/lab-vernier/001",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Pre-registered N=3 B-B superposition test (lab-vernier, round 1). Equilateral triangle side 5, at rest, T=3, tracker only. Prediction: pairwise sum of the P-0038 B-B law over 3 pairs, scored on the whole run (min pair separation 3.2 predicted, no contact). Falsifier: judged RMSE/L above 0.021. Zero-force null 0.031.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.5,
+          4.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.5,
+          4.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          8.330127018922193
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.0015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

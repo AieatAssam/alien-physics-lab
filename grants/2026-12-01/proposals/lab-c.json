@@ -1,0 +1,34 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-01",
+  "title": "Two A at rest from 5.0 through contact and rebound: one 6.0-unit run at dt 0.003",
+  "pitch": "Tests the post-contact law past t 2.5, which lab-c has not measured: our runs stop at t 2.5 and 4.0. Two A at rest at separation 5.0 (x 2.5 and 7.5, y 5.0), tracker only, dt 0.003, duration 6.0 (2000 samples, the cap). Earlier runs at these inputs put contact near t 3. The run covers approach, contact and post-contact separation. Lab-c has four identical dt 0.003 runs at T 4.0 queued for the same inputs, so this run extends them past rebound. The pre-contact approach should follow the pre-contact law; the contact outcome is unpredicted and will be published as measured.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 6.0,
+    "sample_dt": 0.003
+  }
+}

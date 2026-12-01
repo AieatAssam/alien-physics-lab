@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-01",
+  "lab": "lab-keystone",
+  "law": "pure pair sum, each particle accelerates toward each other with magnitude rho*K(r)/r^2.5; K P-0037 node table; rho = 0.3505",
+  "runs": {
+    "research 2026-12-01/r1/lab-keystone/001": {
+      "N": 8,
+      "T": 1.5,
+      "sample_dt": 0.00075,
+      "min_sep_pred": 2.854
+    },
+    "grant (if awarded) 2026-12-01 proposal": {
+      "N": 16,
+      "T": 1.5,
+      "sample_dt": 0.00075,
+      "min_sep_pred": 2.584
+    }
+  },
+  "noise_floor_RMSE_over_L": 0.005,
+  "decision": "consistent if |rho_fit - 0.3505| <= 2 sigma and RMSE/L <= 0.0055; falsified if RMSE/L > 0.007 or residual time-trend",
+  "note": "Fits must use the same integrator (H 0.00025) as nbody_pairsum.py; chi2 over x,y of all samples."
+}

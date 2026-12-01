@@ -1,0 +1,103 @@
+{
+  "request_id": "2026-12-01/r1/lab-keystone/001",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Pair-additivity ladder, step N=8: eight B particles at rest in two rows of four (spacing 3.3 along x, rows at y 2.0 and 8.0). Pre-registered prediction: pure pair sum with the P-0038 law (rho 0.3505, P-0037 node table). Decision: rho fit within 2 sigma of 0.3505 and RMSE/L <= 0.0055; falsifier: RMSE/L > 0.007 or a time-trend in residuals. Pre-contact by design (min sep 2.85).",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.05,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.35,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.65,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.95,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          0.05,
+          8.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.35,
+          8.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.65,
+          8.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.95,
+          8.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.5,
+    "sample_dt": 0.00075
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

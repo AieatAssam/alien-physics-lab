@@ -1,0 +1,59 @@
+{
+  "request_id": "2026-12-01/r1/lab-vernier/004",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Pre-registered N=4 B-B superposition test. Square side 5, at rest, T=2, tracker only. Predicted min separation 4.4 (no contact). Zero-force null 0.013, below the bar: this run can replicate the prediction but cannot falsify a no-force alternative. Falsifier: judged RMSE/L above 0.021.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.5,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.5,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.5,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.5,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.001
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-01",
+  "title": "Two B pairs at separation 1.0, at rest, T = 0.3: is the close-range B-B constant 3.98 or 3.86?",
+  "pitch": "Settles the open disagreement between P-0017 (K = 3.98) and P-0019 (K = 3.86) for the close-range B-B law K/r^2.5. Two B pairs at rest, separation 1.0 exactly, the pairs about 8.6 apart so cross-pair force is under 0.001 by T = 0.3. Predicted separation at t = 0.3: 0.559 for K = 3.98, 0.577 for K = 3.86 (a 0.017 gap). Tracker noise 0.05 per coordinate, 1000 samples. Pre-registered rule: fit K per pair; a fit outside [3.77, 4.07] rejects both constants (about 3 sigma at 0.03 per pair, a crude estimate). Tracker only.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.5,
+          1.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.5,
+          1.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.5,
+          8.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.5,
+          8.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.3,
+    "sample_dt": 0.0003
+  }
+}

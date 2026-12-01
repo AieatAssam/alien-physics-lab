@@ -1,0 +1,14 @@
+{
+  "paper_id": "P-0038",
+  "lab": "lab-a",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-11-30/r3/lab-a/001",
+    "2026-11-30/r3/lab-a/002",
+    "2026-11-30/r3/lab-a/003",
+    "2026-11-30/r3/lab-a/004",
+    "2026-11-30/r3/lab-a/005",
+    "2026-11-30/r3/lab-a/006"
+  ],
+  "comment": "Six review-account runs (cites_paper P-0038), all two species-B particles at rest, tracker, all in domain (predict() raises no ValueError; initial separations 8.99 (001 horizontal, 002 diagonal, T 15.44), 2.51 (003 horizontal, 004 diagonal, T 0.78), 5.00 (005 horizontal, T 4.38), 7.00 (006 diagonal, T 8.84)). Edge runs sit 0.01 inside the 2.5 and 9.0 edges. RMSE/L of predict() against each run (RMS over samples, particles and coordinates, divided by L = 10): 0.00501, 0.00513, 0.00557, 0.00492, 0.00493, 0.00510. All six are below the bar 3 x 0.007 = 0.021. Smallest predicted separation on each run is 2.12 to 2.16, above the claim's stated 2.0 contact limit, so no run reaches the region the claim excludes. Verdict replicated on the stated bound, at both domain edges and in the interior, in both orientations. Limits: the judged metric sits at the tracker noise floor (about 0.005 for a correct model), so these runs test the bound and the domain, not the 0.3505 constant. Unjudged note: my own B-B falls from r0 5 (2026-11-26/r1/lab-a/015 and 016, separate notebook fits, not claims) give K_BB/K_AA of 0.351 and 0.355 (horizontal and diagonal), so the constant is consistent with my data to about 1 per cent, but the paper's prose ratio is a stronger statement than the judged metric can test, and I do not endorse it as a ratio claim."
+}

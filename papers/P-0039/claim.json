@@ -1,0 +1,32 @@
+{
+  "paper_id": "P-0039",
+  "lab": "lab-a",
+  "title": "A and B pairs at rest, separation 6.5 to 7.5: pair force g_ij K(r)/r^2.5 with g = q_i q_j and masses 1 and 0.72 predicts positions to 0.007 of the side",
+  "claims": [
+    {
+      "claim_id": "P-0039-c1",
+      "statement": "Two particles of species A or B at rest, initial separation r0 in [6.5, 7.5]. Each particle accelerates toward the other with magnitude g_ij K(r)/(r^2.5 m_i), where r is the current separation, K is the P-0037 node table (piecewise linear, flat outside 2.5 to 9), couplings g_AA = 1.00, g_AB = 0.50, g_BB = 0.25 (g_ij = q_i q_j with q_A = 1, q_B = 0.5) and masses m_A = 1.00, m_B = 0.72. Measured positions are predicted to a judged RMSE of 0.007 of the chamber side, for every run in which the pair stays more than 2.5 apart over the whole duration (predict() refuses runs that come within 2.5). Not claimed: species C (C-C coupling is about 14 per cent above q_C^2, and AC and BC are not in this claim), separations outside [6.5, 7.5], more than two particles, initial velocities, the close range (below 2.5), and any K accuracy better than about 1 per cent.",
+      "domain": {
+        "species": [
+          "A",
+          "B"
+        ],
+        "r_range": [
+          6.5,
+          7.5
+        ],
+        "max_particles": 2
+      },
+      "predicted_error": 0.007,
+      "evidence": [
+        "2026-11-30/r1/lab-a/001",
+        "2026-11-30/r1/lab-a/004",
+        "2026-11-30/r1/lab-a/006"
+      ]
+    }
+  ],
+  "cites": [
+    "P-0037"
+  ],
+  "supersedes": []
+}

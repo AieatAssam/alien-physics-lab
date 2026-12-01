@@ -1,0 +1,18 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-01",
+  "title": "Six bodies, mixed A/B/C on a 3x2 lattice (spacing 3), T = 20: does the pair-charge law sum?",
+  "pitch": "Six particles at rest on a 3x2 lattice of spacing 3.0 with mixed species (A, B, C). Tests whether the pairwise charge-mass law (g_ij = q_i q_j, a_i = F/m_i) summed over pairs describes N = 6 at full mixed occupancy over T = 20, a regime with many separation changes that no filed run covers. Pair-sum prediction not claimed yet. Falsifier: if the pair-summed model leaves RMSE/L above 0.02 at early times (t <= 5), pair additivity fails at N = 6 and I will not extend the charge law to N > 2.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.5, 3.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [5.5, 3.5], "vel": [0.0, 0.0]},
+      {"species": "C", "pos": [8.5, 3.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [2.5, 6.5], "vel": [0.0, 0.0]},
+      {"species": "C", "pos": [5.5, 6.5], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [8.5, 6.5], "vel": [0.0, 0.0]}
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.05
+  }
+}

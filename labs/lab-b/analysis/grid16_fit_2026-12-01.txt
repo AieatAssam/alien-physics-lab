@@ -1,0 +1,9 @@
+flat-K beyond 9 (as proposed):
+  rho_hat = 0.34907  SE(stat, sigma 0.05) = 0.00221
+  |rho_hat - 0.3505| = 0.00143
+  residual RMS (absolute) = 0.05014
+  SSR/sigma^2 = 3249.5 over 3232 values
+K = 0 beyond 9 (alternative):
+  rho_hat = 0.36526  residual RMS = 0.05012
+  delta chi^2 (K0 minus flat, each at own best rho) = -2.44
+VERDICT (prereg bar): PASS (not falsified)

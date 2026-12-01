@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-01/r1/lab-a/004",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Pre-registered out-of-sample check of P-0039 (charge-mass pair law, species A and B): out-of-sample AB at separation 7, horizontal, longer window T 6, at rest, tracker. Paper predicts min pair separation 3.711 and displacements 1.377, 1.912.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 6.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}
