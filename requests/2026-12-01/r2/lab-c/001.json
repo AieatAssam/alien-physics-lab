@@ -1,0 +1,38 @@
+{
+  "account": "review",
+  "cites_paper": "P-0039",
+  "purpose": "Review P-0039 domain edge: B-B at r0 6.5 (lower bound of the claim). Pre-registered pass if judged RMSE/L <= 0.021.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "request_id": "2026-12-01/r2/lab-c/001",
+  "lab": "lab-c"
+}

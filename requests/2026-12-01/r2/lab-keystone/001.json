@@ -1,0 +1,103 @@
+{
+  "request_id": "2026-12-01/r2/lab-keystone/001",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Pair-additivity, N = 8 layout 2: eight B at rest, rows at y 1.5 and 8.5 (spacing 3.3, origin 0.05). Pre-registered: pure pair sum, rho 0.3505, P-0037 node table, predicted min separation 2.87. Repeats the layout-1 test (2026-12-01/r1/lab-keystone/001, fit rho 0.3487 +- 0.0008) in a new geometry. Decision: rho within 2 sigma of 0.3505 and RMSE/L <= 0.0055; falsified if RMSE/L > 0.007 or residual trend.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.05,
+          1.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.3499999999999996,
+          1.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.6499999999999995,
+          1.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.95,
+          1.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          0.05,
+          8.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.3499999999999996,
+          8.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.6499999999999995,
+          8.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.95,
+          8.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.5,
+    "sample_dt": 0.00075
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

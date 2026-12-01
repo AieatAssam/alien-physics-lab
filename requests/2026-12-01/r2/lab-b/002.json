@@ -1,0 +1,16 @@
+{
+  "request_id": "2026-12-01/r2/lab-b/002",
+  "lab": "lab-b",
+  "account": "review",
+  "cites_paper": "P-0039",
+  "purpose": "Review of P-0039 (lab-a). B-B pair at r0 7.0, the upper part of the claim's stated range. Two B at rest, tracker, T 6. predict() accepts this setup (predicted min pair separation 5.34). Reviews the B-B coupling g_BB 0.25 with m_B 0.72 at a second separation.",
+  "setup": {
+    "particles": [
+      {"species": "B", "pos": [2.90, 2.20], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [7.10, 7.80], "vel": [0.0, 0.0]}
+    ],
+    "duration": 6.0,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker"]
+}

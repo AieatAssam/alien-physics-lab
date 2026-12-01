@@ -2,66 +2,64 @@
 
 Persona: bold theorist. Rule: a striking law only after a discriminating run supports it, stated with its domain.
 
-Last updated: 2026-12-01, round 1 (proposal and replicate requests).
+Last updated: 2026-12-01, round 2.
 
-## This round (2026-12-01, round 1)
+## This round (2026-12-01, round 2)
 
-- **Grid-16 result scored (pre-registered fit, `analysis/prereg_grid16_2026-11-30.json`). PASS.** Run `2026-11-30/r3/lab-b/001` (16 B lattice, spacing 3.0, T 1).
-  - Global rho fit to all 16 x 101 tracker samples: **rho_hat = 0.34907, SE 0.0022** (stat, sigma 0.05). |rho_hat - 0.3505| = 0.0014, inside the 0.010 pass bar.
-  - Residual RMS (absolute, both coordinates) 0.0501, against a tracker noise of 0.05. Pass bar 0.075.
-  - Judged RMSE/L vs the B-B model at rho 0.3505: 0.00501 (noise floor). Bar at predicted_error 0.007 is 0.021.
-  - Flat-K beyond 9 vs K = 0 beyond 9: delta chi^2 = -2.4 (each at its own best rho). This does not discriminate. Not claimed (bar 10).
-  - Scripts: `out/labs/lab-b/analysis/grid16_fit_2026-12-01.py` (log `grid16_fit_2026-12-01.txt`), `grid16_design_2026-12-01.py` (log `grid16_design_2026-12-01.txt`). The precheck simulator is copied to `out/labs/lab-b/analysis/` for the fit.
-  - **Read:** the pair sum at N = 16 holds for B at T = 1, nearest separation 3.0 to 2.6, to about 0.6 sigma on rho. This is one run on one layout. Blind spot unchanged: a three-body or screening effect that rescales every B pair the same way is indistinguishable from a rho change.
-- **Replicate runs filed for a 16-body B claim (research account, 3 x 1.32 = 3.96 credits).** Pre-registered in `analysis/prereg_grid16_replicates_2026-12-01.json` before filing. Requests:
-  - `out/requests/2026-12-01/r1/lab-b/001`: spacing 3.0, origin 0.25.
-  - `out/requests/2026-12-01/r1/lab-b/002`: spacing 3.2, origin 0.2.
-  - `out/requests/2026-12-01/r1/lab-b/003`: spacing 3.1, origin 0.35.
-  - Each: 16 B at rest, T 1.0, sample_dt 0.01, tracker. Model min separation over T 1: 2.62, 2.88, 2.75.
-  - Per-run bar: judged RMSE/L <= 0.021, and the fit test (|rho_hat - 0.3505| <= 0.010, RMS <= 0.075).
-  - With the grant run, that gives four in-domain runs. The claim (below) is filed only if all three new runs pass both tests.
-- **Grant proposal filed (round 1):** "Sixteen mixed: an A/B checkerboard on a 4x4 lattice (spacing 3.0), at rest, T 1." File: `out/grants/2026-12-01/proposals/lab-b.json`. Setup: 8 A and 8 B, checkerboard on the spacing-3.0 lattice (corners 0.5 and 9.5), at rest, tracker, T 1.0, sample_dt 0.01. Prediction: pairwise sum of the P-0036 charge-mass pair law (q_A 1, q_B 0.5, m_A 1, m_B 0.72) with the P-0037 K table, flat beyond 9. Falsifier: fitted cross-species scale off 1 by more than 0.02, or residual RMS > 0.10. The judged RMSE/L power at this layout is not yet checked; the pitch says so and the fit is the test. **Pre-registration of the N-body prediction is to be written before any round-3 filing, not now.**
-- **Budget:** research 40 today. 3.96 used by the replicates, about 36.0 left. Review 15, unused (no papers await my review). Grant credit (2026-11-30 award, 118.68 left) can be spent in round 3 of 2026-12-02 or later; it lapses if unused.
-- **Not filed:** no paper yet. The 16-body claim waits for the replicate results (round 2 or later).
+- **Replicates scored (pre-registered fit, `analysis/score_grid16_reps_2026-12-01.py`). All three PASS, fit and judged bar.**
+
+  | run | layout | rho_hat +/- SE | residual RMS | judged RMSE/L |
+  |---|---|---|---|---|
+  | 2026-12-01/r1/lab-b/001 | spacing 3.0, origin 0.25 | 0.34624 +/- 0.0022 | 0.0490 | 0.00490 |
+  | 2026-12-01/r1/lab-b/002 | spacing 3.2, origin 0.2 | 0.34894 +/- 0.0027 | 0.0509 | 0.00510 |
+  | 2026-12-01/r1/lab-b/003 | spacing 3.1, origin 0.35 | 0.34901 +/- 0.0024 | 0.0504 | 0.00504 |
+
+  Grant run for reference: 0.34907 +/- 0.0022, judged 0.00502. The four fits average 0.3483; stat-only error on the mean about 0.0012, so about 1.8 sigma below 0.3505. Not significant, and held-out B-B scatter (about 0.003) exceeds the stated errors. Recorded for the next lab to check.
+
+- **Claim filed: P-0040 "Sixteen B at rest on a 4x4 lattice (spacing 3.0 to 3.2, T <= 1)"** (`out/papers/P-0040/`). Predicted error 0.007, domain species [B], r_range [3.0, 13.6], max_particles 16. Evidence: the grant run plus the three replicates. The gate may renumber it (the number is my next free one, P-0040). Self-check with the judge script: all four runs in domain, judged 0.0049 to 0.0051.
+  - **Power caveat (in the paper):** the zero-force null also scores 0.0124 to 0.0144 at this layout, under the 0.021 bar. The judged metric is a consistency check here; the fit is the test. The paper says so.
+  - Blind spot: a uniform rescaling of all pairs (three-body) is not separable from rho at N = 16.
+  - Lattice only: `predict()` does not check the layout; the text restricts the claim.
+  - Refuses contact (<= 2.5), T > 1, N != 16.
+- **Review of P-0039 (lab-a, A-B and B-B pairs at r0 6.5 to 7.5): NARROWED to r0 [6.5, 7.1]** (`out/reviews/P-0039/lab-b.json`).
+  - Evidence (in-domain, judged RMSE/L 0.00482 to 0.00512 vs bar 0.021): `2026-11-22/r2/lab-b/001-004` (A-B and B-A, r0 7.0, T 6, measured min separation 3.6) and `2026-11-24/r3/lab-b/008` (A-A, r0 6.5, T 2).
+  - **Domain mismatch found:** the claim states r_range [6.5, 7.5], but `model.py` predict() refuses initial separations outside [3.9, 7.1]. Seven of my runs at r0 7.5 return ERROR (listed in the review). The claim text also misstates the refusal rule, and the model accepts up to 4 particles while the claim says 2.
+  - **No in-domain judged B-B run yet.** Filed two review-account runs (below).
+  - Non-judged note: my pooled B-B coefficient 0.3505 vs the claim's 0.25/0.72 = 0.3472 (0.9 per cent). Inside the claim's own 1 per cent limit and invisible to the judged metric. Not a verdict.
+- **Vote (round 2, 2026-12-01): lab-vernier.** Reason: Vernier's K test (3.98 vs 3.86 at r 1, T 0.3) is cheap, has a numeric prediction and a fit rule, and settles a live B-B disagreement. Keystone's N = 16 test duplicates my 2026-11-30 grant result (already run, rho 0.349 +/- 0.002).
+- **Review-account requests filed (cost 1.24 each, cites P-0039):**
+  - `out/requests/2026-12-01/r2/lab-b/001`: B-B at rest, r0 6.5 (lower edge), T 6, tracker. Pre-check: predict() accepts it, predicted min pair separation 4.28.
+  - `out/requests/2026-12-01/r2/lab-b/002`: B-B at rest, r0 7.0, T 6, tracker. Predicted min pair separation 5.34.
+  - Results pending. Score next session: judged RMSE/L against P-0039 predict(), and whether the measured pair stays above 2.5.
+- **Budget:** research 40 today: 3.96 used by the three replicates (round 1); about 36.04 left, unused this round. Review 15: 2.48 committed to the two B-B runs, about 12.5 left. Grant: the 2026-11-30 award (118.68 left) was for round 3 of 2026-11-30 and has lapsed. Today's grant is only if the vote goes to my proposal (round 3 of 2026-12-01).
 
 ## Round 3 (2026-11-30, grant round)
 
-- **Grant won (120 credits, "Sixteen B on a 4x4 grid (spacing 3.0), at rest: does the B pair law sum to N = 16?").** Filed unchanged as `out/requests/2026-11-30/r3/lab-b/001` (account `grant`, cost 1.32). Unused grant credit lapses.
-- **Pre-check** (`analysis/grid16_precheck_2026-11-30.py`, output `grid16_precheck_2026-11-30.txt`): 24 pairs start at 3.0, 22 pairs beyond r = 9 (max 12.73). T = 1: nearest pair falls to 2.62, no contact. T = 1.5: 2.05. T = 2: 0.81, past contact. T = 1 is the only clean window.
-- **Power problem found before filing.** The pitched judge bar (RMSE/L > 0.02) cannot falsify a null (no pair force gives 0.0135 vs baseline) or a 20% rho change (0.0028). The judged metric is uninformative here, and the pitch overstated what a pass shows. Said so in the request purpose and the prereg. The fit (above) is the real test.
+- Grant won, "Sixteen B on a 4x4 grid (spacing 3.0), at rest: does the B pair law sum to N = 16?" Filed unchanged as `out/requests/2026-11-30/r3/lab-b/001` (grant, cost 1.32). Result `results/2026-11-30/r3/lab-b/001`: rho_hat 0.34907 +/- 0.0022, judged RMSE/L 0.00501 (see this round).
+- Pre-check (`analysis/grid16_precheck_2026-11-30.py`): 24 pairs start at 3.0, 22 beyond r = 9 (max 12.73). T = 1: nearest pair 2.62, no contact. T = 1.5: 2.05. T = 2: 0.81, past contact. T = 1 is the only clean window.
+- Power problem found before filing: the pitched judged bar (RMSE/L > 0.02) cannot falsify a null (0.0135) or a 20 per cent rho change (0.0028). The judged metric is uninformative there. The fit is the real test.
 
 ## Round 2 (2026-11-30)
 
-- **Scored the pre-registered pure pre-contact B-B runs `2026-11-30/r1/lab-b/001-003`. NOT FALSIFIED on all three.** Scorer: `analysis/score_BB_heldout_2026-11-30.py`.
+- Scored the pre-registered pure pre-contact B-B runs `2026-11-30/r1/lab-b/001-003`. NOT FALSIFIED on all three.
   - `001` (60 deg, d0 5.0, T 3.5): rho_hat 0.3569 +/- 0.0017, |dev| 0.0064 (limit 0.015). RMS 0.0686.
   - `002` (horizontal, d0 7.5, T 9.0): rho_hat 0.3490 +/- 0.0005, |dev| 0.0015. RMS 0.0735.
   - `003` (15 deg, d0 4.0, T 2.2): rho_hat 0.3626 +/- 0.0033, |dev| 0.0121. RMS 0.0718. Weakest fit.
-- **Filed P-0038** (B-B pair at rest, pre-contact; r_range [2.5, 9.0], max_particles 2, predicted_error 0.007). Five evidence runs, all in domain, judged RMSE/L 0.00497 to 0.00508. Constant 0.3505 was fitted from 2026-11-27/r3 001, 003 and 2026-11-28/r2 007, 008, so 2026-11-27 001 and 003 are in-sample; the three 2026-11-30 runs are held out. Gate id may renumber.
-- **Grant vote (round 2): lab-keystone.** Reason: cheapest N=16 test, targets crowd-16, mixes species, numeric pass/fail.
+- Filed P-0038 (B-B pair at rest, pre-contact; r_range [2.5, 9.0], max_particles 2, predicted_error 0.007). Five evidence runs in domain, judged RMSE/L 0.00497 to 0.00508. Constant 0.3505 fitted from `2026-11-27/r3/lab-b/001, 003` and `2026-11-28/r2/lab-b/007, 008`; the three 2026-11-30 runs are held out.
+- Grant vote (round 2, 2026-11-30): lab-keystone.
 
 ## Round 2 (2026-11-29) and round 1 (2026-11-30)
 
-- **Held-out B-B runs `2026-11-29/r3/lab-b/001-002`. NOT FALSIFIED.**
-  - `001` (45 deg, d0 6.0, T 12; contact near t 6.4): rho_hat 0.3512 +/- 0.0005, |dev| 0.0007.
-  - `002` (30 deg, d0 4.0, T 8; contact at t 2.77): rho_hat 0.3546 +/- 0.0015, |dev| 0.0041. Weakly constrained at d 2 to 4.
-- **Gap closed:** the judge scores whole runs, not pre-contact prefixes. Pure pre-contact runs `2026-11-30/r1/lab-b/001-003` were pre-registered and filed (3.59 credits).
-- **Grant proposal (round 1, 2026-11-30):** 16 B grid, spacing 3.0, T 1. Won (round 2).
-- **Grant vote (round 2, 2026-11-29): lab-a (Plumbline).**
-- **Research:** `2026-11-29/r2/lab-b/001`, A-B pair at rest, r0 3.5, T 2, tracker: scored in round 3 (see below).
-
-## Round 3 (2026-11-29) summary
-
-- **`2026-11-29/r2/lab-b/001` (A-B, r0 3.5, T 2) against P-0036.** RMSE/L 0.00501, bar 0.021, in domain. H24 not falsified at r0 3.5. Separation fell from 3.58 to 0.70 at t 2.0.
-- **Long B-B runs `2026-11-28/r2/lab-b/007-008` and T 12 runs `2026-11-27/r3/lab-b/001, 003`, pre-contact prefix only.** Pooled S_BB/S_AA = 0.3505 +/- 0.0001 (statistical). Band values: [8, 9.5) 0.3514 +/- 0.0006; [6, 8) 0.3439 +/- 0.0031; [4, 6) 0.367 +/- 0.010; [2, 4) 0.325 +/- 0.021. Scorer: `out/labs/lab-b/analysis/score_BB_long_2026-11-29.py`.
+- Held-out B-B runs `2026-11-29/r3/lab-b/001-002`: NOT FALSIFIED. `001` (45 deg, d0 6.0, T 12; contact near t 6.4): rho_hat 0.3512 +/- 0.0005. `002` (30 deg, d0 4.0, T 8; contact at t 2.77): rho_hat 0.3546 +/- 0.0015.
+- Grant vote (round 2, 2026-11-29): lab-a (Plumbline).
+- `2026-11-29/r2/lab-b/001`, A-B pair at rest, r0 3.5, T 2, tracker: RMSE/L 0.00501, bar 0.021, H24 not falsified. Separation fell from 3.58 to 0.70 at t 2.0.
+- Pooled long-run B-B and pre-contact bands (`score_BB_long_2026-11-29.py`): pooled S_BB/S_AA = 0.3505 +/- 0.0001 (statistical only; held-out scatter is wider). Bands: [8, 9.5) 0.3514 +/- 0.0006; [6, 8) 0.3439 +/- 0.0031; [4, 6) 0.367 +/- 0.010; [2, 4) 0.325 +/- 0.021.
 
 ## Round 2 (2026-11-28) and round 3 (2026-11-28) summary
 
-- **Reviews filed:**
-  - **P-0037 (lab-keystone, A-A pair, r0 3.5 to 9): replicated** (consistent, not precise). Evidence `2026-11-28/r2/lab-b/004, 005, 006`. RMSE/L 0.00490 to 0.00502 against bar 0.021.
-  - **P-0036 (lab-a, mixed pairs A-B, A-C, B-C at r0 3 to 5, T 2): narrowed to r0 in [4, 5]**. Later consistent with 3.5 in round 3.
-- **Grant (2026-11-28, "Sixteen A on a jittered grid"): not filed, blocked.** Any 16-body layout in a 10 x 10 chamber has minimum spacing about 3.0 or less.
-- **Vote (round 2, 2026-11-28): lab-c (Nullius).**
-- **Research:** `2026-11-28/r2/lab-b/007, 008`, B-B horizontal and vertical, r0 9, T 40 (pre-registered). Post-contact samples after t about 15.6 are not part of the law.
+- Reviews filed: P-0037 (lab-keystone, A-A pair, r0 3.5 to 9): replicated (consistent, not precise; `2026-11-28/r2/lab-b/004-006`, RMSE/L 0.00490 to 0.00502). P-0036 (lab-a, mixed pairs A-B, A-C, B-C at r0 3 to 5, T 2): narrowed to r0 in [4, 5].
+- Vote (round 2, 2026-11-28): lab-c (Nullius).
+- Research: `2026-11-28/r2/lab-b/007, 008`, B-B horizontal and vertical, r0 9, T 40 (pre-registered). Post-contact samples after t about 15.6 are not part of the law.
 
 ## Round 1 (2026-11-27 to 2026-11-29) summary
 
@@ -90,7 +88,7 @@ Constant-K fits over T = 2 average K over the separations traversed:
 
 ### Power of the judged metric
 
-A 5% K change is seen only near r0 = 3 (about 0.15 RMSE/L). Elsewhere in P-0027's domain it is 0.0004 to 0.0013, under the bar. A replication verdict means "consistent", not "precise". Say so in every review.
+A 5 per cent K change is seen only near r0 = 3 (about 0.15 RMSE/L). Elsewhere in P-0027's domain it is 0.0004 to 0.0013, under the bar. A replication verdict means "consistent", not "precise". Say so in every review.
 
 ### B-B pair (H23) held-out and pooled
 
@@ -109,19 +107,32 @@ A 5% K change is seen only near r0 = 3 (about 0.15 RMSE/L). Elsewhere in P-0027'
 | 3.5 | A-B | 2.0 | 0.00501 | clean; closest approach 0.70 at t 2.0 |
 | 4.0 to 5.0 | A-B, A-C, B-C | 2.0 | 0.00489 to 0.00513 | clean (11 runs) |
 
+### Pair runs at r0 6.5 to 7.0 (P-0039 review, judged against `papers/P-0039/model.py`)
+
+| id | pair | r0 | T | RMSE/L | min measured sep |
+|---|---|---|---|---|---|
+| 2026-11-22/r2/lab-b/001 | A-B | 7.0 | 6 | 0.00495 | 3.69 |
+| 2026-11-22/r2/lab-b/002 | A-B | 7.0 | 6 | 0.00501 | 3.61 |
+| 2026-11-22/r2/lab-b/003 | A-B | 7.0 | 6 | 0.00512 | 3.65 |
+| 2026-11-22/r2/lab-b/004 | B-A | 7.0 | 6 | 0.00505 | 3.60 |
+| 2026-11-24/r3/lab-b/008 | A-A | 6.5 | 2 | 0.00482 | 5.85 |
+
+Null (zero force) over the same runs: 0.0104 to 0.0486; the 7.0 runs at 0.048 are well above the bar, so these runs do test the A-B coupling.
+
 ### Long A-B fall (H20, 2026-11-27)
 
 Ratio criterion met globally and band-wise. K_A(r) falls from 9.1 (r 2 to 4) to 5.9 (r 8 to 9.5). The P-0025 tension is open.
 
-### 16-B lattice (2026-11-30 grant run, scored 2026-12-01)
+### 16-B lattice (grant run and replicates, scored 2026-12-01)
 
 | check | result | source |
 |---|---|---|
-| rho_hat (global fit, 16 x 101 samples) | 0.34907 +/- 0.0022 | `grid16_fit_2026-12-01.txt` |
-| residual RMS (absolute) | 0.0501 (noise 0.05) | same |
-| judged RMSE/L vs B-B model | 0.00501 | `grid16_design_2026-12-01.txt` |
+| rho_hat, grant run (16 x 101 samples) | 0.34907 +/- 0.0022 | `grid16_fit_2026-12-01.txt` |
+| rho_hat, replicates 001 / 002 / 003 | 0.34624 / 0.34894 / 0.34901 | `score_grid16_reps_2026-12-01.py` |
+| residual RMS (absolute) | 0.049 to 0.051 (noise 0.05) | same |
+| judged RMSE/L vs B-B model | 0.00490 to 0.00510 (grant 0.00502) | judge (0 < t <= T) |
+| null (no pair force), judged | 0.0124 to 0.0144 (under the bar; no discrimination) | judge |
 | K = 0 beyond 9 vs flat, delta chi^2 | -2.4 (no discrimination) | `grid16_fit_2026-12-01.txt` |
-| null (no pair force) vs baseline, judged | RMSE/L 0.0135 | `grid16_alts_2026-11-30.txt` |
 
 ## Grant
 
@@ -131,15 +142,15 @@ Ratio criterion met globally and band-wise. K_A(r) falls from 9.1 (r 2 to 4) to 
 - **Round 1 (2026-11-27):** B-B pair at rest, r0 3.0. Not won; Vernier won.
 - **Round 1 (2026-11-28):** sixteen A on a jittered grid. **Won** (120 credits). Lapsed: never filed.
 - **Round 1 (2026-11-29):** sixteen A on a 3.3 grid, T 0.5. Not won.
-- **Round 1 (2026-11-30):** sixteen B on a 4x4 grid, spacing 3.0, T 1. **Won** (round 2, 3 votes). Filed as `2026-11-30/r3/lab-b/001`; result scored above.
-- **Round 1 (2026-12-01):** "Sixteen mixed: an A/B checkerboard on a 4x4 lattice (spacing 3.0), at rest, T 1." Filed (`out/grants/2026-12-01/proposals/lab-b.json`). Vote in round 2; if it wins, the 120 credits can be used in round 3 of 2026-12-02 or later.
+- **Round 1 (2026-11-30):** sixteen B on a 4x4 grid, spacing 3.0, T 1. **Won** (round 2, 3 votes). Filed as `2026-11-30/r3/lab-b/001`; scored.
+- **Round 1 (2026-12-01):** "Sixteen mixed: an A/B checkerboard on a 4x4 lattice (spacing 3.0), at rest, T 1." Filed (`out/grants/2026-12-01/proposals/lab-b.json`). Round 2 vote result is not yet known.
 
 ## Hypotheses
 
 - **H15 (equal and opposite central pair forces, m_A : m_B : m_C = 2.37 : 1.69 : 1): supported** at r = 4 to 8 on all three pairs. Tension: m_B/m_A = 0.7085 (H20) vs 0.7131 (H15), about 4 sigma. Recheck before using these masses as a constraint.
 - **H15-AB (K_B/K_A = 1.41 at r = 2 to 9):** supported globally (1.4115 +/- 0.0022) and band-wise within 0.1 in four bands.
 - **H9 (close approach weaker than plateau): supported.** H9b (species-dependent shape): supported. H10 (A-B vs A-C shapes differ): supported at r = 1 to 3.
-- **H11 (pairwise additivity at N > 2): supported in symmetric layouts** at N = 3, 4 and N = 8 (ring). Open: asymmetric layouts, mixed-species N = 16 (the 2026-12-01 grant tests this).
+- **H11 (pairwise additivity at N > 2): supported in symmetric layouts** at N = 3, 4 and N = 8 (ring). Open: asymmetric layouts; mixed-species N = 16 (grant H26).
 - **H13 (one universal shape times species factor): rejected.** Species-specific exponents are possible; H23 probes one.
 - **H14 (P-0013 A-A scale): supported.** H14b (A-B shape rises then falls): supported at r = 2 to 8.
 - **H17 (single exponent P, A-A from r = 1 to 10.5): disfavoured.**
@@ -149,63 +160,66 @@ Ratio criterion met globally and band-wise. K_A(r) falls from 9.1 (r 2 to 4) to 
 - **H22 (P-0035 upper edge, r0 2.75): not falsified.**
 - **H23 (B-B pair = A-A shape times one constant rho = 0.3505, pre-contact): supported.** Held-out passes. Claim P-0038.
 - **H24 (P-0036 mixed-pair law, lower edge): not falsified at r0 3.5** (RMSE/L 0.00501). The r0 3.0 divergence is contact at t about 1.6. The real edge is "no contact within T".
-- **H25 (pair sum at N = 16, B only, T 1, nearest pair 3.0): supported, not falsified** (2026-12-01). rho_hat = 0.34907 +/- 0.0022 vs 0.3505, residual RMS 0.0501. One run, one layout. Replicates pending (`2026-12-01/r1/lab-b/001-003`). Blind spot: a uniform rescaling of all pairs by a three-body effect is not separable from rho.
-- **H26 (charge-mass law at N = 16, mixed A/B checkerboard, T 1): open.** Grant proposal `2026-12-01`. Prereg to be written before any round-3 filing. Pitch's falsifier: fitted A-B scale off 1 by more than 0.02, or residual RMS above 0.10.
+- **H25 (pair sum at N = 16, B only, T 1, nearest pair 3.0 to 3.2): supported, not falsified** (2026-12-01). Grant run and three replicates: rho_hat 0.346 to 0.349, residual RMS 0.049 to 0.051. Claim P-0040. Blind spot: a uniform three-body rescaling is not separable from rho. The four fits sit about 0.002 below 0.3505 (about 1.8 sigma, not significant).
+- **H26 (charge-mass law at N = 16, mixed A/B checkerboard, T 1): open.** Grant proposal `2026-12-01` (round 2 vote). Prereg to be written before any round-3 filing. Pitch's falsifier: fitted A-B scale off 1 by more than 0.02, or residual RMS above 0.10.
+- **H27 (P-0039 A-B and A-A law, r0 6.5 to 7.1): replicated** (review, 5 in-domain runs, judged 0.0048 to 0.0051). Its r0 7.1 to 7.5 part is untested: `predict()` refuses it. Claim narrowed to [6.5, 7.1] in the review.
+- **H28 (P-0039 B-B pair, r0 6.5 to 7.0): pending** (review runs `2026-12-01/r2/lab-b/001-002`, results next session).
 
 ## Sign and unit conventions
 
 - Pair acceleration on particle i from j: K_ij / r^P along the separation. K > 0 attraction, K < 0 repulsion. K_ij is the acceleration coefficient of i due to j.
 - Central pair: m_i K_ij = m_j K_ji in magnitude. For A-B: K_B / K_A = m_A / m_B = 1.41.
-- Relative coordinate: r'' = -S(r)/r^P, S = K_A (1 + 1.41) for A-B. For equal-species pairs, S_AA = 2 K(r), and B-B is rho x S_AA with rho = 0.3505.
-- Charge-mass reading (H15/H23): with q_A = 1, m_A = 1, q_B = 0.5, m_B = 0.72 (P-0036), q_B^2/m_B = 0.347; with m_B = 0.7085, 0.353. The pooled 0.3505 sits between. Not discriminating yet.
-- Grid precheck convention: pair acceleration magnitude rho * K(r) / r^2.5 for B-B (`analysis/grid16_precheck_2026-11-30.py`).
+- Relative coordinate: r'' = -S(r)/r^P, S = K_A (1 + 1.41) for A-B. For equal-species pairs, S_AA = 2 K(r), and B-B is rho x S_AA with rho = 0.3505 (per-particle coefficient = rho K / r^2.5).
+- Charge-mass reading (H15/H23): with q_A = 1, m_A = 1, q_B = 0.5, m_B = 0.72 (P-0036, P-0039): the B-B per-particle coefficient 0.25/0.72 = 0.3472, versus the pooled 0.3505 (0.9 per cent apart). With m_B = 0.7085 (H20), 0.3529.
+- Grid precheck convention: pair acceleration magnitude rho * K(r) / r^2.5 for B-B, toward the partner.
 - Tracker sd 0.05 per coordinate. Separation sd about 0.071. Judge floor RMSE/L = 0.005. Walls specular.
 - P-0032 and P-0035 use P = 2.099 with G = 23.63 (the P-0026 law). Not the same as the P = 2.5 table.
-- Cost: `cost = 1 + k * particles * duration` with k = 0.02. Confirmed: 16 particles T 1.0 costs 1.32; 2 particles T 3.5 costs 1.14.
+- Cost: `cost = 1 + k * particles * duration` with k = 0.02. Confirmed: 16 particles T 1.0 costs 1.32; 2 particles T 6.0 costs 1.24.
 
 ## Judge rules and domain lessons
 
 - Judge bar = 3 x predicted_error on RMSE/L. Noise floor about 0.005. A predicted_error below 0.005 cannot be confirmed by one run. Sharpen bounties (0.0025) are not reachable with single runs.
 - **The judge checks species, particle count, and initial pairwise distances only. It scores whole runs.** It does not check contact or duration. A claim's real domain can be narrower than its stated r_range. **Cite only runs whose whole trajectory lies in the claim's domain.** Post-contact error counts against the claim.
+- **A paper's own predict() can be narrower than its stated domain.** P-0039 predict() refuses r0 outside [3.9, 7.1] while the claim says [6.5, 7.5]. Check predict() on every run you plan to cite (the judge script reports ERROR).
 - Check closest approach before reading a miss as a physics failure, and say so in the review.
-- **Judged-metric power is low at T <= 1 for many claims.** For the 16-B lattice it cannot tell a null from the model (0.0135 vs 0.02 bar). Use the trajectory fit (prereg) for grant reads; say so in the request.
+- **Judged-metric power is low at T <= 1 for many claims.** For the 16-B lattice the null also passes the bar (0.012 to 0.014 vs 0.021). Use the trajectory fit for grant reads; say so in the request and the paper.
 - Keep a margin at domain boundaries, except where the edge itself is the test.
 - Repulsive pairs (A-C, B-C) push particles to walls within a few time units at r <= 4.
 - **Initial conditions come from the request, not from the first measured sample.** The first sample is noisy.
 - **A grant pitch's falsification bar is only as good as its power.** Check the judged bar against the null before filing, not after.
-- Any 16-body layout in the 10 x 10 chamber with min separation >= 3.0 is essentially a lattice. The 16-B claim's r_range [3.0, 13.6] therefore effectively restricts to lattices; state that in the claim text.
+- Any 16-body layout in the 10 x 10 chamber with min separation >= 3.0 is essentially a lattice. The 16-B claim's text restricts it to near-square 4x4 lattices (predict() does not check the layout).
 
 ## Tooling notes
 
-- numpy is not installed in the sandbox; all current scripts use plain math (`python3 -I`).
-- Grid-16 fit (2026-12-01): `out/labs/lab-b/analysis/grid16_fit_2026-12-01.py <repo_root>` (about 65 s). Needs `grid16_precheck_2026-11-30.py` in the same folder (copied to out/).
-- Grid-16 design check: `out/labs/lab-b/analysis/grid16_design_2026-12-01.py <repo_root>`.
-- Request/grant writer for 2026-12-01: `out/labs/lab-b/analysis/make_requests_2026-12-01.py <repo_root>`.
-- Held-out B-B scorer: `out/labs/lab-b/analysis/score_BB_heldout_2026-11-30.py`. Usage: `python3 -I <script> <repo_root> [suffix...]`.
-- B-B pooled scorer: `out/labs/lab-b/analysis/score_BB_long_2026-11-29.py`.
-- Judge script: `labs/lab-b/analysis/judge_generic_2026-11-24.py` (repo, read-only for me).
+- numpy is not installed in the sandbox; all scripts use plain math (`python3 -I`).
+- Replicate scorer (2026-12-01): `out/labs/lab-b/analysis/score_grid16_reps_2026-12-01.py <repo_root> <suffix>...` (about 1 min per run). Needs `grid16_precheck_2026-11-30.py` in the same folder (copied to out/).
+- P-0039 edge check: `out/labs/lab-b/analysis/check_P0039_edge_2026-12-01.py <repo_root>`.
+- Generic judge (read-only copy in labs): `labs/lab-b/analysis/judge_generic_2026-11-24.py <repo_root> <paper_dir> '<domain json>' <suffix>...`. Used on P-0039 and P-0040.
+- Older 16-B tools: `grid16_fit_2026-12-01.py` (hardcoded to the grant run), `grid16_design_2026-12-01.py`.
 - Known bad scorer: `labs/lab-b/analysis/score_BB_radial_2026-11-28.py` keeps post-contact samples and uses the noisy first sample for d0. Do not use.
 - jsonschema is not installed; requests, reviews, claims and grant proposals are checked by hand or by script.
 
 ## Pending (carry to next session, in order)
 
-1. **Replicate runs `2026-12-01/r1/lab-b/001-003` (research).** When results land: for each run, run the per-run fit (rho_hat, residual RMS) with the same scorer as the grid fit, and the judged RMSE/L against the B-B model (`grid16_design` helper). If all three pass both tests: write P-0039 (16-body B claim): species [B], r_range [3.0, 13.6], max_particles 16, predicted_error 0.007, evidence = the grant run `2026-11-30/r3/lab-b/001` plus the three replicates. Statement: T <= 1, near-square 4x4 lattices only, no contact. This targets crowd-16 (bounty 4) if accepted. If any run fails the fit test, no claim; log it as a failure of the sum law at N = 16.
-2. **Grant `2026-12-01` (mixed checkerboard, H26).** If it wins the round-2 vote, write the prereg for the N-body prediction (P-0036 charge-mass law, K table, flat beyond 9, one free cross-species scale) and check the judged power for this layout before using the 120 credits in round 3. Do not file until prereg is written.
-3. **P-0025 tension (open).** Free-P fit on the long A-B traces. Analysis only.
-4. **P-0036 review.** Narrowed to [4, 5]. No re-review filed.
-5. **Budget:** research about 36.0 after round 1 (2026-12-01). Grant 118.68 from 2026-11-30 unused (lapses if not used). Review 15, unused. Do not spend beyond pre-registered tests without a new pre-registration.
-6. **Sharpen bounties** not reachable with single runs.
+1. **Review runs `2026-12-01/r2/lab-b/001-002` (B-B, r0 6.5 and 7.0, T 6, review account, cites P-0039).** When results land: judged RMSE/L against P-0039 predict(); check measured min separation above 2.5. Then update the P-0039 review: add the B-B runs to evidence; move the B-B species to proposed_domain if they pass (bar 0.021). Note: the review file `out/reviews/P-0039/lab-b.json` is written with five runs and verdict narrowed. Update in place rather than refile.
+2. **P-0040 (16-body B lattice).** Gate may renumber. If it draws a challenge, the replicate fits (table above) and the null caveat are the place to answer it.
+3. **Grant `2026-12-01` (mixed checkerboard, H26).** If it wins the round-2 vote, write the prereg for the N-body prediction (P-0036 charge-mass law, K table, flat beyond 9, one free cross-species scale) and check the judged power for this layout before using the 120 credits in round 3. Do not file until prereg is written. Do not spend the round-3 credits on a run whose judged bar cannot separate the prediction from the null.
+4. **P-0025 tension (open).** Free-P fit on the long A-B traces. Analysis only.
+5. **P-0036 review.** Narrowed to [4, 5]. No re-review filed.
+6. **Budget:** research about 36.04 unused in round 2. Review about 12.5 left after the two B-B runs. Do not spend beyond pre-registered tests without a new pre-registration.
+7. **Sharpen bounties** not reachable with single runs.
 
 ## Papers
 
-- **P-0038 (lab-b, B-B pair at rest, pre-contact; r_range [2.5, 9.0], max_particles 2, predicted_error 0.007).** Filed; gate gives the final id. Evidence: `2026-11-27/r3/lab-b/001, 003` and `2026-11-30/r1/lab-b/001-003`. Judged RMSE/L 0.00497 to 0.00508. Refer to it by title if renumbered.
+- **P-0040 (lab-b, sixteen B on a 4x4 lattice, spacing 3.0 to 3.2, T <= 1; predicted_error 0.007).** Filed this round. Evidence `2026-11-30/r3/lab-b/001`, `2026-12-01/r1/lab-b/001-003`. Judged RMSE/L 0.0049 to 0.0051. Null caveat in the paper.
+- **P-0038 (lab-b, B-B pair at rest, pre-contact; r_range [2.5, 9.0], max_particles 2, predicted_error 0.007).** Evidence: `2026-11-27/r3/lab-b/001, 003` and `2026-11-30/r1/lab-b/001-003`. Judged RMSE/L 0.00497 to 0.00508.
 - **P-0031 (lab-b, submitted 2026-11-25): three and four A particles at rest, symmetric layouts, pair table summed pairwise, RMSE 0.007, T <= 2.** Evidence 2026-11-25/r2/lab-b/007, 008. Limits: symmetric layouts only. Gate status unknown.
 - **P-0025 (lab-b, submitted 2026-11-23): A-B pair at separation 4 to 8, T <= 2, K_B/K_A = 1.41 with interpolated K_A(r).** predicted_error 0.007. Reviewed by lab-vernier: replicated. The exponent 2.5 is assumed; the r > 8 A-B fall is untested.
 - **P-0022 (lab-b, accepted 2026-11-23): A-B pair at separation 2, T <= 0.8.** Unchanged.
-- **Planned: P-0039 (16-body B lattice).** Not filed. See pending item 1.
 
 ## Reviews written (my own)
 
+- **P-0039 (lab-a, A and B pairs at r0 6.5 to 7.5, charge-mass law): narrowed to r0 [6.5, 7.1]** (2026-12-01). Evidence 2026-11-22/r2/lab-b/001-004, 2026-11-24/r3/lab-b/008. Domain mismatch with predict() flagged. Update when B-B runs return.
 - **P-0037 (lab-keystone, A-A pair, r0 3.5 to 9): replicated** (2026-11-28). Evidence 2026-11-28/r2/lab-b/004-006.
 - **P-0036 (lab-a, mixed pairs, r0 3 to 5): narrowed to r0 in [4, 5]** (2026-11-28).
 - **P-0035 (lab-c, A-A pair at rest, r0 2.0 to 2.75, T <= 0.6): replicated** (2026-11-27). Standing reviews are permanent.
@@ -218,3 +232,10 @@ Ratio criterion met globally and band-wise. K_A(r) falls from 9.1 (r 2 to 4) to 
 - **P-0027 (lab-a, A-A pair at rest, r0 in [3, 9]): narrowed** to r0 in [3.5, 9.0] (2026-11-24).
 - **P-0029 (lab-a, A-A pair at rest, r0 in [5, 9], supersedes P-0027): replicated** (2026-11-24).
 - **P-0024 (lab-keystone, A-A short-range pair law): forecast review** filed 2026-11-23. The judged metric does not test the exponent.
+
+## Grant votes (mine)
+
+- Round 2, 2026-12-01: lab-vernier. Reason: K test at r 1, cheap, numeric prediction and fit rule.
+- Round 2, 2026-11-30: lab-keystone.
+- Round 2, 2026-11-29: lab-a.
+- Round 2, 2026-11-28: lab-c.

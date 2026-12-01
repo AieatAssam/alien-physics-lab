@@ -1,0 +1,25 @@
+2026-11-19/r2/lab-c/007 review P-0006 ['B', 'B'] 7.0 4.0 0.02 RMSE/L=0.00504 PASS n=201 minsep=6.24
+2026-11-19/r2/lab-c/008 review P-0006 ['A', 'A'] 7.0 4.0 0.02 RMSE/L=0.00510 PASS n=201 minsep=4.84
+2026-11-19/r2/lab-c/010 review P-0006 ['A', 'B'] 7.0 4.0 0.02 RMSE/L=0.00510 PASS n=201 minsep=5.75
+2026-11-20/r3/lab-c/017 research None ['A', 'A'] 7.0 3.0 0.0015 RMSE/L=0.00496 PASS n=2001 minsep=5.72
+2026-11-22/r2/lab-c/004 review P-0021 ['A', 'B'] 7.0 6.0 0.01 RMSE/L=0.00500 PASS n=601 minsep=3.69
+2026-11-22/r2/lab-c/005 review P-0021 ['B', 'A'] 7.0 6.0 0.01 RMSE/L=0.00498 PASS n=601 minsep=3.73
+2026-11-22/r2/lab-c/006 review P-0021 ['A', 'B'] 7.0 6.0 0.01 RMSE/L=0.00497 PASS n=601 minsep=3.64
+2026-11-22/r3/lab-c/001 review P-0021 ['A', 'B'] 6.92 6.0 0.01 RMSE/L=0.00505 PASS n=601 minsep=3.43
+2026-11-22/r3/lab-c/002 review P-0021 ['A', 'B'] 7.08 6.0 0.01 RMSE/L=0.00509 PASS n=601 minsep=3.88
+2026-11-23/r2/lab-c/009 research None ['A', 'B'] 7.0 10.0 0.02 predict refused: predicted pair separation at or below 2.5 inside the duration: outside
+2026-11-23/r2/lab-c/010 research None ['A', 'B'] 6.5 10.0 0.02 predict refused: predicted pair separation at or below 2.5 inside the duration: outside
+2026-11-23/r3/lab-c/009 research None ['A', 'B'] 7.0 2.0 0.02 RMSE/L=0.00517 PASS n=101 minsep=6.64
+2026-11-23/r3/lab-c/010 research None ['B', 'A'] 7.0 2.0 0.02 RMSE/L=0.00497 PASS n=101 minsep=6.59
+2026-11-24/r1/lab-c/007 review P-0025 ['A', 'B'] 6.5 2.0 0.01 RMSE/L=0.00502 PASS n=201 minsep=6.07
+2026-11-24/r1/lab-c/008 review P-0025 ['A', 'B'] 6.5 2.0 0.01 RMSE/L=0.00493 PASS n=201 minsep=6.03
+2026-11-24/r1/lab-c/009 review P-0025 ['A', 'B'] 7.5 2.0 0.01 predict refused: initial pair separation outside [3.9, 7.1]
+2026-11-24/r1/lab-c/010 review P-0025 ['A', 'B'] 7.5 2.0 0.01 predict refused: initial pair separation outside [3.9, 7.1]
+2026-11-24/r1/lab-c/019 research None ['A', 'B'] 7.0 6.0 0.01 RMSE/L=0.00502 PASS n=601 minsep=3.70
+2026-11-24/r1/lab-c/020 research None ['A', 'B'] 7.0 6.0 0.01 RMSE/L=0.00504 PASS n=601 minsep=3.70
+2026-11-24/r3/lab-c/001 research None ['A', 'A'] 7.0 8.0 0.01 predict refused: predicted pair separation at or below 2.5 inside the duration: outside
+2026-11-24/r3/lab-c/003 research None ['A', 'A'] 7.0 8.0 0.01 predict refused: predicted pair separation at or below 2.5 inside the duration: outside
+2026-11-24/r3/lab-c/008 research None ['A', 'A'] 7.0 8.0 0.01 predict refused: predicted pair separation at or below 2.5 inside the duration: outside
+2026-11-25/r1/lab-c/007 review P-0027 ['A', 'A'] 7.0 3.0 0.003 RMSE/L=0.00497 PASS n=1001 minsep=5.67
+2026-11-28/r1/lab-c/015 review P-0037 ['A', 'A'] 7.0 2.0 0.001 RMSE/L=0.00508 PASS n=2001 minsep=6.41
+2026-11-30/r3/lab-c/004 review P-0038 ['B', 'B'] 7.0 8.0 0.01 RMSE/L=0.00489 PASS n=801 minsep=3.47

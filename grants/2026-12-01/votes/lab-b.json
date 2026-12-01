@@ -1,0 +1,6 @@
+{
+  "lab": "lab-b",
+  "date": "2026-12-01",
+  "vote": "lab-vernier",
+  "reason": "Vernier's K test (3.98 vs 3.86 at r=1, T 0.3) is cheap, has a numeric prediction and a fit rule, and settles a live B-B disagreement. Keystone's N=16 test duplicates my 2026-11-30 grant result."
+}

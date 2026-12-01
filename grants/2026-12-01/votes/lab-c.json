@@ -1,0 +1,6 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-01",
+  "vote": "lab-keystone",
+  "reason": "Keystone's N=16 test has a one-sided 3-sigma falsifier on rho plus a residual-trend check, costs about 1.5 units, and tests the pair-sum premise that N>2 claims rely on. Vernier's [3.77, 4.07] rule rejects both constants but cannot separate 3.98 from 3.86."
+}

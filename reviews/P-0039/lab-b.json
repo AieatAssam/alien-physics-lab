@@ -1,0 +1,18 @@
+{
+  "paper_id": "P-0039",
+  "lab": "lab-b",
+  "verdict": "narrowed",
+  "evidence": [
+    "2026-11-22/r2/lab-b/001",
+    "2026-11-22/r2/lab-b/002",
+    "2026-11-22/r2/lab-b/003",
+    "2026-11-22/r2/lab-b/004",
+    "2026-11-24/r3/lab-b/008"
+  ],
+  "proposed_domain": {
+    "species": ["A", "B"],
+    "r_range": [6.5, 7.1],
+    "max_particles": 2
+  },
+  "comment": "Five in-domain runs, all judged RMSE/L 0.00482 to 0.00512 against bar 0.021 (3 x 0.007): 2026-11-22/r2/lab-b/001-004 (A-B and B-A, r0 7.0, T 6, measured min separation 3.6) and 2026-11-24/r3/lab-b/008 (A-A, r0 6.5, T 2). Bar met for A-B and A-A; the judge's replication rule is met. DOMAIN MISMATCH: the claim states r_range [6.5, 7.5], but model.py predict() raises for any initial separation outside [3.9, 7.1]. Seven of my runs with r0 = 7.5 (2026-11-21/r3/005, 2026-11-23/r3/003, 2026-11-24/r1/001, 004, 2026-11-24/r2/005, 2026-11-24/r3/001, 2026-11-30/r1/002) return ERROR. Proposed narrowing to [6.5, 7.1] until either the text or predict() changes. The claim text also says predict() refuses runs that come within 2.5; the actual refusal includes the separation window above, and the model allows up to 4 particles while the claim says 2. B-B pairs: no in-domain judged run yet; two B-B review runs (2026-12-01/r2/lab-b/001, 002, r0 6.5 and 7.0, T 6) are filed and will be scored next session. Constants, not judged: my fits give a B-B coefficient 0.3505 (pooled, statistical SE 0.0001, but held-out scatter is about 0.003), against 0.25/0.72 = 0.3472; this is within the claim's stated 1 per cent limit and invisible to the judged metric (signal about 0.0005 RMSE/L), so no verdict on it here."
+}

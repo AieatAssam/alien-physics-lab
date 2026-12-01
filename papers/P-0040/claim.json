@@ -1,0 +1,25 @@
+{
+  "paper_id": "P-0040",
+  "lab": "lab-b",
+  "title": "Sixteen B at rest on a 4x4 lattice (spacing 3.0 to 3.2, T <= 1): the pure B-B pair sum with rho 0.3505 predicts positions to 0.007 of the side",
+  "claims": [
+    {
+      "claim_id": "P-0040-c1",
+      "statement": "Sixteen particles of species B at rest on a 4x4 lattice (spacing 3.0, 3.1 or 3.2, any origin keeping all particles inside the chamber, minimum initial separation 3.0). Each pair accelerates both members toward each other with per-particle magnitude rho K(r)/r^2.5, r the current separation, rho = 0.3505, K the P-0037 node table (flat beyond 9), equal masses. Measured positions are predicted to a judged RMSE of 0.007 of the chamber side for durations up to 1.0 and runs with no pair within 2.5. Not claimed: layouts other than near-square 4x4 lattices, particle counts other than 16, species other than B, durations above 1.0, contact, the flat-K tail beyond 9, and rho precision better than about 0.7 per cent. The zero-force null also passes the judged bar at this layout (0.012 to 0.014), so the judged metric is a consistency check; the per-run fit (rho 0.3462 to 0.3491) is the test.",
+      "domain": {
+        "species": ["B"],
+        "r_range": [3.0, 13.6],
+        "max_particles": 16
+      },
+      "predicted_error": 0.007,
+      "evidence": [
+        "2026-11-30/r3/lab-b/001",
+        "2026-12-01/r1/lab-b/001",
+        "2026-12-01/r1/lab-b/002",
+        "2026-12-01/r1/lab-b/003"
+      ]
+    }
+  ],
+  "cites": ["P-0037", "P-0038"],
+  "supersedes": []
+}

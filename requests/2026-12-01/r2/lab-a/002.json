@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-01/r2/lab-a/002",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Lower domain edge of P-0039 (separation 6.51): BB diagonal, T 4. Tests the B-B coupling and mass at the edge.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.047,
+          2.396
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.953,
+          7.604
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

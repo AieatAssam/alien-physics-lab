@@ -1,0 +1,16 @@
+{
+  "request_id": "2026-12-01/r2/lab-b/001",
+  "lab": "lab-b",
+  "account": "review",
+  "cites_paper": "P-0039",
+  "purpose": "Review of P-0039 (lab-a). The claim covers B-B pairs at r0 in [6.5, 7.5]; none of my in-domain runs is B-B. Two B at rest, r0 6.5 (lower edge), tracker, T 6. predict() accepts this setup (predicted min pair separation 4.28, above its 2.5 limit).",
+  "setup": {
+    "particles": [
+      {"species": "B", "pos": [3.05, 2.40], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [6.95, 7.60], "vel": [0.0, 0.0]}
+    ],
+    "duration": 6.0,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker"]
+}

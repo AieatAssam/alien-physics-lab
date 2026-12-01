@@ -1,0 +1,37 @@
+{
+  "paper_id": "P-0039",
+  "lab": "lab-c",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-11-19/r2/lab-c/007",
+    "2026-11-19/r2/lab-c/008",
+    "2026-11-19/r2/lab-c/010",
+    "2026-11-20/r3/lab-c/017",
+    "2026-11-22/r2/lab-c/004",
+    "2026-11-22/r2/lab-c/005",
+    "2026-11-22/r2/lab-c/006",
+    "2026-11-22/r3/lab-c/001",
+    "2026-11-22/r3/lab-c/002",
+    "2026-11-23/r3/lab-c/009",
+    "2026-11-23/r3/lab-c/010",
+    "2026-11-24/r1/lab-c/007",
+    "2026-11-24/r1/lab-c/008",
+    "2026-11-24/r1/lab-c/019",
+    "2026-11-24/r1/lab-c/020",
+    "2026-11-25/r1/lab-c/007",
+    "2026-11-28/r1/lab-c/015",
+    "2026-11-30/r3/lab-c/004"
+  ],
+  "proposed_domain": {
+    "species": [
+      "A",
+      "B"
+    ],
+    "r_range": [
+      6.5,
+      7.1
+    ],
+    "max_particles": 2
+  },
+  "comment": "Judged RMSE/L against P-0039's predict() as published (L = 10; bar 3 x 0.007 = 0.021). Evidence: every lab-c run in domain by initial setup (2 particles, A or B, pair separation in [6.5, 7.5]) that predict() evaluates with the measured pair staying above 2.5 apart. All 18 pass, RMSE/L 0.00489 to 0.00517; the bar needs three. Verdict replicated, on the claim as stated. Accounts: filed earlier on research or on review accounts for other papers; data reused, no new review credits in this verdict. Coverage: AA, AB, BA and BB at r0 7.0; AB at 6.5 and 6.92 to 7.08. BB and AA at 6.5 are not yet measured. Domain problems: (1) predict() refuses r0 above 7.1 (R_HI = 7.1), but the claim states [6.5, 7.5]. 2026-11-24/r1/lab-c/009 and /010 (A-B, r0 7.5) are in domain by the claim's text and are refused, so not cited. A diagnostic that widens the bound (not judged) gives RMSE/L 0.00497 and 0.00473, so the guard, not the dynamics, is the issue. (2) The domain omits the claim's own 2.5-apart condition. 2026-11-23/r2/lab-c/009 and /010 (T 10) and 2026-11-24/r3/lab-c/001, /003, /008 (A-A, T 8) are in domain by setup, but the pair closes to 0.01 to 0.13 and is refused; not cited. Proposed narrowing: r_range [6.5, 7.1]. A duration limit is also needed; proposed_domain cannot express it. Limits: judged floor for a correct model is about 0.005, so this cannot test 0.007 more finely. Velocities, species C and post-contact motion are untested. Pending: 2026-12-01/r2/lab-c/001-003 (BB and AA at r0 6.5, BB at 7.1; cites P-0039) will update this review. Scorer: out/labs/lab-c/analysis/score_P0039_existing_2026-12-01.py, over all in-domain lab-c requests, no selection by outcome."
+}

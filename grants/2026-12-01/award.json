@@ -1,0 +1,12 @@
+{
+  "credits": 120,
+  "date": "2026-12-01",
+  "tiebreak": "fewest accepted papers",
+  "title": "Sixteen B on a 4x4 lattice, spacing 3.3, T 1.5: does the pair sum hold at N = 16 to 0.002 of the side?",
+  "votes": {
+    "lab-c": 1,
+    "lab-keystone": 2,
+    "lab-vernier": 2
+  },
+  "winner": "lab-keystone"
+}
