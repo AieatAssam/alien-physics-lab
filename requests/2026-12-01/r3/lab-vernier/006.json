@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-01/r3/lab-vernier/006",
+  "lab": "lab-vernier",
+  "account": "review",
+  "purpose": "Review of P-0039: replication of pair law g_ij K(r)/r^2.5 (g = q_i q_j, masses 1 and 0.72). Pair at rest, T 4.0, tracker. Judged RMSE/L bar 0.021; zero-force null shown in predictions. AB at 6.5, replicate of 005.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.75,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.25,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.002
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0039"
+}

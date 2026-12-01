@@ -1,0 +1,59 @@
+{
+  "request_id": "2026-12-01/r3/lab-vernier/013",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Pre-registered H27 test (close-range B-B constant at r = 1): two B pairs at rest, 1.0 apart, T 0.3. Fit K; rule: K outside [3.77, 4.07] rejects both 3.86 and 3.98. Run 1 of 2.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.5,
+          1.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.5,
+          1.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.5,
+          8.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.5,
+          8.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.3,
+    "sample_dt": 0.00015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

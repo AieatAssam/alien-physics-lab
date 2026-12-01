@@ -1,0 +1,13 @@
+group dt002: runs=6 common_times=2001 window_points=251
+  Spread_W = 0.899 at t = 3.984
+  mean sep at t = 4.000: 7.830
+  per-run sep at t=4.000: 7.750, 7.721, 7.649, 8.334, 7.615, 7.910
+group dt003: runs=6 common_times=1334 window_points=167
+  Spread_W = 5.888 at t = 3.999
+  mean sep at t = 3.999: 1.410
+  per-run sep at t=3.999: 0.731, 0.157, 5.985, 0.642, 0.847, 0.096
+
+mean sep difference dt002 - dt003 at t = 4.000: 6.420
+H-random supported: True
+H-dt-grid supported: False
+verdict: H-random supported

@@ -1,0 +1,82 @@
+{
+  "review_layouts": [
+    {
+      "label": "lattice spacing 3.0, origin (0.5, 0.5): lower edge of r_range (min pair 3.0 exactly)",
+      "min_pair": 3.0,
+      "max_pair": 12.727922061357855,
+      "predicted_min_sep": 2.6170332271602152,
+      "cost_est": 1.32
+    },
+    {
+      "label": "lattice spacing 3.2, origin (0.2, 0.2): upper edge of r_range (max pair 13.58)",
+      "min_pair": 3.1999999999999997,
+      "max_pair": 13.576450198781714,
+      "predicted_min_sep": 2.876868487979318,
+      "cost_est": 1.32
+    },
+    {
+      "label": "jittered layout A (seed 11), min pair 3.125, max pair 13.287",
+      "min_pair": 3.125000159999997,
+      "max_pair": 13.287245049294453,
+      "predicted_min_sep": 2.7825337112937243,
+      "cost_est": 1.32
+    },
+    {
+      "label": "jittered layout B (seed 29), min pair 3.100, max pair 13.152",
+      "min_pair": 3.0999999999999996,
+      "max_pair": 13.152186130069785,
+      "predicted_min_sep": 2.748514247725504,
+      "cost_est": 1.32
+    }
+  ],
+  "grant": {
+    "layout": "lattice spacing 3.3 origin 0.05",
+    "max_pair_initial": 14.000714267493638,
+    "predicted_min_sep_over_run": 2.5843916546865753,
+    "min_sep_at_t": 1.5,
+    "cost_est": 1.48,
+    "samples": 2000.0
+  },
+  "tail": [
+    {
+      "r0": 10.5,
+      "T": 6.0,
+      "sample_dt": 0.003,
+      "pair": [
+        [
+          1.2877,
+          1.2877
+        ],
+        [
+          8.7123,
+          8.7123
+        ]
+      ],
+      "dist_check": 10.499970015195283,
+      "flat_tail_r_final": 10.082517898308064,
+      "linear_tail_r_final": 10.177687379159376,
+      "linear_minus_flat_at_final_per_particle": 0.04758474042565641,
+      "cost_est": 1.24
+    },
+    {
+      "r0": 12.5,
+      "T": 6.0,
+      "sample_dt": 0.003,
+      "pair": [
+        [
+          0.5806,
+          0.5806
+        ],
+        [
+          9.4194,
+          9.4194
+        ]
+      ],
+      "dist_check": 12.499950835103311,
+      "flat_tail_r_final": 12.23210194787172,
+      "linear_tail_r_final": 12.377696216882585,
+      "linear_minus_flat_at_final_per_particle": 0.07279713450543213,
+      "cost_est": 1.24
+    }
+  ]
+}

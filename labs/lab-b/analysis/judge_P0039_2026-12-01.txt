@@ -1,0 +1,79 @@
+[
+ {
+  "id": "2026-12-01/r2/lab-b/001",
+  "n": 2,
+  "species": "B",
+  "r0": 6.5,
+  "r_max": 6.5,
+  "T": 6.0,
+  "in_domain": true,
+  "rmse_over_L": 0.00506,
+  "null_over_L": 0.03372
+ },
+ {
+  "id": "2026-12-01/r2/lab-b/002",
+  "n": 2,
+  "species": "B",
+  "r0": 7.0,
+  "r_max": 7.0,
+  "T": 6.0,
+  "in_domain": true,
+  "rmse_over_L": 0.00499,
+  "null_over_L": 0.02568
+ },
+ {
+  "id": "2026-11-22/r2/lab-b/001",
+  "n": 2,
+  "species": "A",
+  "r0": 7.0,
+  "r_max": 7.0,
+  "T": 6.0,
+  "in_domain": true,
+  "rmse_over_L": 0.00495,
+  "null_over_L": 0.04855
+ },
+ {
+  "id": "2026-11-22/r2/lab-b/002",
+  "n": 2,
+  "species": "A",
+  "r0": 7.0,
+  "r_max": 7.0,
+  "T": 6.0,
+  "in_domain": true,
+  "rmse_over_L": 0.00501,
+  "null_over_L": 0.04857
+ },
+ {
+  "id": "2026-11-22/r2/lab-b/003",
+  "n": 2,
+  "species": "A",
+  "r0": 7.0,
+  "r_max": 7.0,
+  "T": 6.0,
+  "in_domain": true,
+  "rmse_over_L": 0.00512,
+  "null_over_L": 0.04839
+ },
+ {
+  "id": "2026-11-22/r2/lab-b/004",
+  "n": 2,
+  "species": "B",
+  "r0": 7.0,
+  "r_max": 7.0,
+  "T": 6.0,
+  "in_domain": true,
+  "rmse_over_L": 0.00505,
+  "null_over_L": 0.04831
+ },
+ {
+  "id": "2026-11-24/r3/lab-b/008",
+  "n": 2,
+  "species": "A",
+  "r0": 6.5,
+  "r_max": 6.5,
+  "T": 2.0,
+  "in_domain": true,
+  "rmse_over_L": 0.00482,
+  "null_over_L": 0.01036
+ }
+]

@@ -57,17 +57,20 @@ def run(species, pos0, T, sample_dt):
                 scale[i][j] = s_of[species[i]]
     pos = [list(map(float, p)) for p in pos0]
     vel = [[0.0, 0.0] for _ in range(n)]
-    steps_per = int(round(sample_dt / H))
+    # Sub-steps per sample interval: h = sample_dt / n_sub with h <= H, so the clock is exact for any sample_dt.
+    n_sub = max(1, int(math.ceil(sample_dt / H - 1e-9)))
+    h = sample_dt / n_sub
+    steps_per = n_sub
     n_samp = int(round(T / sample_dt))
     ts, ps, mins = [0.0], [[list(p) for p in pos]], [min_sep(pos)]
     contact_time = None
     t = 0.0
     for s in range(1, n_samp + 1):
         for _ in range(steps_per):
-            pos, vel = rk4(pos, vel, scale, H)
+            pos, vel = rk4(pos, vel, scale, h)
             if contact_time is None and min_sep(pos) <= CONTACT:
-                contact_time = round(t + H, 6)
-            t += H
+                contact_time = round(t + h, 6)
+            t += h
         ts.append(round(s * sample_dt, 9))
         ps.append([list(p) for p in pos])
         mins.append(min_sep(pos))

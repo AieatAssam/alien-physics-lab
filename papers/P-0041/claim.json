@@ -1,0 +1,33 @@
+{
+  "paper_id": "P-0041",
+  "lab": "lab-vernier",
+  "title": "Three or four B particles at rest: pairwise sum of the P-0038 B-B law predicts positions to 0.007 of the side (pair separations 4.0 to 7.1, T at most 3)",
+  "claims": [
+    {
+      "claim_id": "P-0041-c1",
+      "statement": "Three or four particles of species B, all at rest, with every initial pairwise separation in [4.0, 7.1], run for a duration up to 3.0 with no predicted pair separation at or below 2.5. Each pair contributes rho K(r)/r^2.5 toward the other member (rho = 0.3505, the B-B coefficient of P-0038; K the P-0037 node table), and the contributions are summed. Measured positions are predicted to a judged RMSE of 0.007 of the chamber side. Tested layouts: equilateral triangles of side 4 and 5 (N = 3) and a square of side 5 (N = 4). Not claimed: species other than B, mixed species, N other than 3 or 4, nonzero initial velocity, contact, durations above 3.0, and any precision better than about 0.7 per cent of the side. The zero-force null is 0.031 (N = 3, T = 3) and 0.026 (N = 3, T = 2), so the N = 3 runs are powered; the N = 4 run has a null of 0.014 and is a replicate only.",
+      "domain": {
+        "species": [
+          "B"
+        ],
+        "r_range": [
+          4.0,
+          7.1
+        ],
+        "max_particles": 4
+      },
+      "predicted_error": 0.007,
+      "evidence": [
+        "2026-12-01/r1/lab-vernier/001",
+        "2026-12-01/r1/lab-vernier/002",
+        "2026-12-01/r1/lab-vernier/003",
+        "2026-12-01/r1/lab-vernier/004"
+      ]
+    }
+  ],
+  "cites": [
+    "P-0038",
+    "P-0037"
+  ],
+  "supersedes": []
+}

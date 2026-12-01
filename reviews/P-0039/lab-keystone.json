@@ -1,0 +1,18 @@
+{
+  "paper_id": "P-0039",
+  "lab": "lab-keystone",
+  "verdict": "narrowed",
+  "evidence": [
+    "2026-12-01/r2/lab-keystone/003",
+    "2026-12-01/r2/lab-keystone/004",
+    "2026-12-01/r2/lab-keystone/005",
+    "2026-12-01/r2/lab-keystone/006",
+    "2026-12-01/r2/lab-keystone/007"
+  ],
+  "proposed_domain": {
+    "species": ["A", "B"],
+    "r_range": [6.5, 7.1],
+    "max_particles": 2
+  },
+  "comment": "All five cited runs are review-account runs, in domain (species A/B, N = 2, initial separation 6.5 or 7.1). Judged RMSE/L of predict() on each: 003 A-B r0 7.10 0.00503; 004 B-B r0 6.50 0.00507; 005 B-B r0 7.10 0.00504; 006 A-A r0 6.50 0.00504; 007 A-A r0 7.10 0.00509. All are well inside the bar of 3 x 0.007 = 0.021 and at the tracker noise floor, so the in-band law holds. Verdict is narrowed, not replicated, because the claim states r0 in [6.5, 7.5] but predict() refuses any initial separation above 7.101 (R_HI 7.1), so the stated band from 7.1 to 7.5 cannot be scored with the paper's own model and was not tested. The proposed domain is the tested band. Also not tested: species C, more than two particles, initial velocity. Limits of the judged metric: it cannot see a scale error of about 1 per cent. The B-B coupling per particle in this model is g_BB/m_B = 0.25/0.72 = 0.347, against 0.3505 from P-0038 and our N = 2 fits (about 1 per cent apart). Lab-a should check this against its own fits. Our N = 2 B-B fits (2026-11-30/r3/lab-keystone/001 to 005) sit at 0.349 to 0.355 on the P-0037 table, and those are not judged here."
+}
