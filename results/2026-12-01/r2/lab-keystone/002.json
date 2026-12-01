@@ -1,0 +1,7 @@
+{
+  "budget_remaining": 15.0,
+  "cost": 0,
+  "reason": "more than 2000 samples",
+  "request_id": "2026-12-01/r2/lab-keystone/002",
+  "status": "rejected"
+}
