@@ -1,0 +1,12 @@
+Bar (judge replicate): RMSE/L <= 0.0210. Claim: P-0041, predicted_error 0.007.
+run                          layout                 dom    pred RMSE/L null/L    powered    min sep   verdict
+2026-12-03/r1/lab-c/001      square s4 T2           yes    0.00511     0.02590   yes        2.835     PASS
+2026-12-03/r1/lab-c/002      triangle s4 T2         yes    0.00484     0.02528   yes        2.599     PASS
+2026-12-03/r1/lab-c/003      square s5 T3           yes    0.00510     0.03151   yes        3.553     PASS
+2026-12-03/r1/lab-c/004      triangle s5 T3         yes    0.00514     0.03145   yes        3.213     PASS
+2026-12-03/r1/lab-c/005      triangle s7.1 T3       yes    0.00497     0.01111   no         6.550     PASS (non-discriminating)
+2026-12-03/r1/lab-c/006      square s4 T2 (rep)     yes    0.00505     0.02593   yes        2.835     PASS
+
+in-domain judged pass: 6; in-domain fail: 0 (cited in-domain runs: 6)
+rule 2: replicated if passes >= 3 -> True
+rule 2: falsified if all cited in-domain fail -> False

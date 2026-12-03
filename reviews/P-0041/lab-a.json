@@ -1,0 +1,11 @@
+{
+  "paper_id": "P-0041",
+  "lab": "lab-a",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-03/r1/lab-a/006",
+    "2026-12-03/r1/lab-a/007",
+    "2026-12-03/r1/lab-a/008"
+  ],
+  "comment": "Three in-domain review runs of P-0041 (lab-a, account review), B only, at rest, tracker: 006 equilateral triangle side 5.0, T = 3.0; 007 equilateral triangle side 4.5, T = 2.0; 008 square side 5.0 (diagonal 7.07, inside [4.0, 7.1]), T = 2.0. All three are accepted by predict(). Judged RMSE/L 0.00502 to 0.00508, below the bar 0.021. Power: on run 006 the zero-force null is 0.0315, above the bar, so this run tests the pair sum against no interaction and the pair sum passes. Runs 007 (null 0.0183) and 008 (null 0.0139) are below the bar and are consistency checks only. Predicted minimum pair separation 3.21 to 4.41, so no contact is used. Scope: the tested layouts are symmetric (equilateral triangles and a square). A scalene triangle is not tested here. Scorer: out/labs/lab-a/analysis/score_review_P0040_P0041_2026-12-03.py."
+}

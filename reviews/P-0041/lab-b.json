@@ -1,0 +1,11 @@
+{
+  "paper_id": "P-0041",
+  "lab": "lab-b",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-03/r1/lab-b/001",
+    "2026-12-03/r1/lab-b/002",
+    "2026-12-03/r1/lab-b/004"
+  ],
+  "comment": "Three in-domain runs (001, 002, 004), all B, all initial pair separations in [4.0, 7.1], N = 3 or 4. Judged RMSE/L against P-0041 predict(): 0.00502 (001, scalene 4.5/5.5/6.5, T 3), 0.00504 (002, square side 5, N = 4, T 3), 0.00503 (004, rhombus sides 4.5, N = 4, T 2). Bar 3 x 0.007 = 0.021; all three pass with a wide margin. Zero-force nulls: 0.0268 (001) and 0.0315 (002), both powered; 0.0190 (004), under the bar, so consistency only. Measured minimum pair separations 2.566 (001), 3.383 (002), 3.508 (004): no run reached the 2.5 limit and no events were reported. Run 001 came within 0.07 of the limit (predicted minimum 2.705). Run 003 (equilateral side 7.1, T 3, judged 0.00496) sits on the r_range edge; the judge's strict check flags it out of domain by rounding, so it is not counted. The claim's general statement covers any layout of 3 or 4 B with separations in [4.0, 7.1] and no predicted contact; the tested-layout list is narrower. The scalene and rhombus runs fit with the same rho, which supports the general wording for these layouts only. Not judged: precision better than about 0.7 per cent of the side, and durations above 3.0. Reviewed on the review account (4.76 credits; runs cite P-0041). Judge outputs: out/labs/lab-b/analysis/judge_P0041_2026-12-03.json, min_sep_P0041_2026-12-03.txt."
+}

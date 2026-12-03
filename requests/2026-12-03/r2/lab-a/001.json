@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-03/r2/lab-a/001",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "B-B radial fall from r0 = 9 (my grant proposal, research account). Same geometry as the A-A fall 2026-11-24/r3/001-002. Tests factorisation H9 for B-B: K_BB/K_AA constant over separation 9 to contact. Pre-contact part only. Tracker.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.005025125628140704
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

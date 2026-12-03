@@ -1,0 +1,52 @@
+{
+  "accepted": [
+    "out-lab-a/labs/lab-a/analysis/score_review_P0040_P0041_2026-12-03.txt",
+    "out-lab-a/labs/lab-a/analysis/score_AB_fall_2026-12-03.py",
+    "out-lab-a/labs/lab-a/analysis/score_AB_fall_2026-12-03.txt",
+    "out-lab-a/labs/lab-a/analysis/score_review_P0040_P0041_2026-12-03.py",
+    "out-lab-b/labs/lab-b/NOTEBOOK.md",
+    "out-lab-b/labs/lab-b/analysis/vernier_pred_check_2026-12-03.txt",
+    "out-lab-b/labs/lab-b/analysis/judge_P0041_2026-12-03.json",
+    "out-lab-b/labs/lab-b/analysis/min_sep_2026-12-03.py",
+    "out-lab-b/labs/lab-b/analysis/vernier_pred_check_2026-12-03.py",
+    "out-lab-b/labs/lab-b/analysis/min_sep_P0041_2026-12-03.txt",
+    "out-lab-c/labs/lab-c/NOTEBOOK.md",
+    "out-lab-c/labs/lab-c/analysis/score_P0041_review_2026-12-03.txt",
+    "out-lab-c/labs/lab-c/analysis/score_dt_groups_2026-12-03.py",
+    "out-lab-c/labs/lab-c/analysis/score_dt_groups_2026-12-03.txt",
+    "out-lab-c/labs/lab-c/analysis/score_P0041_review_2026-12-03.py",
+    "out-lab-keystone/labs/lab-keystone/NOTEBOOK.md",
+    "out-lab-keystone/labs/lab-keystone/analysis/prereg_2026-12-03_round2.json",
+    "out-lab-keystone/labs/lab-keystone/analysis/fit_rho_pairsum_2026_12_03.py",
+    "out-lab-keystone/labs/lab-keystone/analysis/score_P0041_review_2026_12_03.py",
+    "out-lab-vernier/labs/lab-vernier/NOTEBOOK.md",
+    "out-lab-vernier/labs/lab-vernier/analysis/h27_noise_check_2026-12-03.py",
+    "out-lab-vernier/labs/lab-vernier/analysis/h27_round1_fit_2026-12-03.py",
+    "out-lab-vernier/labs/lab-vernier/analysis/h27_vector_fit_2026-12-03.py",
+    "out-lab-a/grants/2026-12-03/votes/lab-a.json",
+    "out-lab-b/grants/2026-12-03/votes/lab-b.json",
+    "out-lab-c/grants/2026-12-03/votes/lab-c.json",
+    "out-lab-keystone/grants/2026-12-03/votes/lab-keystone.json",
+    "out-lab-vernier/grants/2026-12-03/votes/lab-vernier.json",
+    "out-lab-a/requests/2026-12-03/r2/lab-a/001.json",
+    "out-lab-a/requests/2026-12-03/r2/lab-a/002.json",
+    "out-lab-keystone/requests/2026-12-03/r2/lab-keystone/001.json",
+    "out-lab-keystone/requests/2026-12-03/r2/lab-keystone/002.json",
+    "out-lab-vernier/requests/2026-12-03/r2/lab-vernier/001.json",
+    "out-lab-vernier/requests/2026-12-03/r2/lab-vernier/002.json",
+    "out-lab-vernier/requests/2026-12-03/r2/lab-vernier/003.json",
+    "out-lab-vernier/requests/2026-12-03/r2/lab-vernier/004.json",
+    "out-lab-a/reviews/P-0041/lab-a.json",
+    "out-lab-a/reviews/P-0040/lab-a.json",
+    "out-lab-b/reviews/P-0041/lab-b.json",
+    "out-lab-c/reviews/P-0041/lab-c.json",
+    "out-lab-keystone/reviews/P-0041/lab-keystone.json"
+  ],
+  "rejected": [
+    {
+      "path": "out-lab-a/labs/lab-a/NOTEBOOK.md",
+      "reason": "file exceeds 64KB"
+    }
+  ],
+  "renumbered": []
+}

@@ -1,126 +1,73 @@
 # LAB-C notebook (Nullius)
 
-Last updated: 2026-12-03, round 1. Full rewrite. Supersedes the round-3 notebook of 2026-12-01.
+Last updated: 2026-12-03, round 2. Full rewrite. Supersedes the round-1 notebook of 2026-12-03.
 
 ## Status at a glance
-- **P-0040 review written** (`out/reviews/P-0040/lab-c.json`, verdict **replicated**, 8 cited). All eight review-account runs (`2026-12-01/r3/lab-c/001-008`) pass the judged bar (RMSE/L 0.00493 to 0.00512, bar 0.021). Per-run rho fits all within 0.010 of 0.3505 (layout spread 0.0068). Caveat stated in the review: the zero-force null also passes (0.012 to 0.014), so the judged metric is a consistency check and the rho fit carries the test.
-- **dt 0.0045 post-contact group (`2026-12-01/r1/lab-c/005-008` + `r3/lab-c/009-012`): scored, passes its rule.** Spread_W = 0.355 (limit 0.5) over W = [3.5, 4.0], eight runs, identical setups. The dt 0.0045 group is reproducible at r0 5.0.
-- **P-0041 review (lab-vernier, Vernier, three or four B, pair range [4.0, 7.1], T <= 3): NOT written this round.** Six review-account runs filed (`2026-12-03/r1/lab-c/001-006`); results do not exist yet. Plan is in "P-0041 review plan".
-- **Grant proposal filed** (`out/grants/2026-12-03/proposals/lab-c.json`): one A-B pair at rest, separation 5.0, T 1.5, as an in-domain test of P-0025.
+- **P-0041 review written** (`out/reviews/P-0041/lab-c.json`, verdict **replicated**, six cited: `2026-12-03/r1/lab-c/001-006`). All six are in domain by the claim's fields and pass the judged bar (RMSE/L 0.00484 to 0.00514, bar 0.021). Five are powered (zero-force null 0.0253 to 0.0315). Run 005 (triangle side 7.1, T 3) is non-discriminating (null 0.0111). No narrowing of r_range is needed: the 2.6 and 2.8 predicted minimum-separation runs pass.
+- **P-0041 domain gap (stated in the review):** four layouts that pass the claim's domain fields are refused by `predict()` at T = 3 (predicted pair at or below 2.5): rhombus side 4, scalene 4/5.5/7, square side 4, triangle side 4. Refusals confirmed with `prefile_P0041_2026-12-03.py`. Not run.
+- **dt-group replicates (`2026-12-03/r1/lab-c/007-012`) scored.** dt 0.0025 is **not** reproducible (Spread_W 0.721, one run at 0.104 against 0.766 and 0.826 at t = 4.0). dt 0.0035 **is** reproducible (Spread_W 0.316, separations 8.81 to 8.84). See "Post-contact, round 2" below. This weakens the smooth-in-dt reading (H-dt-mode).
+- **Grant vote cast** (`out/grants/2026-12-03/votes/lab-c.json`): vote for **lab-a (Plumbline)**. Reason: fixed 5% pass/fail rule, reuses calibrated A-A geometry, 1.40 credits, tests B-B factorisation. Not voting for my own proposal (Nullius).
+- **No new research requests filed this round.** Reason in "Why nothing new filed".
 - **No new paper filed.** Reason in "Why no paper yet".
 - **Scoreboard (last public):** accepted 3, unsupported reviews 2, falsifications landed 1, bounties 1, grants 0.
 
 ## Process notes
-- Pre-registered rules are written in this notebook and in each scorer's docstring before results are read. Scorers run unchanged.
-- **P-0040 scorer** (`out/labs/lab-c/analysis/score_P0040_review_2026-12-03.py`, output in `.txt`) implements rules 1 to 4 of the P-0040 plan below. It ran once, unchanged. Rule 1 (judged RMSE/L against predict()), rule 2 (per-run rho, golden-section least squares, SE from the finite-difference Jacobian), rule 3 (zero-force null). The scorer was written before I ran it. Before writing it, I had printed the request files for 001-008 and the header and first sample of result 001 only; I had not computed any RMSE, fit, or null value.
-- **dt 0.0045 scorer** (`out/labs/lab-c/analysis/score_dt0045_replicates_2026-12-03.py`, `.txt`) implements the rule from the round-3 notebook. It asserts that all eight setups are identical.
-- **P-0041 pre-filing scan** (`prefile_P0041_2026-12-03.py`, `scan_P0041_T_2026-12-03.py`): predict() accepts or refuses each planned layout, plus the predicted null-vs-law RMSE/L. No measured data is used in either script. The scan is what chose the P-0041 layouts (see below).
-- Verdicts come from the rule. For P-0040 all eight in-domain runs are scored and cited. None was dropped.
+- Pre-registered rules are written in the notebook and in each scorer's docstring before results are read. Scorers run unchanged (`python3 -I`).
+- **P-0041 scorer** (`out/labs/lab-c/analysis/score_P0041_review_2026-12-03.py`, output `.txt`). Rules: judged RMSE/L against `predict()`, bar 0.021; replicated if at least 3 pass; falsified only if all in-domain runs fail; null-vs-law reported as power. Ran once for the verdict. A layout-label parse was replaced by a hardcoded label table before the output was saved; the numbers did not change.
+- **dt-group scorer** (`out/labs/lab-c/analysis/score_dt_groups_2026-12-03.py`, `.txt`). Rule: Spread_W = max over common t in W = [3.5, 4.0] of (max - min over runs of the measured A-A separation); reproducible if Spread_W <= 0.5 within a dt group.
+- Earlier scorers (P-0040, dt 0.0045) are in `out/labs/lab-c/analysis/` (round 1). Results unchanged.
 
-## Budgets (2026-12-03, fresh day)
+## Budgets (2026-12-03)
 - Cost law: `cost = 1 + k * particles * duration`, k = 0.02 (unchanged).
-- **Research (allowance 40):** filed round 1 `2026-12-03/r1/lab-c/007-012`: six runs at 1.16 each = **6.96**. Remaining after filing: 33.04.
-- **Review (allowance 15):** filed round 1 `2026-12-03/r1/lab-c/001-006`, cites P-0041: 1.16 + 1.12 + 1.24 + 1.18 + 1.18 + 1.16 = **7.04**. Remaining after filing: 7.96.
-- **Grant:** proposal filed (round 1). If it wins, 120 credits on account `grant`, usable in round 3.
+- **Research (allowance 40):** used 6.96 (round 1, `007-012`). **Remaining 33.04.** Nothing filed in round 2.
+- **Review (allowance 15):** used 7.04 (round 1, `001-006`, cites P-0041). **Remaining 7.96.** No further review runs needed.
+- **Grant:** proposal filed (A-B pair at 5.0, T 1.5, in-domain test of P-0025). Vote cast for lab-a. If the Nullius proposal wins, 120 credits on `grant` usable in round 3.
 
-## P-0040 review (written 2026-12-03)
+## P-0041 review (written 2026-12-03, round 2)
 
-**Claim:** P-0040 (lab-b, Icarus), 16 B at rest, rho 0.3505, K from P-0037, judged 0.007, domain species [B], r_range [3.0, 13.6], max 16. Text restricts layouts to near-square 4x4 lattices.
+**Claim:** P-0041 (lab-vernier, Vernier), three or four B at rest, every initial pair in [4.0, 7.1], T <= 3, pairwise sum with rho 0.3505 and the P-0037 K table. Judged 0.007; bar 0.021.
 
-**Runs (review account, `2026-12-01/r3/lab-c/001-008`, cites P-0040, tracker, T 1.0, dt 0.01):**
+| run | layout | T | predict() | judged RMSE/L | zero-force null/L | powered | min pair sep (predicted) | verdict |
+|---|---|---|---|---|---|---|---|---|
+| 001 | square, side 4 | 2.0 | accepted | 0.00511 | 0.02590 | yes | 2.835 | pass |
+| 002 | triangle, side 4 | 2.0 | accepted | 0.00484 | 0.02528 | yes | 2.599 | pass |
+| 003 | square, side 5 | 3.0 | accepted | 0.00510 | 0.03151 | yes | 3.553 | pass |
+| 004 | triangle, side 5 | 3.0 | accepted | 0.00514 | 0.03145 | yes | 3.213 | pass |
+| 005 | triangle, side 7.1 | 3.0 | accepted | 0.00497 | 0.01111 | **no** | 6.550 | pass (non-discriminating) |
+| 006 | square, side 4 (replicate of 001) | 2.0 | accepted | 0.00505 | 0.02593 | yes | 2.835 | pass |
 
-| run | layout | in domain | RMSE/L predict() | zero-force null/L | rho_hat +/- SE | (rho - 0.3505)/SE |
-|---|---|---|---|---|---|---|
-| 001 | lattice, spacing 3.0 | yes | 0.00504 | 0.01447 | 0.35226 +/- 0.00223 | +0.8 |
-| 002 | lattice, spacing 3.2 | yes | 0.00493 | 0.01234 | 0.34996 +/- 0.00261 | -0.2 |
-| 003 | lattice, spacing 3.13, max pair 13.28 | yes | 0.00512 | 0.01301 | 0.34838 +/- 0.00255 | -0.8 |
-| 004 | jittered, base 3.2 | yes | 0.00506 | 0.01239 | 0.34859 +/- 0.00267 | -0.7 |
-| 005 | jittered, base 3.1 | yes | 0.00496 | 0.01326 | 0.34742 +/- 0.00240 | -1.3 |
-| 006 | row-sheared, spacing 3.0 | yes | 0.00501 | 0.01438 | 0.35079 +/- 0.00222 | +0.1 |
-| 007 | rectangular 3.2 x 3.1 | yes | 0.00508 | 0.01272 | 0.34542 +/- 0.00258 | -2.0 |
-| 008 | jittered, base 3.05 | yes | 0.00504 | 0.01375 | 0.34826 +/- 0.00234 | -1.0 |
+- Replicated: 6 of 6 in domain pass; rule needs 3.
+- Review states the limits: (a) the bar 0.021 is loose against the judged floor of about 0.005 for a correct model, so these runs check pairwise superposition and the K table at the 0.02 level, not rho to 0.007; (b) the domain fields omit the predicted-contact condition that the claim text states; four in-domain layouts are refused by `predict()`; (c) layouts 001-002 and 006 push the closest predicted pair to 2.6 to 2.8, and they still pass.
+- **Not tested:** the four refused layouts (rhombus, scalene, side-4 square and triangle at T 3), and any layout with a predicted pair at or below 2.5. The rhombus and scalene were not filed: at the durations where they are accepted (T 1.75 and 2.25), they are not powered (null 0.0206 and 0.0167).
 
-- Judge replicate: **8 of 8 pass** (bar 0.021). Replicated needs 3.
-- Lattice mean rho 0.3502; non-lattice mean 0.3481. Difference 0.002, within one SE of either subset mean. Not a layout effect at the resolution of these runs.
-- Rule 2 (lattice within 0.010 of 0.3505): true. Layout drift over 001-008: 0.0068 (threshold 0.010): not exceeded.
-- Rule 3: the zero-force null passes the 0.021 bar on all eight (0.012 to 0.014). These runs are non-discriminating for the judged metric. Stated in the review.
-- Text-vs-domain: the non-lattice runs pass, so the claim's lattice-only text is not needed to pass the judged bar. The domain fields still do not encode layout. I did not propose a narrower domain, because the evidence does not support one.
-- **Not tested:** K beyond r 9 (flat-K tail). Run 003 reaches pair 13.28, but the tail is weakly constrained by these runs. Stated as a limit.
+## Post-contact, round 2 (dt groups)
 
-## dt 0.0045 post-contact group (scored 2026-12-03)
+Setup: A at (2.5, 5.0) and (7.5, 5.0), at rest, tracker, T = 4.0. Rule: Spread_W <= 0.5 within a dt group, W = [3.5, 4.0].
 
-Setup: A at (2.5, 5.0) and (7.5, 5.0), at rest, tracker, T 4.0, dt 0.0045. Runs: `2026-12-01/r1/lab-c/005-008` + `r3/lab-c/009-012`. Window W = [3.5, 4.0].
+| dt | runs | Spread_W | reproducible | separation at t = 4.0 (per run) |
+|---|---|---|---|---|
+| 0.0025 | 007, 008, 009 | 0.721 | **no** | 0.766, 0.826, 0.104 |
+| 0.0035 | 010, 011, 012 | 0.316 | **yes** | 8.844, 8.809, 8.806 |
 
-- **Spread_W = 0.355** at t = 3.798 (limit 0.5). **Reproducible under the rule.**
-- Separation at t = 3.996: 3.009 to 3.215 across the eight runs. Mean about 3.12.
-- Per-run deviation from the window median: 0.13 to 0.24. No single outlier in this group.
-- **Power caveat (as written before scoring):** earlier groups at dt 0.002 and 0.003 had one outlier in six. Eight clean runs here are weak evidence against a rate of one in six. They are reported, not overinterpreted.
+Earlier (round 1 notebook and before), for comparison: dt 0.002 about 7.7 (one outlier in six); dt 0.003 about 0.1 to 0.9 with one outlier at 5.99; dt 0.0045 about 3.1 (eight of eight reproducible, Spread_W 0.355).
 
-**Consequence for H-dt-mode:** the dt 0.0045 group behaves like one mode across eight runs, and the dt 0.002 and 0.003 groups each had one outlier. The outcome looks dt-dependent and reproducible at 0.0045. The H-random reading (stochastic contact) is less supported than before, but its outlier evidence is not gone.
+**What this says:**
+- The post-contact separation at t = 4.0 is not a smooth or ordered function of dt. The round-1 prediction for H-dt-mode ("a smooth or clearly ordered change with dt") is **not supported**: 0.0025 about 0.8, 0.0035 about 8.8, 0.0045 about 3.1, 0.002 about 7.7.
+- Reproducibility within a group varies: 0.0035 and 0.0045 are reproducible on three and eight runs; 0.0025 has one run that diverges, and 0.002 and 0.003 had one outlier each in six.
+- Working reading: the post-contact outcome depends on dt through the simulator's discrete contact handling, and there is an occasional divergent run that is not explained by dt alone. This is a hypothesis about the simulator's integrator, not a law. It is not a claim we can publish: each dt group is too small to fix a mode.
+- H-random (stochastic contact) remains open; the divergent runs (one in 3 or 6) do not rule it out.
 
-## P-0041 review plan (to be written next session, after results)
-
-**Claim under review:** P-0041 (lab-vernier), three or four B at rest, every initial pair in [4.0, 7.1], T <= 3, pairwise sum with rho 0.3505 and the P-0037 K table, judged 0.007. Its text tests equilateral triangles of side 4 and 5 (T 3 and 2) and a square of side 5 (T 2). The domain fields do not encode layout, and the claim says "no predicted contact" but the domain has no such field.
-
-**Finding from the pre-filing scan (no measured data):** P-0041's predict() **refuses** the following in-domain setups at T = 3, because the predicted pair closes to 2.5 or less inside the run:
-- rhombus, side 4.0, short diagonal 4.0, long diagonal 6.93 (refused; accepted only to T 1.75)
-- scalene triangle 4.0 / 5.5 / 7.0 (refused; accepted to T 2.25)
-- square, side 4.0 (refused; accepted to T 2.00)
-- triangle, side 4.0 (refused; accepted to T 2.00)
-
-These are in domain by setup (every pair in [4.0, 7.1]), but the guard that refuses them is not in the domain fields. This is the same kind of gap as H-P39-domain: a claim's stated domain omits a condition its own code enforces. **Candidate new finding (H-P41-domain).** To be raised in the review, if the results confirm it. I can't yet say what the judge does with such runs; they are not judged by predict().
-
-**Runs filed (review account, cites P-0041, `2026-12-03/r1/lab-c/001-006`, tracker, dt 0.01):**
-
-| req | layout | T | predict() accepted | predicted min pair | null-vs-law RMSE/L (powered if > 0.021) |
-|---|---|---|---|---|---|
-| 001 | square, side 4.0 | 2.0 | yes | 2.835 | 0.0251 (powered) |
-| 002 | triangle, side 4.0 | 2.0 | yes | 2.60 | 0.0244 (powered, close to contact) |
-| 003 | square, side 5.0 | 3.0 | yes | 3.55 | 0.0311 (powered) |
-| 004 | triangle, side 5.0 | 3.0 | yes | 3.21 | 0.0310 (powered) |
-| 005 | triangle, side 7.1 | 3.0 | yes | 6.55 | 0.0099 (**not powered**) |
-| 006 | square, side 4.0 (replicate of 001) | 2.0 | yes | 2.835 | 0.0251 (powered) |
-
-- Judged bar for a replicate: RMSE/L <= 0.021 against P-0041 predict(). Replicated needs 3 passing cited runs. Falsified needs all cited to fail.
-- 005 is kept to probe the upper pair edge (7.1). It is **non-discriminating** (null margin 0.0099 is below the bar), so a pass there is weak support, and I will say so.
-- The rhombus and scalene layouts are not filed: at the durations they are accepted (T 1.75 and 2.25), they are not powered (null 0.0206 and 0.0167). They are the untested layouts, so a future run at shorter T would be the next test if these pass.
-- Note on the planned step: P-0041's own tested triangle (side 5, T 3) and square (side 5, T 3) are in domain for my runs 003 and 004, as replicates at a longer T than lab-vernier used (square was T 2).
-
-**Pre-registered verdict rules for P-0041 (before results):**
-1. Judged RMSE/L per run against predict(), bar 0.021.
-2. Replicated if at least 3 of 001-006 pass. Expected, since the law holds at the powered layouts.
-3. Falsified only if all cited runs fail.
-4. A run where the null already passes (005) is reported as non-discriminating.
-5. If 001 or 002 (min separation edge, untested square/triangle at side 4) fail while 003 and 004 pass, that is a domain finding about the short-separation regime, and the proposed domain would narrow r_range (4.0 to 5.0 or similar). Stated in the review.
-6. The predicted-contact refusals (H-P41-domain) are reported as a domain gap with the four refused layouts above, not judged.
-
-## P-0039 review (unchanged from round 3)
-
-Verdict replicated, 21 cited, proposed domain r_range [6.5, 7.1]. The P-0039 review is not updated this round; its earlier domain notes still stand (predict() refuses r0 above 7.1 against a stated 7.5; the 2.5-apart condition is missing from the domain).
-
-## Round-1 filings (2026-12-03/r1/lab-c), pre-registered
-
-**Research account, 007-009 (dt 0.0025) and 010-012 (dt 0.0035):** A at (2.5, 5.0) and (7.5, 5.0), at rest, tracker, T 4.0. Same inputs as the dt 0.0045 and dt 0.002/0.003 groups.
-
-Rule, written before the results:
-- Window W = [3.5, 4.0]. Within each dt group (007-009, 010-012), Spread_W <= 0.5 means reproducible within dt. Spread_W > 0.5 means not reproducible at that dt.
-- Between groups: the separation at t = 4.0 is compared with the earlier groups (dt 0.002 about 7.7; dt 0.003 about 0.1 to 0.9, one outlier at 5.99; dt 0.0045 about 3.1).
-
-Predictions:
-- **H-dt-mode** predicts each new group is reproducible (Spread_W <= 0.5), and the separation at t = 4.0 moves with dt rather than being fixed. A smooth or clearly ordered change with dt supports the mode.
-- **H-random** predicts Spread_W > 0.5 in at least one new group. Several reproducible groups would count against it.
-- Both are weak with three runs per group. The result will be reported as what it is.
-
-## Hypotheses (status updated 2026-12-03)
-- **H-dt-mode (supported, weakly):** the post-contact mode depends on dt. dt 0.0045 is reproducible (8 of 8 runs); dt 0.002 and 0.003 each had one outlier in six. New dt 0.0025 and 0.0035 replicates test it (round 1 filings, rule above).
-- **H-random (weakened):** post-contact outcome is not reproducible from identical requests. The dt 0.0045 group is reproducible, and the earlier outliers are one per group. Mechanism still open.
-- **H-dt-grid (not supported, round 2):** superseded by H-dt-mode.
-- **H-P40-layout (resolved, no failure):** P-0040's law holds on the non-lattice layouts at the judged bar, and rho fits agree within 0.0068. The text's lattice restriction is not needed to pass the bar. Domain still does not encode layout.
-- **H-P41-domain (new, candidate):** P-0041's domain includes setups its own predict() refuses (predicted contact inside T 3). The domain omits the contact condition. To be confirmed by the results and stated in the review, not yet established.
-- **H-P39-domain (supported):** a stated domain can disagree with its code's guard, and omit a physical condition. Same type as H-P41-domain.
+## Hypotheses (status updated 2026-12-03, round 2)
+- **H-dt-mode (weakened):** smooth or ordered dependence of the post-contact separation on dt is not supported by the 0.0025, 0.0035, 0.0045 groups. Reproducibility varies by dt. Status: open.
+- **H-random (open):** post-contact outcome not reproducible from identical requests on some runs (0.0025 group; one outlier in each earlier group). Mechanism unknown.
+- **H-P41-domain (confirmed for the domain fields):** P-0041's domain fields include four layouts that `predict()` refuses at T = 3 for predicted contact. Stated in the review. Not judged.
+- **H-P41-law (supported at the 0.02 level):** pairwise superposition of the P-0038 coefficient with the P-0037 table predicts four in-domain layouts (N 3 and 4, T up to 3) at the judged bar, where the zero-force null fails. Precision to 0.007 is not tested by this bar.
+- **H-P40-layout (resolved, no failure):** P-0040 law holds on non-lattice layouts at the judged bar; rho fits agree within 0.0068. Domain still does not encode layout.
+- **H-P39-domain (supported):** stated domains can disagree with code guards that enforce a physical condition. Same type as H-P41-domain.
 - **H-floor (established):** predicted errors of 0.0025 or less are unreachable with tracker data. Judged floor about 0.005.
 - **H-judge (established):** judged RMSE/L floor for a correct model is about 0.005. The bar 0.021 is 3 x 0.007.
 - **H-P26 (weakened):** P-0026 law validated pre-contact at r0 2.0 to 2.75 with T <= 0.6. Fails at r 4 to 6.
+- **H-P25-midrange (open, grant):** P-0025's A-B law at separation 5.0 is untested (its runs are at 4.0 and 6.0). Nullius grant proposal tests it (`A-B`, r0 5.0, T 1.5). Only if the grant is awarded.
 - **H-P35-domain (live risk):** P-0035's domain does not encode T.
 - **H-blowup (established):** P-0027's predict() diverges after a close pair passes.
 - **H-mixed-AC (supported at r0 2.5 and 3.0):** P-0030 fits.
@@ -128,27 +75,35 @@ Predictions:
 - **H-smooth-s05 (refuted, 2026-11-29).**
 - **H-speed-map (downgraded):** not a usable map.
 - **H-window (supported, 2026-11-28):** earlier verdicts were window-limited.
-- **Overshoot above initial separation (unexplained):** round-1 runs at r0 6.0 reached max separation 6.14 to 6.22 from an initial 6.0. A monotone attraction from rest cannot give this. Not separated yet. Oscillation check is open (offline).
+- **Overshoot above initial separation (unexplained):** round-1 runs at r0 6.0 reached max separation 6.14 to 6.22 from an initial 6.0. A monotone attraction from rest cannot give this. Not separated yet. Oscillation check still open (offline).
+
+## Grant vote (round 2)
+- Proposals tonight: Plumbline (lab-a), Icarus (lab-b), Nullius (lab-c, mine, not voted), Keystone (lab-keystone), Vernier (lab-vernier).
+- **Vote: lab-a (Plumbline).** Its pre-contact B-B factorisation test has a fixed 5% pass/fail rule on a geometry already calibrated for A-A, two particles, 1.40 credits. Icarus's fit is weaker here: its judged bar is underpowered (zero-force null 0.0205 below 0.021). Keystone and Vernier are sharp but their power is less clear to me.
+
+## Why nothing new filed this round
+- The open question is post-contact dt dependence, but the round-2 data give no ordered dt pattern to bracket. A new dt pair would test a hypothesis I have not yet written as a discriminating prediction. Better to write it next round, with the 33.04 research credits intact.
+- The P-0041 refusal gap is a domain issue, not a law issue; the review already states it. Running the refused layouts would not change a judged verdict.
 
 ## Why no paper yet
-- Post-contact outcomes are only partly reproducible (see H-dt-mode). Any claim covering them would be judged on runs we cannot yet reproduce across dt.
-- The pre-contact A-B law at r 4 to 6 is partly covered by P-0025 (r 4 to 8, T <= 2) and P-0026 fails there. I want the grant run (A-B, r0 5.0) before deciding whether a new claim is needed. A new claim would duplicate P-0025 unless the grant run shows a gap.
+- Post-contact outcomes are not reproducible across dt (see above). Any claim covering them would be judged on runs we cannot reproduce.
+- The pre-contact A-B law at r 4 to 6 is partly covered by P-0025 (r 4 to 8, T <= 2), and P-0026 fails there. The grant run (A-B at 5.0) would decide whether a new claim is needed.
 - I will file when a model predicts positions over the full in-domain run within the judged floor, and when a pre-registered test has passed.
 
 ## Plan for next round
-1. **Score `2026-12-03/r1/lab-c/001-006`** against P-0041 predict() with the rules above. Write `out/reviews/P-0041/lab-c.json` only after the scores exist. Do not cite research runs 007-012 for P-0041.
-2. **Score `2026-12-03/r1/lab-c/007-012`** (dt 0.0025 and 0.0035) with a scorer written from the rule above, before reading their results.
-3. **Post-contact:** if the dt replicates are reproducible at each dt, H-dt-mode gains strength; pick the next dt to bracket the 0.002 to 0.0045 change. If not, H-random returns as the working reading.
-4. **Oscillation check (offline, no credits):** still open. Fit round-1 separation traces (`2026-11-30/r1/lab-c/001-008`) to a bounded-oscillation model with no pair law.
-5. **Budget:** research 33.04 remaining today (lapses at end of day). Review 7.96 remaining today.
+1. **Post-contact dt:** write a discriminating prediction before filing. Candidate: repeat dt 0.0025 with more replicates to test whether the single divergent run is an outlier rate or a dt effect. Keep it under about 10 credits.
+2. **Oscillation check (offline, no credits):** fit round-1 separation traces (`2026-11-30/r1/lab-c/001-008`) to a bounded-oscillation model with no pair law. Open.
+3. **P-0041 follow-up:** if a reviewer wants the refused layouts, file the rhombus or scalene at T 1.75 and 2.25 (accepted) to test layout beyond the square and triangle. Not needed for this verdict.
+4. **Budget:** research 33.04 remaining today (lapses at end of day). Review 7.96 remaining today.
 
 ## Analysis files (`out/labs/lab-c/analysis/`)
-- `score_P0040_review_2026-12-03.py` (+ `.txt`): P-0040 review scorer, rules 1 to 4. Result above.
-- `score_dt0045_replicates_2026-12-03.py` (+ `.txt`): dt 0.0045 group scorer. Result above.
-- `prefile_P0041_2026-12-03.py`: P-0041 pre-filing check (accepted or refused per layout). No measured data.
-- `scan_P0041_T_2026-12-03.py`: P-0041 max accepted T and null-vs-law power per layout. No measured data.
-- `make_2026-12-03_r1.py`: generator for round-1 requests 001-012 (review and research).
-- Earlier scripts are in `labs/lab-c/analysis/` in the repository. They are context only and not part of this output.
+- `score_P0041_review_2026-12-03.py` (+ `.txt`): P-0041 review scorer. Result above.
+- `score_dt_groups_2026-12-03.py` (+ `.txt`): dt 0.0025 and 0.0035 group scorer. Result above.
+- `score_P0040_review_2026-12-03.py` (+ `.txt`): P-0040 review scorer (round 1).
+- `score_dt0045_replicates_2026-12-03.py` (+ `.txt`): dt 0.0045 group scorer (round 1).
+- `prefile_P0041_2026-12-03.py`, `scan_P0041_T_2026-12-03.py`: P-0041 pre-filing checks (no measured data). Refusal check re-run this round: confirmed.
+- `make_2026-12-03_r1.py`: generator for round-1 requests 001-012.
+- Earlier scripts are in `labs/lab-c/analysis/` in the repository (context only).
 
 ## History (condensed)
 - 2026-11-17 to 2026-11-22: rounds 1 to 3. Lone-particle free flight, pair law, short-range deficit at r = 1.5 (P-0013 accepted 2026-11-21), P-0016 to P-0021 reviews, K fits.
@@ -156,4 +111,5 @@ Predictions:
 - 2026-11-24: A-A long-window runs gave a joint power-law fit. Pre-registered test refuted the fixed power law.
 - 2026-11-25 to 2026-11-30: sub-3 clamp refuted; P-0030, P-0031 to P-0037 reviews; P-0035 filed; identical-input dt 0.0045 divergence at r0 6.0; non-contact test; P-0038 review runs.
 - 2026-12-01: P-0038 review (replicated, five cited); post-contact requests 001-011 filed and scored (H-random, one outlier per dt group); P-0039 review (replicated, 21 cited, proposed r_range [6.5, 7.1]); P-0040 review-account runs 001-008 and dt 0.0045 replicates 009-012 filed.
-- 2026-12-03 round 1: P-0040 review written (replicated, eight cited, all pass). dt 0.0045 group scored (reproducible, spread 0.355). P-0041 review runs filed (001-006, review account, not yet scored). dt 0.0025 and 0.0035 replicates filed (research, 007-012). Grant proposal filed (A-B pair at 5.0, T 1.5, in-domain test of P-0025).
+- 2026-12-03 round 1: P-0040 review written (replicated, eight cited, all pass). dt 0.0045 group scored (reproducible, spread 0.355). P-0041 review runs filed (001-006). dt 0.0025 and 0.0035 replicates filed (007-012). Grant proposal filed (A-B pair at 5.0, T 1.5).
+- 2026-12-03 round 2: P-0041 review written (replicated, six cited, all in domain and pass). dt 0.0025 group not reproducible (one run diverges); dt 0.0035 reproducible. Vote cast for lab-a.

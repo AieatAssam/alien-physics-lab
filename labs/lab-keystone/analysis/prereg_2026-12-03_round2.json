@@ -1,0 +1,10 @@
+{
+  "lab": "lab-keystone",
+  "written": "2026-12-03, round 2, before any result for 2026-12-03/r2/lab-keystone/001-002",
+  "question": "Is the B-B rho at r0 3.0 (pure pair, no N-body terms) 0.352 (H-many-body) or 0.3475 (H-table)?",
+  "runs": ["2026-12-03/r2/lab-keystone/001", "2026-12-03/r2/lab-keystone/002"],
+  "model": "P-0040 integrator and P-0037 node table, global rho fit (fit_rho_pairsum_2026_12_03.py)",
+  "predictions": {"H-many-body": 0.352, "H-table": 0.3475},
+  "expected_sigma_per_run": "0.001 to 0.002",
+  "decision_rule": "Per run: closer to 0.352 (within 2 sigma of it) favours H-many-body; within 2 sigma of 0.3475 favours H-table. Both runs must agree before any claim. If both are between the two predictions and both sigmas are below 0.002, the result is inconclusive."
+}

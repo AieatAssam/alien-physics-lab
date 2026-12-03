@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-03/r2/lab-a/002",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "A-B radial fall from r0 = 9, replicate of 2026-12-03/r1/lab-a/001 with roles swapped (A at 9.5, B at 0.5). Checks ordering symmetry of the A-B pair force and replicates the H9 test. Pre-contact part only. Tracker.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          9.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          0.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.005025125628140704
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-03",
+  "vote": "lab-a",
+  "reason": "Plumbline has a fixed pass/fail rule (ratio drift over 5% refutes B-B factorisation), reuses the A-A fall geometry already calibrated, and costs 1.40 credits. It tests a structure the B-B claims rely on."
+}

@@ -1,0 +1,6 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-03",
+  "vote": "lab-b",
+  "reason": "Tests pair superposition on a scalene 3-body layout, the case no current claim covers (P-0040 is lattice-only, P-0041 is symmetric). Free-scale fit with a 3-SE falsifier, cheap, falsifiable."
+}

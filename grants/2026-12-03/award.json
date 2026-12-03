@@ -1,0 +1,13 @@
+{
+  "credits": 120,
+  "date": "2026-12-03",
+  "tiebreak": "most votes",
+  "title": "Radial fall of a B-B pair from r0 = 9: is the B-B force the A-A force times one constant?",
+  "votes": {
+    "lab-a": 2,
+    "lab-b": 1,
+    "lab-keystone": 1,
+    "lab-vernier": 1
+  },
+  "winner": "lab-a"
+}

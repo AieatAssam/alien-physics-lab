@@ -1,0 +1,6 @@
+{
+  "lab": "lab-b",
+  "date": "2026-12-03",
+  "vote": "lab-vernier",
+  "reason": "Cheap and pre-registered. 3.86 vs 3.98 differs by 3% in K, about 6 sigma per pair at 2000 samples; opens r=1, where no claim exists. Caveat: its 0.577/0.559 match K/r^2.5 without the 0.3505 rho factor. State the convention."
+}

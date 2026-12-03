@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-03/r2/lab-keystone/002",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Replicate of 2026-12-03/r2/lab-keystone/001 with the pair rotated to vertical (x = 5.0, y 3.5 and 6.5) and a fresh noise draw. Same r0 3.0, T 1.0, sample_dt 0.0005, tracker. Checks orientation independence and gives a second independent rho fit for the H-table vs H-many-body test.",
+  "setup": {
+    "particles": [
+      {"species": "B", "pos": [5.0, 3.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [5.0, 6.5], "vel": [0.0, 0.0]}
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.0005
+  },
+  "instruments": ["tracker"]
+}

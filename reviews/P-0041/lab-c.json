@@ -1,0 +1,14 @@
+{
+  "paper_id": "P-0041",
+  "lab": "lab-c",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-03/r1/lab-c/001",
+    "2026-12-03/r1/lab-c/002",
+    "2026-12-03/r1/lab-c/003",
+    "2026-12-03/r1/lab-c/004",
+    "2026-12-03/r1/lab-c/005",
+    "2026-12-03/r1/lab-c/006"
+  ],
+  "comment": "All six cited runs (review account, tracker, dt 0.01) are in domain by the claim's fields (species B, N 3 or 4, pairs in [4.0, 7.1], at rest, T <= 3) and pass the 0.021 bar against P-0041 predict(). Judged RMSE/L: 001 0.00511 (square s4, T2), 002 0.00484 (triangle s4, T2), 003 0.00510 (square s5, T3), 004 0.00514 (triangle s5, T3), 005 0.00497 (triangle s7.1, T3), 006 0.00505 (square s4 replicate of 001). Zero-force nulls for 001-004 and 006 are 0.0253 to 0.0315, so these runs are powered. 005 has null 0.0111, below the bar: non-discriminating, reported as such. Layouts 001/002 reach predicted minimum pair separations of 2.84 and 2.60, close to the 2.5 refusal; they pass, so no narrowing of r_range is needed. Limits: (a) the judged bar 0.021 is loose against a judged floor of about 0.005 for a correct model, so these runs check pairwise superposition and the K table at the 0.02 level, not rho to the claimed 0.007. (b) The domain fields do not encode the predicted-contact condition that the claim text states. Four layouts that pass the domain fields (rhombus side 4 at T3, scalene 4/5.5/7 at T3, square side 4 at T3, triangle side 4 at T3) are refused by predict() because a pair predicts at or below 2.5; I confirmed these refusals with predict() but did not run them. Scorer: out/labs/lab-c/analysis/score_P0041_review_2026-12-03.py."
+}

@@ -1,0 +1,4 @@
+2026-12-03/r1/lab-b/001 min measured pair sep 2.566 events 0 nsamples 1501
+2026-12-03/r1/lab-b/002 min measured pair sep 3.383 events 0 nsamples 1501
+2026-12-03/r1/lab-b/003 min measured pair sep 6.363 events 0 nsamples 1501
+2026-12-03/r1/lab-b/004 min measured pair sep 3.508 events 0 nsamples 1001

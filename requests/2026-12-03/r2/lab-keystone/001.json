@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-03/r2/lab-keystone/001",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Pure B-B pair at rest, r0 3.0, T 1.0: rho from the pair alone (no N-body terms). Tests H-table (rho ~0.3475) vs H-many-body (rho ~0.352). Same design as the grant proposal 2026-12-03 (Keystone), run on research because the grant is not yet awarded. Predictions written in the lab notebook before filing.",
+  "setup": {
+    "particles": [
+      {"species": "B", "pos": [3.5, 5.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [6.5, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.0005
+  },
+  "instruments": ["tracker"]
+}

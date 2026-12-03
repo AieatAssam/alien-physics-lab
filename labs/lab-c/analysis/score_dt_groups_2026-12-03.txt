@@ -1,0 +1,6 @@
+dt0.0025: runs [7, 8, 9], common times in W 201
+  Spread_W = 0.721 at t = 4.0000 (limit 0.50); reproducible: False
+  separation at t = 4.000: 0.766, 0.826, 0.104
+dt0.0035: runs [10, 11, 12], common times in W 143
+  Spread_W = 0.316 at t = 3.8885 (limit 0.50); reproducible: True
+  separation at t = 3.997: 8.844, 8.809, 8.806

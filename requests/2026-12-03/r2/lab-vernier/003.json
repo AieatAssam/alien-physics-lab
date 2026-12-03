@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-03/r2/lab-vernier/003",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "H27 r2 replicate: 2 B at rest, 1.0 apart, T 0.3, tracker. Layout: diagonal at (8,4), 1/sqrt2 per axis. Pre-registered: vector estimator; pooled K over 2-particle runs r1 001-004 + r2 001-004. Pooled K below 3.92 with all per-run K in [3.77, 4.07] favours 3.86; at or above 3.92 favours 3.98. Predicted s(0.3): 0.5766 (K 3.86), 0.5594 (K 3.98).",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          8.0,
+          4.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.707106781186548,
+          4.707106781186548
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.3,
+    "sample_dt": 0.00015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

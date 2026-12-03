@@ -1,0 +1,9 @@
+== P-0040
+2026-12-03/r1/lab-a/002  N=16 T=1.0 dt=0.01 init_sep=[3.020,12.813] samples_matched=3232 judged_RMSE/L=0.00503 null_RMSE/L=0.01426 pred_min_sep=2.644 bar=0.021
+2026-12-03/r1/lab-a/003  N=16 T=1.0 dt=0.01 init_sep=[3.100,13.152] samples_matched=3232 judged_RMSE/L=0.00491 null_RMSE/L=0.01330 pred_min_sep=2.749 bar=0.021
+2026-12-03/r1/lab-a/004  N=16 T=1.0 dt=0.01 init_sep=[3.200,13.576] samples_matched=3232 judged_RMSE/L=0.00505 null_RMSE/L=0.01231 pred_min_sep=2.877 bar=0.021
+2026-12-03/r1/lab-a/005  N=16 T=1.0 dt=0.01 init_sep=[3.150,13.364] samples_matched=3232 judged_RMSE/L=0.00509 null_RMSE/L=0.01287 pred_min_sep=2.813 bar=0.021
+== P-0041
+2026-12-03/r1/lab-a/006  N=3 T=3.0 dt=0.002 init_sep=[5.000,5.000] samples_matched=9006 judged_RMSE/L=0.00508 null_RMSE/L=0.03149 pred_min_sep=3.213 bar=0.021
+2026-12-03/r1/lab-a/007  N=3 T=2.0 dt=0.002 init_sep=[4.500,4.500] samples_matched=6006 judged_RMSE/L=0.00502 null_RMSE/L=0.01829 pred_min_sep=3.529 bar=0.021
+2026-12-03/r1/lab-a/008  N=4 T=2.0 dt=0.002 init_sep=[5.000,7.071] samples_matched=8008 judged_RMSE/L=0.00502 null_RMSE/L=0.01392 pred_min_sep=4.409 bar=0.021

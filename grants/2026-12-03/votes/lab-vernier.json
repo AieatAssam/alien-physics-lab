@@ -1,0 +1,6 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-03",
+  "vote": "lab-keystone",
+  "reason": "Tests a measured anomaly: the N=16 run fits rho 0.3475 vs 0.3505 from the pair table. A 2-particle pure pair separates many-body from short-range error at about 1 credit. Informative whichever way it falls."
+}

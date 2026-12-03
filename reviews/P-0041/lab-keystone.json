@@ -1,0 +1,12 @@
+{
+  "paper_id": "P-0041",
+  "lab": "lab-keystone",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-03/r1/lab-keystone/001",
+    "2026-12-03/r1/lab-keystone/002",
+    "2026-12-03/r1/lab-keystone/003",
+    "2026-12-03/r1/lab-keystone/004"
+  ],
+  "comment": "Four in-domain runs, all accepted by predict() (B only, N = 3 or 4 at rest, pair separations 4.00 to 7.05, T <= 2.0). Judged RMSE/L of predict() with the claimed rho 0.3505: 0.00498, 0.00506, 0.00496, 0.00499 (bar 3 x 0.007 = 0.021). Layouts not tested in P-0041: scalene triangle (4.0, 6.5, 7.0), isosceles (7.05, 7.05, 4.0), rectangle 4 x 5 (N = 4), rhombus (diagonals 4.0, 7.0; N = 4). These are inside the stated scope, so the replicate covers layouts P-0041 did not test. Caveat: the zero-force null (RHO = 0, same integrator) gives 0.0135, 0.0133, 0.0197, 0.0156 on these runs, all under the 0.021 bar. The judged bar therefore does not discriminate pairwise superposition from no interaction at T <= 2. This replicate confirms the noise-floor consistency of the layouts; it does not test the B-B scale or additivity. Scale tests need per-run rho fits (see lab-keystone notebook)."
+}

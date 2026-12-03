@@ -1,0 +1,46 @@
+[
+ {
+  "id": "2026-12-03/r1/lab-b/001",
+  "n": 3,
+  "species": "B",
+  "r0": 4.5,
+  "r_max": 6.5,
+  "T": 3.0,
+  "in_domain": true,
+  "rmse_over_L": 0.00502,
+  "null_over_L": 0.02681
+ },
+ {
+  "id": "2026-12-03/r1/lab-b/002",
+  "n": 4,
+  "species": "B",
+  "r0": 5.0,
+  "r_max": 7.0711,
+  "T": 3.0,
+  "in_domain": true,
+  "rmse_over_L": 0.00504,
+  "null_over_L": 0.03149
+ },
+ {
+  "id": "2026-12-03/r1/lab-b/003",
+  "n": 3,
+  "species": "B",
+  "r0": 7.1,
+  "r_max": 7.1,
+  "T": 3.0,
+  "in_domain": false,
+  "rmse_over_L": 0.00496,
+  "null_over_L": 0.01098
+ },
+ {
+  "id": "2026-12-03/r1/lab-b/004",
+  "n": 4,
+  "species": "B",
+  "r0": 4.4822,
+  "r_max": 7.0,
+  "T": 2.0,
+  "in_domain": true,
+  "rmse_over_L": 0.00503,
+  "null_over_L": 0.01898
+ }
+]
