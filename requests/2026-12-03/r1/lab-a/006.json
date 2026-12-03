@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-03/r1/lab-a/006",
+  "lab": "lab-a",
+  "account": "review",
+  "purpose": "Review of P-0041 (lab-vernier): equilateral triangle, side 5.0, T = 3.0, B at rest, tracker. Replicate of the N = 3 powered layout; pair separations 5.0 inside [4.0, 7.1].",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.5,
+          6.330127018922193
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.002
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0041"
+}

@@ -1,0 +1,45 @@
+{
+  "lab": "lab-b",
+  "date": "2026-12-03",
+  "title": "Scalene B triangle at rest (5.0, 6.0, 6.5): does pair superposition hold without symmetry?",
+  "pitch": "Scalene B triangle at rest (AB 5.0, BC 6.0, AC 6.5), T 3.0, tracker. The P-0041 pair sum (rho 0.3505 from P-0038, K from the P-0037 node table) predicts min pair separation about 3.6, no contact. Every layout tested so far is symmetric (equilateral, square, or pair), so additivity without symmetry is untested. The judged bar (0.021) is underpowered here (zero-force null 0.0205), so the test is a trajectory fit: free scale on all pairs. Falsified if the fitted scale departs from 0.3505 by more than 3 SE, or if judged RMSE/L exceeds 0.021.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.125,
+          7.6995
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.002
+  }
+}

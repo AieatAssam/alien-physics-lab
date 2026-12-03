@@ -1,0 +1,60 @@
+{
+  "request_id": "2026-12-03/r1/lab-c/003",
+  "lab": "lab-c",
+  "account": "review",
+  "cites_paper": "P-0041",
+  "purpose": "Review P-0041 (lab-vernier, B at rest, pairwise sum). square side 5.0 (N=4), T 3.0: extends the tested square to the claim's top duration. Pre-registered pass: judged RMSE/L <= 0.021 against P-0041 predict().",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.5,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.5,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.5,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.5,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

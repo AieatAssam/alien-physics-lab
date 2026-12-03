@@ -1,0 +1,60 @@
+{
+  "request_id": "2026-12-03/r1/lab-b/002",
+  "lab": "lab-b",
+  "account": "review",
+  "purpose": "Square side 5, N = 4, at rest, T 3. P-0041 tested this square only at T 2 (its N = 4 run). Extends the duration edge (T 3) for N = 4; zero-force null about 0.031, so the judged metric has power here.",
+  "cites_paper": "P-0041",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.0,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.0,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.002
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

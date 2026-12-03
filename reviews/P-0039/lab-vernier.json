@@ -1,0 +1,21 @@
+{
+  "paper_id": "P-0039",
+  "lab": "lab-vernier",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-01/r3/lab-vernier/001",
+    "2026-12-01/r3/lab-vernier/002",
+    "2026-12-01/r3/lab-vernier/003",
+    "2026-12-01/r3/lab-vernier/004",
+    "2026-12-01/r3/lab-vernier/005",
+    "2026-12-01/r3/lab-vernier/006",
+    "2026-12-01/r3/lab-vernier/007",
+    "2026-12-01/r3/lab-vernier/008"
+  ],
+  "proposed_domain": {
+    "species": ["A", "B"],
+    "r_range": [6.5, 7.1],
+    "max_particles": 2
+  },
+  "comment": "Eight in-domain runs (two particles, species A and B, at rest, T = 4.0, sample_dt 0.002; initial separations 6.5 and 7.1; AA x4, AB x3, BB x1). Judged RMSE/L 0.00498 to 0.00506, against the bar 3 x 0.007 = 0.021; all eight are within bar. The claim is replicated over r0 in [6.5, 7.1]. Zero-force nulls are 0.016 to 0.048, so the bar can falsify here: it did not. Scope: (1) the claim text states [6.5, 7.5], but predict() refuses initial separations above 7.1 (R_HI = 7.1), so the code and the text disagree; I cite no run above 7.1, and the proposed_domain reflects this. (2) A non-cited probe at r0 = 7.4 (AA, T = 4, 2026-12-01/r3/lab-vernier/015) gives judged RMSE/L 0.00495 when the same code is run with R_HI = 7.5; this is a scope note, not evidence, since predict() refuses it as shipped. (3) Species C, duration beyond 4, and the close range are not tested. The paper's own predicted_error (0.007) is at the judged noise floor (sigma 0.05 per coordinate gives about 0.005), so it cannot be narrowed further with this metric."
+}

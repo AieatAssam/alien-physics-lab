@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-03/r1/lab-vernier/001",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "H27 replicate (close-range B-B constant at r = 1): one isolated B pair at rest, 1.0 apart, T = 0.3, 2000 samples. Pre-registered: per-run K fit outside [3.77, 4.07] rejects both 3.86 and 3.98; otherwise pooled K above 3.92 favours 3.98, below 3.92 favours 3.86. Predicted separation at t = 0.3: 0.577 (K 3.86), 0.559 (K 3.98). Two-particle design so each run is a clean pair (max_particles 2).",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.3,
+    "sample_dt": 0.00015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

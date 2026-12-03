@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-03/r1/lab-c/002",
+  "lab": "lab-c",
+  "account": "review",
+  "cites_paper": "P-0041",
+  "purpose": "Review P-0041 (lab-vernier, B at rest, pairwise sum). triangle side 4.0 (N=3), T 2.0: min pair separation edge; predicted min separation 2.60. Pre-registered pass: judged RMSE/L <= 0.021 against P-0041 predict().",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          6.464101615137754
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

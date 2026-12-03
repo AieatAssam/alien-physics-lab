@@ -1,0 +1,60 @@
+{
+  "request_id": "2026-12-03/r1/lab-keystone/004",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "Review of P-0041 (lab-vernier). Rhombus, diagonals 4.0 and 7.0 (N = 4), B at rest, T 1.5, tracker. Tests the short-diagonal edge of the band (4.0) together with the 7.0 diagonal.",
+  "cites_paper": "P-0041",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          8.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          1.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.5,
+    "sample_dt": 0.00075
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

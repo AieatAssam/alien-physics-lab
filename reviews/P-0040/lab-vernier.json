@@ -1,0 +1,12 @@
+{
+  "paper_id": "P-0040",
+  "lab": "lab-vernier",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-01/r3/lab-vernier/009",
+    "2026-12-01/r3/lab-vernier/010",
+    "2026-12-01/r3/lab-vernier/011",
+    "2026-12-01/r3/lab-vernier/012"
+  ],
+  "comment": "Four in-domain runs: 16 B on 4x4 lattices, T = 1.0, sample_dt 0.0005, all accepted by predict(). Judged RMSE/L 0.00499 to 0.00500, all within the bar 0.021. Caveat: the judged zero-force nulls are 0.013 to 0.015, below the bar, so this judged metric cannot falsify a zero-force law at this layout; the replication is a consistency check only. The test that carries the claim is a per-run fit of rho, pre-registered from the paper's own criterion (|rho_hat - 0.3505| <= 0.010 and residual RMS <= 0.075). Per-run fits (least squares over the full run, rho in [0.30, 0.40]): 0.3512, 0.3503, 0.3481, 0.3500; residual RMS 0.0499 to 0.0500 (about the tracker sigma 0.05). All four pass both criteria, so the pure pair sum with rho = 0.3505 is replicated over the lattice layouts tested. Scope not tested here: non-lattice 16-B layouts (a random layout at minimum separation 3.0 did not fit the chamber), durations above 1.0, and contact. rho precision: the spread of the four fits is about 0.4 per cent, which is the limit of this design."
+}

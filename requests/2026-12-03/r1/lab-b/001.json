@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-03/r1/lab-b/001",
+  "lab": "lab-b",
+  "account": "review",
+  "purpose": "Scalene 4.5/5.5/6.5 B triangle at rest, T 3. Layout not tested by P-0041 (only equilateral and square). Judged against P-0041 predict(); predicted min pair sep about 2.7, so the run sits near the contact limit and tests the exclusion.",
+  "cites_paper": "P-0041",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.5,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.5833,
+          7.4231
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.002
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

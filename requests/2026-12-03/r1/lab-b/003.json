@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-03/r1/lab-b/003",
+  "lab": "lab-b",
+  "account": "review",
+  "purpose": "Equilateral B triangle at side 7.1, centred (5,5), T 3. Upper edge of the stated r_range [4.0, 7.1]. Zero-force null about 0.010, below the bar, so this run tests the edge for consistency, not power.",
+  "cites_paper": "P-0041",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          9.0992
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.45,
+          2.9504
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.55,
+          2.9504
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.002
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

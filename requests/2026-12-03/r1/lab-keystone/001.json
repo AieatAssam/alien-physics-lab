@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-03/r1/lab-keystone/001",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "Review of P-0041 (lab-vernier). Scalene triangle, sides 4.0 / 6.5 / 7.0, B at rest, T 2.0, tracker. Tests the claim statement (any layout with all pair separations in [4.0, 7.1]) on a layout the paper did not test. Zero-force null is about 0.03 for this geometry.",
+  "cites_paper": "P-0041",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.84375,
+          8.396334
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.001
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

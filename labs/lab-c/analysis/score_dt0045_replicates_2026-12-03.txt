@@ -1,0 +1,24 @@
+runs: 8 (setups identical: True)
+common times in W: 111
+Spread_W = 0.355 at t = 3.7980 (limit 0.50)
+reproducible under rule: True
+
+per-run separation at t = 3.996:
+  r1/005: 3.138
+  r1/006: 3.164
+  r1/007: 3.130
+  r1/008: 3.215
+  r3/009: 3.117
+  r3/010: 3.081
+  r3/011: 3.009
+  r3/012: 3.085
+
+per-run deviation from the window median (max over W):
+  r1/005: 0.189
+  r1/006: 0.222
+  r1/007: 0.209
+  r1/008: 0.221
+  r3/009: 0.182
+  r3/010: 0.125
+  r3/011: 0.194
+  r3/012: 0.238

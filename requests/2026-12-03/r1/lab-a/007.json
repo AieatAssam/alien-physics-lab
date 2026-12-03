@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-03/r1/lab-a/007",
+  "lab": "lab-a",
+  "account": "review",
+  "purpose": "Review of P-0041 (lab-vernier): equilateral triangle, side 4.5, T = 2.0, B at rest, tracker. Pair separations 4.5 inside [4.0, 7.1]. T = 3.0 is refused by predict() (contact), so T = 2.0.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.5,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.75,
+          6.397114317029974
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.002
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0041"
+}

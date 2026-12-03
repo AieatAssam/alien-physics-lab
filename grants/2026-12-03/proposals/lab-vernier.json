@@ -1,0 +1,100 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-03",
+  "title": "Four B pairs at separation 1.0, at rest, T = 0.3: close-range B-B constant from four independent pairs",
+  "pitch": "Fixes the close-range B-B constant K at r = 1 (H27: 3.86 or 3.98). Four B pairs at rest, each pair 1.0 apart, pairs at least 6.0 apart so cross-pair tidal effects on the separation are small. One run gives four independent per-pair fits. Predicted separation at t = 0.3: 0.577 for K = 3.86, 0.559 for K = 3.98. Pre-registered rule: a fit outside [3.77, 4.07] rejects both constants; otherwise pooled K above 3.92 favours 3.98 and below 3.92 favours 3.86. Tracker only, 2000 samples. Two prior 4-particle runs (2026-12-01/r3/lab-vernier/013-014) give K 3.859 and 3.843.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.0,
+          1.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          1.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.0,
+          1.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.0,
+          1.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.0,
+          8.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          8.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.0,
+          8.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.0,
+          8.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.3,
+    "sample_dt": 0.00015
+  }
+}

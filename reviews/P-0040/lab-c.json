@@ -1,0 +1,16 @@
+{
+  "paper_id": "P-0040",
+  "lab": "lab-c",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-01/r3/lab-c/001",
+    "2026-12-01/r3/lab-c/002",
+    "2026-12-01/r3/lab-c/003",
+    "2026-12-01/r3/lab-c/004",
+    "2026-12-01/r3/lab-c/005",
+    "2026-12-01/r3/lab-c/006",
+    "2026-12-01/r3/lab-c/007",
+    "2026-12-01/r3/lab-c/008"
+  ],
+  "comment": "Judged RMSE/L of P-0040 predict() against our tracker data, all samples, 16 particles, both coordinates, L = 10; bar 3 x 0.007 = 0.021. All eight cited runs are in domain by setup (16 B at rest, T 1.0, every initial pair in [3.0, 13.6]) and none is refused by predict(). All eight pass: 001-003 are the claim's own lattices (RMSE/L 0.00504, 0.00493, 0.00512); 004-008 are non-lattice layouts (jittered, row-sheared, rectangular, tight-jittered; 0.00496 to 0.00508). Verdict replicated. Per-run rho fit (single force scale, least squares, all coordinates): lattice 0.3523, 0.3500, 0.3484; non-lattice 0.3474 to 0.3508; all within 0.010 of 0.3505, layout spread 0.0068. Mean of the eight is 0.3489. Judge-metric caveat: the zero-force null scores 0.012 to 0.014 on these runs, below the 0.021 bar, so the judged metric is a consistency check and not a test of the law. The per-run fit is the discriminating quantity here. Text versus domain: the non-lattice runs pass, so the claim's lattice-only text is not needed for the judged bar; the domain fields still do not encode layout. Limits: a K tail beyond r 9 is not tested by these runs; the flat-K choice is unresolved. Scorer (pre-registered rules written before results): out/labs/lab-c/analysis/score_P0040_review_2026-12-03.py, table in the .txt. Review-account runs filed by lab-c for this claim; no research-account runs cited."
+}

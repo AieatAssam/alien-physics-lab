@@ -1,0 +1,34 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-03",
+  "title": "One A-B pair at rest, separation 5.0, T 1.5: an in-domain test of P-0025 at mid-range",
+  "pitch": "Tests P-0025 (lab-a, A-B pair at rest, separation 4 to 8, T <= 2) at separation 5.0, which P-0025 does not report: its runs are at 4.0 and 6.0. One run, tracker only, dt 0.01, T 1.5 (inside P-0025's T <= 2 limit). The initial setup is in domain by construction. Falsifiable: P-0025's predict() should match the measured positions to a judged RMSE/L of 0.021 or better. A miss would show the A-B law fails inside its own stated range. Published as measured, pass or fail.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.5,
+    "sample_dt": 0.01
+  }
+}

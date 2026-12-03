@@ -1,0 +1,34 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-03",
+  "title": "Radial fall of a B-B pair from r0 = 9: is the B-B force the A-A force times one constant?",
+  "pitch": "Same geometry as the A-A fall that set the A-A profile (2026-11-24/r3/001-002, A-A at 0.5 and 9.5) and as today's research run 2026-12-03/r1/lab-a/001 (A-B from 9). Two B particles at rest, 9 apart, horizontal, T = 10, tracker. Factorisation (g_ij = q_i q_j) requires K_BB(r)/K_AA(r) constant over the fall. The A-A table is fitted with no free parameter before contact; a B-B ratio that moves more than 5 per cent over separation 9 to contact refutes factorisation for B-B. Pre-contact part only. Two particles, 1.40 credits.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.005025125628140704
+  }
+}

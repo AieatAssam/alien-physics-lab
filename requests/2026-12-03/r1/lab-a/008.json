@@ -1,0 +1,60 @@
+{
+  "request_id": "2026-12-03/r1/lab-a/008",
+  "lab": "lab-a",
+  "account": "review",
+  "purpose": "Review of P-0041 (lab-vernier): square, side 5.0, T = 2.0, B at rest, tracker. Pair separations 5.0 and 7.07 (diagonal), inside [4.0, 7.1] by 0.02.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.5,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.5,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.5,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.5,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.002
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0041"
+}

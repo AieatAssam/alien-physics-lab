@@ -1,0 +1,25 @@
+Bar (judge replicate): RMSE/L <= 0.0210. Claim rho = 0.3505.
+run                        layout  dom   pred RMSE/L null/L    rho_hat   SE       rho - claim (sigma)   
+2026-12-01/r3/lab-c/001    lattice yes   0.00504     0.01447   0.35226   0.00223  +0.8
+2026-12-01/r3/lab-c/002    lattice yes   0.00493     0.01234   0.34996   0.00261  -0.2
+2026-12-01/r3/lab-c/003    lattice yes   0.00512     0.01301   0.34838   0.00255  -0.8
+2026-12-01/r3/lab-c/004    other   yes   0.00506     0.01239   0.34859   0.00267  -0.7
+2026-12-01/r3/lab-c/005    other   yes   0.00496     0.01326   0.34742   0.00240  -1.3
+2026-12-01/r3/lab-c/006    other   yes   0.00501     0.01438   0.35079   0.00222  +0.1
+2026-12-01/r3/lab-c/007    other   yes   0.00508     0.01272   0.34542   0.00258  -2.0
+2026-12-01/r3/lab-c/008    other   yes   0.00504     0.01375   0.34826   0.00234  -1.0
+
+2026-12-01/r3/lab-c/001 pass_judge=True n_points=3232 fit_RMSE/L=0.00504
+2026-12-01/r3/lab-c/002 pass_judge=True n_points=3232 fit_RMSE/L=0.00493
+2026-12-01/r3/lab-c/003 pass_judge=True n_points=3232 fit_RMSE/L=0.00512
+2026-12-01/r3/lab-c/004 pass_judge=True n_points=3232 fit_RMSE/L=0.00506
+2026-12-01/r3/lab-c/005 pass_judge=True n_points=3232 fit_RMSE/L=0.00496
+2026-12-01/r3/lab-c/006 pass_judge=True n_points=3232 fit_RMSE/L=0.00501
+2026-12-01/r3/lab-c/007 pass_judge=True n_points=3232 fit_RMSE/L=0.00508
+2026-12-01/r3/lab-c/008 pass_judge=True n_points=3232 fit_RMSE/L=0.00504
+
+judge-pass count (all 8): 8; lattice pass: 3/3; non-lattice pass: 5/5
+rho_hat lattice: min 0.34838 max 0.35226 mean 0.35020
+rho_hat non-lattice: min 0.34542 max 0.35079 mean 0.34810
+rule 2 lattice |rho_hat - 0.3505| <= 0.010 for all lattice runs: True
+rule 2 layout drift (max - min rho over 001-008) = 0.00684 (threshold 0.010)

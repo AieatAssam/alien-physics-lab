@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-03/r1/lab-a/001",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Radial fall of an A-B pair from r0 = 9, same geometry as the A-A fall (2026-11-24/r3/001-002). Tests factorisation H9: K_AB/K_AA constant over separation 9 to contact. Pre-registered rule in NOTEBOOK (ratio moving more than 5 per cent refutes). Pre-contact part only. Tracker.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          0.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.005025125628140704
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

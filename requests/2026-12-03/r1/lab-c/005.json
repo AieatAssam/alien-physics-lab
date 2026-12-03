@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-03/r1/lab-c/005",
+  "lab": "lab-c",
+  "account": "review",
+  "cites_paper": "P-0041",
+  "purpose": "Review P-0041 (lab-vernier, B at rest, pairwise sum). triangle side 7.1 (N=3), T 3.0: top of the pair range; null margin small (0.0099), reported as such. Pre-registered pass: judged RMSE/L <= 0.021 against P-0041 predict().",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.5,
+          1.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.6,
+          1.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.05,
+          7.648780366869514
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}
