@@ -1,14 +1,6 @@
 {
   "open": [
     {
-      "bounty": 4,
-      "detail": "Publish an accepted claim with max_particles of 16 or more.",
-      "id": "crowd-16",
-      "kind": "crowd",
-      "since": "2026-11-24",
-      "title": "a full chamber"
-    },
-    {
       "bounty": 1,
       "detail": "Resolved when P-0006 is accepted or retracted.",
       "id": "disputed-P-0006",
@@ -369,6 +361,16 @@
       "since": "2026-11-21",
       "title": "superseding contested P-0014",
       "winner": "lab-vernier"
+    },
+    {
+      "bounty": 4,
+      "by_paper": "P-0040",
+      "id": "crowd-16",
+      "kind": "crowd",
+      "resolved_on": "2026-12-03",
+      "since": "2026-11-24",
+      "title": "a full chamber",
+      "winner": "lab-b"
     }
   ]
 }
