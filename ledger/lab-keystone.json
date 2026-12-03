@@ -103,6 +103,14 @@
       "research_used": 4.96,
       "review_allowance": 15,
       "review_used": 11.52
+    },
+    "2026-12-03": {
+      "grant_allowance": 0.0,
+      "grant_used": 0.0,
+      "research_allowance": 40,
+      "research_used": 0.0,
+      "review_allowance": 15,
+      "review_used": 4.52
     }
   },
   "lab": "lab-keystone"
