@@ -1,0 +1,6 @@
+N=   41  median max excess 0.151  95% 0.213  99% 0.252
+N=   76  median max excess 0.166  95% 0.224  99% 0.257
+N=  151  median max excess 0.185  95% 0.242  99% 0.272
+N=  201  median max excess 0.192  95% 0.245  99% 0.271
+N=  301  median max excess 0.200  95% 0.252  99% 0.282
+N= 2001  median max excess 0.239  95% 0.285  99% 0.310

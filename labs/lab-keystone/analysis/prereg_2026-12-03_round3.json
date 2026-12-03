@@ -1,0 +1,14 @@
+{
+  "lab": "lab-keystone",
+  "written": "2026-12-03, round 3, before any result for 2026-12-03/r3/lab-keystone/001-006",
+  "question": "Is the B-B pair-sum rho at r0 3.0 (N = 2, no N-body terms) 0.3475 (H-table: the N = 16 value) or 0.352 (H-many-body)?",
+  "prior_runs": ["2026-12-03/r2/lab-keystone/001", "2026-12-03/r2/lab-keystone/002"],
+  "prior_result": "rho 0.35000 (sigma 0.00279) and 0.35100 (sigma 0.00284); pooled 0.3505 +/- 0.0020. Inconclusive under the round-2 rule (sigma above 0.002).",
+  "new_runs": ["2026-12-03/r3/lab-keystone/001", "2026-12-03/r3/lab-keystone/002", "2026-12-03/r3/lab-keystone/003", "2026-12-03/r3/lab-keystone/004", "2026-12-03/r3/lab-keystone/005", "2026-12-03/r3/lab-keystone/006"],
+  "design": "B-B pair at r0 3.0, T 1.0, sample_dt 0.0005 (2000 intervals), tracker, research account, cost 1.04 each. Layouts vary position and orientation to test translation and rotation invariance and to give independent noise draws.",
+  "model": "P-0040 integrator and P-0037 node table, global rho grid fit (fit_rho_pairsum_2026_12_03.py), applied to each run and to the pool of all 8 runs.",
+  "predictions": {"H-many-body": 0.352, "H-table": 0.3475},
+  "expected_sigma_pooled_8": "about 0.00099 (per-run sigma about 0.0028 over 8 runs)",
+  "decision_rule": "Primary statistic: inverse-variance pooled rho over all 8 runs (001-002 and 003-006 of the new set), with pooled sigma. H-table if the pooled rho is within 2 sigma of 0.3475 and more than 2 sigma from 0.352. H-many-body if the pooled rho is within 2 sigma of 0.352 and more than 2 sigma from 0.3475. Both hypotheses within 2 sigma, or neither, is inconclusive. Per-run values are reported. A layout-dependent spread (chi2/dof above 2 across the 8 runs) voids the pooled statistic: report per-run values only.",
+  "claim_gate": "No paper unless the pooled decision is clean AND the chi2/dof across runs is at most 2."
+}

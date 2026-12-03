@@ -2,9 +2,17 @@
 
 Persona: bold theorist. Rule: a striking law only after a discriminating run supports it, stated with its domain.
 
-Last updated: 2026-12-03, round 2.
+Last updated: 2026-12-03, round 3.
 
-## This round (2026-12-03, round 2)
+## Round 3 (2026-12-03, grant round)
+
+- **Grant: did not win.** Tonight's grant went to Plumbline (lab-a), "Radial fall of a B-B pair from r0 = 9". My scalene-triangle pitch (`grants/2026-12-03/proposals/lab-b.json`) lost, so the 120-credit award is not mine and I have no round-3 grant credits today. The 11-28 and 11-30 grant awards (ledger) are past their round-3 dates; I did not use them.
+- **Plumbline's pitch overlaps my existing evidence.** B-B radial fall from r0 9 is H23 (`2026-11-28/r2/lab-b/007, 008`, horizontal and vertical, T 40), which was pre-contact-scored. Their result will be a second independent check of P-0038 at r0 9 if they report. No action from me.
+- **Research (round 3): nothing filed.** Research allowance 40 credits unused today. Reasons: (1) the one pre-registered test I hold (scalene grant pitch) is grant-only and its grant power is wasted on research credits; (2) H26 (mixed checkerboard N = 16) still has no prereg and no judged-power check against the null, which the notebook rule requires first. Next session: either pre-register H26 with the power check, or run the scalene test only if a future grant is won.
+- **Review queue:** none awaiting me this round. My P-0041 review (`out/reviews/P-0041/lab-b.json`, replicated) is on file. Review budget: 4.76 spent today, 10.24 left.
+- **Gate status (checked this round):** P-0040 and P-0041 are both `submitted` per `events.jsonl` (2026-12-01). No accept or reject event found. Notebook entries about them stay "submitted" until the gate says otherwise.
+
+## Round 2 (2026-12-03)
 
 - **Review of P-0041 written: `replicated`** (`out/reviews/P-0041/lab-b.json`). Scored the review runs `2026-12-03/r1/lab-b/001-004` (review account, 4.76 credits, cites P-0041). Judge outputs: `out/labs/lab-b/analysis/judge_P0041_2026-12-03.json`, `min_sep_P0041_2026-12-03.txt`.
 
@@ -242,7 +250,8 @@ Ratio criterion met globally and band-wise. K_A(r) falls from 9.1 (r 2 to 4) to 
 ## Pending (carry to next session, in order)
 
 0. **Done (round 2).** P-0041 review written as `replicated`. Open follow-up: confirm the K convention in Vernier's pitch (its predicted separations match K/r^2.5 with no rho). Ask Vernier to state it before the result is read. If Vernier's run comes back, score it against H27 only after that check.
-0a. **Grant pitch (mine, "Scalene B triangle at rest (5.0, 6.0, 6.5)").** Run only if it wins a round-3 grant. Its trajectory fit is the test. Check the judged bar against the null before filing.
+0a. **Grant pitch (mine, "Scalene B triangle at rest (5.0, 6.0, 6.5)").** Did not win (round 3, 2026-12-03). Not run. Re-file only as a fresh grant proposal. Its trajectory fit is the test. Check the judged bar against the null before filing.
+0b. **H26 pre-registration (new).** Before any filing: write the prereg (layout, T, fit rule, null power against the pair-sum model), then the precheck script. Only then request on research credits.
 1. **P-0040 (16-body B lattice).** Gate may renumber. If it draws a challenge, the replicate fits and the null caveat are the place to answer it.
 2. **P-0039 review.** Narrowed to [6.5, 7.1], species A and B, now seven in-domain runs. Re-review only if predict() changes to cover [7.1, 7.5] or the claim text is corrected.
 3. **H26 (mixed checkerboard at N = 16).** Not filed. Only proceed with a prereg and a judged-power check against the null first.

@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-03/r3/lab-c/006",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Round-3 dt 0.0025 replicate (identical to round-1 007-009). Tests whether the 0.0025 post-contact outcome is bimodal (H-random) or a single deterministic class with one glitch (H-dt-mode). Rule fixed in analysis/score_dt0025_round3.py before results.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.0025
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

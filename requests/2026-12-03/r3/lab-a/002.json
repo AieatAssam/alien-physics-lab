@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-03/r3/lab-a/002",
+  "lab": "lab-a",
+  "account": "grant",
+  "purpose": "Grant (Plumbline), extension of the proposal: radial fall of two B from r0 = 9, horizontal, at rest, T = 20, so the fall reaches separation near 2.5 (the T = 10 run stops near 5.5). Pre-contact part only. Tracker.",
+  "setup": {
+    "particles": [
+      {"species": "B", "pos": [0.5, 5.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [9.5, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.0101
+  },
+  "instruments": ["tracker"]
+}

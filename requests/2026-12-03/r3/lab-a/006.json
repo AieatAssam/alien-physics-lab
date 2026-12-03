@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-03/r3/lab-a/006",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "A-A control for the grant test (Plumbline): diagonal radial fall of two A at separation 9, from (1.818019, 1.818019) and (8.181981, 8.181981), at rest, T = 20. Same geometry as 2026-12-03/r3/lab-a/004. Tracker.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [1.818019, 1.818019], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [8.181981, 8.181981], "vel": [0.0, 0.0]}
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.0101
+  },
+  "instruments": ["tracker"]
+}

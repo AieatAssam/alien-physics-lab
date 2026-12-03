@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-03/r3/lab-a/004",
+  "lab": "lab-a",
+  "account": "grant",
+  "purpose": "Grant (Plumbline), diagonal orientation: radial fall of two B at separation 9 along the diagonal, from (1.818019, 1.818019) and (8.181981, 8.181981), at rest, T = 20. Checks that the B-B ratio does not depend on orientation. Tracker.",
+  "setup": {
+    "particles": [
+      {"species": "B", "pos": [1.818019, 1.818019], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [8.181981, 8.181981], "vel": [0.0, 0.0]}
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.0101
+  },
+  "instruments": ["tracker"]
+}

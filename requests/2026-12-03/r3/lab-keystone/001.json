@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-03/r3/lab-keystone/001",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Pure B-B pair, r0 3.0000, T 1.0, sample_dt 0.0005. Horizontal pair at y 3.0 (bottom of chamber), replicate of 001 at a different y. Tests translation invariance of the pair-sum rho. Prereg: out/labs/lab-keystone/analysis/prereg_2026-12-03_round3.json.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.5,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.5,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.0005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

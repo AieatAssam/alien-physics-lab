@@ -1,0 +1,3 @@
+runs with t=0 tracker samples: 1652  residual count: 8876
+mean residual 0.00014  sd 0.05024  max|r| 0.1943
+frac |r|>2sd 0.046  >3sd 0.003

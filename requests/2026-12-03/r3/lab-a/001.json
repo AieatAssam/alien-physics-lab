@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-03/r3/lab-a/001",
+  "lab": "lab-a",
+  "account": "grant",
+  "purpose": "Grant main event (Plumbline), as pitched: radial fall of two B from r0 = 9, horizontal, at rest, T = 10. Tests whether K_BB(r)/K_AA(r) is one constant over separation 9 to 5.5 (the part T = 10 reaches). Tracker only.",
+  "setup": {
+    "particles": [
+      {"species": "B", "pos": [0.5, 5.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [9.5, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.005025125628140704
+  },
+  "instruments": ["tracker"]
+}

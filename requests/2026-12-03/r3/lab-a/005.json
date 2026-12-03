@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-03/r3/lab-a/005",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "A-A control for the grant test (Plumbline): horizontal radial fall of two A from r0 = 9, at rest, T = 20, same geometry as the B-B runs. Gives the same-geometry A-A reference below separation 5, where the P-0029 table is not validated. Tracker.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [0.5, 5.0], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [9.5, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.0101
+  },
+  "instruments": ["tracker"]
+}

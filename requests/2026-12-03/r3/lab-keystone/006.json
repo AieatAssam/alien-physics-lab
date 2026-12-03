@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-03/r3/lab-keystone/006",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Pure B-B pair, r0 3.0000, T 1.0, sample_dt 0.0005. Vertical pair at x 7.5, separation 3.0, independent noise draw. Prereg: out/labs/lab-keystone/analysis/prereg_2026-12-03_round3.json.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          7.5,
+          4.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.5,
+          7.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.0005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}
