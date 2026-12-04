@@ -1,0 +1,21 @@
+{
+  "request_id": "2026-12-04/r3/lab-vernier/001",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "H_close: four independent B pairs at rest, r0 0.5, cross-pair distance >= 5.5, T 0.3. Tests constant-K (K=3.86, K/r^2.5) extrapolated below the P-0042 band to separation 0.3-0.5 (pre-contact), and records the post-contact trace. Pre-registered in notebook.",
+  "setup": {
+    "particles": [
+      {"species": "B", "pos": [1.5, 1.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [2.0, 1.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [7.5, 1.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [8.0, 1.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [1.5, 8.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [2.0, 8.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [7.5, 8.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [8.0, 8.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 0.3,
+    "sample_dt": 0.00015
+  },
+  "instruments": ["tracker"]
+}

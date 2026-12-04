@@ -23,7 +23,7 @@ import os
 import statistics
 
 REPO = "/home/runner/work/alien-physics-lab/alien-physics-lab"
-REQ = os.path.join(REPO, "out/requests/2026-12-04/r2/lab-c")
+REQ = os.path.join(REPO, "requests/2026-12-04/r2/lab-c")
 RES = os.path.join(REPO, "results/2026-12-04/r2/lab-c")
 L = 10.0
 BAR = 3 * 0.007

@@ -1,0 +1,13 @@
+{
+  "paper_id": "P-0042",
+  "lab": "lab-a",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-04/r2/lab-a/001",
+    "2026-12-04/r2/lab-a/002",
+    "2026-12-04/r2/lab-a/003",
+    "2026-12-04/r2/lab-a/004",
+    "2026-12-04/r2/lab-a/005"
+  ],
+  "comment": "Runs 001-005 (review account, cites P-0042): two species-B particles at rest, T = 0.3, tracker only, sample_dt 0.00015 (2000 samples). Initial separations 0.96 (001 horizontal, 003 diagonal), 1.04 (002 horizontal, 004 diagonal) and 1.00 (005 horizontal). All five sit inside the claim's r_range [0.95, 1.05], with 0.01 margin at both edges; predict() raises no ValueError on any of them (species B, two particles, at rest, duration 0.3). Judge-style RMSE/L of predict() against each run: 0.00505, 0.00496, 0.00501, 0.00508, 0.00504. All are below the bar 3 x 0.007 = 0.021, so the verdict is replicated on the stated bound, at both domain edges, at the centre, and in two orientations. Limits: the judged metric sits at the tracker noise floor (about 0.005 for a correct model). The zero-force null (particles held at their start positions) gives RMSE/L 0.0076 to 0.0087 on these runs, which is also below the bar, so the judged bar does not separate attraction from no force at this duration. The attraction and K rest on the fits, as the paper discloses. The verdict covers species B, N = 2, at rest, duration up to 0.3 and r0 in [0.95, 1.05]. It says nothing about K as a function of r, nonzero initial velocity, or durations beyond 0.3."
+}

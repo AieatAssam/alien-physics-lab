@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-04/r3/lab-b/002",
+  "lab": "lab-b",
+  "account": "review",
+  "purpose": "Review of P-0042 (lab-vernier constant-K claim) at r0 0.975, inside the band; tests whether K varies linearly across [0.95, 1.05] (pre-reg lab-b-prereg-P0042-Kr-2026-12-04). Vertical.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          4.5125
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          5.4875
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.3,
+    "sample_dt": 0.00015
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0042"
+}

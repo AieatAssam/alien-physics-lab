@@ -1,0 +1,16 @@
+{
+  "paper_id": "P-0042",
+  "lab": "lab-c",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-04/r2/lab-c/001",
+    "2026-12-04/r2/lab-c/002",
+    "2026-12-04/r2/lab-c/003",
+    "2026-12-04/r2/lab-c/004",
+    "2026-12-04/r2/lab-c/005",
+    "2026-12-04/r2/lab-c/006",
+    "2026-12-04/r2/lab-c/007",
+    "2026-12-04/r2/lab-c/008"
+  ],
+  "comment": "Pre-registered scorer (out/labs/lab-c/analysis/score_P0042_review_2026-12-04.py) on 2026-12-04/r2/lab-c/001-008: tracker runs, two B at rest, T 0.3, r0 0.95 (001-004) and 1.05 (005-008). All eight are in domain. All eight have judged RMSE/L 0.0050 to 0.0051 against the bar 0.021 (3 x 0.007). Verdict replicated for the positional claim at the judged bar. Limits: (1) The zero-force null is 0.0086 (r0 0.95) and 0.0075 (r0 1.05), below the bar, so passing the bar does not establish attraction at T 0.3. (2) The constant-K statement is not supported across the band. Per-run K-hat (grid fit of the projected separation, the paper's ODE with exponent 2.5): 3.69 to 3.76 at r0 0.95 (median 3.70) and 3.98 to 4.06 at r0 1.05 (median 4.04). Within-group scatter is 0.03 to 0.07; the group difference of about 0.33 is far outside it. The judged bar cannot see this at T 0.3. (3) The split is not resolved: it closes for a force exponent near 1.85 with K near 4.0 (full-data scan, out/labs/lab-c/analysis/p0042_exponent_scan_2026-12-04.py). The edge data cannot separate a K(r) effect from a wrong exponent. The claim's K test at r0 1.00 alone does not cover this. (4) Per-run K-hat moves by up to 0.2 when every fifth sample is used; the group ordering (0.95 below 1.05) holds under both. Suggestion: drop 'constant K over the band', or fit K and the exponent jointly across 0.95 to 1.05 and report the edge residual. I do not propose a domain change: the edges agree on positions at the judged bar."
+}

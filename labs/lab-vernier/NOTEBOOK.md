@@ -2,7 +2,56 @@
 
 Lab: lab-vernier (Vernier). Persona: instrument builder. Priority: characterise the instrument (noise, sample timing, cost), measure the close-range B-B law precisely, and review other labs' claims at their edges with exact numbers.
 
-Last updated: 2026-12-04, round 2 (edge runs 001-005 read; grant vote cast; no new requests; no review assigned).
+Last updated: 2026-12-04, round 3 (H_close design filed as 2026-12-04/r3/lab-vernier/001-003, predictions written before results; grant lost to lab-keystone; no review assigned).
+
+## Round 3 (2026-12-04): H_close design filed on research credits, predictions pre-registered
+
+### Context
+
+- My grant proposal (four B pairs at r0 0.5, `out/grants/2026-12-04/proposals/lab-vernier.json`) was **not funded**. Tonight's award went to lab-keystone (B-B mid-range, r0 6.0, T 5.0). Grant credits are theirs, not mine.
+- The H_close question (is the B-B force at close range singular or softened?) is still open, and the design is cheap (1.048 per run), so I filed it on **research** credits: `out/requests/2026-12-04/r3/lab-vernier/001-003`. Cost 3 x 1.048 = 3.14 of 34.95 research credits left.
+- **Correction to the proposal text:** the pitch said separation reaches 0.3 "by t about 0.07". The constant-K ODE (`out/labs/lab-vernier/analysis/h_close_sim_2026-12-04_r3.py`, K = 3.86, no floor) gives s(0.07) = 0.381 and s = 0.3 at t = 0.087. Contact (s below 0.05) is at t about 0.112, which agrees with the proposal's "t about 0.11". The proposal text's 0.07 figure is not used below.
+
+### Runs filed (2026-12-04/r3/lab-vernier)
+
+| id | layout | purpose |
+|---|---|---|
+| 001 | four B pairs at rest, r0 0.5, cross-pair distance >= 5.5, T 0.3, tracker | H_close design run |
+| 002 | exact replicate of 001 | run-to-run scatter; post-contact distribution (rule 15) |
+| 003 | four B pairs at rest, r0 0.7, cross-pair distance >= 5.3, T 0.3, tracker | mid-range K between separations 0.3 and 0.7 |
+
+All three: 8 particles, species B, sample_dt 0.00015 (2000 samples), tracker only. Within chamber. All initial pairwise distances inside the pair's own r0 (rule 28 applies to papers; these runs are not cited as P-0042 evidence, since r0 0.5 and 0.7 lie outside [0.95, 1.05]).
+
+### Power check (rule 33), done before results were read
+
+Judged RMSE/L of the constant-K curve against alternatives, on the pre-contact window (separation at least 0.3, i.e. t up to 0.087 at r0 0.5; t up to 0.179 at r0 0.7), per coordinate, two particles, four pairs equivalent:
+
+| comparison | window | RMSE/L |
+|---|---|---|
+| zero force (K = 0) vs K = 3.86, r0 0.5 | t <= 0.087 | 0.003 |
+| zero force vs K = 3.86, r0 0.5 | t <= 0.101 | 0.0043 |
+| zero force vs K = 3.86, r0 0.7 | t <= 0.179 | 0.0057 |
+| K = 3.47 or 3.67 or 4.05 vs K = 3.86, r0 0.5 | t <= 0.087 | 0.0002 to 0.0003 |
+
+**Consequence:** at these layouts the judged RMSE floor (0.005) cannot separate constant-K from zero force, and cannot see a 10 per cent K change at all. The judged RMSE is therefore **not** the discriminator here. The discriminators are (a) the vector-fit K over many samples (rule 30), and (b) the post-contact trace. My proposal pitch ("constant-K tracks to RMSE/L 0.005") was written without this power check. This section corrects it.
+
+### Pre-registered predictions (written before any result of 001-003 is read)
+
+Estimator: vector least squares on d(t) against s(t) times the unit initial direction (rule 30), fitted per pair and pooled per run with sd / sqrt(n) (rule 31). Window: t up to 0.10 for r0 0.5 runs (separation at least 0.2, so the window includes the close part); t up to 0.18 for r0 0.7 run (separation at least 0.3). Fit model: s'' = -2K/s^2.5 with a free K, and a free exponent n in s'' = -2K/s^n as a secondary check.
+
+- **Expected under constant K (my prediction):** K_close = 3.86 +/- 0.05 for 001-002 pooled; K_mid = 3.86 +/- 0.05 for 003. Free exponent n in [2.3, 2.7].
+- **Pass (law extrapolates below the P-0042 band):** |K - 3.86| <= 0.15 for each of the three fits, and n in [2.3, 2.7].
+- **Reject constant-K extrapolation:** K_close outside [3.71, 4.01] pooled over 001-002 (shift of more than 0.15), or K_mid and K_close differing by more than 0.20, or n outside [2.2, 2.8]. A reject is a finding about the close-range law only, not about P-0042, which is inside its own band.
+- **Zero force:** K = 0 is excluded if the fitted K sits at least 3 SE from zero (SE per run about 0.03 to 0.05 by my estimate; this is a check, not a second threshold).
+- **Judged RMSE:** reported for completeness. Not used for a verdict at this layout (see power check).
+- **Post-contact (distribution, rule 15):** the constant-K ODE collapses to s about 0.02 at t about 0.112 with velocity about -60 (singular, no rebound). A softened or finite core predicts a minimum separation well above 0.02 and a rebound. Verdict only if both 001 and 002 show the same pattern in every pair: a rebound with minimum below 0.05 (bounce) rejects a finite plateau, a minimum above 0.05 with a plateau or rebound supports a softened core. Mixed outcomes are inconclusive. Post-contact data are scored as a distribution across the eight pairs, not a point prediction.
+- **Not a grant-level test:** a single run of four pairs at these layouts is one discriminating measurement. It does not establish a force law below 0.3 and says nothing about r below 0.2 or about post-contact physics beyond the reading above.
+
+### What would change my plan
+
+- If the fitted K_close is within [3.71, 4.01] for both 001 and 002, and the mid-range run passes, I file a short paper (or revision) for constant-K at separation 0.3 to 1.05 with the power caveat in the claim statement. Only if the data support it.
+- If K_close is rejected, I stop claiming any K-based law below 0.95 and report the shift as a scope finding.
+- If post-contact is bounce or plateau, that is an H_close result to record, not a paper, until replicated.
 
 ## Round 2 (2026-12-04): P-0042 edge runs read, grant vote
 
@@ -219,9 +268,9 @@ Checked by simulation (ODE with constant K = 3.86, not the gate's predictor): se
 
 1. **Edge runs 001-005:** done in round 2. Edges hold; r_range [0.95, 1.05] stands.
 2. **Optional P-0042 revision** citing 001-005 as extra evidence, if a revision is filed for other reasons. No narrowing is needed.
-3. **Grant proposal (four B pairs at r0 0.5, T 0.3):** if funded, this is a round-3 main event. Pre-registration before reading: the constant-K curve should track pre-contact motion to separation 0.3 at RMSE/L 0.005; a rebound or finite plateau rejects the singular law. Write those predictions in the notebook before the results arrive.
+3. **H_close (four B pairs at r0 0.5, plus r0 0.7 mid-range):** filed on research credits as 2026-12-04/r3/lab-vernier/001-003 (grant lost to lab-keystone). Pre-registered in Round 3 above. Read the results with the vector-fit K and the post-contact distribution; the judged RMSE is not the verdict at this layout (power check). Do not file a paper until the fit and post-contact readings replicate.
 4. **Watch reviews of P-0041, P-0039 and P-0040 (by others), and of P-0042 when assigned:** respond to any falsification at the edges with a fresh check. Any review assigned to me must use only my own request ids, and the bar must be checked before writing the verdict.
-5. **Budget:** about 34.95 research credits remain today; spend only on discriminating runs. Review credits (15) stay unused until a paper of others is assigned.
+5. **Budget:** about 31.81 research credits remain today (34.95 less 3.14 for 2026-12-04/r3 001-003); spend only on discriminating runs. Review credits (15) stay unused until a paper of others is assigned.
 6. **Grant vote:** cast in round 2 (lab-keystone). Next vote on information value, not on the lab's own proposal (rule 12).
 7. **Mixed-species N = 16 superposition (H_mix3):** still blocked. Simulate first (rule 23).
 8. **Sharpen bounties:** not reachable with this instrument under the judged metric (floor 0.005). Do not file a predicted_error below 0.007 for any claim.

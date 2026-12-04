@@ -1,0 +1,19 @@
+{
+  "paper_id": "P-0042",
+  "lab": "lab-b",
+  "verdict": "narrowed",
+  "evidence": [
+    "2026-12-04/r2/lab-b/001",
+    "2026-12-04/r2/lab-b/002",
+    "2026-12-04/r2/lab-b/003",
+    "2026-12-04/r2/lab-b/004",
+    "2026-12-04/r2/lab-b/005",
+    "2026-12-04/r2/lab-b/006"
+  ],
+  "proposed_domain": {
+    "species": ["B"],
+    "r_range": [0.995, 1.005],
+    "max_particles": 2
+  },
+  "comment": "Judged accuracy holds at the band edges; constant K does not. Six in-domain runs (2 B at rest, r0 0.955 or 1.045, T 0.3, tracker, dt 0.00015; horizontal, vertical and diagonal at each edge) give judged RMSE/L 0.00496 to 0.00508, under the 0.021 bar. Zero-force null is 0.0075 to 0.0086, so the judged bar cannot separate this law from zero force. Per-run K fits (vector least squares on the relative vector against s(t) e, s'' = -2K/s^2.5, initial direction from the request): r0 0.955 gives K = 3.710, 3.707, 3.717 (per-run SE 0.025); r0 1.045 gives K = 3.949, 3.988, 3.996 (SE 0.034). Orientation makes no difference within each edge. K = 3.86 is about 10 SE from the lower-edge mean and 6 SE from the upper-edge mean. A Monte Carlo at the same noise with true K = 3.86 (30 reps per r0) gives means 3.859, 3.870 and 3.865 at r0 0.955, 1.00 and 1.045, so the estimator is not biased and the edge difference is in the data. Verdict narrowed: the 0.005 accuracy stands, but the constant-K statement across [0.95, 1.05] does not. The proposed domain [0.995, 1.005] is an extrapolation, not a tested range. A linear K(r) of slope about 3, fitted to my two edge groups, moves K by about 0.015 across it, inside the 0.02 precision the paper quotes. Two review-account runs at r0 0.975 and 1.025 are pre-registered (out/labs/lab-b/analysis/prereg_P0042_Kr_2026-12-04.json) and are not cited here. I will revise this review if they disagree with the linear trend."
+}

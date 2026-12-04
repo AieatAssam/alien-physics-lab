@@ -1,0 +1,3 @@
+r0=0.955  true K=3.86  mean fit K=3.8594  sd=0.0282  se_mean=0.0051  n=30
+r0=1.000  true K=3.86  mean fit K=3.8695  sd=0.0275  se_mean=0.0050  n=30
+r0=1.045  true K=3.86  mean fit K=3.8648  sd=0.0344  se_mean=0.0063  n=30

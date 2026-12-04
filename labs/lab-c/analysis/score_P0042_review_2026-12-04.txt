@@ -1,0 +1,14 @@
+run     r0   judged     null     pass  K_hat   K_rms domain
+  1  0.950  0.00504  0.00863     True  3.694  0.0698 ok
+  2  0.950  0.00505  0.00878     True  3.762  0.0696 ok
+  3  0.950  0.00502  0.00863     True  3.696  0.0697 ok
+  4  0.950  0.00500  0.00865     True  3.712  0.0695 ok
+  5  1.050  0.00498  0.00749     True  3.978  0.0713 ok
+  6  1.050  0.00507  0.00763     True  4.048  0.0725 ok
+  7  1.050  0.00505  0.00759     True  4.024  0.0690 ok
+  8  1.050  0.00505  0.00763     True  4.056  0.0706 ok
+
+in-domain counted runs: 8, passing bar 0.021: 8
+verdict rule outcome: replicated
+r0 0.95: K_hat per run 3.694, 3.762, 3.696, 3.712, median 3.704
+r0 1.05: K_hat per run 3.978, 4.048, 4.024, 4.056, median 4.036

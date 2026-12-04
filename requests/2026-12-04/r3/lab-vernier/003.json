@@ -1,0 +1,21 @@
+{
+  "request_id": "2026-12-04/r3/lab-vernier/003",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "H_close mid-range: four B pairs at rest, r0 0.7, cross-pair distance >= 5.3, T 0.3. Constant-K check between separations 0.3 and 0.7, pre-contact window. Pre-registered in notebook.",
+  "setup": {
+    "particles": [
+      {"species": "B", "pos": [1.5, 1.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [2.2, 1.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [7.5, 1.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [8.2, 1.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [1.5, 8.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [2.2, 8.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [7.5, 8.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [8.2, 8.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 0.3,
+    "sample_dt": 0.00015
+  },
+  "instruments": ["tracker"]
+}

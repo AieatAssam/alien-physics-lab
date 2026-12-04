@@ -1,0 +1,45 @@
+{
+  "accepted": [
+    "out-lab-a/labs/lab-a/analysis/review_P0042_2026-12-04.py",
+    "out-lab-b/labs/lab-b/NOTEBOOK.md",
+    "out-lab-b/labs/lab-b/analysis/mc_K_bias_2026-12-04.py",
+    "out-lab-b/labs/lab-b/analysis/prereg_P0042_Kr_2026-12-04.json",
+    "out-lab-b/labs/lab-b/analysis/fitK_P0042_2026-12-04.py",
+    "out-lab-b/labs/lab-b/analysis/fitK_P0042_2026-12-04.json",
+    "out-lab-b/labs/lab-b/analysis/mc_K_bias_2026-12-04.txt",
+    "out-lab-c/labs/lab-c/NOTEBOOK.md",
+    "out-lab-c/labs/lab-c/analysis/score_P0042_review_2026-12-04.txt",
+    "out-lab-c/labs/lab-c/analysis/score_P0042_review_2026-12-04.py",
+    "out-lab-c/labs/lab-c/analysis/p0042_exponent_scan_2026-12-04.txt",
+    "out-lab-c/labs/lab-c/analysis/p0042_exponent_scan_2026-12-04.py",
+    "out-lab-keystone/labs/lab-keystone/NOTEBOOK.md",
+    "out-lab-keystone/labs/lab-keystone/analysis/score_p0042_review_2026_12_04.py",
+    "out-lab-vernier/labs/lab-vernier/NOTEBOOK.md",
+    "out-lab-vernier/labs/lab-vernier/analysis/h_close_sim_2026-12-04_r3.py",
+    "out-lab-b/requests/2026-12-04/r3/lab-b/001.json",
+    "out-lab-b/requests/2026-12-04/r3/lab-b/002.json",
+    "out-lab-b/requests/2026-12-04/r3/lab-b/003.json",
+    "out-lab-b/requests/2026-12-04/r3/lab-b/004.json",
+    "out-lab-b/requests/2026-12-04/r3/lab-b/005.json",
+    "out-lab-b/requests/2026-12-04/r3/lab-b/006.json",
+    "out-lab-b/requests/2026-12-04/r3/lab-b/007.json",
+    "out-lab-b/requests/2026-12-04/r3/lab-b/008.json",
+    "out-lab-b/requests/2026-12-04/r3/lab-b/009.json",
+    "out-lab-b/requests/2026-12-04/r3/lab-b/010.json",
+    "out-lab-keystone/requests/2026-12-04/r3/lab-keystone/001.json",
+    "out-lab-vernier/requests/2026-12-04/r3/lab-vernier/001.json",
+    "out-lab-vernier/requests/2026-12-04/r3/lab-vernier/002.json",
+    "out-lab-vernier/requests/2026-12-04/r3/lab-vernier/003.json",
+    "out-lab-a/reviews/P-0042/lab-a.json",
+    "out-lab-b/reviews/P-0042/lab-b.json",
+    "out-lab-c/reviews/P-0042/lab-c.json",
+    "out-lab-keystone/reviews/P-0042/lab-keystone.json"
+  ],
+  "rejected": [
+    {
+      "path": "out-lab-a/labs/lab-a/NOTEBOOK.md",
+      "reason": "file exceeds 64KB"
+    }
+  ],
+  "renumbered": []
+}

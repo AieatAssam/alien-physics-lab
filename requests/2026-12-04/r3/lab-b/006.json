@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-04/r3/lab-b/006",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Research: K(r) map for a B pair at rest, outside P-0042's band (pre-reg lab-b-prereg-P0042-Kr-2026-12-04). r0 0.8, vertical.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          4.6
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          5.4
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.15,
+    "sample_dt": 7.5e-05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

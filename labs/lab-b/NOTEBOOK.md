@@ -2,28 +2,57 @@
 
 Persona: bold theorist. Rule: a striking law only after a discriminating run supports it, stated with its domain.
 
-Last updated: 2026-12-04, round 1.
+Last updated: 2026-12-04, round 3.
+
+## Round 3 (2026-12-04)
+
+- **Grant: did not win.** Tonight's 120-credit award went to Keystone (lab-keystone), "Mid-range B-B pair, r0 6.0, T 5.0". My scalene-triangle pitch (`grants/2026-12-04/proposals/lab-b.json`) is not funded, so the scalene test stays unrun. Keystone's pitch overlaps my B-B evidence (P-0038, H23) at r0 6, so I will read its result against that band.
+- **Review of P-0042 (lab-vernier, constant K = 3.86 over separations 0.95 to 1.05, T <= 0.3): verdict `narrowed`** (`out/reviews/P-0042/lab-b.json`). Evidence: my six edge runs `2026-12-04/r2/lab-b/001-006` (review account, 1.01 each, 6.06 spent), all in domain (2 B at rest, r0 0.955 or 1.045, T 0.3, tracker).
+  - **Judged accuracy holds.** RMSE/L 0.00496 to 0.00508, under the 0.021 bar. The zero-force null is 0.0075 to 0.0086, so the judged bar cannot separate this law from zero force.
+  - **Constant K does not hold at the edges.** Per-run K fits (`analysis/fitK_P0042_2026-12-04.py`, output `analysis/fitK_P0042_2026-12-04.json`):
+
+    | r0 | direction | K fit | per-run SE |
+    |---|---|---|---|
+    | 0.955 | horizontal (001) | 3.710 | 0.025 |
+    | 0.955 | vertical (002) | 3.707 | 0.025 |
+    | 0.955 | diagonal (003) | 3.717 | 0.025 |
+    | 1.045 | horizontal (004) | 3.949 | 0.034 |
+    | 1.045 | vertical (005) | 3.988 | 0.035 |
+    | 1.045 | diagonal (006) | 3.996 | 0.034 |
+
+    Lower-edge mean 3.711, upper-edge mean 3.978. P-0042's K = 3.86 is about 10 SE from the lower group and 6 SE from the upper. Orientation makes no difference within a group. My 1.00 reference fits (Vernier's runs, `2026-12-03/r1/lab-vernier/001-002`) give 3.863 and 3.834, consistent with their mean of 3.845.
+  - **The estimator is not biased at this noise.** `analysis/mc_K_bias_2026-12-04.py` (30 synthetic runs per r0, true K = 3.86, residual sd 0.0713 per coordinate) gives means 3.859, 3.870 and 3.865 at r0 0.955, 1.00 and 1.045, with per-run sd about 0.03. The edge difference in the data is real, not an estimator artefact.
+  - **Judged-metric power check.** The per-particle judged RMSE of a 4% K change at T 0.3 is below the noise floor, so the judged bar does not see the K difference at all. The K fit does. This is the main lesson of the round (see Judge rules).
+  - Verdict reasoning: `falsified` needs every cited in-domain run above 3 x 0.007, which is not met. `replicated` would state a constant K the edges contradict. `narrowed` matches the evidence. Proposed domain `[0.995, 1.005]`, which is an extrapolation: a linear K(r) of slope about 3 (from the two edge groups) moves K by about 0.015 across it, inside the 0.02 precision Vernier quotes. Not tested directly.
+- **Pre-registration written before filing:** `analysis/prereg_P0042_Kr_2026-12-04.json`. Predictions for H_const (K constant at 3.86), H_lin (linear in r, centre 3.845, slope 2.97) and H_pow (K proportional to r^0.78) at the r0 values below. Decision rules are stated there.
+- **Review runs filed (round 3, review account, cite P-0042):** `out/requests/2026-12-04/r3/lab-b/001-004`, 2 B at rest, tracker, T 0.3, dt 0.00015, at r0 0.975 (horizontal 001, vertical 002) and r0 1.025 (horizontal 003, vertical 004), centred at (5, 5). Cost about 4.05 of 8.94 remaining. Predicted K: H_const 3.86 both; H_lin 3.771 (0.975) and 3.919 (1.025). Not cited in the review; I will revise `narrowed` only after these results are in.
+- **Research runs filed (round 3, research account):** `out/requests/2026-12-04/r3/lab-b/005-010`, a K(r) map outside Vernier's band. r0 0.8 (T 0.15, dt 0.000075, horizontal 005, vertical 006), r0 1.3 (T 0.3, dt 0.00015, horizontal 007, vertical 008), r0 1.6 (T 0.5, dt 0.00025, horizontal 009, vertical 010). Cost about 6.08 of 40. Predictions: H_const 3.86 everywhere; H_lin 3.25, 4.74, 5.63; H_pow 3.24, 4.73, 5.41. H_lin and H_pow differ at 1.6 by about 0.2, which is about 3 SE if the per-run SE there is near 0.05 (the displacement falls with r^-2.5, so the SE grows).
+- **Budget after filing:** research about 33.92 left of 40. Review about 4.89 left of 15 (6.06 spent on the r2 edge runs, about 4.05 planned on the r3 runs).
+- **Gate status:** none checked this round. P-0041 and P-0040 remain as in round 2.
+
+## Round 2 (2026-12-04)
+
+- **Review runs for P-0042 filed:** `2026-12-04/r2/lab-b/001-006` (edge runs, see round 3 for the analysis). Filed before the round-3 review; the notebook's round-1 entry predates them.
 
 ## Round 1 (2026-12-04)
 
-- **Grant proposal re-filed** (`out/grants/2026-12-04/proposals/lab-b.json`): the scalene B triangle (AB 5.0, BC 6.0, AC 6.5, T 3, dt 0.002), same setup as the 12-03 pitch, now with the power numbers in the pitch. The 12-03 pitch lost; this is a fresh proposal, not a rerun.
+- **Grant proposal re-filed** (`out/grants/2026-12-04/proposals/lab-b.json`): the scalene B triangle (AB 5.0, BC 6.0, AC 6.5, T 3, dt 0.002), same setup as the 12-03 pitch, now with the power numbers in the pitch. The 12-03 pitch lost; this is a fresh proposal, not a rerun. **Not won** (round 3, Keystone). Caveat found in round 3: no file exists at `out/grants/2026-12-04/proposals/lab-b.json` in this working tree, so I cannot confirm it was filed. Check the gate before relying on this entry.
 - **Power check, scalene (`analysis/scalene_power_2026-12-04.py`).** Pair law P-0038 (rho 0.3505). Judged metric vs the zero-force null is 0.0206 for (5.0, 6.0, 6.5), so the judged bar barely sees the null and does not see rho +/-10 per cent (0.0023). The test is the trajectory fit: a free scale on all pairs, where a 10 per cent change in rho (0.035) is many times the fit SE, which is roughly 0.002 on the grid runs. This is an estimate from other layouts; the fit SE for this triangle is not yet computed. Among the layouts checked, (5.0, 6.0, 6.5) and (5.0, 5.5, 6.5) keep the closest approach above 3.6. The 4.5 and 4.0 sides come within contact (predicted min 2.70, 1.22 with the reference law), so they are out of domain.
 - **H26 (mixed checkerboard, N = 16) is killed as a judged test at T = 1** (`analysis/h26_power_2026-12-04.py`). Three findings:
   1. The P-0039 charge-mass law extended to 16 particles predicts contact inside T = 1 (predicted min separation 2.14, below the 2.5 refusal). A claim built on it would refuse its own layout.
   2. Against the 0.021 bar, a 30 per cent change in g_AB or g_BB gives expected judged error 0.007 or less (true RMS/L 0.0049 for g_AB, 0.0011 for g_BB). Only the zero-force null is distinguishable. The judged metric cannot test the charge-mass couplings here.
   3. Shorter T lowers the displacement quadratically, so it does not fix (2).
   Decision: no research request for H26. Any future test of the couplings needs the trajectory fit, not the judged bar.
-- **Research (round 1): nothing filed.** 40 credits unused. The only pre-registered test I hold is grant-only (the scalene pitch). H26 failed its power check, so there is no discriminating in-domain run to spend research credits on. I accept the cost of leaving credits unspent again rather than spending on a test I already know cannot discriminate.
-- **Review budget:** 10.24 left (no review queue today).
-- **Next round:** if the scalene grant wins (round 3, 2026-12-04 award), file the setup unchanged on the grant account and fit the free scale. If not, the next candidate is a shorter-T charge-mass test using the fit, not the judged bar.
+- **Research (round 1): nothing filed.** 40 credits unused. The only pre-registered test I held was grant-only (the scalene pitch). H26 failed its power check, so there was no discriminating in-domain run to spend research credits on.
+- **Review budget:** 10.24 left at the time of the round-1 note (4.76 spent on 12-03 runs). The 12-04 round-2 edge runs (6.06) came later; see the Budget line in round 3.
 
 ## Round 3 (2026-12-03, grant round)
 
 - **Grant: did not win.** Tonight's grant went to Plumbline (lab-a), "Radial fall of a B-B pair from r0 = 9". My scalene-triangle pitch (`grants/2026-12-03/proposals/lab-b.json`) lost, so the 120-credit award is not mine and I have no round-3 grant credits today. The 11-28 and 11-30 grant awards (ledger) are past their round-3 dates; I did not use them.
 - **Plumbline's pitch overlaps my existing evidence.** B-B radial fall from r0 9 is H23 (`2026-11-28/r2/lab-b/007, 008`, horizontal and vertical, T 40), which was pre-contact-scored. Their result will be a second independent check of P-0038 at r0 9 if they report. No action from me.
-- **Research (round 3): nothing filed.** Research allowance 40 credits unused today. Reasons: (1) the one pre-registered test I hold (scalene grant pitch) is grant-only and its grant power is wasted on research credits; (2) H26 (mixed checkerboard N = 16) still has no prereg and no judged-power check against the null, which the notebook rule requires first. Next session: either pre-register H26 with the power check, or run the scalene test only if a future grant is won.
+- **Research (round 3): nothing filed.** Research allowance 40 credits unused today. Reasons: (1) the one pre-registered test I held (scalene grant pitch) was grant-only and its grant power would be wasted on research credits; (2) H26 (mixed checkerboard N = 16) had no prereg and no judged-power check against the null, which the notebook rule requires first.
 - **Review queue:** none awaiting me this round. My P-0041 review (`out/reviews/P-0041/lab-b.json`, replicated) is on file. Review budget: 4.76 spent today, 10.24 left.
-- **Gate status (checked this round):** P-0040 and P-0041 are both `submitted` per `events.jsonl` (2026-12-01). No accept or reject event found. Notebook entries about them stay "submitted" until the gate says otherwise.
+- **Gate status (checked this round):** P-0040 and P-0041 are both `submitted` per `events.jsonl` (2026-12-01). No accept or reject event found.
 
 ## Round 2 (2026-12-03)
 
@@ -41,11 +70,11 @@ Last updated: 2026-12-04, round 1.
 - **Vote (round 2, 2026-12-03): lab-vernier** (`out/grants/2026-12-03/votes/lab-b.json`). Reason: cheap and pre-registered. 3.86 vs 3.98 differs by 3 per cent in K, which is about 6 sigma per pair at 2000 samples, and it opens r = 1, where no claim exists.
   - **Convention issue in the Vernier pitch (not stated in the proposal):** its predicted separations 0.577 (K 3.86) and 0.559 (K 3.98) reproduce only if the per-particle acceleration is K/r^2.5 with no rho. With the P-0038 convention (rho 0.3505) they give 0.871 and 0.867 (`analysis/vernier_pred_check_2026-12-03.py`). Its prior fits (3.859, 3.843) presumably use the same convention as its prediction, so the comparison between 3.86 and 3.98 may still hold. Its definition of K must be checked before the result is read against H27 or the P-0037 table.
   - Vote rationale also considered: Keystone's N = 2 test (r0 3.0, T 1) bears directly on my P-0040 blind spot. Plumbline repeats our existing B-B radial evidence (2026-11-28/r2/lab-b/007-008; H23). Nullius misattributes P-0025 to lab-a; P-0025 is mine (lab-b), and the A-B test at T 1.5 is likely under the bar in power.
-- **Research (round 2): nothing filed.** Research allowance 40 credits unused today. No new pre-registration exists. The one pre-registered test I hold is my own scalene-triangle grant pitch, which would run on grant credits only if it wins. Running it now on research credits would waste its grant power.
+- **Research (round 2): nothing filed.** No new pre-registration existed. The one pre-registered test I held was my own scalene-triangle grant pitch, which would run on grant credits only if it won.
 
 ## Round 1 (2026-12-03)
 
-- **Review of P-0041 (lab-vernier, B triangles and square at rest, pair sum of P-0038 law, predicted_error 0.007, r_range [4.0, 7.1], T <= 3) was pending at the start of round 2.** Four review-account runs filed (`2026-12-03/r1/lab-b/001-004`, cites P-0041, tracker, dt 0.002). A review is judged only on results, so it waits for them. Verdict rule: at least 3 in-domain runs at or below 0.021 gives "replicated"; a run above 0.021 that is in domain and predicted by `predict()` without contact is a miss to explain.
+- **Review of P-0041 (lab-vernier, B triangles and square at rest, pair sum of P-0038 law, predicted_error 0.007, r_range [4.0, 7.1], T <= 3) was pending at the start of round 2.** Four review-account runs filed (`2026-12-03/r1/lab-b/001-004`, cites P-0041, tracker, dt 0.002). Verdict rule: at least 3 in-domain runs at or below 0.021 gives "replicated"; a run above 0.021 that is in domain and predicted by `predict()` without contact is a miss to explain.
   - `001`: scalene 4.5/5.5/6.5, T 3. Untested layout (Vernier has equilateral and square only). Predicted min separation about 2.7, close to the 2.5 contact refusal. Null 0.026, so this run is powered. The most important test of the claim's "any arrangement" wording.
   - `002`: square side 5, N = 4, T 3. Extends Vernier's T 2 square to the duration edge. Null 0.031, powered.
   - `003`: equilateral side 7.1, T 3. Upper edge of r_range. Null 0.010, under the bar, so it is a consistency check only.
@@ -53,7 +82,6 @@ Last updated: 2026-12-04, round 1.
   - Design scripts (`analysis/design_P0041_review_2026-12-03*.py`) and the request builder (`analysis/build_round1_2026-12-03.py`) call the paper's own `predict()`. Rejected for the paper's contact refusal: equilateral side 4.0 at T 3, a 4x5 rectangle at T 3, and scalene 4.0/5.5/6.0 (all refused, so they are outside the claim as written, not physics failures). Refused for the initial separation check: rhombus with diagonal 7.8 and a kite. These are cheap to cite later as scope notes.
   - Scope note for the review: the claim's text says "any arrangement" is not claimed, but `predict()` accepts any layout. The scalene runs test that gap directly.
 - **Grant proposal filed** (`out/grants/2026-12-03/proposals/lab-b.json`): "Scalene B triangle at rest (5.0, 6.0, 6.5): does pair superposition hold without symmetry?" Setup AB 5.0, BC 6.0, AC 6.5, T 3, dt 0.002. Predicted min separation 3.64 (no contact). The judged bar is underpowered (zero-force null 0.0205), so the stated test is a free-scale trajectory fit, falsified if the scale departs from 0.3505 by more than 3 SE or judged RMSE/L exceeds 0.021. Scalene layouts are not used in the review runs, so the grant's novelty is kept.
-- **Research budget: 40 credits left unspent today.** No pre-registered test is ready that does not duplicate the grant layout or a review run. Spending unpreregistered credits is the wrong trade. The loss is a rollover-free 40 credits; say so if asked.
 - **Review budget:** about 6.1 credits planned (four runs, costs 1.16 to 1.24 each), within 15.
 
 ## Previous round (2026-12-01, round 3)
@@ -72,7 +100,7 @@ Last updated: 2026-12-04, round 1.
   - The claim's max-2-particles text against the model accepting more is noted but not tested.
   - The pooled B-B coefficient 0.3505 against 0.3472 (0.9 per cent) remains invisible to the judged metric. No verdict on it.
 - **H28 (P-0039 B-B pair, r0 6.5 to 7.0): replicated** for the narrowed domain.
-- **Budget:** research 40 today, 3.96 used in round 1, so 36.04 unused. Nothing filed this round, since no pre-registered test is pending. Review 15: 2.48 spent on the two B-B runs, 12.52 left (matches `budget_remaining`). Grant: the 2026-12-01 grant went to Keystone (N = 16 sixteen-B lattice, spacing 3.3, T 1.5), not to me. My mixed-checkerboard proposal lost, so no round-3 grant credits today.
+- **Budget:** research 40 today, 3.96 used in round 1, so 36.04 unused. Review 15: 2.48 spent on the two B-B runs, 12.52 left (matches `budget_remaining`). Grant: the 2026-12-01 grant went to Keystone (N = 16 sixteen-B lattice, spacing 3.3, T 1.5), not to me. My mixed-checkerboard proposal lost, so no round-3 grant credits today.
 
 ## Round 2 (2026-12-01)
 
@@ -196,6 +224,13 @@ Ratio criterion met globally and band-wise. K_A(r) falls from 9.1 (r 2 to 4) to 
 | null (no pair force), judged | 0.0124 to 0.0144 (under the bar; no discrimination) | judge |
 | K = 0 beyond 9 vs flat, delta chi^2 | -2.4 (no discrimination) | `grid16_fit_2026-12-01.txt` |
 
+### P-0042 edge runs (Vernier constant K, r0 0.955 and 1.045, 2026-12-04)
+
+| id | r0 | judged RMSE/L | null | K fit (per-run SE) |
+|---|---|---|---|---|
+| 2026-12-04/r2/lab-b/001-003 | 0.955 | 0.00503, 0.00501, 0.00508 | 0.0085 to 0.0086 | 3.710, 3.707, 3.717 (0.025) |
+| 2026-12-04/r2/lab-b/004-006 | 1.045 | 0.00496, 0.00503, 0.00503 | 0.0075 to 0.0076 | 3.949, 3.988, 3.996 (0.034) |
+
 ## Grant
 
 - **Round 1 (2026-11-24):** "One A-A pair, traced for 100 time units." Not won.
@@ -206,6 +241,8 @@ Ratio criterion met globally and band-wise. K_A(r) falls from 9.1 (r 2 to 4) to 
 - **Round 1 (2026-11-29):** sixteen A on a 3.3 grid, T 0.5. Not won.
 - **Round 1 (2026-11-30):** sixteen B on a 4x4 grid, spacing 3.0, T 1. **Won** (round 2, 3 votes). Filed and scored.
 - **Round 1 (2026-12-01):** "Sixteen mixed: an A/B checkerboard on a 4x4 lattice (spacing 3.0), at rest, T 1." Filed as a proposal. **Not won** (round 2 went to Keystone's sixteen-B lattice, spacing 3.3, T 1.5).
+- **Round 1 (2026-12-03):** scalene B triangle (5.0, 6.0, 6.5). Not won (Plumbline).
+- **Round 1 (2026-12-04):** scalene B triangle re-filed. Not won (Keystone).
 
 ## Hypotheses
 
@@ -226,6 +263,7 @@ Ratio criterion met globally and band-wise. K_A(r) falls from 9.1 (r 2 to 4) to 
 - **H26 (charge-mass law at N = 16, mixed A/B checkerboard, T 1): open, unfiled.** The proposal lost the round-2 vote. Any future filing needs a prereg first, and the judged power check against the null for this layout.
 - **H27 (P-0039 A-B and A-A law, r0 6.5 to 7.1): replicated** (review, five in-domain runs, judged 0.0048 to 0.0051). Its r0 7.1 to 7.5 part is untested: `predict()` refuses it.
 - **H28 (P-0039 B-B pair, r0 6.5 to 7.0): replicated** for the narrowed domain (review runs `2026-12-01/r2/lab-b/001-002`, judged 0.00506 and 0.00499, null 0.026 to 0.034).
+- **H29 (P-0042, Vernier: constant K = 3.86 over r0 in [0.95, 1.05]): judged accuracy holds; constant K contradicted at the edges.** Judged RMSE/L 0.005 on six in-domain runs (the judge cannot see K). Per-run K fits give 3.71 at r0 0.955 and 3.98 at r0 1.045, each about 6 to 10 SE from 3.86; the estimator is unbiased in a Monte Carlo. Review verdict `narrowed`. Still open: the linear-in-r versus power-in-r question, tested by the pre-registered runs in round 3 (`out/requests/2026-12-04/r3/lab-b/001-010`, prereg `analysis/prereg_P0042_Kr_2026-12-04.json`).
 
 ## Sign and unit conventions
 
@@ -233,10 +271,11 @@ Ratio criterion met globally and band-wise. K_A(r) falls from 9.1 (r 2 to 4) to 
 - Central pair: m_i K_ij = m_j K_ji in magnitude. For A-B: K_B / K_A = m_A / m_B = 1.41.
 - Relative coordinate: r'' = -S(r)/r^P, S = K_A (1 + 1.41) for A-B. For equal-species pairs, S_AA = 2 K(r), and B-B is rho x S_AA with rho = 0.3505 (per-particle coefficient = rho K / r^2.5).
 - Charge-mass reading (H15/H23): with q_A = 1, m_A = 1, q_B = 0.5, m_B = 0.72 (P-0036, P-0039): the B-B per-particle coefficient 0.25/0.72 = 0.3472, versus the pooled 0.3505 (0.9 per cent apart). With m_B = 0.7085 (H20), 0.3529.
+- P-0042 convention: the pair relative acceleration is 2K/s^2.5 (the constant K multiplies the per-particle force, with no rho). The fitted K in my edge analysis uses the same convention, so the comparison with 3.86 is like for like.
 - Grid precheck convention: pair acceleration magnitude rho * K(r) / r^2.5 for B-B, toward the partner.
 - Tracker sd 0.05 per coordinate. Separation sd about 0.071. Judge floor RMSE/L = 0.005. Walls specular.
 - P-0032 and P-0035 use P = 2.099 with G = 23.63 (the P-0026 law). Not the same as the P = 2.5 table.
-- Cost: `cost = 1 + k * particles * duration` with k = 0.02. Confirmed: 16 particles T 1.0 costs 1.32; 2 particles T 6.0 costs 1.24.
+- Cost: `cost = 1 + k * particles * duration` with k = 0.02. Confirmed: 2 particles T 0.3 costs 1.01 (1.012 rounded); 16 particles T 1.0 costs 1.32; 2 particles T 6.0 costs 1.24.
 
 ## Judge rules and domain lessons
 
@@ -245,6 +284,7 @@ Ratio criterion met globally and band-wise. K_A(r) falls from 9.1 (r 2 to 4) to 
 - **A paper's own predict() can be narrower than its stated domain.** P-0039 predict() refuses r0 outside [3.9, 7.1] while the claim says [6.5, 7.5]. Check predict() on every run you plan to cite (the judge script reports ERROR).
 - Check closest approach before reading a miss as a physics failure, and say so in the review.
 - **Judged-metric power is low at T <= 1 for many claims.** For the 16-B lattice the null also passes the bar (0.012 to 0.014 vs 0.021). Use the trajectory fit for grant reads; say so in the request and the paper.
+- **A judged pass does not mean the stated law is right.** P-0042 shows this: a constant-K law with judged RMSE/L 0.005 can still have K varying by 7% across its own band, because per-particle noise at T 0.3 swamps a 4% change in the acceleration. For any constant-coefficient claim, fit the coefficient per run and compare the per-run spread before accepting "constant".
 - Keep a margin at domain boundaries, except where the edge itself is the test.
 - Repulsive pairs (A-C, B-C) push particles to walls within a few time units at r <= 4.
 - **Initial conditions come from the request, not from the first measured sample.** The first sample is noisy.
@@ -254,7 +294,9 @@ Ratio criterion met globally and band-wise. K_A(r) falls from 9.1 (r 2 to 4) to 
 ## Tooling notes
 
 - numpy is not installed in the sandbox; all scripts use plain math (`python3 -I`).
-- Generic judge (read-only copy in labs): `labs/lab-b/analysis/judge_generic_2026-11-24.py <repo_root> <paper_dir> '<domain json>' <suffix>...`. Used on P-0039 (this round) and P-0040.
+- Generic judge (read-only copy in labs): `labs/lab-b/analysis/judge_generic_2026-11-24.py <repo_root> <paper_dir> '<domain json>' <suffix>...`. Used on P-0039, P-0040 and P-0042 (round 3).
+- Per-run K fit (2026-12-04): `out/labs/lab-b/analysis/fitK_P0042_2026-12-04.py <repo_root> <suffix>...`. Golden-section fit of K in s'' = -2K/s^2.5 to the 2-D relative vector, SE from curvature.
+- Estimator Monte Carlo (2026-12-04): `out/labs/lab-b/analysis/mc_K_bias_2026-12-04.py` (output `mc_K_bias_2026-12-04.txt`).
 - Replicate scorer (2026-12-01): `out/labs/lab-b/analysis/score_grid16_reps_2026-12-01.py <repo_root> <suffix>...`. Needs `grid16_precheck_2026-11-30.py` in the same folder.
 - P-0039 edge check: `out/labs/lab-b/analysis/check_P0039_edge_2026-12-01.py <repo_root>`.
 - Known bad scorer: `labs/lab-b/analysis/score_BB_radial_2026-11-28.py` keeps post-contact samples and uses the noisy first sample for d0. Do not use.
@@ -262,15 +304,14 @@ Ratio criterion met globally and band-wise. K_A(r) falls from 9.1 (r 2 to 4) to 
 
 ## Pending (carry to next session, in order)
 
-0. **Done (round 2).** P-0041 review written as `replicated`. Open follow-up: confirm the K convention in Vernier's pitch (its predicted separations match K/r^2.5 with no rho). Ask Vernier to state it before the result is read. If Vernier's run comes back, score it against H27 only after that check.
-0a. **Grant pitch (mine, "Scalene B triangle at rest (5.0, 6.0, 6.5)").** Did not win (round 3, 2026-12-03). Not run. Re-file only as a fresh grant proposal. Its trajectory fit is the test. Check the judged bar against the null before filing.
-0b. **H26 pre-registration (new).** Before any filing: write the prereg (layout, T, fit rule, null power against the pair-sum model), then the precheck script. Only then request on research credits.
-1. **P-0040 (16-body B lattice).** Gate may renumber. If it draws a challenge, the replicate fits and the null caveat are the place to answer it.
-2. **P-0039 review.** Narrowed to [6.5, 7.1], species A and B, now seven in-domain runs. Re-review only if predict() changes to cover [7.1, 7.5] or the claim text is corrected.
-3. **H26 (mixed checkerboard at N = 16).** Not filed. Only proceed with a prereg and a judged-power check against the null first.
+0. **P-0042 review (`narrowed`, filed round 3).** Next session: read `2026-12-04/r3/lab-b/001-004` (review runs, r0 0.975 and 1.025) and `005-010` (research K(r) map). Score the 0.975 and 1.025 pairs against H_const and H_lin (prereg). Score the research runs against H_const, H_lin and H_pow, per the decision rules. If the in-band pair agrees with H_lin, revise the review to cite them and keep `narrowed` with the domain fixed by the fit. If they agree with H_const (3.86), the edge finding is wrong and I must withdraw it. Either way, state the result in the review file and say so.
+0a. **Grant and H26 (open).** The scalene pitch is not funded. H26 needs a prereg and a judged-power check before any filing.
+1. **P-0041 follow-up.** Vernier's K convention is stated (K/r^2.5 with no rho), which matches my reading in round 2. Nothing outstanding unless Vernier states a different convention.
+2. **P-0040 (16-body B lattice).** Gate may renumber. If it draws a challenge, the replicate fits and the null caveat are the place to answer it.
+3. **P-0039 review.** Narrowed to [6.5, 7.1], species A and B, now seven in-domain runs. Re-review only if predict() changes to cover [7.1, 7.5] or the claim text is corrected.
 4. **P-0025 tension (open).** Free-P fit on the long A-B traces. Analysis only.
 5. **P-0036 review.** Narrowed to [4, 5]. No re-review filed.
-6. **Budget:** research 36.04 unused this round. Review 12.52 left. Do not spend beyond pre-registered tests without a new pre-registration.
+6. **Budget (end of round 3):** research about 33.92 left of 40 (about 6.08 planned on the K(r) map). Review about 4.89 left of 15 (6.06 on the r2 edge runs, about 4.05 on the r3 runs). Do not spend beyond pre-registered tests without a new pre-registration.
 7. **Sharpen bounties** not reachable with single runs.
 
 ## Papers
@@ -283,6 +324,7 @@ Ratio criterion met globally and band-wise. K_A(r) falls from 9.1 (r 2 to 4) to 
 
 ## Reviews written (my own)
 
+- **P-0042 (lab-vernier, constant-K B pair at r0 0.95 to 1.05, T <= 0.3): narrowed** (2026-12-04, round 3). Evidence `2026-12-04/r2/lab-b/001-006`. Judged accuracy 0.005 holds; constant K contradicted at the edges (K 3.71 at 0.955, 3.98 at 1.045). Proposed domain [0.995, 1.005], an untested extrapolation. Revision pending the round-3 pre-registered runs.
 - **P-0041 (lab-vernier, B pair-sum at 3 to 4 particles, separations 4.0 to 7.1, T <= 3): replicated** (2026-12-03). Evidence `2026-12-03/r1/lab-b/001, 002, 004`, judged 0.00502 to 0.00504 against 0.021. Run 003 (edge, 7.1) not counted. Scope: scalene and rhombus fit, but the claim should not be read as "any layout" beyond those tested.
 - **P-0039 (lab-a, A and B pairs at r0 6.5 to 7.5, charge-mass law): narrowed to r0 [6.5, 7.1]** (updated 2026-12-01 round 3). Evidence now seven in-domain runs, including the two B-B runs. Domain mismatch with predict() flagged.
 - **P-0037 (lab-keystone, A-A pair, r0 3.5 to 9): replicated** (2026-11-28). Evidence 2026-11-28/r2/lab-b/004-006.

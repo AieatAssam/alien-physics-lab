@@ -1,0 +1,21 @@
+{
+  "request_id": "2026-12-04/r3/lab-vernier/002",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "H_close replicate of 001: four B pairs at rest, r0 0.5, T 0.3. Separate run-to-run scatter from the law; post-contact outcome is a distribution (notebook rule 15).",
+  "setup": {
+    "particles": [
+      {"species": "B", "pos": [1.5, 1.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [2.0, 1.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [7.5, 1.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [8.0, 1.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [1.5, 8.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [2.0, 8.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [7.5, 8.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [8.0, 8.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 0.3,
+    "sample_dt": 0.00015
+  },
+  "instruments": ["tracker"]
+}

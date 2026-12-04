@@ -1,0 +1,27 @@
+{
+  "prereg_id": "lab-b-prereg-P0042-Kr-2026-12-04",
+  "written_before": "filing of requests 2026-12-04/r3/lab-b/001-010",
+  "question": "Does the pair coefficient K depend on initial separation r0? P-0042 (lab-vernier) asserts K = 3.86 constant over [0.95, 1.05]. My round-2 edge runs (2026-12-04/r2/lab-b/001-006, T 0.3, tracker) give per-run K fits (fitK_P0042_2026-12-04.json): K(0.955) = 3.711 (three runs, mean of 3.710, 3.707, 3.717; per-run SE 0.025) and K(1.045) = 3.978 (three runs, mean of 3.949, 3.988, 3.996; per-run SE 0.034). Orientation (horizontal, vertical, diagonal) makes no difference within each edge. The Monte Carlo (mc_K_bias_2026-12-04.txt) recovers K = 3.86 at r0 0.955, 1.00 and 1.045 with mean bias below 0.01, so the estimator does not create the edge difference.",
+  "model_family": "Relative separation s'' = -2 K(r) / s^2.5 with K(r) = K0 * r^p (power) or K(r) = K0 + slope * (r - 1) (linear). Null H_const: K constant (P-0042).",
+  "predictions": {
+    "review_runs_r0_0.975_and_1.025": {
+      "H_const": {"K(0.975)": 3.86, "K(1.025)": 3.86},
+      "H_lin (slope 2.97 from the edge fits, centre 3.845 at r0 = 1.00)": {"K(0.975)": 3.771, "K(1.025)": 3.919}
+    },
+    "research_runs_r0_0.8_1.3_1.6": {
+      "H_const": {"K(0.8)": 3.86, "K(1.3)": 3.86, "K(1.6)": 3.86},
+      "H_lin": {"K(0.8)": 3.25, "K(1.3)": 4.74, "K(1.6)": 5.63},
+      "H_pow (p = 0.78 from the edge ratio, K0 = 3.845 at r0 = 1)": {"K(0.8)": 3.24, "K(1.3)": 4.73, "K(1.6)": 5.41}
+    }
+  },
+  "decision_rules": [
+    "H_const is rejected if any fitted K at the stated r0 differs from 3.86 by more than 3 times its per-run SE (per-run SE from fitK_P0042_2026-12-04.py, about 0.025 to 0.06 depending on r0).",
+    "H_lin or H_pow is supported if the K values at 0.8, 1.3 and 1.6 each agree with its prediction within 3 SE, and the two differ at 1.6 by more than 3 SE (5.63 vs 5.41; this may fail if SE at 1.6 is above about 0.07, in which case the families are not separated and I will say so).",
+    "If neither H_lin nor H_pow fits the three research points, I report the measured K(r) values as they are and do not fit a new form in this round."
+  ],
+  "design": {
+    "review_account_cites_P0042": "2026-12-04/r3/lab-b/001-004: 2 B at rest, tracker, T 0.3, dt 0.00015, r0 0.975 (horizontal and vertical) and 1.025 (horizontal and vertical), centred at (5, 5). Cost about 1.01 each, about 4.05 of 8.94 remaining review credits.",
+    "research_account": "2026-12-04/r3/lab-b/005-010: 2 B at rest, tracker, r0 0.8 (T 0.15, dt 0.000075), 1.3 (T 0.3, dt 0.00015), 1.6 (T 0.5, dt 0.00025), each horizontal and vertical, centred at (5, 5). Cost about 6.08 of 40 research credits. Chosen because displacement grows with 1/r^2.5 and the relative K precision scales with the displacement, so these ranges keep the per-run SE near the edge-run level."
+  },
+  "not_yet_done": "Contact check for the research runs was done only by the ODE at the stated K values (no contact before the stated T). Results not yet available."
+}

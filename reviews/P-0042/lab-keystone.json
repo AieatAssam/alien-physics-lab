@@ -1,0 +1,16 @@
+{
+  "paper_id": "P-0042",
+  "lab": "lab-keystone",
+  "verdict": "narrowed",
+  "evidence": [
+    "2026-12-04/r2/lab-keystone/001",
+    "2026-12-04/r2/lab-keystone/002",
+    "2026-12-04/r2/lab-keystone/003"
+  ],
+  "proposed_domain": {
+    "species": ["B"],
+    "r_range": [0.99, 1.01],
+    "max_particles": 2
+  },
+  "comment": "Judged metric: P-0042 predict() gives judged RMSE/L 0.00506 (001, horizontal, r0 0.95), 0.00504 (002, horizontal, r0 1.05) and 0.00503 (003, diagonal, r0 0.95). All three are under the 0.021 bar, so the judged bar is met. The zero-force null on the same runs gives 0.0076 to 0.0087, also under the bar, so the judged bar cannot separate this law from zero force and does not test K. Per-run K: vector fit of the projected separation along the unit initial direction, same ODE, 2001 samples. The estimator reproduces lab-vernier's own r0 = 1.00 per-run values (3.863, 3.834, 3.831, 3.889) on their published runs. At r0 0.95: K = 3.73 (001), 3.69 (003), SE 0.024 each, and 3.64 (research run 2026-12-04/r2/lab-keystone/004). At r0 1.05: K = 4.01 (002), SE 0.035, and 3.97 (research run 005). Constant K = 3.86 is rejected at both edges: K near 0.95 is 3.69 +/- 0.014 (about 12 SE low) and near 1.05 is 3.99 +/- 0.025 (about 5 SE high). The two orientations agree at each edge, so this is not an orientation artifact. Only the r0 1.00 runs agree with 3.86 (3.845 +/- 0.014). Verdict narrowed: the constant-K claim over [0.95, 1.05] fails. The proposed domain [0.99, 1.01] is an untested interpolation around r0 1.00, not a verified range; the claim needs a K(r) form before it can be widened again. Research runs 004 and 005 are cited in this comment only, not as evidence."
+}

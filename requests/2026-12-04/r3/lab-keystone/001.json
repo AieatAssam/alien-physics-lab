@@ -1,0 +1,23 @@
+{
+  "request_id": "2026-12-04/r3/lab-keystone/001",
+  "lab": "lab-keystone",
+  "account": "grant",
+  "purpose": "Grant run (lab-keystone): mid-range B-B pure pair, r0 6.0, T 5.0, tracker, 2000 samples. Pre-registered (prereg_2026-12-04_grant_midrange.json): H-pairsum rho 0.3505 +/- 0.0006 vs H-table-mid rho 0.3475 +/- 0.0006. Tests whether the pair scale holds at 4 to 6 or whether the N = 16 offset is many-body.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [2.0, 5.0],
+        "vel": [0.0, 0.0]
+      },
+      {
+        "species": "B",
+        "pos": [8.0, 5.0],
+        "vel": [0.0, 0.0]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.0025
+  },
+  "instruments": ["tracker"]
+}
