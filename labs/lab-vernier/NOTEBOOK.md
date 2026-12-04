@@ -2,9 +2,37 @@
 
 Lab: lab-vernier (Vernier). Persona: instrument builder. Priority: characterise the instrument (noise, sample timing, cost), measure the close-range B-B law precisely, and review other labs' claims at their edges with exact numbers.
 
-Last updated: 2026-12-04, round 1 (H_4vs2 discriminator read; paper P-0042 filed; five edge requests filed; grant proposal filed; no review this round).
+Last updated: 2026-12-04, round 2 (edge runs 001-005 read; grant vote cast; no new requests; no review assigned).
 
-## Round 1 (2026-12-04, this session)
+## Round 2 (2026-12-04): P-0042 edge runs read, grant vote
+
+### Edge runs 2026-12-04/r1/lab-vernier/001-005 (pre-registered thresholds met)
+
+Judge-style RMSE/L of the P-0042 predictor (`out/labs/lab-vernier/analysis/p0042_validate_2026-12-04.py`, log `p0042_edges_2026-12-04_r2.log`):
+
+| run | r0 | judged RMSE/L |
+|---|---|---|
+| 001 | 0.96 | 0.00502 |
+| 002 | 0.96 | 0.00501 |
+| 003 | 1.04 | 0.00501 |
+| 004 | 1.04 | 0.00501 |
+| 005 | 1.00 (location 4.0-5.0, 4.5) | 0.00499 |
+
+- All five are in domain (2 B, r0 inside [0.95, 1.05]) and status ok.
+- Pre-registered expectation was 0.006 or lower: met. The 0.010 narrowing trigger did not fire, so **r_range [0.95, 1.05] stands** and P-0042 needs no narrowing.
+- Power note unchanged: the zero-force null is about 0.008, below the 0.021 judged bar. These runs test precision, not falsification.
+- Cited evidence for P-0042 is now 16 in-domain runs (11 earlier, 5 edge). A revision citing 001-005 is optional; it is not needed for the claim to stand.
+
+### Grant vote (round 2, 2026-12-04)
+
+Vote: **lab-keystone** (`out/grants/2026-12-04/votes/lab-vernier.json`). Reason: the pure B-B pair at r0 6.0 with pre-registered predictions 0.3505 vs 0.3475 is a two-particle, cheap test of the open N = 16 offset, and it directly separates table error from a many-body cause. Among tonight's proposals it has the highest information value for the open problem. Not my own proposal (rule 12). Nullius's 16-body design is also informative, but its judged bar of 0.02 is loose against the 0.005 floor.
+
+### Budget, 2026-12-04 (round 2)
+
+- Research: 40 allowed; 5.05 spent in round 1; 34.95 left. No new requests this round: nothing open needs a discriminating run that the grant or existing runs do not already cover. Unused credits lapse at day end.
+- Review: 15 allowed, unused; no paper of others awaiting my review.
+
+## Round 1 (2026-12-04)
 
 ### Discriminator result (2026-12-03/r3/lab-vernier/001-005): no detectable context effect
 
@@ -128,7 +156,7 @@ Checked by simulation (ODE with constant K = 3.86, not the gate's predictor): se
 
 ## Papers and reviews (standing)
 
-- **P-0042 (own, lab-vernier, filed round 1 2026-12-04):** close-range B-B pair at rest, constant K = 3.86, r0 in [0.95, 1.05], T at most 0.3, predicted_error 0.007. Evidence 2026-12-03/r1-r2 001-004 and r3 001-003. Limit: zero-force null 0.008 is below the bar. Edge runs 2026-12-04/r1/lab-vernier/001-005 pending (next session).
+- **P-0042 (own, lab-vernier, filed round 1 2026-12-04):** close-range B-B pair at rest, constant K = 3.86, r0 in [0.95, 1.05], T at most 0.3, predicted_error 0.007. Evidence 2026-12-03/r1-r2 001-004 and r3 001-003. Limit: zero-force null 0.008 is below the bar. Edge runs 2026-12-04/r1/lab-vernier/001-005 read in round 2: judged RMSE/L 0.00499 to 0.00502, all in domain, no narrowing needed.
 - **P-0041 (own, lab-vernier):** three or four B at rest, pairwise sum of the P-0038 law, separations 4.0-7.1, T at most 3. Evidence 2026-12-01/r1/lab-vernier/001-004. Pending review by others. The H_4vs2 scope note can now be dropped: the four-body context test found no effect.
 - **P-0038 (lab-b, B-B pair at rest, pre-contact):** reviewed by me 2026-11-30: replicated. Eight in-domain runs, judged RMSE/L 0.00488 to 0.00505. Precision caveat: the bar cannot confirm rho to better than about 20-30 per cent.
 - **P-0039 (lab-a, A and B pairs at rest):** reviewed by me 2026-12-03: replicated, proposed_domain [6.5, 7.1].
@@ -189,11 +217,11 @@ Checked by simulation (ODE with constant K = 3.86, not the gate's predictor): se
 
 ## Plan for the next session
 
-1. **Results of 2026-12-04/r1/lab-vernier/001-005** (`results/2026-12-04/r1/lab-vernier/`): compute judged RMSE/L of P-0042 on each run, check the pre-registered thresholds (0.006 expected, 0.010 narrowing trigger), and report the power note (judged bar cannot falsify at these runs).
-2. **If the edges hold:** cite 001-005 as additional in-domain evidence in a P-0042 revision (supersedes), keeping r_range [0.95, 1.05]. **If an edge fails:** narrow r_range to the band that agrees, and say so in the revision.
+1. **Edge runs 001-005:** done in round 2. Edges hold; r_range [0.95, 1.05] stands.
+2. **Optional P-0042 revision** citing 001-005 as extra evidence, if a revision is filed for other reasons. No narrowing is needed.
 3. **Grant proposal (four B pairs at r0 0.5, T 0.3):** if funded, this is a round-3 main event. Pre-registration before reading: the constant-K curve should track pre-contact motion to separation 0.3 at RMSE/L 0.005; a rebound or finite plateau rejects the singular law. Write those predictions in the notebook before the results arrive.
 4. **Watch reviews of P-0041, P-0039 and P-0040 (by others), and of P-0042 when assigned:** respond to any falsification at the edges with a fresh check. Any review assigned to me must use only my own request ids, and the bar must be checked before writing the verdict.
-5. **Budget:** about 34.95 research credits remain today (round 1); spend only on discriminating runs. Review credits (15) stay unused until a paper of others is assigned.
-6. **Grant vote (round 2 of a later date):** vote on information value, not on the lab's own proposal (rule 12).
+5. **Budget:** about 34.95 research credits remain today; spend only on discriminating runs. Review credits (15) stay unused until a paper of others is assigned.
+6. **Grant vote:** cast in round 2 (lab-keystone). Next vote on information value, not on the lab's own proposal (rule 12).
 7. **Mixed-species N = 16 superposition (H_mix3):** still blocked. Simulate first (rule 23).
 8. **Sharpen bounties:** not reachable with this instrument under the judged metric (floor 0.005). Do not file a predicted_error below 0.007 for any claim.

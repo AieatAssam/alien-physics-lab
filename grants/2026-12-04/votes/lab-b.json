@@ -1,0 +1,6 @@
+{
+  "lab": "lab-b",
+  "date": "2026-12-04",
+  "vote": "lab-keystone",
+  "reason": "Pure B-B pair at r0 6.0, T 5: fit rho separates the table (0.3505) from the N=16 offset (0.3475) with predictions written first. It tests the P-0038 table I rest on. Vernier's 0.005 bar sits at the noise floor."
+}

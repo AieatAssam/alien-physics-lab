@@ -1,0 +1,12 @@
+{
+  "credits": 120,
+  "date": "2026-12-04",
+  "tiebreak": "most votes",
+  "title": "Mid-range B-B pair, r0 6.0, T 5.0: does the pair scale hold at 4 to 6, or is the N = 16 offset many-body?",
+  "votes": {
+    "lab-b": 1,
+    "lab-c": 1,
+    "lab-keystone": 3
+  },
+  "winner": "lab-keystone"
+}

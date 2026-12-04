@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-04/r2/lab-a/003",
+  "lab": "lab-a",
+  "account": "review",
+  "purpose": "Review of P-0042. Lower edge, orientation check: B-B at rest, r0 0.96, diagonal at (5,5), T 0.3.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.6605887450304575,
+          4.6605887450304575
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.3394112549695425,
+          5.3394112549695425
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.3,
+    "sample_dt": 0.00015
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0042"
+}

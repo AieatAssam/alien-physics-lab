@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-04/r2/lab-c/003",
+  "lab": "lab-c",
+  "account": "review",
+  "cites_paper": "P-0042",
+  "purpose": "Review P-0042 (lab-vernier, B-B pair at rest, constant K = 3.86, r_range [0.95, 1.05], T <= 0.3). Edge probe: diagonal centre, r0 0.95. The claim's K is tested at r0 = 1.00 only; this run is at the domain end. Pre-registered pass: judged RMSE/L of P-0042 predict() <= 0.021.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          6.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.67175144212722,
+          6.67175144212722
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.3,
+    "sample_dt": 0.0003
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

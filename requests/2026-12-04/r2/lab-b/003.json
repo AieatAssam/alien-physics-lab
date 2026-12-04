@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-04/r2/lab-b/003",
+  "lab": "lab-b",
+  "account": "review",
+  "purpose": "Review of P-0042 (edge r0 0.955, diagonal). Diagonal orientation at the lower edge; separation 0.954999, inside the claim's [0.95, 1.05] with the predict() tolerance.",
+  "cites_paper": "P-0042",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          7.662357,
+          2.662357
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.337643,
+          3.337643
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.3,
+    "sample_dt": 0.00015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

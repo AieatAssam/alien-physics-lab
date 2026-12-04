@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-04/r2/lab-a/010",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Replicate of r1/006 (B-C diagonal), T 3. Orientation check on the B-C ratio.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.8786796564403576,
+          2.8786796564403576
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.121320343559642,
+          7.121320343559642
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

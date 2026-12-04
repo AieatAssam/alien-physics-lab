@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-04/r2/lab-a/009",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Replicate of r1/004 (A-C diagonal), T 3. Orientation check on the A-C ratio.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.8786796564403576,
+          2.8786796564403576
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.121320343559642,
+          7.121320343559642
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

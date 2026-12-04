@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-04/r2/lab-keystone/005",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Research (lab-keystone): edge-of-domain B-B pair for a per-run K fit of P-0042 (not a review run). B at rest, T 0.3, tracker, r0 1.05, diagonal from (7.0, 3.0).",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.742462120245875,
+          3.7424621202458748
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.3,
+    "sample_dt": 0.00015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

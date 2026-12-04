@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-04/r2/lab-a/007",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Replicate of r1/005 (B-C horizontal, r0 6), T 3. Second run for a_C(AC)/a_C(BC) and a_B/a_C.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

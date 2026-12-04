@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-04/r2/lab-b/004",
+  "lab": "lab-b",
+  "account": "review",
+  "purpose": "Review of P-0042 (edge r0 1.045, horizontal). Constant-K claim at the upper edge of the band; compares with the lower-edge runs for a K(r) slope.",
+  "cites_paper": "P-0042",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.4775,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.5225,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.3,
+    "sample_dt": 0.00015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

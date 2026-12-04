@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-04/r2/lab-keystone/002",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "Review of P-0042 (lab-vernier), edge of stated domain: B-B pair at rest, r0 1.05, T 0.3, tracker, horizontal at (5.0, 3.0). Tests the constant-K claim at its lower/upper edge (r0 0.95 and 1.05) and in a diagonal orientation.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.05,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.3,
+    "sample_dt": 0.00015
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0042"
+}

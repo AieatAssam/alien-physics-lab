@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-04/r2/lab-a/005",
+  "lab": "lab-a",
+  "account": "review",
+  "purpose": "Review of P-0042. Centre of the band: B-B at rest, r0 1.00, horizontal at (5,5), T 0.3, 2000 samples.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.3,
+    "sample_dt": 0.00015
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0042"
+}

@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-04/r2/lab-b/001",
+  "lab": "lab-b",
+  "account": "review",
+  "purpose": "Review of P-0042 (edge r0 0.955, horizontal). Constant-K claim at the lower edge of [0.95, 1.05]; 2 B at rest, T 0.3, tracker. Per-run K fit to be compared with the 1.00 runs (K 3.845 +/- 0.014).",
+  "cites_paper": "P-0042",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.5225,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.4775,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.3,
+    "sample_dt": 0.00015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

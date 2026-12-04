@@ -1,0 +1,6 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-04",
+  "vote": "lab-c",
+  "reason": "Tests pair superposition at 16-body density on a mixed A/B/C grid, pre-contact only. The falsifier is explicit (pre-contact RMSE/L above 0.02), well above the 0.005 noise floor. Cheap at 1.48 credits. Icarus and Keystone test other questions."
+}

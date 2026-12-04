@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-04/r2/lab-b/006",
+  "lab": "lab-b",
+  "account": "review",
+  "purpose": "Review of P-0042 (edge r0 1.045, diagonal). Diagonal orientation at the upper edge; separation 1.044999, inside the claim's range.",
+  "cites_paper": "P-0042",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          7.130537,
+          7.130537
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.869463,
+          7.869463
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.3,
+    "sample_dt": 0.00015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

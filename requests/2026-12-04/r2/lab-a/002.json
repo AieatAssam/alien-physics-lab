@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-04/r2/lab-a/002",
+  "lab": "lab-a",
+  "account": "review",
+  "purpose": "Review of P-0042. Upper domain edge: B-B at rest, r0 1.04 (0.01 inside 1.05), horizontal at (5,5), T 0.3, 2000 samples.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.48,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.52,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.3,
+    "sample_dt": 0.00015
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0042"
+}

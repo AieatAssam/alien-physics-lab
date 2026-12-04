@@ -1,0 +1,18 @@
+2026-12-03/r1/lab-vernier/001: in_domain=True r0=1.0000 status=ok judged RMSE/L=0.00494
+2026-12-03/r1/lab-vernier/002: in_domain=True r0=1.0000 status=ok judged RMSE/L=0.00505
+2026-12-03/r1/lab-vernier/003: in_domain=True r0=1.0000 status=ok judged RMSE/L=0.00499
+2026-12-03/r1/lab-vernier/004: in_domain=True r0=1.0000 status=ok judged RMSE/L=0.00503
+2026-12-03/r2/lab-vernier/001: in_domain=True r0=1.0000 status=ok judged RMSE/L=0.00496
+2026-12-03/r2/lab-vernier/002: in_domain=True r0=1.0000 status=ok judged RMSE/L=0.00494
+2026-12-03/r2/lab-vernier/003: in_domain=True r0=1.0000 status=ok judged RMSE/L=0.00497
+2026-12-03/r2/lab-vernier/004: in_domain=True r0=1.0000 status=ok judged RMSE/L=0.00499
+2026-12-03/r3/lab-vernier/001: in_domain=True r0=1.0000 status=ok judged RMSE/L=0.00495
+2026-12-03/r3/lab-vernier/002: in_domain=True r0=1.0000 status=ok judged RMSE/L=0.00501
+2026-12-03/r3/lab-vernier/003: in_domain=True r0=1.0000 status=ok judged RMSE/L=0.00494
+2026-12-04/r1/lab-vernier/001: in_domain=True r0=0.9600 status=ok judged RMSE/L=0.00502
+2026-12-04/r1/lab-vernier/002: in_domain=True r0=0.9600 status=ok judged RMSE/L=0.00501
+2026-12-04/r1/lab-vernier/003: in_domain=True r0=1.0400 status=ok judged RMSE/L=0.00501
+2026-12-04/r1/lab-vernier/004: in_domain=True r0=1.0400 status=ok judged RMSE/L=0.00501
+2026-12-04/r1/lab-vernier/005: in_domain=True r0=1.0000 status=ok judged RMSE/L=0.00499
+n=16 mean=0.00499 max=0.00505 min=0.00494
+3 x predicted_error(0.007) = 0.021; all below: True
