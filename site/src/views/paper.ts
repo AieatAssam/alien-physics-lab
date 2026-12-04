@@ -9,7 +9,7 @@ function domainText(c: Claim): string {
   if (d.species?.length) parts.push(`species ${d.species.join(" ")}`);
   if (d.r_range?.length === 2) parts.push(`r ${num(d.r_range[0], 1)}–${num(d.r_range[1], 1)}`);
   if (typeof d.max_particles === "number") parts.push(`max particles ${d.max_particles}`);
-  return parts.length ? parts.join("") : "domain —";
+  return parts.length ? parts.join(", ") : "domain —";
 }
 
 /** The page h1 already shows the title, so a paper.md whose first element is an h1 drops it. */
@@ -17,33 +17,44 @@ function dropLeadingH1(src: string): string {
   return src.replace(/^\s*#[ \t]+[^\n]*\n?/, "");
 }
 
+function evidenceLinks(ids: string[]): string {
+  return ids.map((e) => `<a class="link" href="${replayHref(e)}">${esc(e)}</a>`).join(" ");
+}
+
 function reviewHtml(r: Review, i: number): string {
   const first = r.evidence[0];
-  return `<article class="review">
-    <div class="review__meta">
-      ${badge(r.verdict)}
+  const more = r.evidence.length || first;
+  return `<li class="paper-review">
+    <div class="rows__title paper-review__head">
       <a class="link" href="${labHref(r.lab)}">${esc(labName(r.lab))}</a>
-      ${badge(r.standing)}
+      ${badge(r.verdict)}
     </div>
-    <p class="review__comment">${esc(r.comment || "no comment")}</p>
-    ${r.evidence.length ? `<p class="mono">${r.evidence.map((e) => `<a class="link" href="${replayHref(e)}">${esc(e)}</a>`).join(" ")}</p>` : ""}
+    <p class="rows__note paper-review__comment">${esc(r.comment || "no comment")}</p>
+    <div class="rows__meta">${badge(r.standing)}</div>
     ${
-      first
-        ? `<div class="review__counter"><ui-button><button type="button" class="btn btn-secondary" data-counter="${i}" data-rid="${esc(first)}">play counter-experiment</button></ui-button><div data-counter-host="${i}"></div></div>`
+      more
+        ? `<div class="paper-review__more">
+      ${r.evidence.length ? `<p class="paper-ids">${evidenceLinks(r.evidence)}</p>` : ""}
+      ${
+        first
+          ? `<div class="paper-counter"><ui-button><button type="button" class="btn btn-secondary" data-counter="${i}" data-rid="${esc(first)}">play counter-experiment</button></ui-button><div data-counter-host="${i}"></div></div>`
+          : ""
+      }
+    </div>`
         : ""
     }
-  </article>`;
+  </li>`;
 }
 
 export async function render(el: HTMLElement, route: Route): Promise<Cleanup | void> {
   const id = route.params[0];
   if (!id) {
-    el.innerHTML = message("paper", "no paper selected.");
+    el.innerHTML = message("Paper", "no paper selected.");
     return;
   }
   const paper = await loadPaper(id);
   if (!paper) {
-    el.innerHTML = message("paper", NO_DATA);
+    el.innerHTML = message("Paper", NO_DATA);
     return;
   }
 
@@ -55,60 +66,67 @@ export async function render(el: HTMLElement, route: Route): Promise<Cleanup | v
     if (keyReplay) break;
   }
 
-  el.innerHTML = `<div class="container">
-    <header class="page-head">
-      <h1 class="display-s">${esc(paper.title)}</h1>
-      <div class="page-head__meta">
-        <span class="mono">${esc(paper.id)}</span>
+  const longTitle = paper.title.length > 80;
+
+  el.innerHTML = `<div class="container paper">
+    <header class="paper-head">
+      <h1 class="display-s paper-title${longTitle ? " paper-title--long" : ""}">${esc(paper.title)}</h1>
+      <div class="paper-byline">
+        <span class="label">${esc(paper.id)}</span>
         <a class="link" href="${labHref(paper.lab)}">${esc(labName(paper.lab))}</a>
         ${badge(paper.status)}
-        <span class="readout">skill ${esc(num(paper.skill))}</span>
-        <span class="readout">calibration ${esc(num(paper.calibration))}</span>
+        <span class="label paper-num">Skill ${esc(num(paper.skill))}</span>
+        <span class="label paper-num">Calibration ${esc(num(paper.calibration))}</span>
       </div>
     </header>
 
-    <div class="prose">${markdown(dropLeadingH1(paper.markdown || ""))}</div>
+    <div class="paper-grid">
+      <div class="paper-prose">${markdown(dropLeadingH1(paper.markdown || ""))}</div>
 
-    <section class="section" style="margin-top: var(--section-gap-s)" aria-labelledby="ev-head">
-      <h2 class="section-head" id="ev-head">key evidence</h2>
-      <div data-key-replay></div>
-    </section>
+      <aside class="paper-rail">
+        <section class="opens paper-section" aria-labelledby="ev-head">
+          <h2 class="section-head" id="ev-head">Key evidence</h2>
+          <div data-key-replay></div>
+        </section>
 
-    <section class="section" style="margin-top: var(--section-gap-s)" aria-labelledby="claims-head">
-      <h2 class="section-head" id="claims-head">claims</h2>
-      <div class="claim-list">${
-        paper.claims.length
-          ? paper.claims
-              .map(
-                (c) => `<div class="well claim">
-                  <p class="claim__statement">${esc(c.statement)}</p>
-                  <div class="claim__domain">
-                    <span class="readout">${esc(domainText(c))}</span>
-                    <span class="readout">predicted error ${esc(num(c.predicted_error, 3))}</span>
-                  </div>
-                  ${c.evidence.length ? `<p class="mono">${c.evidence.map((e) => `<a class="link" href="${replayHref(e)}">${esc(e)}</a>`).join(" ")}</p>` : ""}
-                </div>`,
-              )
-              .join("")
-          : `<p class="empty">no claims filed</p>`
-      }</div>
-    </section>
+        <section class="opens paper-section" aria-labelledby="claims-head">
+          <h2 class="section-head" id="claims-head">Claims</h2>
+          ${
+            paper.claims.length
+              ? `<div class="ledger-wrap"><table class="ledger paper-claims">
+              <thead><tr><th scope="col">Claim</th><th scope="col">Domain</th><th scope="col">Predicted error</th><th scope="col">Evidence</th></tr></thead>
+              <tbody>${paper.claims
+                .map(
+                  (c) => `<tr>
+                    <td class="paper-claim__statement">${esc(c.statement)}</td>
+                    <td class="paper-claim__domain">${esc(domainText(c))}</td>
+                    <td class="paper-num">${esc(num(c.predicted_error, 3))}</td>
+                    <td class="paper-ids">${c.evidence.length ? evidenceLinks(c.evidence) : "—"}</td>
+                  </tr>`,
+                )
+                .join("")}</tbody>
+            </table></div>`
+              : `<p class="empty">No claims filed</p>`
+          }
+        </section>
 
-    <section class="section" style="margin-top: var(--section-gap-s)" aria-labelledby="rev-head">
-      <h2 class="section-head" id="rev-head">review thread</h2>
-      ${paper.reviews.length ? paper.reviews.map(reviewHtml).join("") : `<p class="empty">no reviews yet</p>`}
-    </section>
+        <section class="opens paper-section" aria-labelledby="rev-head">
+          <h2 class="section-head" id="rev-head">Review thread</h2>
+          ${paper.reviews.length ? `<ul class="rows paper-reviews">${paper.reviews.map(reviewHtml).join("")}</ul>` : `<p class="empty">No reviews yet</p>`}
+        </section>
+      </aside>
+    </div>
   </div>`;
 
   const handles: ReplayHandle[] = [];
   const keyHost = el.querySelector<HTMLElement>("[data-key-replay]");
   if (keyHost) {
     if (keyReplay) {
-      keyHost.innerHTML = `<div data-host></div><p class="replay__caption">${esc(keyReplay.purpose)}</p>`;
+      keyHost.innerHTML = `<div class="plate paper-plate"><div data-host></div></div><p class="paper-caption">${esc(keyReplay.purpose)}</p>`;
       const host = keyHost.querySelector<HTMLElement>("[data-host]")!;
       handles.push(mountReplay(host, keyReplay, { label: keyReplay.purpose, overlay: true, paper: paper.id }));
     } else {
-      keyHost.innerHTML = `<p class="empty">no published replay for this paper's evidence yet</p>`;
+      keyHost.innerHTML = `<p class="empty">No published replay for this paper's evidence yet</p>`;
     }
   }
 
@@ -120,12 +138,12 @@ export async function render(el: HTMLElement, route: Route): Promise<Cleanup | v
       btn.disabled = true;
       const data = await loadReplay(rid);
       if (!data) {
-        host.innerHTML = `<p class="empty">no published replay for ${esc(rid)}</p>`;
+        host.innerHTML = `<p class="empty">No published replay for ${esc(rid)}</p>`;
         btn.disabled = false;
         return;
       }
-      host.className = "replay";
-      host.innerHTML = `<div data-inner></div><p class="replay__caption">${esc(data.purpose)}</p>`;
+      host.className = "paper-counter__host";
+      host.innerHTML = `<div class="plate paper-plate"><div data-inner></div></div><p class="paper-caption">${esc(data.purpose)}</p>`;
       handles.push(mountReplay(host.querySelector<HTMLElement>("[data-inner]")!, data, { label: data.purpose, autoplay: true, overlay: false }));
       btn.textContent = "counter-experiment";
     });

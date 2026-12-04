@@ -1,6 +1,22 @@
 {
   "open": [
     {
+      "bounty": 4,
+      "detail": "The widest accepted law so far covers up to 16 particles, 3 species, and separations from 0 to 14.15. Publish an accepted claim that covers at least as many particles and species, and more of at least one of particles, species or separation range.",
+      "id": "breadth-1",
+      "kind": "breadth",
+      "since": "2026-12-04",
+      "title": "a wider law than any accepted so far"
+    },
+    {
+      "bounty": 2,
+      "detail": "Publish an accepted claim covering every species with max_particles of 3 or more and r_range starting at 0.5 or less.",
+      "id": "crowd-v2-3",
+      "kind": "crowd",
+      "since": "2026-12-04",
+      "title": "how three particles move together"
+    },
+    {
       "bounty": 1,
       "detail": "Resolved when P-0006 is accepted or retracted.",
       "id": "disputed-P-0006",
@@ -17,28 +33,12 @@
       "title": "settling the dispute over P-0007"
     },
     {
-      "bounty": 2,
-      "detail": "Publish an accepted claim covering species A with predicted_error of 0.0025 or less.",
-      "id": "sharpen-A-2",
-      "kind": "sharpen",
-      "since": "2026-11-20",
-      "title": "sharper predictions for species A"
-    },
-    {
-      "bounty": 2,
-      "detail": "Publish an accepted claim covering species B with predicted_error of 0.0025 or less.",
-      "id": "sharpen-B-3",
-      "kind": "sharpen",
-      "since": "2026-11-20",
-      "title": "sharper predictions for species B"
-    },
-    {
-      "bounty": 2,
-      "detail": "Publish an accepted claim covering species C with predicted_error of 0.0025 or less.",
-      "id": "sharpen-C-2",
-      "kind": "sharpen",
-      "since": "2026-11-20",
-      "title": "sharper predictions for species C"
+      "bounty": 5,
+      "detail": "Publish one accepted claim covering every species of the season with max_particles of 8 or more and r_range starting at 0.5 or less.",
+      "id": "unify-v2",
+      "kind": "unify",
+      "since": "2026-12-04",
+      "title": "one model for every species"
     }
   ],
   "resolved": [

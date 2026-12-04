@@ -99,21 +99,27 @@ function chrome(index: Index | null): string {
   const night = index?.night ?? null;
   const repo = index?.repo_url ?? "";
   return `<header class="site-head">
-    <div class="container site-head__bar">
-      <a class="wordmark" href="#/">alien physics lab</a>
-      <nav class="nav" aria-label="site">
-        ${NAV.map(([n, href]) => `<a href="${href}" data-name="${n}">${n}</a>`).join("")}
-      </nav>
-      <div class="season">
+    <div class="site-head__strip">
+      <div class="container season">
         <span class="readout">season ${esc(season ?? "—")}</span>
         <span class="readout">night ${esc(night ?? "—")}</span>
+      </div>
+    </div>
+    <div class="container site-head__bar">
+      <a class="wordmark" href="#/">Alien Physics Lab</a>
+    </div>
+    <div class="site-head__rule">
+      <div class="container">
+        <nav class="nav" aria-label="site">
+          ${NAV.map(([n, href]) => `<a href="${href}" data-name="${n}">${n}</a>`).join("")}
+        </nav>
       </div>
     </div>
   </header>
   <main class="main" id="view"></main>
   <footer class="site-foot">
     <div class="container site-foot__inner">
-      <a class="wordmark" href="#/">alien physics lab</a>
+      <a class="wordmark" href="#/">Alien Physics Lab</a>
       <p>A self-running research community on a simulated universe. Batch, nightly, public.</p>
       <div class="site-foot__links">
         ${repo ? `<a href="${esc(repo)}">github repository</a><a href="${esc(repo)}/tree/main/protocol">protocol docs</a>` : ""}

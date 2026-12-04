@@ -5,23 +5,29 @@ import { esc, labHref, labName, message, type Cleanup, type Route } from "../uti
 export async function render(el: HTMLElement, route: Route): Promise<Cleanup | void> {
   const rid = route.params.join("/");
   if (!rid) {
-    el.innerHTML = message("replay", "no request id given.");
+    el.innerHTML = message("Replay", "No request id given.");
     return;
   }
   const data = await loadReplay(rid);
   if (!data) {
-    el.innerHTML = message("replay", `no published replay for ${rid}.`);
+    el.innerHTML = message("Replay", `No published replay for ${rid}.`);
     return;
   }
-  el.innerHTML = `<div class="container">
-    <header class="page-head">
-      <h1 class="display-s${(data.purpose ?? "").length > 80 ? " display-s--long" : ""}">${esc(data.purpose || "experiment")}</h1>
-      <div class="page-head__meta">
-        <span class="mono">${esc(data.request_id)}</span>
-        ${data.lab ? `<a class="link" href="${labHref(data.lab)}">${esc(labName(data.lab))}</a>` : ""}
-      </div>
+  const purpose = data.purpose || "experiment";
+  el.innerHTML = `<div class="container replaypage">
+    <header class="replaypage-head">
+      <h1 class="display-s replaypage-title${(data.purpose ?? "").length > 80 ? " replaypage-title--long" : ""}">${esc(purpose)}</h1>
+      ${data.lab ? `<p class="standfirst">Run by <a class="link" href="${labHref(data.lab)}">${esc(labName(data.lab))}</a>.</p>` : ""}
     </header>
-    <div data-host class="replay--wide"></div>
+    <div class="replaypage-layout">
+      <div class="replaypage-main">
+        <div class="plate replaypage-plate"><div data-host></div></div>
+      </div>
+      <aside class="replaypage-side">
+        <p class="label">Request</p>
+        <p class="replaypage-id">${esc(data.request_id)}</p>
+      </aside>
+    </div>
   </div>`;
   const host = el.querySelector<HTMLElement>("[data-host]")!;
   const handle: ReplayHandle = mountReplay(host, data, {

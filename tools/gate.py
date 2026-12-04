@@ -61,13 +61,16 @@ def generic_problem(lab, rel, full):
         return "path traversal not allowed"
     if ".github" in parts:
         return "anything under .github/ is not allowed"
+    size = full.stat().st_size
     if rel == f"labs/{lab}/NOTEBOOK.md":
-        limit = LIMIT_NOTEBOOK
-    elif parts[-1] == "model.py":
+        if size > LIMIT_NOTEBOOK:
+            return f"NOTEBOOK.md is {size} bytes, limit is {LIMIT_NOTEBOOK}: rewrite it shorter"
+        return None
+    if parts[-1] == "model.py":
         limit = LIMIT_MODEL
     else:
         limit = LIMIT_DEFAULT
-    if full.stat().st_size > limit:
+    if size > limit:
         return f"file exceeds {limit // KB}KB"
     return None
 

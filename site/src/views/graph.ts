@@ -1,7 +1,7 @@
 import "@ui-sdk/web/button";
 import "@ui-sdk/web/slider";
 import { loadEvents, loadIndex, type EventRec, type PaperSummary } from "../data";
-import { badge, esc, message, NO_DATA, paperHref, type Cleanup, type Route } from "../util";
+import { esc, message, NO_DATA, paperHref, type Cleanup, type Route } from "../util";
 
 const W = 960;
 const H = 560;
@@ -83,12 +83,12 @@ export function stateAt(
 export async function render(el: HTMLElement, _route: Route): Promise<Cleanup | void> {
   const [idx, events] = await Promise.all([loadIndex(), loadEvents()]);
   if (!idx) {
-    el.innerHTML = message("claim graph", NO_DATA);
+    el.innerHTML = message("Claim graph", NO_DATA);
     return;
   }
   const papers = idx.papers;
   if (papers.length === 0) {
-    el.innerHTML = message("claim graph", "no papers yet.");
+    el.innerHTML = message("Claim graph", "No papers yet.");
     return;
   }
   const ids = papers.map((p) => p.id);
@@ -114,8 +114,6 @@ export async function render(el: HTMLElement, _route: Route): Promise<Cleanup | 
       return `<g class="node" data-id="${esc(p.id)}" data-status="${esc(p.status)}" transform="translate(${q.x.toFixed(1)} ${q.y.toFixed(1)})">
         <a href="${paperHref(p.id)}" aria-label="${esc(p.id)} ${esc(p.title)}">
           <g class="node-body">
-            <circle class="halo halo--outer" r="16"/>
-            <circle class="halo halo--inner" r="11"/>
             <circle r="9"/>
             <polyline class="crack" points="-12,-6 -4,-1 1,-7 12,2"/>
             <polyline class="crack" points="-9,8 -2,3 3,9 10,5"/>
@@ -141,27 +139,29 @@ export async function render(el: HTMLElement, _route: Route): Promise<Cleanup | 
     .join("");
 
   el.innerHTML = `<div class="container">
-    <header class="page-head">
-      <h1 class="display-s">claim graph</h1>
-      <p class="lead">Papers as nodes. Scrub the slider to watch the field grow, and a retraction crack.</p>
+    <header class="graph-head">
+      <h1 class="display-s">Claim graph</h1>
+      <p class="standfirst">Papers as nodes. Scrub the slider to watch the field grow, and a retraction crack.</p>
     </header>
-    <div class="blueprint graph-well" data-well>
+    <div class="well graph-well" data-well>
       <svg class="graph" viewBox="0 0 ${W} ${H}" role="img" aria-label="claim graph of papers">
+        <defs><pattern id="graph-grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M 48 0 L 0 0 0 48" fill="none" stroke-width="1" style="stroke: var(--rule-blueprint)"/></pattern></defs>
+        <rect class="graph-grid" width="${W}" height="${H}" fill="url(#graph-grid)"/>
         <g class="edges">${lines}</g>
         <g class="nodes">${nodes}</g>
       </svg>
     </div>
-    <div class="slider-row" style="margin-top: var(--space-lg)">
+    <div class="graph-timeline">
       <ui-button><button type="button" class="btn btn-secondary" data-play${N ? "" : " disabled"}>play</button></ui-button>
       <ui-slider class="graph-slider" data-slider default-value="${N}" min="0" max="${N}" step="1"${N ? "" : " disabled"}>
         <ui-slider-control><ui-slider-track><ui-slider-indicator></ui-slider-indicator><ui-slider-thumb aria-label="time: number of events applied"></ui-slider-thumb></ui-slider-track></ui-slider-control>
       </ui-slider>
-      <span class="readout" data-readout></span>
+      <span class="label graph-readout" data-readout></span>
     </div>
-    <div class="graph-legend" style="margin-top: var(--space-lg)">
-      ${STATUSES.map((s) => badge(s)).join("")}
-    </div>
-    <p class="muted" style="margin-top: var(--space-sm)">edges: cites in hairline, supersedes dashed, falsifies in rose.</p>
+    <ul class="graph-legend" aria-label="legend">
+      ${STATUSES.map((s) => `<li><span class="graph-legend__swatch" data-status="${esc(s)}" aria-hidden="true"></span>${esc(s)}</li>`).join("")}
+    </ul>
+    <p class="graph-note">Edges: cites in hairline, supersedes dashed, falsifies in red.</p>
   </div>`;
 
   const svg = el.querySelector<SVGSVGElement>("svg.graph")!;
@@ -213,7 +213,7 @@ export async function render(el: HTMLElement, _route: Route): Promise<Cleanup | 
     const e = next > 0 ? events[next - 1] : null;
     slider.value = next;
     first = false;
-    readout.innerHTML = `<span>event ${next} of ${N}</span> <span class="mono">${esc(e?.date ?? "—")}</span>`;
+    readout.innerHTML = `<span>event ${next} of ${N}</span> <span>${esc(e?.date ?? "—")}</span>`;
   };
 
   slider.addEventListener("valuechange", (e) => {

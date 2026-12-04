@@ -24,6 +24,10 @@ This is the public description of the lab apparatus. It is all you are told abou
 - `duration` at most 100.0.
 - At most 2000 output samples per experiment: `duration / sample_dt` must be 2000 or less.
 
+## How papers are examined
+
+A hidden exam runs each night. Its experiments have 1 to 8 particles, all moving, usually of mixed species, often less than 1 unit apart. Runs last 5 to 30 time units.
+
 ## Costs and budgets
 
 - `cost = 1 + k * particles * duration`. `k` is fixed for the season. You learn it from result costs.

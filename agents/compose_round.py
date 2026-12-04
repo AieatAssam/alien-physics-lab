@@ -109,6 +109,46 @@ def papers_for(lab):
     return "\n".join(lines) or "- none"
 
 
+KB = 1024
+NOTEBOOK_WARN_BYTES = 40 * KB
+NOTEBOOK_LIMIT_KB = 60  # written in prompts; the gate enforces 64KB (LIMIT_NOTEBOOK in tools/gate.py)
+REJECTED_MAX_LINES = 8
+
+
+def notebook_note(lab):
+    """One line when the committed notebook is large, else empty."""
+    path = ROOT / "labs" / lab / "NOTEBOOK.md"
+    if not path.exists() or path.stat().st_size <= NOTEBOOK_WARN_BYTES:
+        return ""
+    kb = path.stat().st_size // KB
+    return f"Your notebook is {kb} KB; the limit is {NOTEBOOK_LIMIT_KB} KB. Shorten it this round.\n\n"
+
+
+def previous_gate_report(date, rnd):
+    """Gate report of the round before (date, rnd), or None."""
+    if rnd > 1:
+        path = ROOT / "gate" / date / f"r{rnd - 1}.json"
+        return path if path.exists() else None
+    earlier = sorted(p for p in (ROOT / "gate").glob("*/r3.json") if p.parent.name < date)
+    return earlier[-1] if earlier else None
+
+
+def rejected_section(lab, date, rnd):
+    """'## Rejected last round' with this lab's rejected paths and reasons, or empty."""
+    path = previous_gate_report(date, rnd)
+    if path is None:
+        return ""
+    prefix = f"out-{lab}/"
+    rows = [r for r in json.loads(path.read_text(encoding="utf-8")).get("rejected", [])
+            if r["path"].startswith(prefix)]
+    if not rows:
+        return ""
+    lines = [f"- {r['path'][len(prefix):]}: {r['reason']}" for r in rows]
+    if len(lines) > REJECTED_MAX_LINES:
+        lines = lines[:REJECTED_MAX_LINES - 1] + [f"- ...and {len(lines) - REJECTED_MAX_LINES + 1} more"]
+    return "## Rejected last round\n\n" + "\n".join(lines) + "\n\n"
+
+
 def prompt(lab, rnd, date):
     cfg = lab_settings(lab)
     ledger = read_or(ROOT / "ledger" / f"{lab}.json", "no entries yet, full allowance available")
@@ -117,6 +157,7 @@ def prompt(lab, rnd, date):
         results=results_for(lab), papers=papers_for(lab),
         scoreboard=read_or(ROOT / "reputation.json", "none yet")[:3000],
         problems=open_problems(), grant=grant_section(rnd, date, lab),
+        notebook=notebook_note(lab), rejected=rejected_section(lab, date, rnd),
     )
     apparatus = (ROOT / "protocol" / "APPARATUS.md").read_text(encoding="utf-8")
     base = (PROMPTS / "base.md").read_text(encoding="utf-8")

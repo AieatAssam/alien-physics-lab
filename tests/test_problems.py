@@ -288,3 +288,55 @@ def test_compose_lists_open_problems_by_bounty_and_caps_at_twelve_lines(tmp_path
     assert len(lines) == 12
     assert lines[0].startswith("- x-02: ") and lines[4].startswith("- x-01: ")
     assert lines[-1] == "- ...and 3 more"
+
+
+V2, V2b = editor.RULES_V2_FROM, "2026-12-05"
+
+
+def test_sharpen_floors_at_noise_and_stops_there():
+    papers = {"P-0001": pap("P-0001", "lab-a", clm(("A",), 1, pe=0.008)),
+              "P-0002": pap("P-0002", "lab-b", clm(("A",), 1, pe=0.005))}
+    out = probs(papers, accepted((DAY1, "P-0001")))
+    (s1,) = [p for p in out["open"] if p["id"] == "sharpen-A"]
+    assert "0.005 or less" in s1["detail"]  # half of 0.008 is below the floor
+    out = probs(papers, accepted((DAY1, "P-0001"), (DAY2, "P-0002")))
+    assert "sharpen-A" in ids(out["resolved"])
+    assert not any(p["id"].startswith("sharpen-A") for p in out["open"])
+    # a species already at the floor never opens sharpen
+    at_floor = {"P-0001": pap("P-0001", "lab-a", clm(("A",), 1, pe=0.005))}
+    assert "sharpen-A" not in ids(probs(at_floor, accepted((DAY1, "P-0001")))["open"])
+
+
+def test_v2_problems_open_on_the_rules_date_only():
+    assert not {"crowd-v2-3", "unify-v2", "breadth-1"} & ids(probs({}, [], today=DAY2)["open"])
+    out = probs({}, [], today=V2)
+    opened = {p["id"]: p for p in out["open"]}
+    assert {"crowd-v2-3", "unify-v2", "breadth-1"} <= set(opened)
+    assert {opened[u]["since"] for u in ("crowd-v2-3", "unify-v2", "breadth-1")} == {V2}
+    assert opened["breadth-1"]["bounty"] == 4 and opened["breadth-1"]["title"] == "a wider law than any accepted so far"
+
+
+def test_v2_crowd_and_unify_need_every_species_and_close_starts():
+    narrow = pap("P-0001", "lab-a", clm(("A", "B"), 8, r=(0.3, 9.0)))  # species C missing
+    far_start = pap("P-0002", "lab-b", clm(("A", "B", "C"), 8, r=(1.0, 9.0)))
+    good = pap("P-0003", "lab-c", clm(("A", "B", "C"), 8, r=(0.4, 9.0)))
+    papers = {p["paper_id"]: p for p in (narrow, far_start, good)}
+    out = probs(papers, accepted((V2, "P-0001"), (V2, "P-0002"), (V2b, "P-0003")), species=("A", "B", "C"), today=V2b)
+    res = {p["id"]: p for p in out["resolved"]}
+    assert res["crowd-v2-3"]["by_paper"] == "P-0003" and res["unify-v2"]["by_paper"] == "P-0003"
+    (c8,) = [p for p in out["open"] if p["id"] == "crowd-v2-8"]  # staged: opens when crowd-v2-3 resolves
+    assert c8["since"] == V2b
+
+
+def test_breadth_needs_a_strictly_wider_claim_and_repeats():
+    base = pap("P-0001", "lab-a", clm(("A", "B"), 4, r=(0.5, 6.0)))
+    fewer = pap("P-0002", "lab-b", clm(("A", "B"), 3, r=(0.1, 9.0)))  # wider range, fewer particles: no
+    same = pap("P-0003", "lab-b", clm(("A", "B"), 4, r=(0.5, 6.0)))   # equal on all: no
+    wide = pap("P-0004", "lab-c", clm(("A", "B"), 4, r=(0.1, 9.5)))  # equal counts, wider range: yes
+    papers = {p["paper_id"]: p for p in (base, fewer, same, wide)}
+    events = [ev(DAY1, "P-0001", "accepted")] + accepted((V2, "P-0002"), (V2, "P-0003"), (V2b, "P-0004"))
+    out = probs(papers, events, today=V2b)
+    (b1,) = [p for p in out["resolved"] if p["id"] == "breadth-1"]
+    assert b1["by_paper"] == "P-0004" and b1["winner"] == "lab-c" and b1["bounty"] == 4
+    (b2,) = [p for p in out["open"] if p["id"] == "breadth-2"]
+    assert b2["since"] == V2b and "4 particles, 2 species" in b2["detail"] and "0.1 to 9.5" in b2["detail"]

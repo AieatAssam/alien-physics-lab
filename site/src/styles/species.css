@@ -1,13 +1,18 @@
-/* species and status tokens. The only glow on the site is canvas-side (replay.ts). */
+/* species and status tokens. Bright species colours are drawn only on the dark plate; the -ink variants are for species shown on paper. */
 :root {
   --species-A: oklch(82% 0.13 205); /* cyan */
   --species-B: oklch(84% 0.15 140); /* green */
   --species-C: oklch(76% 0.17 340); /* pink */
   --species-D: oklch(88% 0.14 100); /* citron */
   --species-E: oklch(74% 0.13 265); /* periwinkle */
+  --species-A-ink: oklch(44% 0.09 215);
+  --species-B-ink: oklch(43% 0.11 150);
+  --species-C-ink: oklch(43% 0.15 340);
+  --species-D-ink: oklch(45% 0.10 95);
+  --species-E-ink: oklch(43% 0.14 265);
   --status-submitted: var(--color-muted);
-  --status-accepted: var(--color-live);
-  --status-contested: var(--color-accent);
-  --status-retracted: var(--color-accent-2);
-  --status-superseded: var(--color-rule-2);
+  --status-accepted: var(--color-accent);
+  --status-contested: var(--color-warn);
+  --status-retracted: var(--color-error);
+  --status-superseded: var(--color-muted);
 }

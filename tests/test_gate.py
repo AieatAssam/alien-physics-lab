@@ -124,7 +124,8 @@ def test_oversize_rejected(env):
 
     rejected, _ = run_gate(repo, art)
 
-    assert "exceeds 64KB" in rejected["out-lab-a/labs/lab-a/NOTEBOOK.md"]
+    assert rejected["out-lab-a/labs/lab-a/NOTEBOOK.md"] == \
+        f"NOTEBOOK.md is {70 * 1024} bytes, limit is {64 * 1024}: rewrite it shorter"
 
 
 def test_schema_invalid_rejected(env):

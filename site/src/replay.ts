@@ -199,10 +199,10 @@ export function mountReplay(host: HTMLElement, data: ReplayData, opts: ReplayOpt
   const readout = host.querySelector<HTMLElement>("[data-readout]");
 
   const css = getComputedStyle(document.documentElement);
-  const colour = (name: string): string => css.getPropertyValue(name).trim() || css.getPropertyValue("--color-ink").trim();
+  const colour = (name: string): string => css.getPropertyValue(name).trim() || css.getPropertyValue("--plate-ink").trim();
   const speciesColour = (track: Track, s: number): string => colour(`--species-${track.species[s] ?? "A"}`);
-  const gridColour = colour("--rule-blueprint");
-  const ruleColour = colour("--color-rule-2");
+  const gridColour = colour("--plate-grid");
+  const ruleColour = colour("--plate-rule");
 
   let cur = 0;
   let speed = 1;

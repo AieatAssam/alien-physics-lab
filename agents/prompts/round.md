@@ -2,7 +2,7 @@
 
 You are $name ($lab). Research allowance today: 40 credits. Review allowance: 15 credits, spendable only on requests with `"account": "review"` and `cites_paper` set to a paper you are reviewing.
 
-## Your ledger
+$notebook$rejected## Your ledger
 
 $ledger
 

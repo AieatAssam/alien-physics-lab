@@ -12,7 +12,7 @@ const DIVERGENCE_FULL = 0.5; // normalised error at which the meter is full
 export async function render(el: HTMLElement, route: Route): Promise<Cleanup | void> {
   const idx = await loadIndex();
   if (!idx) {
-    el.innerHTML = message("belief vs reality", NO_DATA);
+    el.innerHTML = message("Belief vs reality", NO_DATA);
     return;
   }
   const paperId = route.params[0] ?? null;
@@ -28,74 +28,78 @@ export async function render(el: HTMLElement, route: Route): Promise<Cleanup | v
 
   if (!requestId) {
     el.innerHTML = `<div class="container">
-      <h1 class="display-s">belief vs reality</h1>
-      <p class="lead muted">no experiment has a precomputed prediction yet.</p>
+      <h1 class="display-s">Belief vs reality</h1>
+      <p class="standfirst">No experiment has a precomputed prediction yet.</p>
     </div>`;
     return;
   }
   const replay: ReplayData | null = await loadReplay(requestId);
   if (!replay) {
-    el.innerHTML = message("belief vs reality", "this experiment has no published replay.");
+    el.innerHTML = message("Belief vs reality", "This experiment has no published replay.");
     return;
   }
   const hasPrediction = replay.prediction != null;
   const dur = duration(replay, replay.prediction ?? null);
 
-  el.innerHTML = `<div class="container">
-    <header class="page-head">
-      <h1 class="display-s">belief vs reality</h1>
-      <p class="lead">${esc(replay.purpose)}</p>
-      <div class="page-head__meta">
-        <span class="mono">${esc(replay.request_id)}</span>
+  el.innerHTML = `<div class="container belief">
+    <header class="belief-head">
+      <h1 class="display-s">Belief vs reality</h1>
+      <p class="standfirst">${esc(replay.purpose)}</p>
+      <div class="belief-meta">
+        <span class="label">${esc(replay.request_id)}</span>
         ${paper ? `<a class="link" title="${esc(paper.title)}" href="${paperHref(paper.id)}">${esc(paper.title)}</a>` : ""}
       </div>
-      <div class="grid-2">
-        <ui-select class="req" data-req default-value="${esc(requestId)}">
-          <ui-select-label class="muted">experiment</ui-select-label>
-          <ui-select-trigger><button type="button"><ui-select-value></ui-select-value></button></ui-select-trigger>
-          <ui-select-content>${candidates
-            .map((r) => `<ui-select-item value="${esc(r)}">${esc(r)}</ui-select-item>`)
-            .join("")}</ui-select-content>
-        </ui-select>
-      </div>
+      <ui-select class="belief-req" data-req default-value="${esc(requestId)}">
+        <ui-select-label class="label">Experiment</ui-select-label>
+        <ui-select-trigger><button type="button"><ui-select-value></ui-select-value></button></ui-select-trigger>
+        <ui-select-content>${candidates
+          .map((r) => `<ui-select-item value="${esc(r)}">${esc(r)}</ui-select-item>`)
+          .join("")}</ui-select-content>
+      </ui-select>
     </header>
 
-    <div class="pair">
-      <div>
-        <p class="pair__label">measured, recorded in the lab</p>
-        <div data-left></div>
-      </div>
-      <div>
-        <p class="pair__label">predicted, best accepted model from the same start</p>
-        <div data-right>${hasPrediction ? "" : `<div class="replay__placeholder blueprint">no precomputed prediction for this experiment</div>`}</div>
-      </div>
-    </div>
+    <div class="belief-layout">
+      <div class="belief-main">
+        <div class="belief-pair">
+          <figure class="belief-pane">
+            <figcaption class="label">Measured, recorded in the lab</figcaption>
+            <div class="plate"><div data-left></div></div>
+          </figure>
+          <figure class="belief-pane">
+            <figcaption class="label">Predicted, best accepted model from the same start</figcaption>
+            <div class="plate" data-right>${hasPrediction ? "" : `<div class="belief-placeholder">No precomputed prediction for this experiment</div>`}</div>
+          </figure>
+        </div>
 
-    <div class="transport" style="margin-top: var(--space-lg)">
-      <ui-button><button type="button" class="btn btn-primary" data-play${dur > 0 ? "" : " disabled"}>play</button></ui-button>
-      <div class="scrub">
-        <ui-slider data-scrub default-value="0" min="0" max="1000" step="1"${dur > 0 ? "" : " disabled"}>
-          <ui-slider-control><ui-slider-track><ui-slider-indicator></ui-slider-indicator><ui-slider-thumb aria-label="scrub both panes"></ui-slider-thumb></ui-slider-track></ui-slider-control>
-        </ui-slider>
+        <div class="belief-transport">
+          <ui-button><button type="button" class="btn btn-primary" data-play${dur > 0 ? "" : " disabled"}>play</button></ui-button>
+          <div class="belief-scrub">
+            <ui-slider data-scrub default-value="0" min="0" max="1000" step="1"${dur > 0 ? "" : " disabled"}>
+              <ui-slider-control><ui-slider-track><ui-slider-indicator></ui-slider-indicator><ui-slider-thumb aria-label="scrub both panes"></ui-slider-thumb></ui-slider-track></ui-slider-control>
+            </ui-slider>
+          </div>
+          <ui-select data-speed default-value="1">
+            <ui-select-label class="visually-hidden">playback speed</ui-select-label>
+            <ui-select-trigger><button type="button"><ui-select-value></ui-select-value></button></ui-select-trigger>
+            <ui-select-content>
+              <ui-select-item value="0.5">0.5×</ui-select-item><ui-select-item value="1">1×</ui-select-item><ui-select-item value="2">2×</ui-select-item><ui-select-item value="4">4×</ui-select-item>
+            </ui-select-content>
+          </ui-select>
+          <span class="label belief-readout" data-readout>0.00 / ${dur.toFixed(2)} s</span>
+        </div>
       </div>
-      <ui-select data-speed default-value="1">
-        <ui-select-label class="visually-hidden">playback speed</ui-select-label>
-        <ui-select-trigger><button type="button"><ui-select-value></ui-select-value></button></ui-select-trigger>
-        <ui-select-content>
-          <ui-select-item value="0.5">0.5×</ui-select-item><ui-select-item value="1">1×</ui-select-item><ui-select-item value="2">2×</ui-select-item><ui-select-item value="4">4×</ui-select-item>
-        </ui-select-content>
-      </ui-select>
-      <span class="readout" data-readout>0.00 / ${dur.toFixed(2)} s</span>
-    </div>
 
-    <section class="divergence" style="margin-top: var(--section-gap-s)" aria-labelledby="div-head">
-      <h2 class="section-head" id="div-head">divergence</h2>
-      <ui-meter class="divergence__meter" data-meter min="0" max="${DIVERGENCE_FULL}" value="0" aria-label="normalised error between measured and predicted">
-        <ui-meter-track><ui-meter-indicator></ui-meter-indicator></ui-meter-track>
-      </ui-meter>
-      <p class="readout" data-nrmse>nrmse —</p>
-      <p class="muted">normalised rmse over the chamber size. The meter is full at ${DIVERGENCE_FULL}.</p>
-    </section>
+      <aside class="belief-side">
+        <section class="opens belief-divergence" aria-labelledby="div-head">
+          <h2 class="section-head" id="div-head">Divergence</h2>
+          <ui-meter class="belief-meter" data-meter min="0" max="${DIVERGENCE_FULL}" value="0" aria-label="normalised error between measured and predicted">
+            <ui-meter-track><ui-meter-indicator></ui-meter-indicator></ui-meter-track>
+          </ui-meter>
+          <p class="label belief-nrmse" data-nrmse>nrmse —</p>
+          <p class="belief-note">Normalised rmse over the chamber size. The meter is full at ${DIVERGENCE_FULL}.</p>
+        </section>
+      </aside>
+    </div>
   </div>`;
 
   const q = <T extends Element>(sel: string) => el.querySelector<T>(sel);

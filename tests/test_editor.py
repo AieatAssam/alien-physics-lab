@@ -125,3 +125,30 @@ def test_predict_limits(tmp_path):
     spin.write_text("def predict(setup):\n    while True:\n        pass\n", encoding="utf-8")
     assert predict(good, {}) == []
     assert predict(spin, {}, timeout=1) is None
+
+
+def test_refused_own_run_falsifies(tmp_path):
+    repo, pred = make_repo(tmp_path)
+    add_case(repo, pred, rid("lab-b", 1), offset=None)
+    write(pred / "P-0001" / f"{rid('lab-b', 1)}.json", None)  # predict() raised: the sandbox wrote null
+    review(repo, "lab-b", "falsified", [rid("lab-b", 1)])
+    assert run(repo, pred) == "retracted"
+
+
+def test_missing_entry_falsifies_once_the_sandbox_ran_the_paper(tmp_path):
+    repo, pred = make_repo(tmp_path)
+    add_case(repo, pred, rid("lab-c", 1), offset=0.01)  # the sandbox did run P-0001
+    add_case(repo, pred, rid("lab-b", 1), offset=None)
+    review(repo, "lab-b", "falsified", [rid("lab-b", 1)])
+    assert run(repo, pred) == "retracted"
+
+
+def test_refused_run_blocks_acceptance(tmp_path):
+    repo, pred = make_repo(tmp_path)
+    rids = [rid("lab-b", n) for n in (1, 2, 3, 4)]
+    for r in rids[:3]:
+        add_case(repo, pred, r, offset=0.01)
+    add_case(repo, pred, rids[3], offset=None)
+    write(pred / "P-0001" / f"{rids[3]}.json", [])  # no matched samples: no prediction either
+    review(repo, "lab-b", "replicated", rids)
+    assert run(repo, pred) == "submitted"

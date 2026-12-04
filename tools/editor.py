@@ -4,7 +4,8 @@
 Usage: editor.py --repo DIR --date YYYY-MM-DD --predictions DIR
 
 Appends status changes, standing reviews and unsupported reviews to events.jsonl,
-rewrites reputation.json, and writes exam_papers.json for the exam scorer. A missing prediction is not a verdict: it changes nothing.
+rewrites reputation.json, and writes exam_papers.json for the exam scorer. A missing prediction is not a verdict
+unless the sandbox ran the paper: then an in-domain run of the reviewer's own with no prediction counts as a failed run.
 Standing reviews are sticky, so a transient sandbox failure cannot demote a paper.
 """
 import argparse
@@ -19,6 +20,11 @@ MARGIN = 3.0
 MIN_REPLICATIONS = 3
 DEFAULT_SIDE = 10.0
 SHARPEN_LEVELS = 3
+# Sharpen targets stop here: below ~0.005 the measured error is noise, so a smaller target only rewards narrower domains.
+NOISE_FLOOR = 0.005
+# Problems opened on or after this date use the stricter crowd/unify rules; breadth and the v2 crowd/unify open then.
+RULES_V2_FROM = "2026-12-04"
+CROWD_V2 = (("crowd-v2-3", "how three particles move together", 2, 3), ("crowd-v2-8", "a crowd of eight", 3, 8))
 # (id, title, bounty, max_particles needed); each opens when the previous one resolves
 CROWD = (("crowd-3", "how three particles move together", 2, 3), ("crowd-8", "a crowd of eight", 3, 8),
          ("crowd-16", "a full chamber", 4, 16))
@@ -62,21 +68,30 @@ def traj_error(pred, truth, side):
     return math.sqrt(sum(sq) / len(sq)) / side if sq else None
 
 
-def rows_for(repo, pred_dir, paper, rids, side):
-    """(rid, predicted_error or None if off-domain, error or None if no prediction or result)."""
+def rows_for(repo, pred_dir, paper, rids, side, reviewer=None):
+    """(rid, predicted_error or None if off-domain, error or None if no prediction or result).
+
+    An in-domain run of the reviewer's own that the model gave no usable prediction for (null, unmatched samples,
+    or no file although the sandbox ran this paper) has error inf: a refused run fails, it is not skipped.
+    """
     rows = []
+    ran = (Path(pred_dir) / paper["paper_id"]).is_dir()
     for rid in rids:
         pe = err = None
         req, res = repo / "requests" / f"{rid}.json", repo / "results" / f"{rid}.json"
         pred = pred_path(pred_dir, paper["paper_id"], rid)
-        if req.exists() and res.exists() and pred.exists() and read(res).get("status") == "ok":
-            setup = read(req)["setup"]
-            claim = next((c for c in paper["claims"] if in_domain(c["domain"], setup)), None)
+        if req.exists() and res.exists() and read(res).get("status") == "ok":
+            request = read(req)
+            claim = next((c for c in paper["claims"] if in_domain(c["domain"], request["setup"])), None)
             pe = claim["predicted_error"] if claim else None
-            try:
-                err = traj_error(read(pred), read(res)["samples"], side)
-            except (KeyError, TypeError, ValueError, AttributeError):
-                err = None
+            if pred.exists():
+                try:
+                    err = traj_error(read(pred), read(res)["samples"], side)
+                except (KeyError, TypeError, ValueError, AttributeError):
+                    err = None
+            own = request.get("lab", rid.split("/")[2] if rid.count("/") >= 2 else None) == reviewer
+            if err is None and pe and own and (pred.exists() or ran):
+                err = math.inf
         rows.append((rid, pe, err))
     return rows
 
@@ -86,7 +101,8 @@ def stands(verdict, rows, own):
         return bool(rows) and all(pe and err is not None and err > MARGIN * pe for _, pe, err in rows)
     if verdict == "replicated":
         ok = [rid for rid, pe, err in rows if rid not in own and pe and err is not None and err <= MARGIN * pe]
-        return len(ok) >= MIN_REPLICATIONS
+        # Acceptance guard: every in-domain cited run needs a prediction from the model.
+        return len(ok) >= MIN_REPLICATIONS and not any(pe and err == math.inf for _, pe, err in rows)
     return False
 
 
@@ -147,7 +163,7 @@ def problems(papers, events, species, today, L=DEFAULT_SIDE, reviewed=frozenset(
     unlock and settle a problem at once. reviewed: ids of papers with a file under reviews/.
     """
     first = min((e["date"] for e in events), default=today)
-    found, rules, needs, sharpen = {}, {}, {}, {}
+    found, rules, needs, sharpen, breadth = {}, {}, {}, {}, {}
     status, last_standing = {}, {}
     for s in species:
         needs[f"uncharted-{s}"] = ((s,), 1)
@@ -166,11 +182,11 @@ def problems(papers, events, species, today, L=DEFAULT_SIDE, reviewed=frozenset(
         found[pid] = {"id": pid, "kind": kind, "title": title, "detail": detail, "bounty": bounty, "since": first}
         rules[pid] = lambda paper, need=need, minp=minp: covers(paper, need, minp)
 
-    def sharpen_target(s):
-        """Half the smallest predicted_error among accepted claims covering species s, or None."""
+    def sharpen_best(s):
+        """The smallest predicted_error among accepted claims covering species s, or None."""
         errs = [c["predicted_error"] for pid, paper in papers.items() if status.get(pid) == "accepted"
                 for c in paper["claims"] if s in c["domain"]["species"] and c.get("predicted_error") is not None]
-        return 0.5 * min(errs) if errs else None
+        return min(errs) if errs else None
 
     def open_problem(uid, kind, title, detail, bounty, since, rule):
         if uid not in found:
@@ -183,9 +199,10 @@ def problems(papers, events, species, today, L=DEFAULT_SIDE, reviewed=frozenset(
                      bounty, day, lambda paper: covers(paper, (), n))
 
     def open_sharpen(s, level, day):
-        target = sharpen_target(s)
-        if target is None:
+        best = sharpen_best(s)
+        if best is None or best <= NOISE_FLOOR:
             return
+        target = max(0.5 * best, NOISE_FLOOR)
         uid = f"sharpen-{s}" if level == 1 else f"sharpen-{s}-{level}"
         open_problem(uid, "sharpen", f"sharper predictions for species {s}",
                      f"Publish an accepted claim covering species {s} with predicted_error of {target:.3g} or less.",
@@ -193,6 +210,48 @@ def problems(papers, events, species, today, L=DEFAULT_SIDE, reviewed=frozenset(
                      lambda paper: any(s in c["domain"]["species"] and c.get("predicted_error") is not None
                                        and c["predicted_error"] <= target for c in paper["claims"]))
         sharpen[uid] = (s, level)
+
+    def strict(n):
+        """v2 crowd/unify rule: one claim with every season species, max_particles >= n and close starts."""
+        return lambda paper: covers(paper, tuple(species), n, lambda d: d["r_range"][0] <= 0.05 * L)
+
+    def open_crowd_v2(i, day):
+        uid, title, bounty, n = CROWD_V2[i]
+        open_problem(uid, "crowd", title, f"Publish an accepted claim covering every species with max_particles of {n} "
+                     f"or more and r_range starting at {0.05 * L:g} or less.", bounty, day, strict(n))
+
+    def breadth_best(exclude=None):
+        """(max particles, max species count, widest r_range or None) over accepted claims."""
+        doms = [c["domain"] for pid, paper in papers.items() if status.get(pid) == "accepted" and pid != exclude
+                for c in paper["claims"]]
+        if not doms:
+            return 0, 0, None
+        return (max(d["max_particles"] for d in doms), max(len(set(d["species"])) for d in doms),
+                max((d["r_range"] for d in doms), key=lambda r: r[1] - r[0]))
+
+    def wider(paper):
+        n, sc, r = breadth_best(paper["paper_id"])
+        w = r[1] - r[0] if r else 0
+        return any(d["max_particles"] >= n and len(set(d["species"])) >= sc
+                   and (d["max_particles"] > n or len(set(d["species"])) > sc or d["r_range"][1] - d["r_range"][0] > w)
+                   for d in (c["domain"] for c in paper["claims"]))
+
+    def open_breadth(k, day):
+        n, sc, r = breadth_best()
+        now = (f"The widest accepted law so far covers up to {n} particles, {sc} species, and separations from "
+               f"{r[0]:g} to {r[1]:g}." if r else "No law has been accepted yet.")
+        open_problem(f"breadth-{k}", "breadth", "a wider law than any accepted so far",
+                     f"{now} Publish an accepted claim that covers at least as many particles and species, "
+                     "and more of at least one of particles, species or separation range.", 4, day, wider)
+        breadth[f"breadth-{k}"] = k
+
+    def open_v2(day):
+        open_crowd_v2(0, day)
+        if species:
+            open_problem("unify-v2", "unify", "one model for every species",
+                          "Publish one accepted claim covering every species of the season with max_particles of 8 "
+                          f"or more and r_range starting at {0.05 * L:g} or less.", 5, day, strict(8))
+        open_breadth(1, day)
 
     def unlock(uid, day):
         """Open the problems that the just-resolved uid unlocks; each is dated to day."""
@@ -220,12 +279,20 @@ def problems(papers, events, species, today, L=DEFAULT_SIDE, reviewed=frozenset(
                 open_problem("unify", "unify", "one model for every species",
                              "Publish one accepted claim covering every species of the season with max_particles of 3 or more.",
                              5, day, lambda paper: covers(paper, tuple(species), 3))
+        if uid == CROWD_V2[0][0]:
+            open_crowd_v2(1, day)
+        if uid in breadth:
+            open_breadth(breadth[uid] + 1, day)
         if uid in sharpen and sharpen[uid][1] < SHARPEN_LEVELS:
             s, level = sharpen[uid]
             open_sharpen(s, level + 1, day)
 
+    v2_open = False
     for ev in events:
         pid, day = ev["paper_id"], ev["date"]
+        if not v2_open and day >= RULES_V2_FROM:
+            open_v2(RULES_V2_FROM)
+            v2_open = True
         if ev.get("kind") == "standing":
             last_standing[pid] = ev["review_lab"]
         if ev.get("kind") == "unsupported" and status.get(pid, "submitted") == "submitted":
@@ -252,6 +319,9 @@ def problems(papers, events, species, today, L=DEFAULT_SIDE, reviewed=frozenset(
                 if rules[uid](papers[pid]):
                     resolve(found, uid, day, papers[pid]["lab"], pid)
                     unlock(uid, day)
+
+    if not v2_open and today >= RULES_V2_FROM:
+        open_v2(RULES_V2_FROM)
 
     # unreviewed-P: a submitted paper still without a review file two distinct dates after it was submitted.
     dates = sorted({e["date"] for e in events} | {today})
@@ -327,7 +397,7 @@ def run(repo, date, pred_dir, side=DEFAULT_SIDE):
             if rev["verdict"] not in ("falsified", "replicated"):
                 continue
             key = (pid, rev["lab"], rev["verdict"])
-            rows = rows_for(repo, pred_dir, paper, rev["evidence"], side)
+            rows = rows_for(repo, pred_dir, paper, rev["evidence"], side, rev["lab"])
             if key in sticky or stands(rev["verdict"], rows, own):
                 if key not in sticky:
                     sticky.add(key)
