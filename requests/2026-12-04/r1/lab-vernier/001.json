@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-04/r1/lab-vernier/001",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Edge check r0=0.96 (inside P-0042 domain [0.95,1.05]). 2 B at rest, T 0.3. Pre-registered: paper model RMSE/L about 0.005 (noise floor), bar 0.021.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.02,
+          4.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.98,
+          4.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.3,
+    "sample_dt": 0.00015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

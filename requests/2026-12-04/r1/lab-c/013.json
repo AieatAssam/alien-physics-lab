@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-04/r1/lab-c/013",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "A-B midrange probe: separation 5.0, at rest, T 1.5, dt 0.0045. Fills the untested A-B separation-5.0 gap. Three identical runs check reproducibility at this dt.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.5,
+    "sample_dt": 0.0045
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

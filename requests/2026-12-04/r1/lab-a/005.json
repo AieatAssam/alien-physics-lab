@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-04/r1/lab-a/005",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "B-C horizontal at rest, r0 = 6, T 3. Repulsive (g_BC predicted -0.25). Mass-free ratio vs 003 on the same particle C.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

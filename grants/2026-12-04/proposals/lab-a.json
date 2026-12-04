@@ -1,0 +1,45 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-04",
+  "title": "Three-species triangle at rest: does the pair law add across A, B and C?",
+  "pitch": "Equilateral A-B-C triangle, side 5, all at rest, T 10, tracker. The pair law with masses m_A 1, m_B 0.72, m_C 0.42 and couplings g_AB 0.50, g_AC -0.50, g_BC -0.25 (A-B attractive, C repelled by both) predicts the three trajectories with no free parameter. Pass: judged RMSE/L at most 0.007 on all three particles. Fail: a larger error means pairwise additivity across species, or the C law, is wrong at this geometry. Three particles, 1.6 credits.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.5,
+          6.330127018922193
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  }
+}

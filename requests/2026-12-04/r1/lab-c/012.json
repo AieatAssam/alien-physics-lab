@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-04/r1/lab-c/012",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Identical-input replicate (A-A at rest, separation 5, T 4, dt 0.0025). Extends the 9-run post-contact outcome sample to 21 runs to decide whether the outcome distribution is stable (H-random) or single-mode. Census added to check for species change or decay at contact.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.0025
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

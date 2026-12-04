@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-04/r1/lab-a/001",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "C-C horizontal at rest, r0 = 6, T 2. Attraction g_CC (predicted +0.28) on C, same geometry as the B-B and A-A falls. Mass-free check vs A-C: a_C(CC)/a_C(AC) = -0.56.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          2.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

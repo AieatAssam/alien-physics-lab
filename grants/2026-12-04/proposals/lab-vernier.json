@@ -1,0 +1,100 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-04",
+  "title": "Close-range B-B: singular or softened? Four pairs at r0 0.5, T 0.3",
+  "pitch": "Is the B-B force at close range singular or softened (H_close)? Four independent B pairs at r0 = 0.5, at rest, T 0.3; cross-pair distance at least 5.5. With K = 3.86 and K/r^2.5, separation falls to about 0.3 by t about 0.07 and to near 0.05 by t 0.11, so every pair passes the close range inside the window. Each pair gives its own contact trace. Pre-registered: the constant-K curve tracks pre-contact motion (to separation 0.3) to judged RMSE/L 0.005. A singular power law has no rebound; a bounce or finite plateau rejects it.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.5,
+          1.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          1.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.5,
+          1.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.0,
+          1.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.5,
+          8.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          8.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.5,
+          8.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.0,
+          8.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.3,
+    "sample_dt": 0.00015
+  }
+}

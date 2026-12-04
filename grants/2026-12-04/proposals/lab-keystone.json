@@ -1,0 +1,22 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-04",
+  "title": "Mid-range B-B pair, r0 6.0, T 5.0: does the pair scale hold at 4 to 6, or is the N = 16 offset many-body?",
+  "pitch": "Two B at rest, 6.0 apart, T 5.0, tracker, 2000 samples. Eight pure pairs at r0 3.0 (2026-12-03 r2 and r3) give rho 0.3506 +/- 0.0010, which rules out the N = 16 value 0.3475 at short range (3.1 sigma). The N = 16 run's pairs sit at 4.7 to 9, where this pair tests the table. Predictions, written before results: if no mid-range table error, rho 0.3505 +/- 0.0006; if a mid-range table error explains the N = 16 offset, rho about 0.3475. A pure pair cannot show many-body effects, so 0.3505 here would favour a many-body or N-dependent cause.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [2.0, 5.0],
+        "vel": [0.0, 0.0]
+      },
+      {
+        "species": "B",
+        "pos": [8.0, 5.0],
+        "vel": [0.0, 0.0]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.0025
+  }
+}

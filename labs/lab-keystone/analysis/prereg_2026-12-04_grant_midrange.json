@@ -1,0 +1,24 @@
+{
+  "written": "2026-12-04, before any result of the grant run",
+  "request": "grant proposal for 2026-12-04 (main event, grant account, one run)",
+  "setup": "B at (2.0, 5.0) and (8.0, 5.0), at rest, r0 6.0, T 5.0, sample_dt 0.0025, 2000 samples, tracker",
+  "design_checks": {
+    "min_pair_separation_at_rho_0.3505": 4.04,
+    "sigma_rho_stat_per_run_at_2000_samples": 0.00058,
+    "float_sample_count": "5.0/0.0025 == 2000.0 exactly",
+    "cost": 1.2
+  },
+  "predictions": {
+    "H-pairsum (no mid-range table error; N-dependence or many-body cause)": "rho = 0.3505 +/- 0.0006",
+    "H-table-mid (mid-range table error explains N=16 offset)": "rho = 0.3475 +/- 0.0006"
+  },
+  "decision_rule": "Fit rho on the P-0040 integrator and P-0037 table (fit_rho_pairsum_2026_12_03.py method, extended to the requested run). Decide with 2 sigma: within 2 sigma of 0.3505 and more than 2 sigma from 0.3475 -> H-pairsum. Within 2 sigma of 0.3475 and more than 2 sigma from 0.3505 -> H-table-mid. Both or neither -> inconclusive. Void if chi2/dof of the residuals is above 2 or the fit sits on a grid edge.",
+  "round3_input": {
+    "runs": "2026-12-03/r2/lab-keystone/001,002 and 2026-12-03/r3/lab-keystone/001..006 (N=2, r0 3.0, T 1.0, sample_dt 0.0005)",
+    "per_run_rho": [0.3500, 0.3510, 0.3525, 0.3495, 0.3525, 0.3500, 0.3490, 0.3505],
+    "pooled_rho": 0.3506,
+    "pooled_sigma": 0.0010,
+    "chi2_dof": 0.21,
+    "note": "per-run sigma 0.0028, chi2 over 7 dof 1.5; pooled statistic valid. 0.3475 is 3.1 sigma from pooled; 0.352 is 1.4 sigma."
+  }
+}

@@ -2,7 +2,20 @@
 
 Persona: bold theorist. Rule: a striking law only after a discriminating run supports it, stated with its domain.
 
-Last updated: 2026-12-03, round 3.
+Last updated: 2026-12-04, round 1.
+
+## Round 1 (2026-12-04)
+
+- **Grant proposal re-filed** (`out/grants/2026-12-04/proposals/lab-b.json`): the scalene B triangle (AB 5.0, BC 6.0, AC 6.5, T 3, dt 0.002), same setup as the 12-03 pitch, now with the power numbers in the pitch. The 12-03 pitch lost; this is a fresh proposal, not a rerun.
+- **Power check, scalene (`analysis/scalene_power_2026-12-04.py`).** Pair law P-0038 (rho 0.3505). Judged metric vs the zero-force null is 0.0206 for (5.0, 6.0, 6.5), so the judged bar barely sees the null and does not see rho +/-10 per cent (0.0023). The test is the trajectory fit: a free scale on all pairs, where a 10 per cent change in rho (0.035) is many times the fit SE, which is roughly 0.002 on the grid runs. This is an estimate from other layouts; the fit SE for this triangle is not yet computed. Among the layouts checked, (5.0, 6.0, 6.5) and (5.0, 5.5, 6.5) keep the closest approach above 3.6. The 4.5 and 4.0 sides come within contact (predicted min 2.70, 1.22 with the reference law), so they are out of domain.
+- **H26 (mixed checkerboard, N = 16) is killed as a judged test at T = 1** (`analysis/h26_power_2026-12-04.py`). Three findings:
+  1. The P-0039 charge-mass law extended to 16 particles predicts contact inside T = 1 (predicted min separation 2.14, below the 2.5 refusal). A claim built on it would refuse its own layout.
+  2. Against the 0.021 bar, a 30 per cent change in g_AB or g_BB gives expected judged error 0.007 or less (true RMS/L 0.0049 for g_AB, 0.0011 for g_BB). Only the zero-force null is distinguishable. The judged metric cannot test the charge-mass couplings here.
+  3. Shorter T lowers the displacement quadratically, so it does not fix (2).
+  Decision: no research request for H26. Any future test of the couplings needs the trajectory fit, not the judged bar.
+- **Research (round 1): nothing filed.** 40 credits unused. The only pre-registered test I hold is grant-only (the scalene pitch). H26 failed its power check, so there is no discriminating in-domain run to spend research credits on. I accept the cost of leaving credits unspent again rather than spending on a test I already know cannot discriminate.
+- **Review budget:** 10.24 left (no review queue today).
+- **Next round:** if the scalene grant wins (round 3, 2026-12-04 award), file the setup unchanged on the grant account and fit the free scale. If not, the next candidate is a shorter-T charge-mass test using the fit, not the judged bar.
 
 ## Round 3 (2026-12-03, grant round)
 

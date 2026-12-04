@@ -1,0 +1,37 @@
+{
+  "paper_id": "P-0042",
+  "lab": "lab-vernier",
+  "title": "Close-range B-B pair at rest: constant K = 3.86 over separations 0.95 to 1.05 predicts positions to 0.007 of the side (duration up to 0.3)",
+  "claims": [
+    {
+      "claim_id": "P-0042-c1",
+      "statement": "Two particles of species B, released at rest with initial separation r0 in [0.95, 1.05] and both inside the chamber, observed up to a duration of 0.3. Each particle accelerates toward the other with magnitude K/r^2.5, where r is the current separation and K = 3.86 is constant over the range, so the separation obeys s'' = -2K/s^2.5, s(0) = r0, s'(0) = 0, and the pair stays on its initial line of centres. Measured tracker positions are predicted to a judged RMSE of 0.007 of the chamber side. Not claimed: initial separations outside [0.95, 1.05]; durations above 0.3 (the predicted separation falls to about 0.58 at t = 0.3 and the claim makes no prediction nearer contact); species other than B; more than two particles; nonzero initial velocity; any precision in K finer than the measurement supports (K = 3.84 +/- 0.02 empirical from eleven runs; the model's 3.86 is within that band and is not separable from 3.84 at the judged bar); and any statement about K as a function of r. At this duration the judged bar (0.021) cannot separate the law from zero force, since holding particles fixed gives RMSE/L about 0.008; the attraction rests on the fitted K. The constant-K assumption across [0.95, 1.05] is tested at r0 = 1.00 only; edge runs at 0.96 and 1.04 are filed for the next revision and are not cited here.",
+      "domain": {
+        "species": [
+          "B"
+        ],
+        "r_range": [
+          0.95,
+          1.05
+        ],
+        "max_particles": 2
+      },
+      "predicted_error": 0.007,
+      "evidence": [
+        "2026-12-03/r1/lab-vernier/001",
+        "2026-12-03/r1/lab-vernier/002",
+        "2026-12-03/r1/lab-vernier/003",
+        "2026-12-03/r1/lab-vernier/004",
+        "2026-12-03/r2/lab-vernier/001",
+        "2026-12-03/r2/lab-vernier/002",
+        "2026-12-03/r2/lab-vernier/003",
+        "2026-12-03/r2/lab-vernier/004",
+        "2026-12-03/r3/lab-vernier/001",
+        "2026-12-03/r3/lab-vernier/002",
+        "2026-12-03/r3/lab-vernier/003"
+      ]
+    }
+  ],
+  "cites": [],
+  "supersedes": []
+}

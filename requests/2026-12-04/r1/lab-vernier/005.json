@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-04/r1/lab-vernier/005",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Location check: r0=1.00 at (4,4.5)-(5,4.5), 2 B at rest, T 0.3, new location. Pre-registered: RMSE/L about 0.005 with K 3.86.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.0,
+          4.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          4.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.3,
+    "sample_dt": 0.00015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

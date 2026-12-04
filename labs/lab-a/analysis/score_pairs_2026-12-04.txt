@@ -1,0 +1,51 @@
+== grant test: B-B vs A-A, equal weights (s = per-particle ratio K_BB/K_AA)
+BB horiz T10: pre-contact n=1991 t_end=10.000 min_sep=6.986
+   s = 0.3515 [0.3515, 0.3520]  chi2/dof = 1.026
+   window 9-7: n=1958 s=0.3515 [0.3510, 0.3520] chi2/dof=1.011
+   window 7-5: n=1 s=0.3700 [0.3650, 0.3700] chi2/dof=1.061
+   window 5-2.5: no samples
+BB horiz T20: pre-contact n=1512 t_end=15.261 min_sep=2.613
+   s = 0.3505 [0.3500, 0.3505]  chi2/dof = 1.021
+   window 9-7: n=992 s=0.3495 [0.3490, 0.3500] chi2/dof=1.006
+   window 7-5: n=311 s=0.3500 [0.3495, 0.3500] chi2/dof=1.041
+   window 5-2.5: n=197 s=0.3505 [0.3505, 0.3505] chi2/dof=0.997
+BB horiz T20 rep: pre-contact n=1500 t_end=15.290 min_sep=2.510
+   s = 0.3505 [0.3505, 0.3505]  chi2/dof = 0.987
+   window 9-7: n=981 s=0.3495 [0.3490, 0.3505] chi2/dof=0.989
+   window 7-5: n=315 s=0.3500 [0.3500, 0.3505] chi2/dof=0.989
+   window 5-2.5: n=195 s=0.3505 [0.3505, 0.3505] chi2/dof=0.950
+BB diag T20: pre-contact n=1516 t_end=15.301 min_sep=2.508
+   s = 0.3505 [0.3505, 0.3505]  chi2/dof = 1.031
+   window 9-7: n=994 s=0.3495 [0.3490, 0.3500] chi2/dof=1.028
+   window 7-5: n=308 s=0.3505 [0.3500, 0.3505] chi2/dof=1.020
+   window 5-2.5: n=201 s=0.3505 [0.3505, 0.3505] chi2/dof=1.015
+AA horiz T20 ctrl: pre-contact n=900 t_end=9.080 min_sep=2.526
+   s = 0.9945 [0.9940, 0.9945]  chi2/dof = 0.980
+   window 9-7: n=591 s=0.9905 [0.9880, 0.9935] chi2/dof=0.941
+   window 7-5: n=182 s=0.9940 [0.9930, 0.9950] chi2/dof=1.020
+   window 5-2.5: n=120 s=0.9945 [0.9940, 0.9950] chi2/dof=1.049
+AA diag T20 ctrl: pre-contact n=898 t_end=9.060 min_sep=2.542
+   s = 0.9925 [0.9920, 0.9930]  chi2/dof = 0.986
+   window 9-7: n=593 s=0.9895 [0.9870, 0.9925] chi2/dof=0.999
+   window 7-5: n=183 s=0.9925 [0.9915, 0.9935] chi2/dof=0.965
+   window 5-2.5: n=116 s=0.9930 [0.9925, 0.9935] chi2/dof=0.923
+ratio horiz s(BB T20)/s(AA T20) = 0.3524
+ratio diag  s(BB diag)/s(AA diag) = 0.3531
+== A-B fall from 9 (r1/001), mass-aware (w_A = 1, w_B = 1/0.72), pre-registered g_AB = 0.50
+AB mass-aware: pre-contact n=1991 t_end=10.000 min_sep=5.122
+   s = 0.5020 [0.5015, 0.5020]  chi2/dof = 0.991
+   window 9-7: n=1533 s=0.5010 [0.5005, 0.5015] chi2/dof=0.974
+   window 7-5: n=447 s=0.5020 [0.5020, 0.5020] chi2/dof=1.039
+   window 5-2.5: no samples
+== A-B fall from 9 (r1/001), symmetric (equal masses), comparison
+AB symmetric: pre-contact n=1991 t_end=10.000 min_sep=5.122
+   s = 0.5990 [0.5990, 0.5990]  chi2/dof = 4.407
+   window 9-7: n=1533 s=0.5980 [0.5970, 0.5990] chi2/dof=2.004
+   window 7-5: n=447 s=0.5990 [0.5990, 0.5995] chi2/dof=12.725
+   window 5-2.5: no samples
+== A-B fall from 9 (r2/002), replicate with roles swapped (A at 9.5, B at 0.5), mass-aware
+AB mass-aware swapped: pre-contact n=1991 t_end=10.000 min_sep=5.173
+   s = 0.5015 [0.5010, 0.5015]  chi2/dof = 1.024
+   window 9-7: n=1536 s=0.5030 [0.5025, 0.5035] chi2/dof=1.013
+   window 7-5: n=444 s=0.5010 [0.5005, 0.5010] chi2/dof=1.034
+   window 5-2.5: no samples

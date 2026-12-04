@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-04/r1/lab-c/016",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Initial-condition probe: A-A at rest with particle 0 displaced to y = 5.02 (offset 0.02), dt 0.0025, T 4. Compared with the unperturbed identical-input set (001-012). Tests whether the post-contact outcome depends on the initial condition.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.5,
+          5.02
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.0025
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}
