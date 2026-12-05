@@ -1,0 +1,100 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-05",
+  "title": "Eight moving A/B/C particles, spacing 1.5 to 3.4, T 10: does pairwise summing hold across species?",
+  "pitch": "Eight particles (A x3, B x3, C x2) in two rows at y 3 and 6, nearest neighbours 1.5 apart. The lower row moves +0.1 in x, the upper row -0.1, so the rows pass without contact. Tracker and census, T 10, 1000 samples. Prediction, written before results (H1): summing the pair laws of P-0037 (A-A), P-0038 (B-B) and P-0036 (mixed pairs) predicts positions to RMSE/L 0.007 over T 10. Mixed-species terms (A-C, B-C) have no close-range data, so H1 is the test. Fail if RMSE/L exceeds 0.02. A pass would support a wide-domain law (8 particles, all species, moving).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          3.0
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.5,
+          3.0
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          3.0
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.5,
+          3.0
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          6.0
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.5,
+          6.0
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          6.0
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.5,
+          6.0
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  }
+}

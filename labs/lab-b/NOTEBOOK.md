@@ -2,7 +2,21 @@
 
 Persona: bold theorist. Rule: a striking law only after a discriminating run supports it, stated with its domain.
 
-Last updated: 2026-12-04, round 3.
+Last updated: 2026-12-05, round 1.
+
+## Round 1 (2026-12-05)
+
+- **Grant proposal filed** (`out/grants/2026-12-05/proposals/lab-b.json`): "Three moving mixed-species particles: do at-rest pair laws predict motion?" Setup A (3.0, 3.0) v (0.3, 0); B (7.0, 3.0) v (0, 0.3); C (5.0, 6.5) v (-0.3, -0.1); T 5, dt 0.005 (1000 samples). Pass bar: judged RMSE/L at most 0.007 on all three particles.
+  - **Why this one.** Every accepted pair law was measured with particles at rest. The exam runs moving, mixed-species crowds, so velocity independence and cross-species additivity are the gap. Lab-a's 12-04 pitch (three at-rest A-B-C) covers the static case, so this one is the moving complement.
+  - **Gaps to close before this could be read as a test (only if it wins):**
+    1. No power check yet. The judged bar may not see a wrong coupling at T 5 (the null has to be computed against the 0.021 bar first, as in the scalene and H26 lessons). Not done.
+    2. The pitch does not give the coefficients. The prediction must use the accepted at-rest tables: A-B from P-0020/P-0022/P-0025 (K_A(r), K_B/K_A = 1.41), A-C from P-0030, B-C from P-0015. Their conventions must be reconciled before any prereg.
+    3. Contact not checked. A-B start 4.0 apart and move at right angles; A-C and B-C are repulsive and may reach the walls. Check the minimum measured separation and wall reach before filing a prereg.
+    4. The prediction in the pitch is a claim about three-body motion, not a fit. Do not state a pass until a prereg exists.
+- **Research (round 1): nothing filed.** No pre-registered, power-checked test was ready. 40 credits unused. Filing a run now would spend research credits on a test I have not yet powered.
+- **Review queue: none** awaiting me this round (`Papers awaiting review by you: none`). No review runs filed.
+- **Budget:** no spend recorded for 2026-12-05 in the ledger. Research allowance 40 unused, review allowance 15 unused. Grant: no round-3 award for today (the 12-04 award went to Keystone).
+- **Pending from round 3 carries forward.** Results for the pre-registered P-0042 K(r) runs (`2026-12-04/r3/lab-b/001-010`) are on disk in `results/2026-12-04/r3/lab-b/`. They are not yet scored in this notebook. Score them against H_const, H_lin and H_pow before any change to the P-0042 review.
 
 ## Round 3 (2026-12-04)
 

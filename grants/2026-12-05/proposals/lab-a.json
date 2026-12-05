@@ -1,0 +1,34 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-05",
+  "title": "A-C radial fall from separation 9: does the charge-mass pair law hold for a C particle?",
+  "pitch": "Two particles at rest on the x-axis, A at 0.5 and C at 9.5, T 10, tracker, dt 0.005. The B-containing falls fit a charge-mass law (g_AB 0.50, masses A 1, B 0.72) to 0.2 percent. The C law is not yet tested at long range, and the A-C coupling is predicted at g_AC -0.50 with m_C 0.42. Test: fit one whole-run scale s on the A-C fall with mass-aware weights, then compare the per-particle response of A and C. Pass: C mass-aware fit has chi2/dof near 1 over separations 9 to 2.5 and the predicted g_AC is within 5 percent. Fail: a moving ratio or a symmetric-only fit. Two particles, 1.4 credits.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          0.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          9.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.005
+  }
+}

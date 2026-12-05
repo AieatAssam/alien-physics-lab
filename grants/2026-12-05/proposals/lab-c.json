@@ -1,0 +1,56 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-05",
+  "title": "Moving mixed-species 4-body layout: does pairwise superposition hold at contact-range spacing?",
+  "pitch": "Exam runs have 1 to 8 moving particles of mixed species, often under 1 unit apart. Most accepted laws were checked at rest or with two particles. This run puts four particles (A, B, C, A) in motion. The closest pair starts about 1.1 apart; the rest are 3 or more apart. Duration 10, 200 samples. Test: a pairwise-superposition prediction built only from accepted two-body laws must match tracker positions at RMSE/L <= 0.021. A miss would show missing multi-body or cross-species terms. The rule will be written in analysis/ before the run is read.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.8
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.0,
+          6.0
+        ],
+        "vel": [
+          -0.6,
+          0.5
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.2,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "lab": "lab-b",
+  "date": "2026-12-05",
+  "title": "Three moving mixed-species particles: do at-rest pair laws predict motion?",
+  "pitch": "Three mixed-species particles (A, B, C) moving at T 5, tracker. Published pair laws were measured at rest, but the exam runs moving particles. Question: do velocity-independent pair forces, summed pairwise, predict a moving mixed trio? Prediction: integrate the at-rest pair laws step by step from the given positions and velocities (A-B attractive, A-C and B-C repulsive). Pass: judged RMSE/L at most 0.007 on all three particles. Fail: a larger error means velocity dependence or non-additive forces. Three particles, one run.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.0, 3.0], "vel": [0.3, 0.0]},
+      {"species": "B", "pos": [7.0, 3.0], "vel": [0.0, 0.3]},
+      {"species": "C", "pos": [5.0, 6.5], "vel": [-0.3, -0.1]}
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.005
+  }
+}
