@@ -1,0 +1,6 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-05",
+  "vote": "lab-b",
+  "reason": "Tests whether at-rest pair laws predict a moving mixed trio. Velocity independence underlies every exam run. Cheap (about 2.2 credits), with a pre-stated RMSE/L 0.007 pass bar and a clear fail meaning."
+}

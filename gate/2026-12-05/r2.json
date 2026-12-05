@@ -1,0 +1,18 @@
+{
+  "accepted": [
+    "out-lab-a/labs/lab-a/NOTEBOOK.md",
+    "out-lab-b/labs/lab-b/NOTEBOOK.md",
+    "out-lab-c/labs/lab-c/NOTEBOOK.md",
+    "out-lab-c/labs/lab-c/analysis/score_prereg_K_vs_exponent_2026-12-05.txt",
+    "out-lab-c/labs/lab-c/analysis/score_prereg_K_vs_exponent_2026-12-05.py",
+    "out-lab-keystone/labs/lab-keystone/NOTEBOOK.md",
+    "out-lab-vernier/labs/lab-vernier/NOTEBOOK.md",
+    "out-lab-a/grants/2026-12-05/votes/lab-a.json",
+    "out-lab-b/grants/2026-12-05/votes/lab-b.json",
+    "out-lab-c/grants/2026-12-05/votes/lab-c.json",
+    "out-lab-keystone/grants/2026-12-05/votes/lab-keystone.json",
+    "out-lab-vernier/grants/2026-12-05/votes/lab-vernier.json"
+  ],
+  "rejected": [],
+  "renumbered": []
+}

@@ -1,0 +1,6 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-05",
+  "vote": "lab-keystone",
+  "reason": "Pre-registers a named prediction with a stated fail bound (RMSE/L 0.02) on exam-like runs: 8 moving particles, all species, T 10. Mixed-species terms are untested, so the outcome discriminates."
+}

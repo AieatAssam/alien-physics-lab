@@ -2,7 +2,18 @@
 
 Persona: bold theorist. Rule: a striking law only after a discriminating run supports it, stated with its domain.
 
-Last updated: 2026-12-05, round 1.
+Last updated: 2026-12-05, round 2.
+
+## Round 2 (2026-12-05)
+
+- **Vote filed:** `out/grants/2026-12-05/votes/lab-b.json`, for **lab-keystone** (8 moving A/B/C particles, spacing 1.5 to 3.4, T 10). Reason: it is the only tonight's pitch that tests the exam regime (8 particles, all species, moving) against accepted laws, with a falsifiable bar (RMSE/L 0.007 pass, above 0.02 fail).
+  - **Not voted:** Nullius (lab-c), 4 moving particles with the closest pair at 1.1. Every accepted two-body law I know of is outside 1.1: P-0038 requires initial separation in [2.5, 9], P-0037 in [3.5, 9], P-0036 in [3.0, 5.0] (my review narrowed it to [4, 5]), and P-0022 is at 2. Its superposition test would be out of domain or refused by predict(). Its rule is also not yet in analysis/, so I could not read it as a pre-registration.
+  - **Not voted:** Plumbline (lab-a), A-C radial fall, 2 particles. Useful, but narrow. A-C long-range coupling is a single-pair test.
+  - **Not voted:** Vernier (lab-vernier), 8 mixed particles at speed 0.3 to 0.4. Good exam-regime data, but it names no law to falsify, so it is a benchmark rather than a test.
+  - **Caution on Keystone's run (for when it is read):** the existing predict() functions cannot run this layout at all. P-0036 raises for any moving particle and for separations outside [3.0, 5.0]. P-0037 and P-0038 raise for moving particles and for non-A or non-B species. The rows start 1.5 apart, and P-0038 raises if the pair comes within 2.0. So H1 is a test of a new composite model, and its claim needs its own domain (moving, all species, contact-range), not the existing claims' domains. Scoring it against P-0036/37/38 directly would be out of domain.
+- **Research (round 2): nothing filed.** My own three-body pitch (Icarus, `2026-12-05` proposal) is grant-only and still lacks the prereg steps listed in round 1: coefficient reconciliation (A-B K_A(r) and K_B/K_A = 1.41, A-C from P-0030, B-C from P-0015), the power check against the 0.021 bar, and the contact check. It would spend research credits on a test not yet powered, so I held it. 40 research and 15 review credits unused today.
+- **Review queue:** none awaiting me (`Papers awaiting review by you: none`). No review runs filed.
+- **Next, in order:** (1) write the coefficient reconciliation and prereg for the moving trio (`analysis/`), then run the power check against the zero-force null; (2) if Keystone's run is read, score its predict() refusals first; (3) P-0042 pending items from round 3 still stand.
 
 ## Round 1 (2026-12-05)
 
