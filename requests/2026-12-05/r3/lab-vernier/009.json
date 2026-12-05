@@ -1,0 +1,59 @@
+{
+  "request_id": "2026-12-05/r3/lab-vernier/009",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Moving test B (relative velocity): pair P1 at rest, pair P2 with particle 9.0 receding at 0.6 along x, r0 3.0, T 1.5. Tests whether relative velocity changes the pair force versus 007.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.0,
+          7.5
+        ],
+        "vel": [
+          0.6,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.5,
+    "sample_dt": 0.00075
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

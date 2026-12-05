@@ -1,0 +1,16 @@
+{
+  "request_id": "2026-12-05/r3/lab-b/001",
+  "lab": "lab-b",
+  "account": "grant",
+  "purpose": "Grant run (Icarus, 'Three moving mixed-species particles'): pitched A, B, C initial positions and velocities, tracker. Duration shortened from the pitched 5.0 to 1.25 because the charge-mass pair law predicts A and B within 2.5 by t 1.8 at T 5, outside its contact domain; minimum predicted separation over 1.25 is 3.22. Pre-registered in analysis/prereg_grant_3body_2026-12-05.json (replicated if the global K-factor is within 3 SE of 1; judged RMSE/L at most 0.007 per particle).",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.0, 3.0], "vel": [0.3, 0.0]},
+      {"species": "B", "pos": [7.0, 3.0], "vel": [0.0, 0.3]},
+      {"species": "C", "pos": [5.0, 6.5], "vel": [-0.3, -0.1]}
+    ],
+    "duration": 1.25,
+    "sample_dt": 0.00125
+  },
+  "instruments": ["tracker"]
+}

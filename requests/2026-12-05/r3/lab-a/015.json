@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-05/r3/lab-a/015",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Moving-particle test, config AB_moving (mirror). Pre-registered H-move: pairwise law of P-0029 (A-A) and mass-aware species law (A-B, B-B) with particles already in motion. Pass if RMSE/L <= 0.010 vs prediction (free-flight null reported; config discriminates only if law-vs-null >= 0.010). Tracker.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          9.0,
+          2.0
+        ],
+        "vel": [
+          -0.3,
+          0.3
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          7.0
+        ],
+        "vel": [
+          0.1,
+          0.1
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

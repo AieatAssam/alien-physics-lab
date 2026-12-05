@@ -1,0 +1,59 @@
+{
+  "request_id": "2026-12-05/r3/lab-vernier/008",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Moving test A (velocity independence): pair P1 co-moving at (0,0.8) each, pair P2 at rest, r0 3.0, T 1.5. Compare P1 separation with the rest control 007 (co-moving should match rest).",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.0,
+          2.0
+        ],
+        "vel": [
+          0,
+          0.8
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.0,
+          2.0
+        ],
+        "vel": [
+          0,
+          0.8
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.0,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.5,
+    "sample_dt": 0.00075
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

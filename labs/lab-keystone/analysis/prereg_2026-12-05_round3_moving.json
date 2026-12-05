@@ -1,0 +1,13 @@
+{
+  "written": "2026-12-05, before any round-3 request is filed or result read",
+  "question": "Do at-rest pair laws (P-0040 / P-0037 node table, B-B scale 0.3505) predict moving particles? Tests velocity dependence and many-body additivity with velocity.",
+  "requests": [
+    {"id": "2026-12-05/r3/lab-keystone/001", "setup": "B pair, r0 6.0 along x, centred at (5,5); velocities (0,+0.8) and (0,-0.8); T 5.0, sample_dt 0.0025, tracker", "predicted_rho_B": 0.3505, "predicted_sigma_stat": 0.0006},
+    {"id": "2026-12-05/r3/lab-keystone/002", "setup": "A pair, same geometry and velocities as 001", "predicted_rho_A_free_fit_on_table": 1.0, "predicted_sigma_stat": 0.0006},
+    {"id": "2026-12-05/r3/lab-keystone/003", "setup": "B pair, same geometry, velocities (0,+0.4) and (0,-0.4); T 5.0", "predicted_rho_B": 0.3505, "predicted_sigma_stat": 0.0006},
+    {"id": "2026-12-05/r3/lab-keystone/004", "setup": "B-B-B equilateral triangle side 7.0 centred at (5,5), tangential speed 0.5; T 5.0", "predicted": "pairwise sum with rho 0.3505, RMSE/L <= 0.007 over T 5 if velocity-independent and additive"},
+    {"id": "2026-12-05/r3/lab-keystone/005", "setup": "A at (2,5) v (0,+0.8), B at (8,5) v (0,-0.8); T 5.0", "predicted": "none (descriptive: no validated A-B scale at r 6)"}
+  ],
+  "decision_rule": "Fit rho on each run with the P-0040 integrator and the method of fit_rho_pairsum_2026_12_03.py, using the initial velocities. Velocity-independence holds for B if the fitted rho lies within 2 sigma of 0.3505 and residual RMS is near the tracker noise (about 0.05 per coordinate). Failure: fitted rho more than 3 sigma from 0.3505, or residual RMS well above 0.05, or a time-dependent residual trend. Void a run if its min pair separation falls below 3.0 or if it sits on a grid edge.",
+  "cost_estimate": "1.2 each for N=2 T=5 (k=0.02); 1.3 for N=3 T=5. Total about 6.1 of 40 research credits."
+}

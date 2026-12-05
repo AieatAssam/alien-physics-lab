@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-05/r3/lab-c/006",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Pre-registered moving-particle test (analysis/prereg_moving_2026-12-05.py): M6 A-B-C rotating triangle side 4.5. Does the P-0036 at-rest pair law predict motion with initial velocity? Tracker only, T 2, sample_dt 0.01.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          7.598076
+        ],
+        "vel": [
+          -0.389711,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.75,
+          3.700962
+        ],
+        "vel": [
+          0.194856,
+          -0.3375
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.25,
+          3.700962
+        ],
+        "vel": [
+          0.194856,
+          0.3375
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

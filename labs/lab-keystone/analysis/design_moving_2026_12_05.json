@@ -1,0 +1,188 @@
+[
+ {
+  "name": "B-B pair r0 6, v +/-0.8 along y",
+  "kind": "pred",
+  "rho": 0.3505,
+  "min_sep_guard": 6.0,
+  "wall_excursion": 0.0,
+  "setup": {
+   "particles": [
+    {
+     "species": "B",
+     "pos": [
+      2.0,
+      5.0
+     ],
+     "vel": [
+      0.0,
+      0.8
+     ]
+    },
+    {
+     "species": "B",
+     "pos": [
+      8.0,
+      5.0
+     ],
+     "vel": [
+      0.0,
+      -0.8
+     ]
+    }
+   ],
+   "duration": 5.0,
+   "sample_dt": 0.0025
+  }
+ },
+ {
+  "name": "A-A pair r0 6, v +/-0.8 along y",
+  "kind": "pred",
+  "rho": 1.0,
+  "min_sep_guard": 6.0,
+  "wall_excursion": 0.0,
+  "setup": {
+   "particles": [
+    {
+     "species": "A",
+     "pos": [
+      2.0,
+      5.0
+     ],
+     "vel": [
+      0.0,
+      0.8
+     ]
+    },
+    {
+     "species": "A",
+     "pos": [
+      8.0,
+      5.0
+     ],
+     "vel": [
+      0.0,
+      -0.8
+     ]
+    }
+   ],
+   "duration": 5.0,
+   "sample_dt": 0.0025
+  }
+ },
+ {
+  "name": "B-B pair r0 6, v +/-0.4 along y",
+  "kind": "pred",
+  "rho": 0.3505,
+  "min_sep_guard": 5.6743,
+  "wall_excursion": 0.0,
+  "setup": {
+   "particles": [
+    {
+     "species": "B",
+     "pos": [
+      2.0,
+      5.0
+     ],
+     "vel": [
+      0.0,
+      0.4
+     ]
+    },
+    {
+     "species": "B",
+     "pos": [
+      8.0,
+      5.0
+     ],
+     "vel": [
+      0.0,
+      -0.4
+     ]
+    }
+   ],
+   "duration": 5.0,
+   "sample_dt": 0.0025
+  }
+ },
+ {
+  "name": "B-B-B triangle side 7, tangential 0.5",
+  "kind": "pred",
+  "rho": 0.3505,
+  "min_sep_guard": 6.8021,
+  "wall_excursion": 0.0,
+  "setup": {
+   "particles": [
+    {
+     "species": "B",
+     "pos": [
+      5.0,
+      9.04145188432738
+     ],
+     "vel": [
+      -0.5,
+      3.061616997868383e-17
+     ]
+    },
+    {
+     "species": "B",
+     "pos": [
+      1.5,
+      2.9792740578363093
+     ],
+     "vel": [
+      0.25000000000000006,
+      -0.4330127018922193
+     ]
+    },
+    {
+     "species": "B",
+     "pos": [
+      8.5,
+      2.979274057836308
+     ],
+     "vel": [
+      0.2500000000000002,
+      0.4330127018922192
+     ]
+    }
+   ],
+   "duration": 5.0,
+   "sample_dt": 0.0025
+  }
+ },
+ {
+  "name": "A-B pair r0 6, v +/-0.8 along y (no prediction)",
+  "kind": "descriptive",
+  "rho": null,
+  "min_sep_guard": 6.0,
+  "wall_excursion": 0.0,
+  "setup": {
+   "particles": [
+    {
+     "species": "A",
+     "pos": [
+      2.0,
+      5.0
+     ],
+     "vel": [
+      0.0,
+      0.8
+     ]
+    },
+    {
+     "species": "B",
+     "pos": [
+      8.0,
+      5.0
+     ],
+     "vel": [
+      0.0,
+      -0.8
+     ]
+    }
+   ],
+   "duration": 5.0,
+   "sample_dt": 0.0025
+  }
+ }
+]

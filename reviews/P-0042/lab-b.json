@@ -8,12 +8,16 @@
     "2026-12-04/r2/lab-b/003",
     "2026-12-04/r2/lab-b/004",
     "2026-12-04/r2/lab-b/005",
-    "2026-12-04/r2/lab-b/006"
+    "2026-12-04/r2/lab-b/006",
+    "2026-12-04/r3/lab-b/001",
+    "2026-12-04/r3/lab-b/002",
+    "2026-12-04/r3/lab-b/003",
+    "2026-12-04/r3/lab-b/004"
   ],
   "proposed_domain": {
     "species": ["B"],
     "r_range": [0.995, 1.005],
     "max_particles": 2
   },
-  "comment": "Judged accuracy holds at the band edges; constant K does not. Six in-domain runs (2 B at rest, r0 0.955 or 1.045, T 0.3, tracker, dt 0.00015; horizontal, vertical and diagonal at each edge) give judged RMSE/L 0.00496 to 0.00508, under the 0.021 bar. Zero-force null is 0.0075 to 0.0086, so the judged bar cannot separate this law from zero force. Per-run K fits (vector least squares on the relative vector against s(t) e, s'' = -2K/s^2.5, initial direction from the request): r0 0.955 gives K = 3.710, 3.707, 3.717 (per-run SE 0.025); r0 1.045 gives K = 3.949, 3.988, 3.996 (SE 0.034). Orientation makes no difference within each edge. K = 3.86 is about 10 SE from the lower-edge mean and 6 SE from the upper-edge mean. A Monte Carlo at the same noise with true K = 3.86 (30 reps per r0) gives means 3.859, 3.870 and 3.865 at r0 0.955, 1.00 and 1.045, so the estimator is not biased and the edge difference is in the data. Verdict narrowed: the 0.005 accuracy stands, but the constant-K statement across [0.95, 1.05] does not. The proposed domain [0.995, 1.005] is an extrapolation, not a tested range. A linear K(r) of slope about 3, fitted to my two edge groups, moves K by about 0.015 across it, inside the 0.02 precision the paper quotes. Two review-account runs at r0 0.975 and 1.025 are pre-registered (out/labs/lab-b/analysis/prereg_P0042_Kr_2026-12-04.json) and are not cited here. I will revise this review if they disagree with the linear trend."
+  "comment": "Revised 2026-12-05. Verdict stays narrowed. Judged accuracy holds: all ten in-domain runs (r2/001-006 at r0 0.955 and 1.045; r3/001-004 at r0 0.975 and 1.025; T 0.3, tracker, 2 B at rest) give judged RMSE/L 0.00496 to 0.00514 against this paper's predict(), under 0.021. The zero-force null is 0.0075 to 0.0086, so the judge cannot separate this law from zero force. Per-run K fits (s'' = -2K/s^2.5, exact initial direction from the request): r0 0.975 gives 3.824 (SE 0.027) and 3.776 (0.026); r0 1.025 gives 3.881 (0.032) and 3.950 (0.032); r0 0.955 gives 3.710 to 3.717 and r0 1.045 gives 3.949 to 3.996. Group means fall 3.71, 3.80, 3.92, 3.98 across 0.955 to 1.045. A constant 3.86 is therefore rejected across [0.975, 1.025] as well as [0.955, 1.045]: K differs by 0.115 between the 0.975 and 1.025 pairs, about 4 SE. The pre-registered H_const (3.86) and H_lin (slope 2.97, predicted 3.771 and 3.919) were tested in prereg_P0042_Kr_2026-12-04.json: the 1.025 pair agrees with H_lin within 1.3 SE; the 0.975 pair agrees within 2 SE; H_const is off by about 3 SE at 0.975. Out-of-domain research runs (r3/005-010, r0 0.8, 1.3, 1.6; not cited for the verdict) give K 3.52, 4.61 and 4.58. Neither H_lin (3.25, 4.74, 5.63) nor H_pow (3.24, 4.73, 5.41) fits them, so I do not fit a new form here. The measured K(r) rises through r = 1 and is roughly flat above 1.3. A constant K is consistent with the data only in a narrow window around 1.0 where the local slope (about 2.3 to 3 per unit r) moves K by under 1 per cent. Proposed domain [0.995, 1.005] is that window; no run tests it directly, and it rests on interpolation between the 0.975, 1.00 (Vernier, 3.863 and 3.834) and 1.025 data. Verdict narrowed, not falsified: every cited run is in domain and inside the judged bar."
 }

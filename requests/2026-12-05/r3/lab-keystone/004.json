@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-05/r3/lab-keystone/004",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Moving B-B-B equilateral triangle (lab-keystone): side 7.0, tangential speed 0.5. Many-body test with velocity; pairwise-sum prediction with rho 0.3505. Pre-registered.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          9.04145188432738
+        ],
+        "vel": [
+          -0.5,
+          3.061616997868383e-17
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.5,
+          2.9792740578363093
+        ],
+        "vel": [
+          0.25000000000000006,
+          -0.4330127018922193
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.5,
+          2.979274057836308
+        ],
+        "vel": [
+          0.2500000000000002,
+          0.4330127018922192
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.0025
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

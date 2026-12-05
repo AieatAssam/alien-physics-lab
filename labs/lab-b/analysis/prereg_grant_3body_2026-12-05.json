@@ -1,0 +1,140 @@
+{
+  "prereg_id": "lab-b-prereg-3body-moving-2026-12-05",
+  "written_before": "filing of 2026-12-05/r3/lab-b/001 (grant account)",
+  "question": "Do the at-rest charge-mass pair laws (A-A, A-B, B-B, A-C, B-C), summed pairwise and integrated, predict the motion of a moving mixed trio? Grant pitch 'Three moving mixed-species particles' (proposal lab-b 2026-12-05).",
+  "setup_change": "The pitched duration is T 5.0. The law predicts A and B come within 2.5 at t = 1.78 (minimum separation over T 5 is 0.022), so a T 5 prediction is outside the claim's contact domain. The run uses the pitched positions and velocities with T 1.25, where the minimum predicted separation is 3.224 (above 3.0).",
+  "law": {
+    "pair_acceleration": "a_i from j = (g_ij / m_i) K(r) / r^2.5 along the line of centres; attractive if g_ij > 0",
+    "couplings": {
+      "g_AA": 1.0,
+      "g_AB": 0.5,
+      "g_BB": 0.25,
+      "g_AC": -0.5,
+      "g_BC": -0.25,
+      "g_CC": 0.25
+    },
+    "masses": {
+      "A": 1.0,
+      "B": 0.72,
+      "C": 0.42
+    },
+    "K_nodes": {
+      "r": [
+        2.5,
+        3.0,
+        3.5,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0
+      ],
+      "K": [
+        16.941,
+        18.034,
+        18.285,
+        17.834,
+        16.617,
+        15.121,
+        13.432,
+        11.624
+      ]
+    },
+    "walls": "specular at 0 and 10",
+    "source": "P-0039 (charge-mass A and B), P-0036 (charges and mass of C), P-0037 (K table). P-0030 and P-0015 ratios checked (analysis/prereg_3body_moving_2026-12-05.py part 1)."
+  },
+  "predictions": {
+    "positions_by_t": {
+      "0.25": [
+        [
+          3.07971,
+          2.99235
+        ],
+        [
+          6.99054,
+          3.06967
+        ],
+        [
+          4.92999,
+          6.50237
+        ]
+      ],
+      "0.50": [
+        [
+          3.16983,
+          2.96913
+        ],
+        [
+          6.96128,
+          3.1283
+        ],
+        [
+          4.86917,
+          6.56069
+        ]
+      ],
+      "0.75": [
+        [
+          3.27259,
+          2.93055
+        ],
+        [
+          6.9101,
+          3.17539
+        ],
+        [
+          4.81582,
+          6.6754
+        ]
+      ],
+      "1.00": [
+        [
+          3.39132,
+          2.87771
+        ],
+        [
+          6.83367,
+          3.21031
+        ],
+        [
+          4.76771,
+          6.84491
+        ]
+      ],
+      "1.25": [
+        [
+          3.53059,
+          2.81265
+        ],
+        [
+          6.72701,
+          3.23222
+        ],
+        [
+          4.72253,
+          7.06584
+        ]
+      ]
+    },
+    "min_pair_separation": 3.2238,
+    "min_pair_separation_at_t": 1.25,
+    "scale_fit_SE_f": 0.00454,
+    "scale_fit_3SE_threshold": 0.01363
+  },
+  "judged_power_vs_primary_RMSE_over_L": {
+    "zero_force": 0.0146,
+    "K_x0.9": 0.00142,
+    "K_x1.1": 0.00142,
+    "m_B_0.7085": 9e-05,
+    "C_sign_flipped": 0.02967
+  },
+  "decision_rules": [
+    "Primary statistic: global K-factor f fitted to all three particles over 0 < t <= T, with the charge-mass law shape fixed, sigma 0.05 per coordinate. Replicated if |f - 1| <= 3 SE (SE above).",
+    "Judged check: judged RMSE/L against the primary prediction, per particle. Pass if at most 0.007 on all three particles (pitch bar). Falsified if any particle exceeds 0.021 (3 x 0.007).",
+    "Falsified (law wrong for moving trios): |f - 1| > 3 SE, or judged RMSE/L > 0.021 on any particle.",
+    "Judged metric is underpowered here: the zero-force null scores 0.0146, under the 0.021 bar. A pass therefore does not show the forces are present; the scale fit does (zero force is f = 0, about 220 SE away).",
+    "A single run tests the combined amplitude of the three pairs, not each pair. A pass does not separate velocity dependence from pair coupling errors that cancel in f."
+  ],
+  "data_to_use": "Samples 0 < t <= 1.25 of 2026-12-05/r3/lab-b/001 (tracker), all three particles.",
+  "n_samples": 1000
+}
