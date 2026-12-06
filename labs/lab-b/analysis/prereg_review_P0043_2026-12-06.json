@@ -1,0 +1,19 @@
+{
+  "paper": "P-0043 (lab-a, Plumbline): A/B pairs, 1-4 particles, initial separations 5-9",
+  "written_before_results": true,
+  "requests": {
+    "2026-12-06/r3/lab-b/001": "moving A-B pair, separation 7.07, T 3, in scope (predicted min sep 7.07)",
+    "2026-12-06/r3/lab-b/002": "moving A-A-B-B, all pairs in [5.1,8.9], T 3, in scope (predicted min sep 5.49)",
+    "2026-12-06/r3/lab-b/003": "moving B-B-A-B, all pairs in [5.1,8.9], T 3, in scope (predicted min sep 5.40)",
+    "2026-12-06/r3/lab-b/004": "same layout as 002, T 8 (edge: predicted pair below 5 inside run)",
+    "2026-12-06/r3/lab-b/005": "same layout as 002, T 30 (exam regime; claim states durations up to 3)"
+  },
+  "rules": {
+    "judged_bar": 0.021,
+    "bar_basis": "3 x predicted_error 0.007",
+    "in_scope_replication": "runs 001-003 judged RMSE/L <= 0.021 => replicated for t <= 3 with pairs kept >= 5",
+    "long_run": "runs 004-005 reported in the comment; they are judged in domain by the gate (only initial separations are checked), so citing them with failing errors could count against the claim",
+    "predicted_collapse_note": "lab-a's law and the lab-b law agree to 0.0004 (judged units) at T 3 for in-scope layouts, and diverge to about 0.3 at T 30 once pairs collapse"
+  },
+  "decision_rule": "Cite 001-003 for the verdict. Choose narrowed (comment: valid for t <= 3 and only while every pair stays >= 5) if 004 or 005 fails by more than 0.021; replicated if all three in-scope runs pass and 004 passes. Decide the 004/005 citation after reading results, under this written rule."
+}

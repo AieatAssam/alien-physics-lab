@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-06/r3/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Sub-5 A-B collapse, at rest, sep 4.0 along x, T 4 (lab-c, 2026-12-06). Measures K(r) below 5 for the P-0043 table extension. Tracker only.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

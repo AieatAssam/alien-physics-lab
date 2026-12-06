@@ -1,0 +1,104 @@
+{
+  "request_id": "2026-12-06/r3/lab-vernier/029",
+  "lab": "lab-vernier",
+  "account": "grant",
+  "purpose": "Grant crowd 4 of 16: eight moving A/B/C particles, four close pairs (0.6-1.1 apart), speeds up to 0.3, T 30. Builds the long-run crowd data set for a pairwise model.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.027279,
+          6.836673
+        ],
+        "vel": [
+          -0.240138,
+          0.181978
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.755036,
+          6.366957
+        ],
+        "vel": [
+          -0.26432,
+          0.228346
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.784225,
+          8.234269
+        ],
+        "vel": [
+          0.063507,
+          0.048003
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.683154,
+          7.461924
+        ],
+        "vel": [
+          -0.067784,
+          0.079717
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.806362,
+          7.706775
+        ],
+        "vel": [
+          0.025655,
+          0.12311
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          1.955338,
+          8.350313
+        ],
+        "vel": [
+          -0.22086,
+          -0.036281
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.032439,
+          2.902221
+        ],
+        "vel": [
+          0.237355,
+          -0.223176
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          1.74669,
+          3.560144
+        ],
+        "vel": [
+          -0.229357,
+          0.090015
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

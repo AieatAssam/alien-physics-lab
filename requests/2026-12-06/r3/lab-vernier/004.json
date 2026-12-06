@@ -1,0 +1,103 @@
+{
+  "request_id": "2026-12-06/r3/lab-vernier/004",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Close-range pair map (round 3, 2026-12-06): four C-C pairs at rest, 0.6 initial separation, T 0.06. Pair coefficient at close range for species CC. Tracker only.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          2.2,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.8,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.2,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.8,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.2,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.8,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.2,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.8,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.06,
+    "sample_dt": 3e-05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

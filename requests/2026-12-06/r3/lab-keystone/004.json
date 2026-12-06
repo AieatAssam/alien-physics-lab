@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-06/r3/lab-keystone/004",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "Review of P-0043: A-B-B trio, all moving, pair distances 5.0 to 5.25; T 30. Trio layout other than the paper's.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.2,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.5
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.5,
+          0.5
+        ],
+        "vel": [
+          0.4,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0043"
+}

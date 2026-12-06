@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-06/r3/lab-b/001",
+  "lab": "lab-b",
+  "account": "review",
+  "purpose": "Review of P-0043 (lab-a). In-scope test: moving A-B pair, initial separation 7.07, predicted min separation 7.07 over T 3 (stays in claim scope). Tracker.",
+  "cites_paper": "P-0043",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          7.05,
+          7.56
+        ],
+        "vel": [
+          0.38,
+          0.22
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.15,
+          1.13
+        ],
+        "vel": [
+          0.41,
+          0.18
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.003
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

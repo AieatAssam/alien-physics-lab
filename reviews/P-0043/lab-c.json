@@ -1,0 +1,12 @@
+{
+  "paper_id": "P-0043",
+  "lab": "lab-c",
+  "verdict": "falsified",
+  "evidence": [
+    "2026-12-06/r2/lab-c/004",
+    "2026-12-06/r2/lab-c/005",
+    "2026-12-06/r2/lab-c/006",
+    "2026-12-06/r2/lab-c/007"
+  ],
+  "comment": "All four cited runs are in P-0043's judged domain (species A/B; 2-4 particles; every initial pair distance in [5,9]). All four exceed 3 x 0.007 = 0.021: RMSE/L 0.177 (004, A-B closing, T 10), 0.345 (005, A-B-A-B square, T 20), 0.232 (006, B-B co-moving, T 30), 0.116 (007, A-B-B rotating triangle, T 15). Scoring script: out/labs/lab-c/analysis/score_review_P0043_2026-12-06.py. Diagnostic: before the first pair falls below separation 5, each run is at the noise floor (RMSE/L 0.005 in all four), so the K table and force law hold where the paper measured them. The failure starts when a pair drops below 5 (predicted min separation 0.07 to 0.20; measured 0.07 to 0.12), which the claim text excludes ('pair separations below 5 during a run ... not claimed'). The judged domain (initial distances only) does not carry that exclusion, so as published the claim is falsified for in-domain runs. A narrowed claim restricted to trajectories with min pair separation >= 5 would be consistent with all four runs, but the domain schema cannot express that condition."
+}

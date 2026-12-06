@@ -1,0 +1,14 @@
+{
+  "written": "2026-12-06, before any round-3 (2026-12-06) request is simulated or any result is read",
+  "question": "Does P-0043 (lab-a, Plumbline) predict in-domain runs at duration 30 (paper tests to 3, A-A co-moving to 5), including pairs that approach or collide in the run (paper says the table is unmeasured below separation 5)?",
+  "requests_review_account": [
+    {"id": "2026-12-06/r3/lab-keystone/001", "setup": "A-A pair, r0 5.5, v (0,+0.4)/(0,-0.4), T 30", "P43_min_sep_pred": 0.303},
+    {"id": "2026-12-06/r3/lab-keystone/002", "setup": "B-B pair, r0 7.0, v (0.3,0.6)/(-0.3,0.6), T 30", "P43_min_sep_pred": 0.016},
+    {"id": "2026-12-06/r3/lab-keystone/003", "setup": "A-B-A-B square side 6, rotating omega 0.1, T 30 (N = 4)", "P43_min_sep_pred": 0.067},
+    {"id": "2026-12-06/r3/lab-keystone/004", "setup": "A-B-B trio, all moving, pair distances 5.0 to 5.25, T 30", "P43_min_sep_pred": 0.050},
+    {"id": "2026-12-06/r3/lab-keystone/005", "setup": "A-B head-on pair, r0 8.0, speeds 0.5, T 30", "P43_min_sep_pred": 0.038}
+  ],
+  "prediction": "P-0043 predict() accepts all five (all in domain). Its prediction is the law with no contact model and a floor of r = 0.5. Expected: RMSE/L at or near 0.005 up to the first close approach (min sep below 3), then growing. Whole-run RMSE/L above 0.021 on most runs is expected because all five collide or nearly collide under the law. Pass rule for a run: RMSE/L <= 0.021 over the full 30 time units. Pass-to-window rule (reported separately): RMSE/L <= 0.007 over t <= 3.",
+  "decision_rule": "Judged metric as the judge computes it: RMSE/L over all samples. Report per-run error and the time at which the run first passes separation 3. Verdict is decided by the judge, not by this file. Review uses the review account, cites P-0043, and is filed in a round after these results land.",
+  "not_claimed_by_this_prereg": "Any claim about the simulator's contact behaviour after collision. The prediction does not model contact."
+}

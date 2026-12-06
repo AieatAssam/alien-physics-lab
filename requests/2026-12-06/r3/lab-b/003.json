@@ -1,0 +1,60 @@
+{
+  "request_id": "2026-12-06/r3/lab-b/003",
+  "lab": "lab-b",
+  "account": "review",
+  "purpose": "Review of P-0043. In-scope test: moving four-particle B-B-A-B, all initial pair distances in [5.1,8.9], predicted min pair separation 5.40 over T 3. Tracker.",
+  "cites_paper": "P-0043",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          8.6,
+          7.46
+        ],
+        "vel": [
+          0.38,
+          0.07
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.28,
+          2.2
+        ],
+        "vel": [
+          -0.27,
+          -0.4
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          2.37,
+          8.11
+        ],
+        "vel": [
+          -0.01,
+          -0.19
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.04,
+          1.79
+        ],
+        "vel": [
+          0.33,
+          -0.14
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.003
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

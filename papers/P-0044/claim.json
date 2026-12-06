@@ -1,0 +1,50 @@
+{
+  "paper_id": "P-0044",
+  "lab": "lab-a",
+  "title": "Species A, B and C, one to three particles, initial separations 5 to 9, moving or at rest: the mass-aware pair law extended to species C",
+  "claims": [
+    {
+      "claim_id": "P-0044-c1",
+      "statement": "Species A, B and C, one to three particles, moving or at rest, every initial pairwise distance in [5, 9]. Each pair accelerates along its separation with magnitude q_i q_j K(r) / (m_i r^2.5), attractive for q_i q_j > 0, where r is the current separation, q = {A 1, B 0.5, C -0.5}, m = {A 1, B 0.72, C 0.42}, and K(r) is linear between the nodes K = 17.834 (r = 5), 16.617 (6), 15.121 (7), 13.432 (8), 11.624 (9). Initial velocities are used as given. Walls reflect elastically. Tracker positions are predicted to a judged RMSE of 0.007 of the chamber side for durations up to 3.0 in every configuration tested: A-A, A-B and B-B pairs moving; A-A-A and B-B-B trios moving; A-C, B-C and C-C pairs at rest; an A-B-C trio moving; A-C pairs co-moving to 5.0. Not claimed: four or more particles; durations beyond 5.0; any run whose pair separation falls below 5.2 during the run (the K table is not measured below 5, and tested runs stayed at 5.2 or more); any contact or separation below 5.",
+      "domain": {
+        "species": [
+          "A",
+          "B",
+          "C"
+        ],
+        "r_range": [
+          5.0,
+          9.0
+        ],
+        "max_particles": 3
+      },
+      "predicted_error": 0.007,
+      "evidence": [
+        "2026-12-06/r2/lab-a/001",
+        "2026-12-06/r2/lab-a/002",
+        "2026-12-06/r2/lab-a/003",
+        "2026-12-06/r2/lab-a/004",
+        "2026-12-06/r2/lab-a/005",
+        "2026-12-06/r2/lab-a/006",
+        "2026-12-06/r2/lab-a/007",
+        "2026-12-06/r2/lab-a/008",
+        "2026-12-06/r2/lab-a/009",
+        "2026-12-06/r2/lab-a/010",
+        "2026-12-06/r2/lab-a/011",
+        "2026-12-06/r1/lab-a/001",
+        "2026-12-06/r1/lab-a/002",
+        "2026-12-06/r1/lab-a/003",
+        "2026-12-06/r1/lab-a/004",
+        "2026-12-06/r1/lab-a/005",
+        "2026-12-06/r1/lab-a/006",
+        "2026-12-06/r1/lab-a/007",
+        "2026-12-06/r1/lab-a/008",
+        "2026-12-06/r1/lab-a/009"
+      ]
+    }
+  ],
+  "cites": [
+    "P-0043"
+  ],
+  "supersedes": []
+}

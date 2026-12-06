@@ -1,0 +1,59 @@
+{
+  "request_id": "2026-12-06/r3/lab-a/001",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Species-C extension, config ABCC_rect_rest (rep1). Mass-aware law with C (q_C -0.5, m_C 0.42, P-0043 table). Pass if RMSE/L <= 0.010; refuted if >=2 runs > 0.020. Pre-registered in make_2026-12-06_r3.py.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.0,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

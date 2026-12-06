@@ -1,0 +1,103 @@
+{
+  "request_id": "2026-12-06/r3/lab-vernier/024",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Mixed-species crowd, moving, T 10: four close pairs (r 0.6-1.1), random species, speeds up to 0.3 (run 4 of 4). Longer-run check of the pairwise model on mixed species.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.661764,
+          7.929728
+        ],
+        "vel": [
+          0.004455,
+          0.276871
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.916928,
+          8.579317
+        ],
+        "vel": [
+          -0.090353,
+          -0.283074
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.76943,
+          3.690388
+        ],
+        "vel": [
+          0.271647,
+          0.008613
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.936906,
+          3.282896
+        ],
+        "vel": [
+          0.195261,
+          -0.042262
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.458744,
+          7.363612
+        ],
+        "vel": [
+          0.207036,
+          -0.143805
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.891616,
+          6.70019
+        ],
+        "vel": [
+          -0.238324,
+          -0.207449
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.770565,
+          3.23205
+        ],
+        "vel": [
+          0.005205,
+          0.011246
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          2.563573,
+          3.859276
+        ],
+        "vel": [
+          0.080822,
+          0.092669
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "written": "2026-12-06, before the research requests 006 and 007 are simulated or read",
+  "question": "Does the at-rest pair law (P-0040 B-B scale 0.3505; A-A table scale 1.0) keep predicting a moving pair over T 20, which is longer than any accepted velocity test (T 5)?",
+  "requests": [
+    {"id": "2026-12-06/r3/lab-keystone/006", "setup": "B-B pair, r0 6.0 along x at (2,5)/(8,5), v (0,+0.8)/(0,-0.8), T 20, sample_dt 0.01, tracker",
+     "prediction": "Pair approaches. Under the P-0040 law (rho 0.3505) min pair separation ~0.19 during the run. Test window: until separation first falls below 3.0.",
+     "rule": "Fitted rho on t <= time of first separation < 3.0. Velocity-independence holds for B over T 20 if fitted rho within 2 sigma of 0.3505 and residual RMS near 0.05. Failure: more than 3 sigma off, or a residual trend in time."},
+    {"id": "2026-12-06/r3/lab-keystone/007", "setup": "A-A pair, same geometry, v (0,+0.8)/(0,-0.8), T 20, sample_dt 0.01, tracker",
+     "prediction": "Min separation ~5.18 under the A table. Stays in the table range, so no contact-region caveat.",
+     "rule": "Fitted A-table scale within 2 sigma of 1.0 and residual RMS near 0.05 over all 2000 samples. Failure: more than 3 sigma off, or residual trend."}
+  ],
+  "cost_estimate": "1.8 each (N 2, T 20, k 0.02). Total 3.6 of 40 research credits."
+}

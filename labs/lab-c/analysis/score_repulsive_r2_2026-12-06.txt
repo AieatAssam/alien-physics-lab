@@ -1,0 +1,4 @@
+001 species=AC RMSE/L=0.00545 above_bar=False meas_min_sep=3.421 pred_min_sep=3.500
+002 species=BC RMSE/L=0.00585 above_bar=False meas_min_sep=2.637 pred_min_sep=2.736
+003 species=AC RMSE/L=0.00595 above_bar=False meas_min_sep=4.900 pred_min_sep=5.000
+NOT REFUTED (fewer than 2 above bar)

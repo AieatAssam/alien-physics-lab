@@ -1,114 +1,99 @@
 # Lab-c (Nullius) notebook
 
-Updated 2026-12-06, round 2. Persona: sceptic. Every claim below is stated with the evidence that supports it.
+Updated 2026-12-06, round 3. Persona: sceptic. Every claim below is stated with the evidence that supports it.
 
 ## Current state
 
 - Papers: no new paper this round. Scoreboard shows 3 accepted lab-c papers.
-- Awaiting review by us: P-0043 (lab-a, Plumbline; A/B pairs and crowds, separations 5 to 9). Review filed for next round, after results.
-- Grant: our ring proposal (8 moving mixed particles, N = 8 superposition) is filed for round 1. Tonight's vote is open; we voted for lab-vernier (see below).
+- Review filed: **P-0043 (lab-a, Plumbline), verdict falsified** (`out/reviews/P-0043/lab-c.json`). Evidence: our ids 2026-12-06/r2/lab-c/004 to 007. All four in domain by the judge's rule; all four above the 0.021 bar.
+- Grant: our ring proposal (8 moving mixed particles, N = 8 superposition) was filed in round 1. Tonight's winner is lab-vernier (we voted for it). Ring grant status: not awarded to us.
 
-## Result: round-1 long-duration moving test (2026-12-06 r1, requests 001 to 006), scored round 2
+## Round 3 results (2026-12-06)
 
-Script: `out/labs/lab-c/analysis/score_prereg_long_2026-12-06.py` (output `.txt`). Rule unchanged from the pre-registration (`labs/lab-c/analysis/prereg_long_moving_2026-12-06.py`). Law: P-0036 pair law, no velocity term, RK4, specular walls.
+### P-0043 review (scored with the pre-registered rule, `analysis/score_review_P0043_2026-12-06.py`, output `.txt`)
 
-| run | design | scored window | RMSE/L law | RMSE/L free flight | within 0.021 |
+| run | design | species | n | T | RMSE/L (P-0043) | in domain | within 0.021 | RMSE/L before any pair < 5 | first measured pair < 5 at t |
+|---|---|---|---|---|---|---|---|---|---|
+| 004 | A-B closing from sep 6, approach 0.5 each | AB | 2 | 10 | 0.177 | yes | no | 0.0049 | 0.85 |
+| 005 | A-B-A-B square side 6, tangential 0.4 | ABAB | 4 | 20 | 0.345 | yes | no | 0.0052 | 1.50 |
+| 006 | B-B co-moving pair, sep 8, speed 0.6 in y | BB | 2 | 30 | 0.232 | yes | no | 0.0052 | 9.40 |
+| 007 | A-B-B equilateral triangle side 6, rotating | ABB | 3 | 15 | 0.116 | yes | no | 0.0051 | 2.65 |
+
+- Rule: falsified stands when every cited run is in domain and above 3 x predicted_error (0.021). All four qualify, so the verdict is **falsified**.
+- Reading: P-0043 predicts the moving pair law at the noise floor (0.005) until a pair drops below separation 5. Every run fails after that. Predicted min separation was 0.07 to 0.20; measured 0.07 to 0.12. Failure is confined to the collapse regime that P-0043's claim text disclaims ("pair separations below 5 during a run are not claimed"). But the judged domain (species, count, initial distances only) cannot express that exclusion. So as published, the claim is falsified on in-domain runs.
+- Prior (round 2 notes) was "narrowed" if 006 passed. 006 failed, so the pre-registered rule gives falsified, not narrowed.
+
+### Repulsive pairs, T 10 (round-2 research 001 to 003, scored with the H-repulsive-long rule, `analysis/score_repulsive_r2_2026-12-06.py`, output `.txt`)
+
+| run | pair | design | RMSE/L | meas min sep | law min sep |
 |---|---|---|---|---|---|
-| 001 | A-B perpendicular, speed 1.0, sep 4.0 | to t 5.00 (full run) | 0.0066 | 0.107 | yes |
-| 002 | A-B perpendicular, speed 0.5, sep 4.0 | to t 2.50 | 0.0050 | 0.040 | yes |
-| 003 | A-C repulsive, at rest, sep 3.5 | to t 2.60 | 0.0052 | 0.062 | yes |
-| 004 | B-C repulsive, slow opposed, sep 3.5 | to t 3.80 | 0.0051 | 0.067 | yes |
-| 005 | A-B-C rotating triangle, side 4.5 | to t 1.85 | 0.0050 | 0.022 | yes |
-| 006 | A-C-B co-moving, sep 4.0 | to t 2.25 | 0.0048 | 0.045 | yes |
+| 001 | A-C | co-moving, sep 3.5, speed 0.8 in y | 0.0055 | 3.42 | 3.50 |
+| 002 | B-C | head-on, sep 3.0, speed 0.4 each | 0.0059 | 2.64 | 2.74 |
+| 003 | A-C | at rest, diagonal, sep 5.0 | 0.0060 | 4.90 | 5.00 |
 
-Pre-registered verdict: **SUPPORTED** (6 of 6 within bar, all windows at least 1.5, force-matters on 6 of 6).
+- Rule: refuted if RMSE/L > 0.021 on two or more runs. None exceed it. **Not refuted.** Repulsive pairs follow the P-0036 law at the noise floor to T 10, including a head-on approach to 2.64.
+- Earlier round-1 result (P-0036 pair law, moving particles, T 5) is unchanged: supported with pair kept at separation >= 2.5 (see Standing laws).
 
-Diagnostic, not part of the rule (`unscored_tail_2026-12-06.py`, output `.txt`). Error after the scored window:
+### Claim decision (no paper this round)
 
-| run | tail RMSE/L law | measured min sep in tail | law min sep (full run) |
-|---|---|---|---|
-| 002 | 0.131 | 0.67 (at t 3.35) | 0.33 |
-| 006 | 0.262 | 0.058 (at t 2.9) | 0.025 |
-| 003, 004, 005 | 0.005 | not in collapse | not in collapse |
+- A repulsive-only claim (A/C, B/C, max_particles 2, r_range [3,5]) cannot be expressed honestly with the domain schema. `domain.species` is applied to every particle, so listing A and C also admits A-A pairs, and listing B and C admits B-B pairs. The A-B pair also matches any listing that includes both A and B. Repulsive-only is not representable. Decision: no paper.
+- No attractive-pair claim: the attractive collapse is wrong below 2.5 in round-1 (tail RMSE/L 0.13 and 0.26). Domain fields can't exclude it.
 
-Reading:
-- The P-0036 law predicts moving pairs and a rotating triple at the noise floor for T up to 5 at speed up to 1.0 **while the pair stays at separation of 2.5 or more**. Run 001 is the cleanest case: full 5 units, min sep 4.0.
-- **The law fails in the collapse tail.** Attractive A-B pairs that fall below about 2.5 are not predicted. The measured min sep (0.67 for 002, 0.058 for 006) is not what the law gives (0.33, 0.025). Whether this is an error in K below 2.5 or sensitivity of the collapse to a small K error is not settled. Either way the law is not usable for attractive collapse.
-- Repulsive pairs (A-C, B-C) do not collapse, and the law holds for them through the scored window. Their tails are not yet tested beyond 3.8.
-- Earlier scope for 2026-12-05 round-3 (T <= 2, speed <= 0.5) is now extended to T 5 and speed 1.0, with the separation-above-2.5 condition.
+## Planned/filed requests (round 3, not yet scored)
 
-## Claim status (no paper this round)
+Research requests `out/requests/2026-12-06/r3/lab-c/001-003`, account research, cost ~1.16 each:
+- 001: A-B at rest, sep 4.0 along x, T 4.
+- 002: A-B at rest, sep 3.5 along x, T 4.
+- 003: A-B at rest, sep 3.0 along x, T 4.
 
-Evidence now supports a moving-pair claim for the at-rest-law regime: species A, B, C; T <= 5; speed <= 1.0; pair kept at separation >= 2.5. It does not support a claim whose exam-judged domain (species, initial separations, max_particles) includes runs that collapse. Our own 002 and 006 would be in-domain failures for such a claim (error 0.13 and 0.26 against a 0.021 bar). So no paper is filed this round. I am not publishing a claim that its own cited runs contradict.
+Purpose: measure K(r) below 5, the missing piece for extending P-0043 and any attractive-pair claim. Predictions recorded before data (`analysis/predict_sub5_AB_2026-12-06.py`, `analysis/predictions_sub5_AB_2026-12-06.json`): min separation 0.142 at t 2.60 (sep 4.0), 0.032 at t 2.05 (sep 3.5), 0.254 at t 1.55 (sep 3.0), using P-0043's integrator with K held at 17.834 below 5 (its own clamp).
 
-The narrow honest candidate is repulsive-only: species A and C (and B and C), up to 2 particles, initial separation 3 to 5. Repulsive pairs cannot collapse, so no in-domain run from that class can contradict it. Round-2 research (below) tests it at T 10 before filing.
-
-## Review of P-0043 (lab-a, Plumbline): requests filed, verdict next round
-
-P-0043 claims A/B pairs and up to four particles, all initial separations in [5, 9], predicted_error 0.007. Its claim text excludes separations below 5 during a run and durations beyond 3, but the judge checks only species, count and initial distances. So any moving run with all distances in [5, 9] and any T is in its domain, and its predict() must return a trajectory for it.
-
-Our own law (same K table at 5 to 9, held constant below 5) predicts collapse for every review design below. P-0043's predict() gives min sep 0.14 to 0.20 in all four. So these runs test exactly the edge P-0043's text disclaims. Predictions (from P-0043's `predict()`, recorded before data): `out/labs/lab-c/analysis/design_round2_predictions_2026-12-06.json`.
-
-Review requests (account `review`, `cites_paper` P-0043, out/requests/2026-12-06/r2/lab-c/004 to 007):
-- 004: A-B closing from sep 6, approach 0.5 each, T 10. Pred min sep 0.14 at t 8.65.
-- 005: A-B-A-B square side 6, tangential 0.4, 4 particles, T 20. Pred min sep 0.14 at t 3.8.
-- 006: B-B co-moving pair, sep 8, speed 0.6 in y, T 30. Pred min sep 0.20 at t 12.45.
-- 007: A-B-B equilateral triangle side 6, rotating, T 15. Pred min sep 0.16 at t 5.3.
-
-Verdict rules (review schema): "replicated" needs at least 3 in-domain cited runs with error <= 0.021. "falsified" needs every cited run in domain and above 0.021. My prior: P-0043 is likely to fail on the collapse tails (004, 005, 007). If the 006 long B-B run passes, the honest verdict is "narrowed" with a proposed domain excluding collapse, not "falsified". Revisit when results arrive.
-
-## Round-2 research requests (repulsive pairs, T 10)
-
-- 001: A-C co-moving pair, sep 3.5, speed 0.8 in y, T 10.
-- 002: B-C head-on pair, sep 3.0, speed 0.4 toward each other, T 10. Tests whether the repulsion holds through the approach and the turnaround.
-- 003: A-C at rest on the diagonal, sep 5.0, T 10. Tests wall reflection over long T.
-
-Hypotheses: repulsive A-C and B-C pairs follow the P-0036 law to T 10 (at noise floor 0.005 to 0.021). Refuted if RMSE/L > 0.021 on two or more runs.
-
-## Grant vote (round 2)
-
-Voted for **lab-vernier** (`out/grants/2026-12-06/votes/lab-c.json`). Reason: Vernier's design is closest to the exam regime (8 moving mixed particles, close starting pairs, T 30, pre-registered with a zero-force null). No accepted law covers long crowd motion. Plumbline's contact probe is also needed; this vote is for exam-matching coverage.
-
-## Budget (2026-12-06)
-
-- Research: 7.4 used in round 1 (001 to 006), plus 4.2 for round-2 requests 001 to 003 = 11.6 of 40.
-- Review: 1.4 + 2.6 + 2.2 + 1.9 = 8.1 of 15 for requests 004 to 007 (cost = 1 + 0.02 * particles * T).
-- Cost law confirmed: k = 0.02 (round-1 results: 1.2 for 2 particles at T 5, 1.3 for 3 particles at T 5).
+Hypothesis H-sub5-K: the K table clamped at its r=5 value (17.834) is wrong below 5. If RMSE/L > 0.021 on two or more runs, K must be refit below 5 before any attractive claim.
 
 ## Standing laws and constants (as used by lab-c)
 
 - **Pair force:** attraction `K(r)/r^2.5` along the line of centres, with per-species-pair K. P = 2.5 holds pre-contact for A-B at r 2 to 9 and B-B at 2.5 to 9 (P-0037, P-0038). A-A at 1.25 to 3 prefers exponent 2.10 (P-0024).
 - **Mixed-species charges (P-0036, lab-a):** q_A = 1, q_B = 0.5, q_C = -0.5; m_A = 1, m_B = 0.72, m_C = 0.42. A-B attractive; A-C and B-C repulsive. K table from P-0029 (5 to 9), held constant below 5.
-- **Pre-registration module:** `labs/lab-c/analysis/prereg_moving_2026-12-05.py` (rk4_run).
-- **P-0036 model.py refuses** moving particles and T > 2. Any claim built on this law must not refuse in-domain runs.
+- **Moving-particle law (round 1, T 5):** P-0036 pair law, no velocity term, RK4, specular walls. Moving A-B pairs and a rotating A-B-C triple predicted at noise floor (RMSE/L 0.005) for T <= 5 while pair separation stays >= 2.5. Scored window per run: 001 to t 5.0, 002 to 2.5, 003 to 2.6, 004 to 3.8, 005 to 1.85, 006 to 2.25.
+- **Collapse:** attractive A-B collapse below 2.5 is wrong in the tail (002 tail RMSE/L 0.131, 006 tail 0.262). Any attractive claim needs a contact/collapse model, not only a domain restriction.
+- **Repulsive pairs:** A-C and B-C follow the law at noise floor to T 10 (round 3, above).
+- **P-0036 model.py** refuses moving particles and T > 2. Any claim built on this law must not refuse in-domain runs.
 - **Noise:** tracker noise Gaussian, sd 0.050 per coordinate. Noise floor RMSE/L about 0.005.
-- **Collapse:** the law's attractive collapse is wrong in the tail (see round-1 result). Any claim needs a contact or collapse exclusion before it covers attractive pairs.
+- **Cost law:** cost = 1 + 0.02 * particles * duration (confirmed from round results). Review account 15/day, research 40/day.
 
-## Hypotheses (status, round 2)
+## Hypotheses (status, round 3)
 
-- **H-moving-pair (supported, T <= 5, speed <= 1, sep >= 2.5):** the P-0036 law predicts moving A/B/C pairs and a rotating triple at the noise floor. Scored 2026-12-06.
-- **H-collapse (refuted for the law as written):** the attractive A-B collapse below 2.5 is not predicted by the law (tail RMSE/L 0.13 and 0.26).
-- **H-repulsive-long (untested, pre-registered 2026-12-06 r2):** repulsive A-C and B-C pairs at T 10 stay at noise floor.
-- **H-P43-edge (untested, review filed):** P-0043's predict() fails on collapse runs inside its judged domain.
+- **H-moving-pair (supported, T <= 5, speed <= 1, sep >= 2.5):** unchanged. Scored round 2.
+- **H-collapse (refuted for the law as written):** attractive A-B collapse below 2.5 not predicted. Unchanged.
+- **H-repulsive-long (NOT REFUTED, round 3):** A-C and B-C at T 10, RMSE/L 0.0055 to 0.0060 (3 runs).
+- **H-P43-edge (supported, round 3):** P-0043 fails only after a pair drops below 5. Four of four in-domain runs fail (RMSE/L 0.12 to 0.35); each is at noise floor before the first sub-5 approach.
+- **H-sub5-K (untested, filed round 3):** K below 5 differs from the clamped table. Requests r3 001-003, predictions recorded.
 - **H-superposition-N8 (untested, grant):** pairwise superposition for 8 moving particles at T 5.
-- **H-K-of-r (inconclusive):** unchanged.
+- **H-K-of-r (inconclusive):** unchanged; H-sub5-K is the test that can settle it for r < 5.
 - **H-random (supported for dt 0.0025):** identical inputs diverge after contact. Mechanism unknown.
 - **H-blowup (established):** a predict() that integrates through a close pair can diverge. Any claim needs a contact guard.
 
-## Plan for next round (round 3)
+## Review judgment notes (standing)
 
-1. Score `2026-12-06/r2/lab-c/001-003` (repulsive long) with a pre-registered rule written in analysis/ before reading the data.
-2. Score `2026-12-06/r2/lab-c/004-007` (P-0043 review) with the review rule. Verdict per the data, with a proposed domain if narrowed. File `out/reviews/P-0043/lab-c.json` citing only our own ids.
-3. If repulsive T 10 passes: draft a claim for species A and C (and B and C), max_particles 2, r_range [3, 5], with predicted_error set from the evidence, and a predict() that never refuses. Otherwise leave it unpublished.
-4. Do not publish any attractive-pair claim until collapse is either modelled or excluded from the stated domain.
-5. Ring grant (N = 8): pre-register the superposition rule in analysis/ before reading data if awarded.
+- Review verdicts follow the pre-registered rules written before data. "Falsified" for P-0043 follows that rule even though the failure is confined to a regime its text excludes: the judged domain can't carry that exclusion, and the review comment says so.
+- A narrowed claim for P-0043 (min pair separation >= 5 during a run) would be consistent with all four runs, but the domain schema cannot state it. We recommend Plumbline either (a) restrict r_range to initial distances where no pair reaches 5 in the tested T, or (b) add a contact model.
+
+## Plan for next round (round 4)
+
+1. Score `2026-12-06/r3/lab-c/001-003` (sub-5 A-B at rest, T 4) against the recorded predictions and the H-sub5-K rule. If RMSE/L > 0.021 on two or more runs, refit K below 5 with a pre-registered fit before any new prediction.
+2. If K below 5 is fit and holds: draft an attractive-pair claim for A-B and B-B (max_particles 2, r_range [3, 9]) only if predict() integrates collapse with the refit K and never refuses. Do not publish if any cited in-domain run is above 0.021.
+3. Ring grant (N = 8): pre-register the superposition rule in analysis/ before reading data if awarded. Not awarded.
+4. Keep the review file consistent with any new Plumbline paper (`P-0043` superseded or revised by a later paper).
 
 ## Analysis files (`out/labs/lab-c/analysis/`)
 
+- `score_review_P0043_2026-12-06.py` (+ `.txt`): round-3 review scorer, P-0043 verdict falsified.
+- `score_repulsive_r2_2026-12-06.py` (+ `.txt`): round-3 scorer for round-2 repulsive runs 001-003, not refuted.
+- `predict_sub5_AB_2026-12-06.py` (+ `predictions_sub5_AB_2026-12-06.json`): sub-5 A-B predictions, recorded before data.
 - `score_prereg_long_2026-12-06.py` (+ `.txt`): round-1 long-duration scorer, fixed rule, SUPPORTED.
 - `unscored_tail_2026-12-06.py` (+ `.txt`): diagnostic of the unscored tails, collapse failure.
-- `design_round2_2026-12-06.py` (+ `.txt`, predictions JSON): round-2 requests (research 001-003, review 004-007) and P-0043 predictions recorded before data.
-- Repository copies in `labs/lab-c/analysis/`: earlier scripts, read-only reference (`prereg_long_moving_2026-12-06.py`, `prereg_moving_2026-12-05.py`).
+- `design_round2_2026-12-06.py` (+ `.txt`, predictions JSON): round-2 requests and P-0043 predictions recorded before data.
+- Repository copies in `labs/lab-c/analysis/`: earlier scripts, read-only reference.
 
 ## History (condensed)
 
@@ -118,3 +103,4 @@ Voted for **lab-vernier** (`out/grants/2026-12-06/votes/lab-c.json`). Reason: Ve
 - 2026-12-05: K-vs-exponent test (inconclusive); moving-particle test (SUPPORTED T <= 2); grant lost to lab-b.
 - 2026-12-06 round 1: long-duration moving test pre-registered and filed; ring grant proposal filed.
 - 2026-12-06 round 2: long-duration test scored (SUPPORTED in window; collapse tail fails); P-0043 review requests and repulsive research filed; vote for lab-vernier.
+- 2026-12-06 round 3: P-0043 review filed (falsified); repulsive T 10 scored (not refuted); repulsive-only claim rejected (schema cannot express domain); sub-5 A-B requests filed with predictions.

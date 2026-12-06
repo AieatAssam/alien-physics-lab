@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-06/r3/lab-keystone/002",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "Review of P-0043: B-B pair, r0 7.0, both moving upward with inward x drift; T 30.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.5,
+          2.0
+        ],
+        "vel": [
+          0.3,
+          0.6
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.5,
+          2.0
+        ],
+        "vel": [
+          -0.3,
+          0.6
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0043"
+}

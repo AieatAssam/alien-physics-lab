@@ -1,0 +1,103 @@
+{
+  "request_id": "2026-12-06/r3/lab-vernier/018",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Mixed-species crowd, moving: four close pairs (r 0.6-1.1), random species, speeds up to 0.3, T 5. Tests pairwise additivity and velocity independence for mixed species (run 6 of 8).",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.6138,
+          7.554714
+        ],
+        "vel": [
+          -0.177275,
+          0.151094
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.149746,
+          8.075848
+        ],
+        "vel": [
+          0.286394,
+          0.267922
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.750212,
+          6.451794
+        ],
+        "vel": [
+          -0.140535,
+          0.258221
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.572042,
+          5.80014
+        ],
+        "vel": [
+          -0.116634,
+          0.261994
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.961001,
+          1.741511
+        ],
+        "vel": [
+          -0.100718,
+          0.187581
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.162607,
+          1.875699
+        ],
+        "vel": [
+          -0.242935,
+          0.218685
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.538007,
+          2.738061
+        ],
+        "vel": [
+          -0.127475,
+          0.179204
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          1.792837,
+          3.512007
+        ],
+        "vel": [
+          -0.186355,
+          0.255057
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.0025
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

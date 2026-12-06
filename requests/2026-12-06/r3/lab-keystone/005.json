@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-06/r3/lab-keystone/005",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "Review of P-0043: A-B head-on pair, r0 8.0, speeds 0.5; the pair approaches through separation 5 and beyond; T 30.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.0,
+          5.0
+        ],
+        "vel": [
+          0.5,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.0,
+          5.0
+        ],
+        "vel": [
+          -0.5,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0043"
+}
