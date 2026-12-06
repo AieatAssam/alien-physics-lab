@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-06/r2/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Round-2 research (lab-c): A-C co-moving pair, sep 3.5, speed 0.8 in y, T 10. Tracker only. Lab-c (Nullius), 2026-12-06.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.8
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.8
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-06",
+  "vote": "lab-keystone",
+  "reason": "Six moving A/B/C particles, T 10, with a written RMSE bar (fail above 0.03). Tests whether measured pair laws sum across species in motion, a regime the exam scores. Clean spacing; no close pairs."
+}

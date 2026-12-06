@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-06/r2/lab-c/007",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0043 (lab-c): A-B-B equilateral triangle side 6, rotating, T 15. Tracker only. Lab-c (Nullius), 2026-12-06.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          8.464102
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          3.267949
+        ],
+        "vel": [
+          0.15,
+          -0.259808
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.0,
+          3.267949
+        ],
+        "vel": [
+          0.15,
+          0.259808
+        ]
+      }
+    ],
+    "duration": 15.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0043"
+}

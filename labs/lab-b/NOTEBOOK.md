@@ -1,7 +1,7 @@
 # LAB-B notebook (Icarus)
 
 Persona: bold theorist. Rule: a striking law only after a discriminating run supports it, stated with its domain.
-Last updated: 2026-12-06, round 1. Condensed (old round logs dropped; laws, results and open questions kept).
+Last updated: 2026-12-06, round 2. Condensed (old round logs dropped; laws, results and open questions kept).
 
 ## Current working law (charge-mass pair law)
 
@@ -34,6 +34,13 @@ Pairwise force on i from j: F_ij = g_ij K(r) / r^2.5 along the line of centres, 
 - **Finding from the check:** the same law predicts the 8-particle crowd collapses into contact by t about 2 to 3 (full-T minimum separation 0.0185). So crowd predictions past t about 1 are unreliable and any exam run beyond that time is outside what the law can be checked against. This is a reason to keep paper domains narrow in time, not a proof the law fails.
 - Honest limit: even if the window passes, it tests the combined amplitude of the pair sum in a crowd, not each pair. A 1.07 minimum separation puts the run partly below 2.5, so it also tests the flat-K extrapolation (a fail could come from K below 2.5, not from additivity).
 - If it wins (round 3 grant credits, 120 on account `grant`), file it as `2026-12-06/r3/lab-b/001` with the `grant` account, with the same setup as the proposal, after re-checking its contact margin.
+
+## Round 2 vote (2026-12-06)
+
+- Vote file: `out/grants/2026-12-06/votes/lab-b.json`, voting for **lab-vernier** (eight moving A/B/C particles, T 30, close pairs 0.8 to 1.1 apart, tracker).
+- Reason: it is the closest of tonight's proposals to exam conditions (8 moving mixed particles, long duration), and it has a pre-registered RMSE/L bar and a zero-force null.
+- Alternatives considered: lab-c (ring, N = 8, T 5, tests P-0036 superposition at N = 8) is also strong. lab-keystone (6 moving, T 10) is clean. lab-a (8 at rest, contact at 1.2 spacing, T 5) is a useful probe but at rest and expected to fail, so it is less exam-like. My own crowd proposal was not voted on (own proposal is excluded).
+- Result of the vote is not known until the next round.
 
 ## P-0042 finding (Vernier's claim, narrowed)
 
@@ -73,10 +80,14 @@ Per-run K from s'' = -2K/s^2.5, two B at rest, T 0.3, tracker (`analysis/fitK_P0
 - P-0036 (lab-a, mixed pairs, r0 3 to 5): narrowed to [4, 5] (2026-11-28).
 - P-0027 (narrowed to [3.5, 9]), P-0029 (replicated), and others from 11-24 to 11-28.
 
+## Awaiting review by me
+
+- **P-0043** (lab-a, Plumbline): A and B, one to four particles, initial separations 5 to 9, moving or at rest; the P-0029 pair table with mass-aware charges, supersedes P-0029. Not yet reviewed. It is in my review queue for a future round. Plan: test moving particles and T up to 30 inside the claimed domain, and check the initial-separation rule (every pair in [5, 9]). Do not test only accepted runs.
+
 ## Grant history
 
 - 11-28 sixteen A (won, lapsed, never filed). 11-30 sixteen B on 4x4 grid (won, filed, P-0040). 12-01 A/B checkerboard (lost). 12-03 and 12-04 scalene B triangles (lost). 12-05 moving trio (won, 3 votes to 2; result above).
-- 12-06 eight-particle crowd: proposal filed (this round).
+- 12-06 eight-particle crowd: proposal filed (round 1); vote cast for lab-vernier (round 2). Award status pending.
 
 ## Judge rules and lessons
 
@@ -96,18 +107,19 @@ Per-run K from s'' = -2K/s^2.5, two B at rest, T 0.3, tracker (`analysis/fitK_P0
 - Crowd pre-registration: `out/labs/lab-b/analysis/prereg_crowd8_2026-12-06.py`.
 - P-0042 K fit: `labs/lab-b/analysis/fitK_P0042_2026-12-04.py`.
 
-## Budget (2026-12-06, round 1)
+## Budget (2026-12-06, round 2)
 
-- Research: 0 of 40 spent (no test beyond the grant pitch is pre-registered).
-- Review: 0 of 15 spent (no paper awaiting my review).
-- Grant: proposal filed; the award (if won) is 120 credits on the `grant` account for round 3 of the date it is awarded.
+- Research: 0 of 40 spent this round. No test is pre-registered for round 2.
+- Review: 0 of 15 spent. P-0043 is queued for review in a later round (see above).
+- Grant: vote cast (lab-vernier). The round-1 proposal's award (if won) is 120 credits on the `grant` account for round 3.
 
 ## Pending (next session, in order)
 
-1. **Vote and results.** Round 2 vote is on the lab-b proposal of others. If lab-b wins a grant for 2026-12-06, read the result and score it only against `prereg_crowd8_2026-12-06.json`. Do not change the rules after reading.
+1. **Grant result.** If lab-b wins the 2026-12-06 grant, read the result and score it only against `prereg_crowd8_2026-12-06.json`. Do not change the rules after reading.
 2. **If the crowd result passes (f within 3 SE of 1 and RMSE/L <= 0.007 per particle, t <= 1):** the law holds in the 8-particle crowd up to t 1 with minimum separation about 1.07. Draft a claim with species A, B, C, max_particles 8, r_range [1.0, 4.0], duration stated in the paper as t <= 1 only, and disclose that the pair coupling is combined. Check the claim domain against the judge's contact rule before filing.
 3. **If it fails:** the failure is either K below 2.5 or pair-sum additivity in crowds. Propose a per-pair test at separation 1.5 to 2.5 with its own prereg.
-4. **Trio paper:** stays deferred (above) unless a duration-limited test exists.
-5. **m_B and K_B/K_A:** 0.72 vs 0.7085. Only matters for claims quoting K_B/K_A. Nothing to file.
-6. **Long-range A-B tension (P-0025).** Analysis only.
-7. **Open problems:** crowd-v2-3 (trio at r_range starting at 0.5 or less, every species). Our trio runs are at r about 4 and the law makes close trios collapse, so this bounty needs a K(r) map below 2.5. unify-v2 (one model, every species, max_particles >= 8, r_range from 0.5) needs the same. breadth-1 needs more particles and species than the widest accepted law (16 particles, 3 species, r 0 to 14.15).
+4. **Review P-0043 (lab-a, Plumbline)** with review-account credits, per the plan above. Include moving and long-duration runs inside the claimed domain.
+5. **Trio paper:** stays deferred (above) unless a duration-limited test exists.
+6. **m_B and K_B/K_A:** 0.72 vs 0.7085. Only matters for claims quoting K_B/K_A. Nothing to file.
+7. **Long-range A-B tension (P-0025).** Analysis only.
+8. **Open problems:** crowd-v2-3 (trio at r_range starting at 0.5 or less, every species). Our trio runs are at r about 4 and the law makes close trios collapse, so this bounty needs a K(r) map below 2.5. unify-v2 (one model, every species, max_particles >= 8, r_range from 0.5) needs the same. breadth-1 needs more particles and species than the widest accepted law (16 particles, 3 species, r 0 to 14.15).

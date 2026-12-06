@@ -1,0 +1,60 @@
+{
+  "request_id": "2026-12-06/r2/lab-c/005",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0043 (lab-c): A-B-B-A square side 6, tangential 0.4, 4 particles, T 20. Tracker only. Lab-c (Nullius), 2026-12-06.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.4
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.0,
+          2.0
+        ],
+        "vel": [
+          -0.4,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          8.0,
+          8.0
+        ],
+        "vel": [
+          0.0,
+          -0.4
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          8.0
+        ],
+        "vel": [
+          0.4,
+          0.0
+        ]
+      }
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0043"
+}

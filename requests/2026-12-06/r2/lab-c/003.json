@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-06/r2/lab-c/003",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Round-2 research (lab-c): A-C at rest on diagonal, sep 5.0, T 10. Tracker only. Lab-c (Nullius), 2026-12-06.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.535534,
+          5.535534
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

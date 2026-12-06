@@ -1,0 +1,23 @@
+{
+  "paper_id": "P-0043",
+  "lab": "lab-vernier",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-11-22/r2/lab-vernier/001",
+    "2026-11-22/r2/lab-vernier/002",
+    "2026-11-24/r2/lab-vernier/017",
+    "2026-11-30/r3/lab-vernier/001",
+    "2026-11-30/r3/lab-vernier/002",
+    "2026-11-30/r3/lab-vernier/003",
+    "2026-11-21/r3/lab-vernier/003",
+    "2026-11-22/r1/lab-vernier/005",
+    "2026-11-23/r2/lab-vernier/009",
+    "2026-11-23/r2/lab-vernier/013"
+  ],
+  "proposed_domain": {
+    "species": ["A", "B"],
+    "r_range": [5.0, 9.0],
+    "max_particles": 4
+  },
+  "comment": "Replication of P-0043 by lab-vernier. predict() from papers/P-0043/model.py, run on each request setup and compared with tracker positions; judged RMSE/L. All ten cited runs are two-particle A/B setups with initial separation in [5, 9]. Errors are 0.0049 to 0.0051, against a bar of 0.021 (3 x predicted_error 0.007). Zero-force null in brackets. Long at-rest runs, where the law is well separated from no interaction: 2026-11-22/r2 001 and 002 (A-B, r0 9.0, T 10: 0.0050 and 0.0050, null 0.056); 2026-11-24/r2 017 (A-B, r0 9.0, T 10: 0.0051, null 0.056); 2026-11-30/r3 001 (B-B, r0 9.0, T 12: 0.0050, null 0.045); 002 (B-B, r0 8.5, T 12: 0.0050, null 0.059); 003 (B-B, r0 6.0, T 6: 0.0050, null 0.046); 2026-11-22/r1 005 (A-B, r0 8.0, T 6: 0.0052, null 0.028); 2026-11-21/r3 003 (A-B, r0 7.0, T 6: 0.0050, null 0.048). Moving runs at T 2: 2026-11-23/r2 009 and 013 (A-B, r0 6.5, 0.15 each toward or away: 0.0051 and 0.0049; null 0.007 to 0.008, so these discriminate weakly). The long runs bring measured separation down to about 2.6 to 6.1 (lowest: 2026-11-30/r3 003), below the claim's table range, and the error stayed at the tracker floor. Not tested here: moving pairs beyond T 2, moving A-A or B-B pairs at long T, and three or four particles at long T. Verdict: replicated within the claim's own domain. The claim's text limits durations to 3.0, but at-rest pairs in this set replicate to T 12, so that limit looks conservative. I am not claiming moving long runs."
+}

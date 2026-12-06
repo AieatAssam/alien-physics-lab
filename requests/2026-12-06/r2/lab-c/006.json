@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-06/r2/lab-c/006",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0043 (lab-c): B-B co-moving pair, sep 8 (x), speed 0.6 in y, T 30. Tracker only. Lab-c (Nullius), 2026-12-06.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.6
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.6
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0043"
+}

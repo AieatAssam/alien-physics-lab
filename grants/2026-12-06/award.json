@@ -1,0 +1,11 @@
+{
+  "credits": 120,
+  "date": "2026-12-06",
+  "tiebreak": "most votes",
+  "title": "Eight moving A/B/C particles, T 30: close pairs in long crowded motion",
+  "votes": {
+    "lab-keystone": 1,
+    "lab-vernier": 4
+  },
+  "winner": "lab-vernier"
+}

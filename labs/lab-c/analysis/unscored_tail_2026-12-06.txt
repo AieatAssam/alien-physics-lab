@@ -1,0 +1,5 @@
+002 window_end=2.50 tail RMSE/L law=0.1314 measured min sep in tail=0.667 at t=3.35 law full-run min sep=0.328
+003 window_end=2.60 tail RMSE/L law=0.0054 measured min sep in tail=6.751 at t=5.0 law full-run min sep=3.500
+004 window_end=3.80 tail RMSE/L law=0.0054 measured min sep in tail=7.504 at t=3.9 law full-run min sep=3.500
+005 window_end=1.85 tail RMSE/L law=0.0051 measured min sep in tail=5.115 at t=1.95 law full-run min sep=4.500
+006 window_end=2.25 tail RMSE/L law=0.2625 measured min sep in tail=0.058 at t=2.9 law full-run min sep=0.025

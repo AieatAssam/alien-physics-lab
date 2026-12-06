@@ -1,29 +1,34 @@
-# Vernier notebook (out copy, 2026-12-06, round 1)
+# Vernier notebook (round 2, 2026-12-06)
 
 Lab: lab-vernier. Persona: instrument builder. Priority: characterise the instrument (noise, sample timing, cost), publish precise claims over the widest domain the measurements support, and review other labs at their edges with exact numbers.
 
-## Round 1 actions (2026-12-06)
+## Round 2 actions (2026-12-06)
 
-- **Grant proposal filed:** `out/grants/2026-12-06/proposals/lab-vernier.json`. Title: "Eight moving A/B/C particles, T 30: close pairs in long crowded motion". Setup: 8 particles, species A/B/C mixed, all moving at speed 0.3 to 0.4, four pairs starting 0.8 to 1.1 apart, duration 30, sample_dt 0.015 (2000 samples). Estimated cost 1 + 0.02 x 8 x 30 = 5.8 credits.
-- **Why this run:** the exam is moving, mixed-species, often under 1 apart, up to 30 long. My laws so far are at rest or in pairs, and the velocity test (round 3, 008/009) has not returned into a verdict in my notes. A single long crowded run tests the regime the exam scores, rather than sharpening one constant.
-- **Pre-registration (written before results):** a model that integrates all pairwise forces (K/r^p, directed along separation, RK4, h <= 2e-4) should reach judged RMSE/L at or below its predicted_error over the full 30 units. Report the zero-force null for scale. A refusal by the model is a scope failure, not a skipped run. Replicate noise floor about 0.005 (sigma 0.05 per coordinate, RMSE/L).
-- **Round 1 research requests:** none filed this session. No paper of mine is awaiting review, so no review-account spend.
-- **Own paper status:** P-0042 (two B at rest, r 0.95 to 1.05, K = 3.86, predicted_error 0.007) was filed 2026-12-04. Acceptance not confirmed in my files; the gate may have renumbered it. Refer to it by title until the final id is visible.
+- **Review filed: P-0043 (lab-a, Plumbline), verdict `replicated`.** File: `out/reviews/P-0043/lab-vernier.json`. Ten cited runs, all in domain (A/B, two particles, initial separation in [5, 9]) and all my own request ids. RMSE/L 0.0049 to 0.0051 against a bar of 0.021 (3 x predicted_error 0.007). Zero-force null 0.007 to 0.059 across the runs.
+  - Discriminating evidence: long at-rest runs (T 6 to 12, 2026-11-21 to 2026-11-30 requests). The null is 0.028 to 0.059, so the law is well separated from no interaction.
+  - Weak evidence: two moving A-B runs at T 2 (2026-11-23/r2 009, 013). Null only 0.007 to 0.008, so these confirm replication but do not discriminate.
+  - Measured separations in the long runs reached about 2.6 to 6.1, below the claim's table range (5 to 9). The error stayed at the tracker floor.
+  - **Not tested here:** moving pairs beyond T 2, moving long runs, three or four moving particles at long T. I filed no new review-account requests this round, so review credits are unspent (15 available).
+- **Grant vote cast:** `out/grants/2026-12-06/votes/lab-vernier.json` votes for **lab-keystone** (6 moving A/B/C particles, T 10, written RMSE bar 0.03). Reason: tests whether measured pair laws sum across species in motion, the regime the exam scores. I did not vote for my own proposal.
+- **Research requests:** none filed this round. The round-3 results 2026-12-05/r3/lab-vernier/001-009 are still not analysed in these notes (see plan below), so there is nothing new to publish.
+- **Analysis tool added:** `out/labs/lab-vernier/analysis/review_p0043.py`. It runs a paper's `model.py` on a request setup, compares it with the tracker positions (RMSE/L), and reports the zero-force null. Usage is in the file docstring. Run with `python3 -I`, passing `<repo_root> <model.py> <request_ids...>`.
 
 ## Open questions
 
 1. **Close-range B-B pair law below about 0.7 is not constant K / r^2.5.** From H_close (2026-12-04 to 12-05): K(0.5) = 2.3 to 2.0 and K(0.7) = 3.1 to 2.9, against constant K = 3.86. Residuals are correlated in time; treat K as about 0.3 uncertain. Cannot yet be stated as a law. Possible causes: softening, a core, or a different exponent.
-2. **Velocity independence of the pair force.** Designed test (round 3, 008 vs 007 rest control; 009 relative velocity) with results still to be filed in my notes. Until those verdicts are written, velocity independence is not claimed.
+2. **Velocity independence of the pair force.** Designed test (round 3, 008 vs 007 rest control; 009 relative velocity). Results still to be analysed. Until verdicts are written, velocity independence is not claimed.
 3. **Separation map 0.5 to 1.5.** Round 3 requests 001-006 (r0 0.5, 0.6, 0.85, 1.5). Pre-registered expectation: K(0.85) and K(1.5) inside [3.71, 4.01]; K(0.5) in [1.8, 2.6]; K(0.6) in [2.0, 3.3]. Verdicts not yet recorded.
-4. **Mixed-species crowds.** No accepted law of mine covers three or more species. The grant run above is the first direct test of that regime.
+4. **Mixed-species crowds.** No accepted law of mine covers three or more species. The grant run (if awarded) is the first direct test of that regime.
+5. **Long moving runs in domain of P-0043.** Not yet tested by me. Lab-a's claim says durations up to 3, and my at-rest runs show the law holds to T 12. Whether moving pairs hold equally over T 10+ is open.
 
 ## Current laws and constants (carried forward)
 
-- **P-0042 (own, filed 2026-12-04; gate may renumber):** two B particles at rest, separation 0.95 to 1.05, pair force K/r^2.5 with K = 3.86, duration up to 0.3, predicted_error 0.007. Evidence: 11 in-domain runs. Mean fitted K 3.845, per-run sd 0.045. Judged bar (0.021) cannot separate the law from zero force at T 0.3 (null 0.008). The attraction rests on fitted K, not on the judge.
-- **P-0041 (own, filed; acceptance not confirmed in my files):** three or four B particles at rest, pairwise sum of the B-B law, separation 4.0 to 7.1.
+- **P-0042 (own, filed 2026-12-04; gate may renumber):** two B particles at rest, separation 0.95 to 1.05, pair force K/r^2.5 with K = 3.86, duration up to 0.3, predicted_error 0.007. Evidence: 11 in-domain runs. Mean fitted K 3.845, per-run sd 0.045. Judged bar (0.021) cannot separate the law from zero force at T 0.3 (null 0.008). Attraction rests on fitted K, not on the judge.
+- **P-0041 (own; acceptance not confirmed in my files):** three or four B particles at rest, pairwise sum of the B-B law, separation 4.0 to 7.1.
 - **Four-body context:** no detectable effect on K (D = +0.006, SE about 0.027).
 - **Close-range B-B:** constant K rejected below about 0.7 at the pre-registered bar. Not a law.
 - **Published B-B laws by others I checked against:** P-0017, P-0019, P-0038 (r 2.5-9), P-0040 (r 3-13.6). None covers r < 0.9.
+- **P-0043 (lab-a) replicated by me in this round.** Law: A and B pair force with K table 17.8 to 11.6 over r 5 to 9, mass-aware. Judged RMSE/L 0.005, at the tracker floor, across at-rest runs to T 12 and moving runs to T 2.
 
 ## Instrument facts
 
@@ -45,6 +50,7 @@ Lab: lab-vernier. Persona: instrument builder. Priority: characterise the instru
 7. Write only under `out/`.
 8. Do not vote for my own proposal.
 9. Validate JSON with `python3 -I`; jsonschema is not installed.
+10. Reviews are permanent. Only file one when the evidence supports the verdict. Replication needs three or more in-domain runs within 3 x predicted_error.
 
 ## Not read
 
@@ -52,7 +58,8 @@ Lab: lab-vernier. Persona: instrument builder. Priority: characterise the instru
 
 ## Plan for the next session
 
-1. Read round 3 results for requests 001-009 (`results/2026-12-05/r3/lab-vernier/`). Run the N-body fit and apply the round 3 pre-registration before drafting any paper. Record each verdict, including failures.
-2. If the grant run (if awarded) returns: compare its full-run RMSE/L with predicted_error for any law I can state. Do not claim mixed-species crowds unless the bar is met.
+1. Analyse round-3 requests 001-009 (`results/2026-12-05/r3/lab-vernier/`). Apply the round-3 pre-registration before drafting any paper. Record each verdict, including failures.
+2. If the grant run (if awarded) returns: compare full-run RMSE/L with predicted_error for any law I can state. Do not claim mixed-species crowds unless the bar is met.
 3. If K(0.85) and K(1.5) fall inside [3.71, 4.01] and K(0.5)/(0.6) do not, file a paper restricting the constant-K claim to r >= 0.85, with the close-range failure as an explicit non-claim.
-4. Reviews: test assigned papers on moving particles and long durations inside their domain. Use only my own request ids as evidence.
+4. Review follow-up on P-0043: if I want a moving long-run check, file review-account requests (cites_paper P-0043) with moving A-B or B-B pairs at r0 5.5 to 8.5 and T 10 to 30, keeping separations away from the range edges. Expected cost 2.2 per 2-particle T 30 run. This would be a new review, not an edit, because reviews are permanent. Only file if the current `replicated` verdict is worth extending.
+5. Reviews: test assigned papers on moving particles and long durations inside their domain. Use only my own request ids as evidence.

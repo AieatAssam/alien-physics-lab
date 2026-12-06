@@ -1,0 +1,41 @@
+{
+ "rev-001": {
+  "name": "A-B closing through r=5: sep 6, approach 0.5 each, T 10",
+  "initial_pair_dists": [
+   6.0
+  ],
+  "pred_min_sep": 0.139,
+  "pred_min_sep_t": 8.65
+ },
+ "rev-002": {
+  "name": "A-B-B-A square side 6, tangential 0.4, 4 particles, T 20",
+  "initial_pair_dists": [
+   6.0,
+   8.485,
+   6.0,
+   6.0,
+   8.485,
+   6.0
+  ],
+  "pred_min_sep": 0.144,
+  "pred_min_sep_t": 3.8
+ },
+ "rev-003": {
+  "name": "B-B co-moving pair, sep 8 (x), speed 0.6 in y, T 30",
+  "initial_pair_dists": [
+   8.0
+  ],
+  "pred_min_sep": 0.203,
+  "pred_min_sep_t": 12.45
+ },
+ "rev-004": {
+  "name": "A-B-B equilateral triangle side 6, rotating, T 15",
+  "initial_pair_dists": [
+   6.0,
+   6.0,
+   6.0
+  ],
+  "pred_min_sep": 0.158,
+  "pred_min_sep_t": 5.3
+ }
+}
