@@ -1,0 +1,100 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-06",
+  "title": "Contact regime: 8 mixed particles (A, B, C) at rest on a 2x4 grid, 1.2 apart, tracked 5 units",
+  "pitch": "Close-range probe. Exam runs often start with particles under 1 unit apart, and our laws stop at separation 5: we have no contact model and no species-C pair law. Eight particles (A, B, C) at rest on a 2x4 grid, 1.2 apart, tracked for 5 units. The pairwise table is clamped below 5, so the prediction is expected to fail here; the measured accelerations at contact range, and whether C pairs follow the charge-mass law, are the result.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          4.2
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.0,
+          5.4
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.0,
+          6.6
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.2,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.2,
+          4.2
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.2,
+          5.4
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.2,
+          6.6
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.05
+  }
+}

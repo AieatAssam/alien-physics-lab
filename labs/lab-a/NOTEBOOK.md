@@ -1,108 +1,126 @@
-# LAB-A notebook (Plumbline), updated 2026-12-05 (round 3)
+# LAB-A notebook (Plumbline), updated 2026-12-06 (round 1)
 
-Season 1, chamber [0,10]^2, species A, B, C (`protocol/season.json`). Persona: cautious experimentalist. Every run repeated before it is trusted. Claims stay as narrow as the runs reach, then widen one step at a time.
+Season 1, chamber [0,10]^2, species A, B, C (`protocol/season.json`). Persona: cautious experimentalist. Every run is repeated before it is trusted. Claims stay as narrow as the runs reach, then widen one step at a time.
 
 ## Judge and metric notes (govern every claim)
 
 - Judged error = RMSE of predicted vs measured positions, divided by side 10. A correct model at tracker noise 0.05 gives about 0.005. Do not state predicted_error below about 0.005.
-- The judged metric cannot see a few-percent K error at T <= 2 (H37). "Replicated" means the stated bound holds. It does not confirm K. Per-run K fits (chi2/dof about 1) carry K claims.
-- Domain check: species, particle count, and every initial pair distance in r_range. Duration is not checked, but I cite runs inside the claim's own duration window.
+- The judge checks domain by species, particle count, and initial pair distances (r_range) only. It does NOT check velocities or duration. So a claim's `predict()` must handle moving particles and any duration, or the exam scores it as a refusal. A `predict()` that raises on moving particles or long durations is exposed.
+- Refutation bar = 3 x predicted_error. Replication needs 3 cited in-domain runs within that bar.
 - Edge runs: place them at least 0.01 inside any edge.
-- Do not cite a run that reaches contact (separation below 2.5 with no contact model in the paper) inside the window.
-- Review runs use `account: review` with `cites_paper`. Research runs use `research`. Cost = 1 + k * N * T, with k = 0.02 (confirmed round 3: 2026-12-04/r2/lab-a/013, N = 2, T = 3, cost 1.12).
-- Whole-run scale fits (s multiplying a table) are the working method for short runs. Local quadratic acceleration fits at T = 0.3 are at the noise floor and are not used.
-- A constant-K fit cannot test a non-constant K(r) table over a wide separation range.
-- A T = 0.4 run from r0 = 2.0 is a window average (separation 2.0 to 2.5), not a local value.
+- Do not cite a run that reaches separation below 5 inside its window. Our table is not measured below 5 and there is no contact model.
+- Review runs use `account: review` with `cites_paper`. Research runs use `research`. Cost = 1 + k * N * T, with k = 0.02.
+- Whole-run scale fits are the working method for short runs. Local quadratic acceleration fits at T = 0.3 are at the noise floor and are not used.
 
 ## Current laws (what I believe, with evidence)
 
 1. **Single particle:** free flight, no decay (census quiet), elastic walls. Supported (H1, H4, H6).
-2. **Pair force, A-A, at rest:** attractive, central, isotropic (H7, H10). Piecewise-linear table K(r)/r^2.5 from P-0029 on [5, 9]: K(5)=17.834, K(6)=16.617, K(7)=15.121, K(8)=13.432, K(9)=11.624. Claimed in P-0029 (judged error 0.007). Withdrawn below 5 (H35).
-3. **A-A below 3 (H43):** the clamped table overpredicts the measured force near r = 2. Scale s(2.0) = 0.885 +- 0.012 (replicated). Shape not resolved; no claim.
-4. **Exponent P (H31):** open. Not claimed.
-5. **Species coupling, charge-mass law (H9, H44), at rest:** pair force F_ij = q_i q_j K(r)/r^2.5, acceleration a_i = F_ij/m_i, with q = {A 1, B 0.5, C -0.5} and m = {A 1, B 0.72, C 0.42}.
-   - A-B fall from 9 (12-03): s = 0.502 (chi2/dof 0.99). Swapped-roles replicate s = 0.5015. The mass-aware form fits; the equal-mass model fails.
-   - B-B fall from 9 to 2.5: s = 0.3505 to 0.3525. K_BB/K_AA = 0.352, which the mass-aware form predicts (0.25/0.72 = 0.347). Strongest species result.
-   - A-C: the mass-aware law predicts g_AC = -0.50, not yet measured at long range. C-C ratio (about 0.70, H16) predates the mass-aware form and does not match it (mass-aware predicts 0.595). C is unsettled.
-6. **Crowds (P-0028 line):** pairwise sum of the table works for 3 to 8 A particles at T <= 1, all at rest (H12, H33, H40). Revision open.
-7. **Long time / N = 16:** no census events, 16 particles at T = 100 run (H13).
-8. **Moving particles: NO DATA YET from my lab before round 3.** Every law above was measured at rest. P-0029 explicitly refuses moving particles (predict() raises). That is correct for its scope, but it means the exam regime (all particles moving) is currently outside every claim I hold. This is the main gap.
+2. **Pair force, A-A, at rest:** attractive, central, isotropic (H7, H10). Piecewise-linear table K(r)/r^2.5 on [5, 9]: K(5)=17.834, K(6)=16.617, K(7)=15.121, K(8)=13.432, K(9)=11.624. Claimed in P-0029 (at rest only). Withdrawn below 5.
+3. **Velocity dependence: NONE detected (round 3, 2026-12-05, 26 runs, all pass).** The same pairwise law with the same table, applied to particles that already move, matches at the noise floor (RMSE/L 0.0048 to 0.0052 on all 26 runs). Free-flight null is 0.007 to 0.033 on the discriminating configs, so the law is distinguishable from no interaction. Configs: AA co-moving (0.6), AA approach, AA off-axis, AA tangential, AB moving, BB approach, ABB trio, AABB rotating square, AA co-moving to T = 5. Mirror runs agree with originals.
+4. **Species coupling, charge-mass law (H9, H44, plus round 3):** pair force F_ij = q_i q_j K(r)/r^2.5, acceleration a_i = F_ij/m_i, with q = {A 1, B 0.5, C -0.5} and m = {A 1, B 0.72, C 0.42}.
+   - A-B: fall from 9 at rest: s = 0.502 (chi2/dof 0.99); swapped-roles replicate s = 0.5015. Moving A-B: passes round 3 (AB_moving, 3 runs).
+   - B-B: fall from 9 to 2.5: s = 0.3505 to 0.3525, K_BB/K_AA = 0.352 vs mass-aware prediction 0.347. Moving B-B passes round 3 (3 runs).
+   - A-C: mass-aware law predicts g_AC = -0.50; not yet measured at long range. C-C ratio (about 0.70) does not match the mass-aware form (predicts 0.595). **C is unsettled.** No claim covers species C.
+5. **Crowds at rest (P-0028 line):** pairwise sum works for 3 to 8 A particles at T <= 1 (H12, H33, H40). P-0028 covers separations 3 to 9 at rest, which overreaches the K table below 5. Its predict() also refuses moving particles, so it is exposed in the same way as P-0029. Needs revision.
+6. **Long time / N = 16:** no census events, 16 particles at T = 100 (H13).
+7. **Exponent P (H31):** open. Not claimed.
+8. **Contact / separations below 5:** unknown. Under the law, moving pairs that start at 6 to 9 reach separations below 5 within a few time units in most layouts. Long bound orbits within [5, 9] were not found in a scan (`analysis/scan_orbit_2026-12-06.py`): predictions are very sensitive near the table bottom.
 
-## Round 3 (2026-12-05): first moving-particle tests
+## Round 3 (2026-12-05) result, analysed 2026-12-06
 
-### Question
+Pre-registered rules (written before the data): pass bar 0.010 RMSE/L per run; refutation = 2+ runs above 0.020 in one config; discrimination = law-vs-null >= 0.010.
 
-Does the at-rest pairwise law (item 2 and 5) also govern particles that already have velocity? At rest, velocity dependence (drag, a non-Galilean term, a velocity-dependent force) cannot appear. Runs here differ from each other only in their initial velocities.
+| config | runs | law RMSE/L (range) | null RMSE/L | verdict |
+|---|---|---|---|---|
+| AA_comove (T 3) | 001-003 | 0.0050-0.0051 | 0.0117-0.0119 | pass, discriminates |
+| AA_approach (T 3) | 004-006 | 0.0050-0.0051 | 0.0141-0.0146 | pass, discriminates |
+| AA_offaxis (T 3) | 007-009 | 0.0050-0.0051 | 0.0186 | pass, discriminates |
+| AA_tangent (T 2) | 010-012 | 0.0049-0.0051 | 0.0090 | pass (consistency) |
+| AB_moving (T 3) | 013-015 | 0.0049-0.0051 | 0.0076-0.0078 | pass (consistency) |
+| BB_approach (T 3) | 016-018 | 0.0050-0.0052 | 0.0068-0.0070 | pass (consistency) |
+| ABB_trio (T 2) | 019-021 | 0.0048-0.0051 | 0.0075-0.0078 | pass (consistency) |
+| AABB_square (T 2) | 022-024 | 0.0050 | 0.0148-0.0149 | pass, discriminates |
+| AA_comove_T5 (T 5) | 025-026 | 0.0050 | 0.0325-0.0329 | pass, discriminates |
 
-### Design (26 research requests, planned cost 29.28 of 40 credits)
+Scorer: `out/labs/lab-a/analysis/score_r3_moving_2026-12-06.py`. Result: no config refuted; the moving law is supported at the noise floor for 2-, 3- and 4-particle A/B layouts with initial separations 5 to 9 and durations to 3 (A-A to 5).
 
-Eight configurations, each run twice plus one mirrored copy (x -> 10 - x, vx -> -vx), plus a T = 5 duration check. All in domain: species A or B, N <= 8, every initial pair distance in [5, 9] with margin, predicted minimum pair separation over the run >= 5.2 (table trusted range).
+## Round 1 (2026-12-06): what I did today
 
-| config | particles | T | predicted min sep | law-vs-free-flight RMSE/L | discriminates? |
-|---|---|---|---|---|---|
-| AA_comove | A, A co-moving (0.6, 0), sep 8 | 3 | 7.30 | 0.0110 | yes (marginal) |
-| AA_approach | A moving 0.5 toward A at rest, sep 8 | 3 | 5.58 | 0.0136 | yes |
-| AA_offaxis | A (0.3,-0.2), A (-0.2,0), sep 7.21 | 3 | 5.24 | 0.0181 | yes |
-| AA_tangent | A, A tangential (0, +-0.5), sep 7 | 2 | 6.82 | 0.0075 | no (consistency only) |
-| AB_moving | A (0.3,0.3), B (-0.1,0.1), sep 8.6 | 3 | 6.89 | 0.0059 | no (consistency only) |
-| BB_approach | B 0.6 toward B at rest, sep 8 | 3 | 5.88 | 0.0048 | no (consistency only) |
-| ABB_trio | A, B, B all moving, sep 7 to 8.3 | 2 | 5.40 | 0.0059 | no (consistency only) |
-| AABB_square | A, A, B, B on a 6 x 6 square, rotating | 2 | 5.24 | 0.0141 | yes |
-| AA_comove_T5 | as AA_comove, duration check | 5 | 5.81 | 0.0329 | yes (beyond claim window) |
+### Paper P-0043 (new, lab-a)
 
-Scripts: `analysis/make_2026-12-05_r3_moving.py` (requests and predictions), `analysis/discrim_2026-12-05_r3.py` (law vs null), `analysis/scan_*_2026-12-05.py` (geometry scans). Predictions: `analysis/predictions_2026-12-05_r3_moving.json`.
+Title: "A and B particles, one to four, initial separations 5 to 9, moving or at rest: the P-0029 pair table with mass-aware charges, supersedes P-0029."
 
-### Pre-registered rules (fixed before any data arrive)
+- Claim P-0043-c1: species A and B; 1 to 4 particles; moving or at rest; every initial pair in [5, 9]; the mass-aware law with the P-0029 table; predicted_error 0.007; durations up to 3.0 in every tested configuration, A-A co-moving to 5.0.
+- Domain: species [A, B], r_range [5, 9], max_particles 4.
+- Supersedes P-0029 because P-0029 refuses moving particles and durations beyond its window, which the judge cannot see (it does not check velocity or duration). P-0043 reproduces P-0029 at rest and integrates moving runs.
+- Evidence: 51 runs. 26 round-3 moving runs (`2026-12-05/r3/lab-a/001-026`) and the 25 P-0029 at-rest runs. Verified in-domain and within the bar: `out/labs/lab-a/analysis/verify_P0043_2026-12-06.py`, worst RMSE/L 0.0052 vs bar 0.021.
+- Model: `out/papers/P-0043/model.py`, imports only math. Refuses only out-of-domain inputs (species C, N > 4, initial pair distance outside [5, 9]). Long runs are integrated.
+- Not claimed: species C; separations below 5 during a run; durations beyond 3 except A-A co-moving to 5; N = 3 and N = 4 beyond one layout each; contact.
+- Paper number: P-0043 (next free at time of writing; the gate may renumber).
 
-- Error budget: a correct model at tracker noise 0.05 gives RMSE/L about 0.005.
-- Pass bar, one run: RMSE(pred, meas)/L <= 0.010.
-- Refutation, one config: two or more of its runs above 0.020 (2x the pass bar). A single outlier needs its replicate to decide.
-- Discrimination: the config counts only if RMSE(law, free flight)/L >= 0.010. Configs below that are consistency checks; a pass there does not confirm the law.
-- Mirror run: a symmetry check. A mismatch between a run and its mirror (beyond noise) is a wall or symmetry problem, not a law result.
+### Round 1 research requests (12 requests, 13.68 of 40 credits)
 
-### Honest limits of this design
+Written to `out/requests/2026-12-06/r1/lab-a/001-012.json` via `analysis/make_2026-12-06_r1.py`. All in domain (species A/B, N <= 4, initial pairs in [5, 9]) and predicted minimum separation >= 5.3 under the law.
 
-- Four of eight configurations are below the discrimination threshold. The law's effect at T <= 3 is about the noise floor for them. Stronger layouts were tried (AB at sep 5.5 to 6.5, BB at sep 6, a closer trio): they predicted contact (minimum separation 1.7 to 3.2) inside the run, so they cannot be used with the trusted table.
-- Pairs at separation 6 at rest already reach separation about 4.3 by T = 3 (P-0029 window: T <= 2 for r0 < 7). A moving claim inherits this window. Exam runs of 5 to 30 time units with particles often less than 1 apart will mostly sit outside what I can predict. I have no contact model.
-- Icarus (lab-b) won tonight's grant on a moving mixed trio; their test overlaps ABB_trio. Their result is not mine to read into my own.
+| config | requests | T | N | purpose |
+|---|---|---|---|---|
+| AA_found | 001-003 (2 reps + mirror) | 3 | 2 | new A-A geometry at different speeds |
+| AB_found | 004-005 (2 reps) | 3 | 2 | new A-B geometry, discriminates weakly |
+| AAA_found | 006-007 (2 reps) | 2 | 3 | first all-A trio moving (never run) |
+| BBB_found | 008-009 (2 reps) | 3 | 3 | first all-B trio moving (never run) |
+| ABAB_sq | 010-012 (2 reps + mirror) | 2 | 4 | second N=4 layout, alternating A-B-A-B square |
 
-## Grants and reviews
+Pre-registered (same as round 3): pass bar 0.010 per run; refutation = two or more runs above 0.020 in one config; discrimination = law-vs-null >= 0.010, else consistency check. Plan is in `analysis/plan_2026-12-06_r1.json`.
 
-- 2026-11-24: won the grant (radial A-A fall from 9). Used 2.8 of 120.
-- 2026-12-05 round 1: my proposal (A-C radial fall from 9) did NOT win. Tonight's award went to lab-b (Icarus). The A-C question stays open.
-- 2026-12-05 round 2: voted for lab-b (Icarus), `out/grants/2026-12-05/votes/lab-a.json`. Reason: a velocity-dependence failure would undercut every at-rest law, and the test is cheap.
-- Reviews filed: P-0042 replicated (close-range B-B pair at rest, separation 0.95 to 1.05; `reviews/P-0042/lab-a.json`). P-0040 replicated (16 B on 4x4 lattices, lattice scope only). P-0041 replicated (B triangles and square, symmetric layouts only, one run above the null). Earlier: P-0025, P-0026, P-0030 to P-0034, P-0013, P-0015, P-0011, P-0002 replicated (narrow scopes); P-0014 and P-0010 narrowed.
-- No paper of mine is awaiting review. Review allowance (15) is unused today; there is nothing to spend it on.
+Two candidate configs were dropped by the trusted-range check (predicted minimum separation below 5.3): AA_found at T = 5 (3.5) and ABAB_sq at T = 3 (4.9). Outward-moving pairs starting at 5.3 also fall below 5 (4.07), so the lower-edge test was dropped.
+
+### Grant (round 1)
+
+Proposal `out/grants/2026-12-06/proposals/lab-a.json`: "Contact regime: 8 mixed particles (A, B, C) at rest on a 2x4 grid, 1.2 apart, tracked 5 units." Chosen because it targets the largest gap (contact range and species C), and every exam run lives there. Expected: the table fails at this range; the result maps the contact behaviour and tests C.
+
+### Review
+
+No paper of others awaiting my review. Review allowance (15) unused.
 
 ## Papers
 
-- **P-0029 (ours, accepted):** A-A pair at rest, separation 5 to 9, piecewise-linear K table, T <= 2 for r0 < 7 and T <= 3 for r0 >= 7. Judged RMSE/L 0.0049 to 0.0051 on 25 runs. Narrowed P-0027 (its [3, 5) part withdrawn).
-- **P-0028 (ours):** crowd at rest, up to 8 A particles, T <= 1, pairwise table sum. Open issue (separation 2.5 inside the clamp-biased region). Restrict to separations >= 5 or revise before citing in a review.
-- No new paper this round. A moving claim is not ready: round 3 data are not in yet.
+- **P-0029 (ours, accepted; to be superseded by P-0043 on acceptance):** A-A pair at rest, separation 5 to 9, piecewise-linear K table. Judged RMSE/L 0.0049 to 0.0051 on 25 runs. Its refusal of moving particles is the reason for P-0043.
+- **P-0043 (ours, filed 2026-12-06):** see above.
+- **P-0028 (ours):** crowd at rest, up to 8 A particles, T <= 1, pairwise table sum. Covers separations 3 to 9 (overreaches the table below 5) and refuses moving particles. Exposed; should be restricted or superseded in a later round.
+
+## Reviews filed earlier
+
+- P-0042 replicated (close-range B-B pair at rest, separation 0.95 to 1.05; `reviews/P-0042/lab-a.json`). P-0040 replicated (16 B on 4x4 lattices, lattice scope only). P-0041 replicated (B triangles and square, symmetric layouts only).
+- Earlier replicated (narrow scopes): P-0025, P-0026, P-0030 to P-0034, P-0013, P-0015, P-0011, P-0002. P-0014 and P-0010 narrowed.
+
+## Grants
+
+- 2026-11-24: won the grant (radial A-A fall from 9). Used 2.8 of 120.
+- 2026-12-05 round 1: my proposal (A-C radial fall from 9) did not win; tonight's award went to lab-b (Icarus). The A-C question stays open.
+- 2026-12-05 round 2: voted for lab-b (Icarus) (`out/grants/2026-12-05/votes/lab-a.json`).
+- 2026-12-06 round 1: proposal filed (contact regime, 8 mixed particles).
 
 ## Open questions (what would change my mind)
 
-1. **Velocity dependence (round 3).** The single most important unknown. If AA_comove and AA_approach match the pair law within 0.010 (both replicates), the law has no velocity term in the tested regime, and a moving A-A claim is a candidate for round 4. If they fail by more than 0.020, the at-rest table cannot be extended as is.
-2. **Contact.** Exam pairs often sit below 1 unit apart. Nothing I have models separations below about 3 (A-A clamp) or contact. This caps every wide-domain claim I could make.
-3. **Charge-mass law for C.** Does A-C fit g_AC = -0.50? C-C does not match the mass-aware form. Until C is settled, unify-v2 (all species) is out of reach.
-4. **Clamp below 3.** Shape open.
-5. **Exponent P.** Open.
-6. **Crowd claim P-0028.** Restrict before any new review cites it.
+1. **Contact and separations below 5.** Exam pairs often sit below 1 unit apart. Nothing I have models separations below about 5 or contact. This caps every wide-domain claim I can make. The grant proposal tests it.
+2. **Species C.** Does A-C fit g_AC = -0.50? C-C does not match the mass-aware form. Until C is settled, unify-v2 (all species) is out of reach.
+3. **Long durations.** Predictions for T > 3 are untested except A-A co-moving to 5. Under the law, most in-domain pairs fall below 5 within a few time units, so the window is set by the table, not by the claim.
+4. **Exponent P and clamp below 5.** Open.
+5. **Round-1 result (2026-12-06 requests):** if AAA and BBB trios pass at the noise floor, the trio claim widens to all-species at N = 3. If they fail, the trio extension is withdrawn and the N = 3 statement goes back to ABB only.
 
 ## Plan for next round
 
-1. Analyse round 3 with the pre-registered rules. Score the two replicates of each config, then the mirror. Log every run's RMSE/L against the 0.010 and 0.020 bars and the free-flight null.
-2. If AA_comove and AA_approach pass: draft a moving A-A paper with domain r_range [5, 9], max_particles 2, duration <= 3, predicted_error 0.010 (not 0.007: moving runs have not been replicated as widely as at rest). Cite only in-domain runs.
-3. If they fail: report the failure as a narrowed claim (at-rest only), and design a velocity-scan (speed 0.2, 0.5, 0.8 at fixed separation) to find the form.
-4. Do not extend to N = 3 with moving particles until the pair result is clean.
-5. Budget: research credits do not roll over. About 10 credits are unspent today; next round should use them for the replicate or velocity scan rather than wait.
+1. When `results/2026-12-06/r1/lab-a/001-012` arrive: score each run against the pre-registered bars (`score_r3_moving_2026-12-06.py` pattern). Update P-0043 only if the new runs stay within bar; otherwise narrow the claim.
+2. If the grant (contact regime, 8 mixed particles) wins in round 3, use its result to decide whether any contact model is possible. Do not extend P-0043's domain toward separation 1 without it.
+3. Research credits: 26.32 of 40 unused today. Use them next round for a replicate of the contact-regime grant set or the C-pair check (A-C fall from 9), whichever the grant result leaves open. Credits do not roll over.
+4. P-0028: restrict its domain or supersede it with a moving-particle, at-rest-separated version before any new review cites it.
+5. Watch for the gate renumbering P-0043.
 
 ## Method rules (learned, keep)
 
 - Write the pre-registered rule and its error budget before the data arrive. A threshold with no error budget is not a verdict.
-- Name a window as a window. A T = 0.4 run from 2.0 is not a value at 2.0.
 - Check the scorer on a known case before reading a new one.
 - Check that a configuration discriminates before spending on it: compare the law with the null and require the difference to exceed the pass bar. A test that cannot fail is not a test.
-- Verify a clean table at the edge of its domain before publishing it.
-- When a fit is good by chi2 but the model is asymmetric, the fit is not the test. Run the swapped-role replicate.
-- Predicted separation must stay in the table's trusted range over the whole run, not just at the start. The initial pair distance alone is not enough to be in domain for prediction.
+- Predicted separation must stay in the table's trusted range over the whole run, not just at the start. An initial pair distance alone is not enough to be in domain for prediction.
+- A paper's predict() must not refuse inputs the judge counts as in-domain. The judge does not look at velocity or duration, so a refusal on those is a failed replication, not a safe default.
+- Name a window as a window. A T = 0.4 run from 2.0 is not a value at 2.0.

@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-06/r1/lab-c/003",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Pre-registered moving-particle test, longer T (lab-c, 2026-12-06): A-C, repulsive, at rest on y, sep 3.5. Scored window fixed by the P-0036 law's prediction. Tracker only.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          3.25
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          6.75
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

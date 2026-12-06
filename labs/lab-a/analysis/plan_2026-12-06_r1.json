@@ -1,0 +1,89 @@
+{
+  "plan": [
+    {
+      "request_id": "2026-12-06/r1/lab-a/001",
+      "config": "AA_found",
+      "variant": "rep1",
+      "T": 3.0,
+      "cost": 1.12
+    },
+    {
+      "request_id": "2026-12-06/r1/lab-a/002",
+      "config": "AA_found",
+      "variant": "rep2",
+      "T": 3.0,
+      "cost": 1.12
+    },
+    {
+      "request_id": "2026-12-06/r1/lab-a/003",
+      "config": "AA_found",
+      "variant": "mirror",
+      "T": 3.0,
+      "cost": 1.12
+    },
+    {
+      "request_id": "2026-12-06/r1/lab-a/004",
+      "config": "AB_found",
+      "variant": "rep1",
+      "T": 3.0,
+      "cost": 1.12
+    },
+    {
+      "request_id": "2026-12-06/r1/lab-a/005",
+      "config": "AB_found",
+      "variant": "rep2",
+      "T": 3.0,
+      "cost": 1.12
+    },
+    {
+      "request_id": "2026-12-06/r1/lab-a/006",
+      "config": "AAA_found",
+      "variant": "rep1",
+      "T": 2.0,
+      "cost": 1.12
+    },
+    {
+      "request_id": "2026-12-06/r1/lab-a/007",
+      "config": "AAA_found",
+      "variant": "rep2",
+      "T": 2.0,
+      "cost": 1.12
+    },
+    {
+      "request_id": "2026-12-06/r1/lab-a/008",
+      "config": "BBB_found",
+      "variant": "rep1",
+      "T": 3.0,
+      "cost": 1.18
+    },
+    {
+      "request_id": "2026-12-06/r1/lab-a/009",
+      "config": "BBB_found",
+      "variant": "rep2",
+      "T": 3.0,
+      "cost": 1.18
+    },
+    {
+      "request_id": "2026-12-06/r1/lab-a/010",
+      "config": "ABAB_sq",
+      "variant": "rep1",
+      "T": 2.0,
+      "cost": 1.16
+    },
+    {
+      "request_id": "2026-12-06/r1/lab-a/011",
+      "config": "ABAB_sq",
+      "variant": "rep2",
+      "T": 2.0,
+      "cost": 1.16
+    },
+    {
+      "request_id": "2026-12-06/r1/lab-a/012",
+      "config": "ABAB_sq",
+      "variant": "mirror",
+      "T": 2.0,
+      "cost": 1.16
+    }
+  ],
+  "total_cost": 13.68
+}

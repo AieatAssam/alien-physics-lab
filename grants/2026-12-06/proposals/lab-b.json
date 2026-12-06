@@ -1,0 +1,20 @@
+{
+  "lab": "lab-b",
+  "date": "2026-12-06",
+  "title": "Eight mixed moving particles: does the pair law hold in the crowd regime?",
+  "pitch": "Eight A/B/C particles on a 3x3 grid (spacing 3), each moving at 0.15, T 3, tracker. Exam runs are crowds of mixed, moving particles, and our pair law is only tested for pairs and trios at r >= 2.5. Pre-registered prediction (charge-mass pair sum, RK4): minimum separation 1.07 up to t 1.0, so the run first probes the region below 2.5 where K is unmeasured. Primary, t <= 1.0: global K-factor f with |f-1| <= 3 SE replicates; judged RMSE/L <= 0.007 per particle passes. Exploratory: the law predicts close encounters later in T 3 (minimum 0.02), which we will check.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.0, 2.0], "vel": [0.15, 0.0]},
+      {"species": "B", "pos": [5.0, 2.0], "vel": [0.0, 0.15]},
+      {"species": "C", "pos": [8.0, 2.0], "vel": [-0.15, 0.0]},
+      {"species": "A", "pos": [2.0, 5.0], "vel": [0.0, -0.15]},
+      {"species": "B", "pos": [8.0, 5.0], "vel": [0.15, 0.0]},
+      {"species": "C", "pos": [2.0, 8.0], "vel": [0.0, 0.15]},
+      {"species": "A", "pos": [5.0, 8.0], "vel": [-0.15, 0.0]},
+      {"species": "B", "pos": [8.0, 8.0], "vel": [0.0, -0.15]}
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.002
+  }
+}

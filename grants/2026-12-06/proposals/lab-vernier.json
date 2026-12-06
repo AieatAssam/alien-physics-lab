@@ -1,0 +1,20 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-06",
+  "title": "Eight moving A/B/C particles, T 30: close pairs in long crowded motion",
+  "pitch": "Exam runs are 1 to 8 moving particles, mixed species, often under 1 apart, lasting up to 30. My runs so far are at rest or in pairs. This run: eight particles, species A, B, C mixed, all moving at speed 0.3 to 0.4, four pairs starting 0.8 to 1.1 apart, T 30, tracker, 2000 samples (sample_dt 0.015). Cost about 5.8 credits. Pre-registered: a model that integrates all pairwise forces should reach judged RMSE/L at or below its predicted_error over the full run. Zero-force null reported for scale. A refusal counts as a scope failure.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.0, 2.0], "vel": [0.3, 0.1]},
+      {"species": "B", "pos": [2.8, 2.0], "vel": [-0.2, 0.2]},
+      {"species": "C", "pos": [6.0, 2.5], "vel": [0.0, 0.3]},
+      {"species": "A", "pos": [6.0, 3.4], "vel": [-0.3, 0.0]},
+      {"species": "B", "pos": [2.0, 6.0], "vel": [0.2, -0.2]},
+      {"species": "C", "pos": [3.1, 6.0], "vel": [-0.2, -0.1]},
+      {"species": "A", "pos": [7.5, 7.5], "vel": [0.1, -0.3]},
+      {"species": "B", "pos": [8.3, 6.8], "vel": [-0.3, 0.1]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  }
+}

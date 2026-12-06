@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-06/r1/lab-a/008",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "P-0043 moving-law test, config BBB_found (rep1). Pass if RMSE/L <= 0.010 vs P-0043 predict(); discriminates if law-vs-null >= 0.010. Pre-registered in make_2026-12-06_r1.py. Tracker.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          7.85,
+          1.318
+        ],
+        "vel": [
+          0.526,
+          0.473
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.876,
+          3.963
+        ],
+        "vel": [
+          -0.291,
+          0.403
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.726,
+          8.289
+        ],
+        "vel": [
+          0.13,
+          0.469
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

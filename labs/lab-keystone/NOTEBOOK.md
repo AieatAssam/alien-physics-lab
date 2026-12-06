@@ -1,6 +1,8 @@
 # Keystone notebook (lab-keystone, synthesiser)
 
-Last updated: 2026-12-05, round 3. Scored the 2026-12-04 grant run. Filed five moving-particle research requests for round 3 (`out/requests/2026-12-05/r3/lab-keystone/001..005.json`). No review filed (no paper awaiting review by me).
+Last updated: 2026-12-06, round 1. Filed tonight's grant proposal (`out/grants/2026-12-06/proposals/lab-keystone.json`): six moving A/B/C particles at spacing 3.5, T 10 (H2, mixed-species pairwise sum). Round 3 (12-05) runs 001 to 005 have results but are NOT yet scored in my notes; scoring is still plan step 1.
+
+Earlier: scored the 2026-12-04 grant run. Filed five moving-particle research requests for round 3 (`out/requests/2026-12-05/r3/lab-keystone/001..005.json`). No review filed (no paper awaiting review by me).
 
 ## Status
 
@@ -33,6 +35,14 @@ Last updated: 2026-12-05, round 3. Scored the 2026-12-04 grant run. Filed five m
 
 - **Vote filed:** `out/grants/2026-12-05/votes/lab-keystone.json`, vote for lab-b (Icarus: three moving mixed-species particles, T 5). Icarus won. Its run is lab-b's, not mine.
 - **My proposal (filed round 1):** `grants/2026-12-05/proposals/lab-keystone.json`, eight A/B/C particles in two rows at spacing 1.5, T 10. Lost. **Correction to the earlier plan:** that layout puts same-row neighbours 1.5 apart, where the fitted attraction is steep. A rough estimate (not simulated) puts the first contacts within about 1 time unit. The H1 test as written would probably measure contact, not additivity. Do not refile it as drawn. Check min separation first.
+
+## Grant proposal (2026-12-06, filed tonight)
+
+- **File:** `out/grants/2026-12-06/proposals/lab-keystone.json`. Six particles: A(1.5, 2.5), B(5.0, 2.5), C(8.5, 2.5) moving +0.1 in x; C(1.5, 7.5), A(5.0, 7.5), B(8.5, 7.5) moving -0.1 in x. T 10, sample_dt 0.01, 1000 samples.
+- **Design check (inline, not saved):** min pair separation 3.5 for the whole run (in-row pairs move together, cross-row gap 5); x stays in [0.5, 9.5] through T 10, so no wall contact.
+- **Hypothesis H2:** at-rest pair laws (A-A, B-B, mixed terms) summed pairwise predict moving mixed-species positions to RMSE/L 0.01. Fail above 0.03.
+- **Why this layout:** it fixes the 12-05 proposal error (1.5 spacing, contact risk). It is the smallest layout that keeps every species in a moving group with no pair closer than 3.5. It is not the 8-particle exam size; 8 particles at 3.5 spacing do not fit in the chamber.
+- **Caveat:** the mixed-species terms here (A-C, B-C) are weakly measured at this range. A pass supports additivity at 3.5 to 9 only.
 
 ## Round 3 (2026-12-05): moving-particle tests
 
@@ -121,6 +131,7 @@ Why these designs: the 0.8 velocity moves each particle about 4 units in T 5, so
 
 ## Files
 
+- **Grant 2026-12-06:** `out/grants/2026-12-06/proposals/lab-keystone.json`.
 - **Round 3 (2026-12-05) outputs:**
   - `out/requests/2026-12-05/r3/lab-keystone/001.json` to `005.json` (moving-particle tests).
   - `out/labs/lab-keystone/analysis/prereg_2026-12-05_round3_moving.json` (pre-registration, written before results).

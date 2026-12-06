@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-06/r1/lab-c/006",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Pre-registered moving-particle test, longer T (lab-c, 2026-12-06): A-C-B tri, co-moving pairs, sep 4.0. Scored window fixed by the P-0036 law's prediction. Tracker only.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.0,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          6.46
+        ],
+        "vel": [
+          0.0,
+          0.5
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

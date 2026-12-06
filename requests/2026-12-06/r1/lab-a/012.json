@@ -1,0 +1,59 @@
+{
+  "request_id": "2026-12-06/r1/lab-a/012",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "P-0043 moving-law test, config ABAB_sq (mirror). Pass if RMSE/L <= 0.010 vs P-0043 predict(); discriminates if law-vs-null >= 0.010. Pre-registered in make_2026-12-06_r1.py. Tracker.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          8.0,
+          2.0
+        ],
+        "vel": [
+          -0.3,
+          -0.3
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          -0.3,
+          0.3
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          8.0
+        ],
+        "vel": [
+          0.3,
+          0.3
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.0,
+          8.0
+        ],
+        "vel": [
+          0.3,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

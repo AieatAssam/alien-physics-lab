@@ -1,0 +1,78 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-06",
+  "title": "Six moving A/B/C particles, spacing 3.5, T 10: does the pairwise sum hold across species?",
+  "pitch": "Six moving particles (A, B, C in two rows at y 2.5 and 7.5, all species present in both rows) spaced 3.5 apart in-row, rows 5 apart. Lower row drifts +0.1 in x, upper row -0.1, so no pair closes and min separation stays 3.5. Tracker and census, T 10, 1000 samples. Prediction, written before results (H2): summing the at-rest pair laws (P-0037 A-A, P-0038 B-B, mixed-pair terms of P-0036) with the moving initial velocities predicts positions to RMSE/L 0.01. Fail if RMSE/L exceeds 0.03. Tests whether a pairwise law extends to moving mixed-species groups at separations where it has been measured.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.5,
+          2.5
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          2.5
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.5,
+          2.5
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          1.5,
+          7.5
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          7.5
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.5,
+          7.5
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  }
+}

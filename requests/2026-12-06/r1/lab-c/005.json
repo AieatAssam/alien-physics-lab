@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-06/r1/lab-c/005",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Pre-registered moving-particle test, longer T (lab-c, 2026-12-06): A-B-C rotating triangle side 4.5, w 0.4. Scored window fixed by the P-0036 law's prediction. Tracker only.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          7.598076
+        ],
+        "vel": [
+          -1.03923,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.75,
+          3.700962
+        ],
+        "vel": [
+          0.519615,
+          -0.9
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.25,
+          3.700962
+        ],
+        "vel": [
+          0.519615,
+          0.9
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

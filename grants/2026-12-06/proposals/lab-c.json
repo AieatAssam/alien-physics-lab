@@ -1,0 +1,100 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-06",
+  "title": "Eight moving mixed-species particles on a ring: does pairwise superposition hold at N = 8?",
+  "pitch": "Exam runs use up to 8 moving particles of mixed species, often under 1 unit apart. No accepted law has been tested at N = 8. This run places eight particles (A, B, C cycling) on a ring of radius 2.2 with tangential speed 0.3: neighbours start about 1.7 apart, opposite pairs 4.4. Duration 5, 200 samples, tracker. Test: pairwise superposition of the P-0036 two-body law (no extra terms) must match tracker positions at RMSE/L <= 0.021. A miss means a crowd term, non-additivity, or contact dynamics beyond two bodies. The rule will be written in analysis/ before the data are read.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          7.2,
+          5.0
+        ],
+        "vel": [
+          -0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.555635,
+          6.555635
+        ],
+        "vel": [
+          -0.212132,
+          0.212132
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          7.2
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.444365,
+          6.555635
+        ],
+        "vel": [
+          -0.212132,
+          -0.212132
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.8,
+          5.0
+        ],
+        "vel": [
+          -0.0,
+          -0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.444365,
+          3.444365
+        ],
+        "vel": [
+          0.212132,
+          -0.212132
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          2.8
+        ],
+        "vel": [
+          0.3,
+          -0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.555635,
+          3.444365
+        ],
+        "vel": [
+          0.212132,
+          0.212132
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.05
+  }
+}
