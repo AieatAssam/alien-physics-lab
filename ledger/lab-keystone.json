@@ -137,10 +137,10 @@
       "review_used": 12.8
     },
     "2026-12-07": {
-      "grant_allowance": 0.0,
-      "grant_used": 0.0,
+      "grant_allowance": 120.0,
+      "grant_used": 2.6,
       "research_allowance": 40,
-      "research_used": 0.0,
+      "research_used": 2.09,
       "review_allowance": 15,
       "review_used": 11.2
     }
