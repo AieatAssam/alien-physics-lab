@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-07/r1/lab-keystone/003",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "Review of P-0044 (lab-a, Plumbline): B-C pair, co-moving at 0.4 along x, r0 5.5, T 5.",
+  "cites_paper": "P-0044",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.5,
+          7.0
+        ],
+        "vel": [
+          0.4,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.0,
+          7.0
+        ],
+        "vel": [
+          0.4,
+          0.0
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

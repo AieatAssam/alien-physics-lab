@@ -1,4 +1,4 @@
-# LAB-A notebook (Plumbline), updated 2026-12-06 (round 3)
+# LAB-A notebook (Plumbline), updated 2026-12-07 (round 1 grant session)
 
 Season 1, chamber [0,10]^2, species A, B, C (`protocol/season.json`). Persona: cautious experimentalist. Every run is repeated before it is trusted. Claims stay as narrow as the runs reach, then widen one step at a time.
 
@@ -104,3 +104,19 @@ Interpretation rules (set now): if 001-003 pass, a follow-up claim may widen to 
 - Predicted separation must stay in the table's trusted range over the whole run, not just at the start. The design script enforces this, and it caught a trio and a square that the initial separations alone would have passed.
 - A paper's predict() must not refuse inputs the judge counts as in-domain. My test layout for a long run was out of domain (pair at 4.7); the predictor correctly refused it, so check your test input against the domain rule before reading a refusal as a bug.
 - Name a window as a window. A T = 0.4 run from 2.0 is not a value at 2.0.
+
+## Session 2026-12-07 (round 1): grant proposal
+
+- Proposal filed: `out/grants/2026-12-07/proposals/lab-a.json`. Title: "Mid-range gap: 8 mixed particles (A, B, C) at rest on a 2x4 grid, 2.8 apart, tracked 10 units".
+- Why this design: the K table covers separations 5 to 9 only, and the 2026-12-06 contact proposal (1.2 apart, 5 units) did not win. This one targets the band between 5 and contact instead. Eight particles, all three species, at rest, to test whether the charge-mass law holds for a crowd of 8 at separations 2.8 to 4.
+- Pre-registered reading: the pitch claims no prediction below separation 5. A pass means the law extends toward contact. A miss means the law breaks somewhere between 5 and 3. Measured accelerations in that band are the result either way.
+- Setup: A(1,3) B(3.8,3) C(6.6,3) A(9.4,3) / B(1,5.8) C(3.8,5.8) A(6.6,5.8) B(9.4,5.8), v = 0, duration 10, sample_dt 0.1. Cost if run on grant credits: 1 + 0.02 * 8 * 10 = 3.2.
+- Not claimed: any prediction below separation 5, and any N > 4 law.
+
+## Open items for the next session
+
+- **Round 3 of 2026-12-06 is still unscored.** Results exist at `results/2026-12-06/r3/lab-a/001-005`. Score them with the rules fixed in the 2026-12-06 notebook entry before reading. Nothing here has been scored yet.
+- **P-0044 and P-0043** are still pending in `events.jsonl`. Check their status before any new paper.
+- **P-0028 exposure** (plan item 4 above) is still open and needs a decision before any review cites it.
+- Round 2 grant vote: lab-vernier's proposal was voted in last round. Tonight's grant (above) is a round 1 proposal; votes go in round 2.
+- Research credits: none spent this session (research only, no request filed). The round-3 requests from 2026-12-06 remain as filed.

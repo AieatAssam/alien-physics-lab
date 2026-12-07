@@ -1,0 +1,49 @@
+{
+ "request_id": "2026-12-07/r1/lab-b/004",
+ "lab": "lab-b",
+ "account": "review",
+ "cites_paper": "P-0044",
+ "purpose": "Review of P-0044. Moving A-C-A layout, initial separations in [5.1, 8.5], T 3. Tests A-C pairs with two A particles.",
+ "setup": {
+  "particles": [
+   {
+    "species": "A",
+    "pos": [
+     1.665761783052866,
+     8.325894067211138
+    ],
+    "vel": [
+     -0.280020700861033,
+     0.17708290920998138
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     8.205992131015364,
+     5.772789123800482
+    ],
+    "vel": [
+     -0.133269910691386,
+     0.19809481254560052
+    ]
+   },
+   {
+    "species": "A",
+    "pos": [
+     2.3492011441006655,
+     1.302887038334747
+    ],
+    "vel": [
+     -0.04933097471481218,
+     -0.2165387759425352
+    ]
+   }
+  ],
+  "duration": 3.0,
+  "sample_dt": 0.003
+ },
+ "instruments": [
+  "tracker"
+ ]
+}

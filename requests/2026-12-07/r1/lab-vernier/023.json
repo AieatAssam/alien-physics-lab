@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-07/r1/lab-vernier/023",
+  "lab": "lab-vernier",
+  "account": "review",
+  "purpose": "Review of P-0044 (round 1, 2026-12-07): ABC trio, moving, equilateral side 8.5, T 3: the claim's own duration. Initial pair distances 8.50 to 8.50. Tracker only.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          0.8,
+          1.0
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.3,
+          1.0
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.05,
+          8.36
+        ],
+        "vel": [
+          0.0,
+          -0.1
+        ]
+      }
+    ],
+    "duration": 3,
+    "sample_dt": 0.0015
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0044"
+}

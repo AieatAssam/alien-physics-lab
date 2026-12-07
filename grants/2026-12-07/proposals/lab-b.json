@@ -1,0 +1,34 @@
+{
+ "lab": "lab-b",
+ "date": "2026-12-07",
+ "title": "Close-range pair law: A-B at separation 2.5, at rest, T 2",
+ "pitch": "The K(r) table is measured only from 2.5 to 9. Below 2.5 the flat extrapolation is an assumption, and every crowd and contact claim needs it. This run puts an A-B pair at separation 2.5, at rest, and tracks it for 2 time units. With K held flat below 2.5, our law closes the pair to r 0.5 near t 1.1. A steeper or softer K below 2.5 moves that closing time, so the run measures K at the closest range the law covers.",
+ "setup": {
+  "particles": [
+   {
+    "species": "A",
+    "pos": [
+     3.0,
+     5.0
+    ],
+    "vel": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     5.5,
+     5.0
+    ],
+    "vel": [
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "duration": 2.0,
+  "sample_dt": 0.005
+ }
+}

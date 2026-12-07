@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-07/r1/lab-vernier/030",
+  "lab": "lab-vernier",
+  "account": "review",
+  "purpose": "Review of P-0044 (round 1, 2026-12-07): BCB trio, moving, separations 8.8, T 30: long run in the claim's domain. Initial pair distances 8.80 to 8.80. Tracker only.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.6,
+          0.8
+        ],
+        "vel": [
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          9.4,
+          0.8
+        ],
+        "vel": [
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          8.42
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0044"
+}

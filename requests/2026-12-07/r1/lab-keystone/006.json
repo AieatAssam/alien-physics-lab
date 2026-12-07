@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-07/r1/lab-keystone/006",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "Review of P-0044 (lab-a, Plumbline): A-C pair, both moving, r0 6.4, T 30 (long-duration edge test).",
+  "cites_paper": "P-0044",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          3.0
+        ],
+        "vel": [
+          0.2,
+          0.2
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          7.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,6 @@
+{"request_id": "2026-12-06/r2/lab-c/004", "in_domain": true, "domain_note": "ok", "species": "AB", "n": 2, "duration": 10.0, "rmse_over_L": 0.17718, "above_bar": true, "min_meas_sep": 0.117, "min_pred_sep": 0.139, "first_meas_below_5_at_t": 0.8500000000000001}
+{"request_id": "2026-12-06/r2/lab-c/005", "in_domain": false, "domain_note": "4 particles > 3", "species": "ABAB", "n": 4, "duration": 20.0}
+{"request_id": "2026-12-06/r2/lab-c/006", "in_domain": true, "domain_note": "ok", "species": "BB", "n": 2, "duration": 30.0, "rmse_over_L": 0.23215, "above_bar": true, "min_meas_sep": 0.067, "min_pred_sep": 0.203, "first_meas_below_5_at_t": 9.4}
+{"request_id": "2026-12-06/r2/lab-c/007", "in_domain": true, "domain_note": "ok", "species": "ABB", "n": 3, "duration": 15.0, "rmse_over_L": 0.11577, "above_bar": true, "min_meas_sep": 0.113, "min_pred_sep": 0.066, "first_meas_below_5_at_t": 2.6500000000000004}
+cited=3 in_domain=3 above_bar=3 bar=0.021
+VERDICT RULE: falsified (every cited run in domain and above bar)

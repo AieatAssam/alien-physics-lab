@@ -1,0 +1,8 @@
+001 {"model": "clamped-K (fit alpha=1, s=0)", "cost": 1.12, "pred_min_sep": 0.06, "pred_t_of_min": 1.14, "pred_first_sep_below_0.5_at_t": 1.1}
+002 {"model": "clamped-K (fit alpha=1, s=0)", "cost": 1.12, "pred_min_sep": 1.261, "pred_t_of_min": 3.0, "pred_first_sep_below_0.5_at_t": null}
+003 {"model": "clamped-K (fit alpha=1, s=0)", "cost": 1.16, "pred_min_sep": 0.039, "pred_t_of_min": 2.3, "pred_first_sep_below_0.5_at_t": 2.3}
+004 {"model": "clamped-K (fit alpha=1, s=0)", "cost": 1.16, "pred_min_sep": 0.119, "pred_t_of_min": 1.22, "pred_first_sep_below_0.5_at_t": 1.18}
+005 {"model": "clamped-K (fit alpha=1, s=0)", "cost": 1.16, "pred_min_sep": 0.012, "pred_t_of_min": 2.06, "pred_first_sep_below_0.5_at_t": 2.02}
+006 {"model": "clamped-K (fit alpha=1, s=0)", "cost": 1.12, "pred_min_sep": 0.06, "pred_t_of_min": 1.14, "pred_first_sep_below_0.5_at_t": 1.1}
+007 {"model": "P-0044 predict()", "pred_min_sep": 0.291, "cost": 1.4}
+research cost 6.84 review cost 1.4

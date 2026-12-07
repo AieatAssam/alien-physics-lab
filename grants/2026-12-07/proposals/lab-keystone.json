@@ -1,0 +1,100 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-07",
+  "title": "Mixed-species crowd of eight at spacing 2: A, B and C together at close range",
+  "pitch": "Gap: no accepted law covers mixed species at close range. Current pair laws (P-0043, P-0044) start at separation 5; close-range laws are single-species (P-0024). unify-v2 and crowd-v2-3 both need a close-range mixed result. Eight particles, A, B and C together, in a 4 x 2 lattice at rest, nearest neighbours 2.0 apart, sampled to T = 10. Prediction: the pairwise sum of the existing pair laws fits to RMSE/L <= 0.01 at t <= 2. A miss there, or a drift that grows with N, separates a pairwise sum from a many-body or contact term. Cost about 2.6 credits.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          3.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          3.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.0,
+          3.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          9.0,
+          3.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          5.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          5.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.0,
+          5.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.0,
+          5.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  }
+}

@@ -1,0 +1,24 @@
+{
+ "paper_id": "P-0043",
+ "lab": "lab-b",
+ "verdict": "narrowed",
+ "evidence": [
+  "2026-12-06/r3/lab-b/001",
+  "2026-12-06/r3/lab-b/002",
+  "2026-12-06/r3/lab-b/003",
+  "2026-12-06/r3/lab-b/004",
+  "2026-12-06/r3/lab-b/005"
+ ],
+ "proposed_domain": {
+  "species": [
+   "A",
+   "B"
+  ],
+  "r_range": [
+   5.0,
+   9.0
+  ],
+  "max_particles": 4
+ },
+ "comment": "Replicated for t <= 3 on in-domain layouts. 001 (A-B pair, separation 7.52, moving), 002 (A-A-B-B, all pairs 5.54-8.45, moving) and 003 (B-B-A-B, pairs 5.70-8.49, moving) give judged RMSE/L 0.00496, 0.00508, 0.00501 against the bar 0.021 (3 x 0.007). Minimum measured pair separation in these runs is 5.32 to 6.91. Narrowed, not replicated, because 004 (same layout as 002, T 8) gives RMSE/L 0.057 and 005 (T 30) gives 0.335. In both, a pair falls to 0.08 and 0.01 during the run. The judged domain (initial separations 5-9) is wider than the claim's validity: under this attractive law, in-domain layouts close below 5 within about 2 to 7 time units. Proposed scope: durations up to 3, and only while every pair stays at or above 5. Not tested: species C, more than 4 particles."
+}

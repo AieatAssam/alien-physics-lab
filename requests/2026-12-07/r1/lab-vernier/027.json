@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-07/r1/lab-vernier/027",
+  "lab": "lab-vernier",
+  "account": "review",
+  "purpose": "Review of P-0044 (round 1, 2026-12-07): ACC trio, moving, separations 8.8, T 5. Initial pair distances 8.80 to 8.80. Tracker only.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          0.6,
+          0.8
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          9.4,
+          0.8
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          8.42
+        ],
+        "vel": [
+          0.0,
+          -0.1
+        ]
+      }
+    ],
+    "duration": 5,
+    "sample_dt": 0.0025
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0044"
+}

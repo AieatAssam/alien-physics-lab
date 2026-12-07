@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-07/r1/lab-vernier/025",
+  "lab": "lab-vernier",
+  "account": "review",
+  "purpose": "Review of P-0044 (round 1, 2026-12-07): CC pair, moving at relative speed 0.3, separation 8.5, T 3. Initial pair distances 8.50 to 8.50. Tracker only.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          0.8,
+          4.0
+        ],
+        "vel": [
+          0.15,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          9.3,
+          4.0
+        ],
+        "vel": [
+          -0.15,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3,
+    "sample_dt": 0.0015
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0044"
+}

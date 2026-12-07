@@ -1,0 +1,103 @@
+{
+  "request_id": "2026-12-07/r1/lab-vernier/007",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Close-range pair map (round 1, 2026-12-07): CC pairs at rest, separation 0.6 at T 0.1 (batch A CC 0.6 used T 0.06, sd 2.3). Pair coefficient, tracker only.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          2.2,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.8,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.2,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.8,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.2,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.8,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.2,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.8,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.1,
+    "sample_dt": 5e-05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

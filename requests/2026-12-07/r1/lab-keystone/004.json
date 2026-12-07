@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-07/r1/lab-keystone/004",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "Review of P-0044 (lab-a, Plumbline): C-C pair (attractive, q_C^2>0), one moving at 0.6 toward a rest particle, r0 5.5, T 5.",
+  "cites_paper": "P-0044",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          3.0,
+          3.0
+        ],
+        "vel": [
+          0.6,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.5,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

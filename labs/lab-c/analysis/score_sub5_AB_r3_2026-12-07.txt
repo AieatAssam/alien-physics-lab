@@ -1,0 +1,5 @@
+{"run": "001", "sep": 4.0, "rmse_over_L": 0.0448, "above_bar": true, "pred_min_sep_recorded": 0.142, "pred_min_sep_recomputed": 0.142, "pred_t_of_min": 2.6, "meas_min_sep": 0.196, "meas_t_of_min": 2.6}
+{"run": "002", "sep": 3.5, "rmse_over_L": 0.0744, "above_bar": true, "pred_min_sep_recorded": 0.032, "pred_min_sep_recomputed": 0.032, "pred_t_of_min": 2.05, "meas_min_sep": 0.351, "meas_t_of_min": 2.1}
+{"run": "003", "sep": 3.0, "rmse_over_L": 0.1293, "above_bar": true, "pred_min_sep_recorded": 0.254, "pred_min_sep_recomputed": 0.254, "pred_t_of_min": 1.55, "meas_min_sep": 0.25, "meas_t_of_min": 1.6}
+runs above bar: 3/3 (bar 0.021)
+H-sub5-K: REFUTED, refit K below 5

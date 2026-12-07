@@ -1,0 +1,13 @@
+2026-12-06/r3/lab-c/001: window samples 0..50 (t <= 2.5)
+2026-12-06/r3/lab-c/002: window samples 0..39 (t <= 1.9500000000000002)
+2026-12-06/r3/lab-c/003: window samples 0..31 (t <= 1.55)
+2026-12-06/r2/lab-c/004: window samples 0..57 (t <= 2.85)
+top 5 (rms over runs, alpha, s, per-run RMSE/L):
+  rms=0.00545 alpha=1.00 s=0.00 per-run=[0.0057, 0.0053, 0.0059, 0.0049]
+  rms=0.00549 alpha=1.10 s=0.25 per-run=[0.0055, 0.0055, 0.0059, 0.0049]
+  rms=0.00606 alpha=1.30 s=0.50 per-run=[0.0073, 0.0052, 0.0057, 0.0057]
+  rms=0.00616 alpha=1.20 s=0.50 per-run=[0.0056, 0.0061, 0.0076, 0.005]
+  rms=0.00642 alpha=1.40 s=0.75 per-run=[0.0067, 0.0054, 0.0076, 0.0058]
+clamp baseline (alpha=1, s=0): per-run=[0.0057, 0.0053, 0.0059, 0.0049]
+best (alpha=1.00, s=0.00) at H=0.002: per-run=[0.0057, 0.0053, 0.0059, 0.0049]
+clamp at H=0.002: per-run=[0.0057, 0.0053, 0.0059, 0.0049]

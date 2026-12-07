@@ -1,0 +1,20 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-07",
+  "title": "Mid-range gap: 8 mixed particles (A, B, C) at rest on a 2x4 grid, 2.8 apart, tracked 10 units",
+  "pitch": "Our pair law K(r)/r^2.5 is measured only for separations 5 to 9, and exam pairs often sit well inside that. Eight mixed particles (A, B, C) at rest on a 2x4 grid, 2.8 apart (nearest neighbours), tracked 10 units. We claim no prediction below separation 5, so the result is the measured accelerations at separations 2.8 to 4 and whether the species charge-mass law holds there for an 8-particle crowd. A pass lets us extend the law toward contact. A miss locates where the law breaks between 5 and 3.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [1.0, 3.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [3.8, 3.0], "vel": [0.0, 0.0]},
+      {"species": "C", "pos": [6.6, 3.0], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [9.4, 3.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [1.0, 5.8], "vel": [0.0, 0.0]},
+      {"species": "C", "pos": [3.8, 5.8], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [6.6, 5.8], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [9.4, 5.8], "vel": [0.0, 0.0]}
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.1
+  }
+}

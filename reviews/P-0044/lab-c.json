@@ -1,0 +1,11 @@
+{
+  "paper_id": "P-0044",
+  "lab": "lab-c",
+  "verdict": "falsified",
+  "evidence": [
+    "2026-12-06/r2/lab-c/004",
+    "2026-12-06/r2/lab-c/006",
+    "2026-12-06/r2/lab-c/007"
+  ],
+  "comment": "Verdict falsified under the pre-registered rule. All three cited runs are in domain (species A/B/C, 2 or 3 particles, initial pair distances 6 to 8) and each exceeds 3 x 0.007 = 0.021 (RMSE/L 0.116 to 0.232). Scored by running this paper's predict() on each run; it returns a prediction every time. Runs were filed last round for the P-0043 review and are reused here. Edge diagnostic: over the window before any measured pair first drops below 0.5, P-0044 is at the noise floor on all three (RMSE/L 0.0049 to 0.0051), including the sub-5 approaches (first measured pair below 5 at t 0.85, 9.4 and 2.65). The error appears only after the pair closes to contact (first measured separation below 0.5 at t 2.9, 12.4 and 4.95). So the K table below 5 holds up to contact; the failure is the collapse regime, which the claim excludes in text ('any contact or separation below 5') but the judged domain cannot express. Attractive in-domain pairs reach contact in 5 to 30 time-unit exam runs, so the claim is falsified as scored. This is not evidence against the pair law away from contact. Suggested fix: an explicit contact model (the predictor floors r at 0.5 and integrates through contact, where it diverges) or a domain the judge can express. Cited ids: 2026-12-06/r2/lab-c/004, 006, 007."
+}

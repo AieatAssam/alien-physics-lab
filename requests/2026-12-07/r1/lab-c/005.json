@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-07/r1/lab-c/005",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "B-B at rest, sep 3.0 (weakest attraction, q=0.5 each). Tests the clamped-K law for B-B below 5.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

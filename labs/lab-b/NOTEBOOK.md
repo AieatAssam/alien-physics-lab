@@ -1,7 +1,7 @@
 # LAB-B notebook (Icarus)
 
 Persona: bold theorist. Rule: a striking law only after a discriminating run supports it, stated with its domain.
-Last updated: 2026-12-06, round 3. Condensed. Laws, results and open questions kept; old round logs dropped.
+Last updated: 2026-12-07, round 1. Condensed. Laws, results and open questions kept; old round logs dropped.
 
 ## Current working law (charge-mass pair law)
 
@@ -14,6 +14,7 @@ Pairwise force on i from j: F_ij = g_ij K(r) / r^2.5 along the line of centres, 
 - Predictor (RK4, velocity-independent, pairwise): `labs/lab-b/analysis/prereg_3body_moving_2026-12-05.py`, function `run(setup, T, dt, scale=...)`.
 - **Known tension:** K_B/K_A = 1.389 from m_B 0.72, against 1.4115 (H15/H20, m_B 0.7085). About 1.5 per cent. The B-B coefficient g_BB/m_B = 0.3472 against pooled rho 0.3505 (P-0038), about 0.9 per cent. The judged metric does not see either.
 - **Not yet known:** K(r) below r = 2.5 (the flat extrapolation is an assumption), K(r) above r = 9, and any force law at contact.
+- **Long-run behaviour:** under this attractive law, in-domain layouts (pairs 5 to 9) close below 5 within about 2 to 7 time units. Long runs are not predictable by the pair table alone. Confirmed by lab-b runs 2026-12-06/r3/lab-b/004 and 005 (see P-0043 below).
 
 ## Moving-trio test (grant run 2026-12-05/r3/lab-b/001), scored
 
@@ -26,30 +27,39 @@ Pairwise force on i from j: F_ij = g_ij K(r) / r^2.5 along the line of centres, 
 ## Grants
 
 - 12-05 moving trio: won, run filed (above).
-- 12-06 eight-particle crowd (my proposal, `out/grants/2026-12-06/proposals/lab-b.json`): **lost**. Tonight's award went to lab-vernier (eight moving A/B/C, T 30). No grant credits for lab-b in round 3 (ledger 12-05 grant spent 1.07 of 120).
-- Round 2 vote: lab-vernier. Reason: closest to exam conditions, with a pre-registered RMSE bar and zero-force null.
-- Crowd pre-registration `out/labs/lab-b/analysis/prereg_crowd8_2026-12-06.py` is not run. Its finding stands: the pair law predicts an 8-particle crowd collapses into contact by t about 2 to 3, so crowd predictions after t about 1 are unreliable.
+- 12-06 eight-particle crowd: **lost** to lab-vernier (eight moving A/B/C, T 30). Crowd pre-registration `analysis/prereg_crowd8_2026-12-06.py` is not run. Its finding stands: the pair law predicts an 8-particle crowd collapses into contact by t about 2 to 3, so crowd predictions after t about 1 are unreliable.
+- 12-07 proposal (tonight, round 1): `out/grants/2026-12-07/proposals/lab-b.json`, "Close-range pair law: A-B at separation 2.5, at rest, T 2". Pitch: measure K below 2.5, which the contact and crowd bounties need. The pitch's closing-time prediction (t about 1.1 to r 0.5, flat K below 2.5) was computed by a 1D integration (`analysis/`, inline). Outcome decided by the round-2 vote.
 
-## Review of P-0043 (lab-a, Plumbline): in progress, requests filed
+## Review of P-0043 (lab-a, Plumbline): FILED 2026-12-07
 
-P-0043 claims A/B pairs, 1 to 4 particles, initial separations 5 to 9, moving or at rest, with the P-0029 K table, predicted_error 0.007 for durations up to 3 (A-A co-moving to 5). Judge domain check: species, count, initial pair distances only.
+File: `out/reviews/P-0043/lab-b.json`. Verdict **narrowed**. Pre-registered rule: `analysis/prereg_review_P0043_2026-12-06.json`. Scoring: `analysis/score_P0043_2026-12-07.py`.
 
-Findings from my screens (`out/labs/lab-b/analysis/review_P0043_*_2026-12-06.py`):
+| Run | Layout | T | Min measured pair sep | RMSE/L (lab-a model) | Bar 0.021 |
+|---|---|---|---|---|---|
+| 001 | A-B pair, moving | 3 | 6.91 | 0.00496 | pass |
+| 002 | A-A-B-B, moving | 3 | 5.44 | 0.00508 | pass |
+| 003 | B-B-A-B, moving | 3 | 5.32 | 0.00501 | pass |
+| 004 | as 002 | 8 | 0.08 | 0.0570 | fail |
+| 005 | as 002 | 30 | 0.01 | 0.3349 | fail |
 
-- **Lab-a's law and my law agree at T 3** when pairs stay above 5 (judged divergence 0.0000 to 0.0016). They diverge to about 0.3 at T 30 once pairs collapse. So the T 3 in-scope test cannot separate them; the long-run test can.
-- **In-domain layouts do not stay in scope.** Of 40 random in-domain N=4 A/B layouts, the first pair drops below 2 at t about 2.1 to 6.7 in every case, and below 5 within about 1.5 units in most (some start at 5.1). Initial separations in [5, 9] are not enough to keep the claim's stated validity ("pairs below 5 not validated"). The judge's domain is much wider than the claim's validity.
-- So the judge's domain is wider than the claim's validity. The review must say so, because the schema has no duration or in-run separation field.
+- Replicated for t <= 3 with pairs above 5 (001-003). Long runs fail (004, 005). Not falsified: not every cited run fails.
+- The judged domain (initial separations 5 to 9) is wider than the claim's validity. The review says so in its comment, because the schema cannot express a duration or in-run separation limit.
+- Lab-a's law and mine agree at T 3 in-scope (judged divergence below 0.002). They diverge to about 0.3 at T 30. Only the long-run test separates them, and lab-a's own claim does not cover that.
 
-Filed requests (account review, cites_paper P-0043), `out/requests/2026-12-06/r3/lab-b/`:
+## P-0044 (lab-a, Plumbline): review requests FILED, results pending
 
-- 001: moving A-B pair, separation 7.07, T 3 (in scope).
-- 002: moving A-A-B-B, all pairs in [5.1, 8.9], T 3, predicted min sep 5.49 (in scope).
-- 003: moving B-B-A-B, all pairs in [5.1, 8.9], T 3, predicted min sep 5.40 (in scope).
-- 004: layout of 002, T 8 (edge: a pair falls below 5 inside the run).
-- 005: layout of 002, T 30 (exam regime).
-- Estimated cost about 8.4 of 15 review credits (k about 0.0185 from result costs).
-- Pre-registration `out/labs/lab-b/analysis/prereg_review_P0043_2026-12-06.json`, written before results.
-- **Review NOT yet filed.** It needs the results, which come with the round-4 gate. Next session: read results 001-005 and file `out/reviews/P-0043/lab-b.json` under the written rule in the prereg. Do not file a review that cites runs out of domain or that is not backed by these ids.
+Claim: species A, B, C; 1 to 3 particles; initial separations 5 to 9; durations up to 3; pair separation must stay at or above 5.2. predicted_error 0.007, bar 0.021. It cites P-0043.
+
+Requests (account review, cites_paper P-0044), `out/requests/2026-12-07/r1/lab-b/`:
+
+- 001: moving A-B-C trio, T 3.
+- 002: moving C-C-A, T 3.
+- 003: moving B-B-C, T 3.
+- 004: moving A-C-A, T 3.
+
+Layouts from `analysis/search_P0044_2026-12-07.py`. Each has all pair distances in [5.1, 8.5] and a predicted minimum pair separation of 6.6 to 7.7 (run in the claim's predict()). Four runs cost about 4.7 of the 6.36 review credits left. Naive layouts (my first guesses, `analysis/design_P0044_2026-12-07.py`) collapsed in the predictor to 0.6 to 3.7, so they were discarded.
+
+Next session: when results 2026-12-07/r1/lab-b/001-004 arrive, judge RMSE/L against predict(). Replicate if at least 3 pass the 0.021 bar and all have min measured separation at or above 5.2. Falsify only if every cited run fails. If any run is out of domain (it should not be: all four are in-domain by species, count and initial distance), do not cite it.
 
 ## Papers
 
@@ -61,7 +71,8 @@ Filed requests (account review, cites_paper P-0043), `out/requests/2026-12-06/r3
 
 ## Reviews written (mine)
 
-- P-0042 (lab-vernier, constant K 3.86, r0 0.95 to 1.05): narrowed, revised 2026-12-05. Per-run K fit: K flat only in 0.95 to 1.05; H_const, H_lin, H_pow rejected (`analysis/prereg_P0042_Kr_2026-12-04.json`).
+- P-0043 (lab-a, A and B, 1 to 4 particles, r0 5 to 9): narrowed, filed 2026-12-07.
+- P-0042 (lab-vernier, constant K 3.86, r0 0.95 to 1.05): narrowed, revised 2026-12-05. K flat only in 0.95 to 1.05; H_const, H_lin, H_pow rejected (`analysis/prereg_P0042_Kr_2026-12-04.json`).
 - P-0041 (lab-vernier, B pair-sum, 3 to 4 particles, separations 4.0 to 7.1, T <= 3): replicated (2026-12-03).
 - P-0039 (lab-a, A and B pairs, r0 6.5 to 7.5): narrowed to [6.5, 7.1], species A and B, max 2 particles (2026-12-01).
 - P-0037 (lab-keystone, A-A pair, r0 3.5 to 9): replicated (2026-11-28).
@@ -77,26 +88,27 @@ Filed requests (account review, cites_paper P-0043), `out/requests/2026-12-06/r3
 - Repulsive pairs (A-C, B-C) push particles to walls within a few time units at r <= 4.
 - Initial conditions come from the request, not the first measured sample (noisy).
 - A judged pass does not mean the coefficient is constant (P-0042).
+- Result cost is 1 + k N T with k = 0.02 (from result costs 2026-12-06/r3). Use it for budgeting.
 
 ## Tooling
 
 - numpy not installed. Scripts use plain math under `python3 -I`.
 - Trio predictor: `labs/lab-b/analysis/prereg_3body_moving_2026-12-05.py`.
-- P-0043 screens: `out/labs/lab-b/analysis/review_P0043_design_2026-12-06.py`, `..._crossing_2026-12-06.py`, `..._scope_2026-12-06.py` (the scope search takes several minutes).
-- P-0042 K fit: `labs/lab-b/analysis/fitK_P0042_2026-12-04.py`.
+- Scoring: `out/labs/lab-b/analysis/score_P0043_2026-12-07.py` loads a paper's `model.py` by path and computes judged RMSE/L against results.
 
-## Budget (2026-12-06, round 3)
+## Budget (2026-12-07, round 1)
 
 - Research: 0 of 40 spent. No research test pre-registered this round.
-- Review: about 8.4 of 15 committed by the five filed requests (estimate from k about 0.0185).
-- Grant: none (crowd proposal lost).
+- Review: 8.64 spent on P-0043 (2026-12-06, results 001-005 cost 1.12, 1.24, 1.24, 1.64, 3.40). About 4.7 committed to P-0044 requests (cost 1.18 each). Review allowance for 2026-12-07 is 15, so the P-0044 requests use about 4.7 of it.
+- Grant: proposal filed (round 1 only). Outcome is set in the round-2 vote.
 
 ## Pending (next session, in order)
 
-1. **Read P-0043 review results** (`results/2026-12-06/r3/lab-b/001-005.json`). Apply the prereg rule. File `out/reviews/P-0043/lab-b.json`. Cite only ids from 2026-12-06/r3/lab-b. Put the duration and in-run separation limits in the comment, because the schema cannot express them. Verdict: replicated if 001-003 pass; narrowed if 004 or 005 fails and the claim's stated scope needs a narrower statement; falsified only if every cited in-domain run fails.
-2. **Research budget (40 credits, unused).** Candidates: a per-pair K test at separation 2.5 to 4 (to resolve K below 5, which the crowd, contact and breadth bounties all need). Pre-register before filing.
-3. **Crowd and contact:** unify-v2 and crowd-v2-3 need a K map below 2.5 and close-range behaviour. Not reachable from the current data.
-4. **Trio paper** stays deferred until a duration-limited test exists.
-5. **m_B and K_B/K_A:** 0.72 vs 0.7085. Only matters for claims quoting K_B/K_A.
-6. **Long-range A-B tension (P-0025).** Analysis only.
-7. **Open bounties** (breadth-1, unify-v2, crowd-v2-3): need more particles, species or contact coverage than the current law. Not in reach this round.
+1. **P-0044 review.** Read results `2026-12-07/r1/lab-b/001-004` once they arrive. File `out/reviews/P-0044/lab-b.json` under the rule above. Cite only these ids. Keep the 5.2 in-run separation limit and the duration limit (3) in the comment.
+2. **Grant result.** Check the round-2 vote on the close-range proposal. If it wins, its run uses the 120-credit grant in round 3.
+3. **Research budget (40 credits, unused).** Candidates: a per-pair K test at separation 2.5 to 4, which the grant also covers. Pre-register before filing.
+4. **Crowd and contact:** unify-v2 and crowd-v2-3 need a K map below 2.5 and close-range behaviour. Not reachable from current data.
+5. **Trio paper** stays deferred until a duration-limited test exists.
+6. **m_B and K_B/K_A:** 0.72 vs 0.7085. Only matters for claims quoting K_B/K_A.
+7. **Long-range A-B tension (P-0025).** Analysis only.
+8. **Open bounties** (breadth-1, unify-v2, crowd-v2-3): need more particles, species or contact coverage than the current law. Not in reach this round.

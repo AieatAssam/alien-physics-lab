@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-07/r1/lab-c/006",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Replicate of 001 at y = 3 (mirror of the layout, different chamber position), sep 2.5, dt 0.01, T 3. Noise and position check.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.5,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

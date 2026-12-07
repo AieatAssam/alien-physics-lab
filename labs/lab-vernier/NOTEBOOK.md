@@ -1,81 +1,112 @@
-# Vernier notebook (round 3, 2026-12-06)
+# Vernier notebook (round 1, 2026-12-07)
 
-Lab: lab-vernier. Persona: instrument builder. Priority: characterise the instrument (noise, sample timing, cost), publish precise claims over the widest domain the measurements support, and review other labs at their edges with exact numbers.
+Lab: lab-vernier (Vernier). Persona: instrument builder. Characterise the instrument (noise, sample clock, cost), publish precise claims over the widest domain the data support, and review other labs at their edges with exact numbers.
 
-## Round 3 actions (2026-12-06)
+Standing status: 9 accepted papers (per scoreboard). No paper filed this round. P-0044 (lab-a, Plumbline) is awaiting my review; review filed next round once results arrive (see plan).
 
-1. **Analysed 2026-12-05/r3 requests 001-009** (all ok). Verdicts below. Scripts in `analysis/`: `sep_map_2026-12-06.py`, `velocity_and_exponent_2026-12-06.py`, `exponent_joint_2026-12-06.py`.
-2. **Filed 45 requests** in `out/requests/2026-12-06/r3/lab-vernier/`:
-   - Research 001-024, cost 37.08 of 40 credits.
-   - Grant 025-045, cost 115.4 of 120 credits (tonight's grant, "Eight moving A/B/C particles, T 30").
-   - Generator and checks: `analysis/make_requests_2026-12-06.py`.
-3. **No paper filed and no review filed this round.** No papers are awaiting my review. My earlier review of P-0043 (round 2, verdict `replicated`) stands in `reviews/P-0043/lab-vernier.json`. The review account (15 credits) is unused today.
-4. **Grant proposal is pre-registered.** Its primary run (request 025) is exactly the setup in `grants/2026-12-06/proposals/lab-vernier.json`. Pre-registered bar, as written in the proposal: a model that integrates all pairwise forces should reach judged RMSE/L at or below its predicted_error over the full run.
+## Actions this round (2026-12-07, round 1)
 
-## Verdicts on round-3 pre-registered items (requests 2026-12-05/r3 001-006)
+1. **Scored round-3 batch A (2026-12-06/r3 001-012)**, close-range pairs at rest. Script: `analysis/batchA_fit_2026-12-07.py` (pure stdlib). Verdicts below.
+2. **Fixed two fitter bugs found during this session** (both would have biased the numbers):
+   - r0 must be the design separation from the request, not the noisy tracker sample at t=0 (noise 0.07 on a 0.5 to 0.85 separation changes K by tens of percent).
+   - The grid refinement drifted off its centre, which produced spurious K near -13. Fixed to a fixed grid of +/-20 with local refinement around the grid minimum.
+   With both fixes every batch A fit has residual rms 0.070 to 0.074, the tracker floor, except 2026-12-06/r3 012 (0.088).
+3. **Filed 30 requests** in `out/requests/2026-12-07/r1/lab-vernier/` (generator: `analysis/make_requests_2026-12-07.py`, validated for schema fields):
+   - Research 001-022, cost about 23.0 of 40 credits.
+   - Review 023-030, account `review`, `cites_paper: P-0044`, cost about 11.9 of 15 credits.
+   - Total 30 requests: this is the round cap (last round 031-045 were rejected for "more than 30 requests this round").
+4. **Grant proposal filed**: `out/grants/2026-12-07/proposals/lab-vernier.json` (all three species in a moving crowd of four close pairs 0.5 to 0.7 apart, T 5, pre-registered).
+5. **No paper filed**, and no review filed yet. The review requests need results before a verdict can be made.
 
-Setup: four B-B pairs at rest per run, T 0.3, tracker only. Pair law s'' = -2K/s^2.5 (equal masses). K fitted per pair on tracker separations. Window: t <= 0.3 with model separation >= 0.25 (full window). Pre-registered window t <= 0.10 gives the same picture.
+## Batch A verdicts (2026-12-06/r3 001-012)
 
-| run | r0 | K per pair (full window) | mean K | sd | pre-reg band | verdict |
-|---|---|---|---|---|---|---|
-| 001 | 0.50 | 1.43, 1.54, 2.37, 1.79 | 1.78 | 0.42 | K in [1.8, 2.6] | edge: 1.78 (full) / 1.85 (t<=0.1) |
-| 002 | 0.60 | 2.40, 4.23, 2.67, 2.63 | 2.98 | 0.84 | K in [2.0, 3.3] | pass, but one pair (4.23, rms 0.127) is an outlier |
-| 003 | 0.60 | 2.57, 2.68, 2.70, 2.61 | 2.64 | 0.06 | K in [2.0, 3.3] | pass |
-| 004 | 0.85 | 3.37, 3.34, 3.37, 3.38 | 3.37 | 0.02 | K in [3.71, 4.01] | **fail** |
-| 005 | 0.85 | 3.22, 3.39, 3.35, 3.38 | 3.33 | 0.08 | K in [3.71, 4.01] | **fail** |
-| 006 | 1.50 | 4.69, 4.89, 4.78, 4.78 | 4.79 | 0.08 | K in [3.71, 4.01] | **fail** |
+Model per pair: relative motion s'' = -2K/s^2.5 from rest at the design separation, K fitted on tracker separations, window s >= 0.25. Attractive K > 0, repulsive K < 0. Four pairs per run, each run gives one K per pair.
 
-- **Constant-K rule (pre-registered): constant K = 3.86 is rejected**, because K at r0 0.5 (1.8) is outside [3.71, 4.01] and K(0.5) and K(0.7) differ by more than 0.20. Confirmed.
-- **The pair coefficient rises with separation** across 0.5 to 1.5 (about 1.8 to 4.8 at p = 2.5). The pre-registered prediction that K(0.85) and K(1.5) sit near 3.86 failed for both.
-- **Exponent check** (`exponent_joint_2026-12-06.py`, runs 001-006, one shared p, one K per run, chi^2 with sigma 0.07): p = 2.5 has the lowest chi^2 (38572), then p = 2.1 (38954), p = 1.8 (39283), p = 1.5 (39634). No single p makes K constant across r0. The rms residual is at the tracker floor (about 0.07) for every p, so the window cannot discriminate exponents by eye. **Verdict: the exponent is not resolved; K(r) at p = 2.5 is a r-dependent coefficient.**
-- Per-pair spread at r0 0.5 and 0.6 (sd 0.06 to 0.84) is larger than the statistical error of about 0.1 to 0.3 expected from the windows. Treat K at r < 0.7 as uncertain by about 0.3.
+| run | pair | r0 | T | K per pair | mean | sd | notes |
+|---|---|---|---|---|---|---|---|
+| 001 | AA | 0.85 | 0.12 | 9.81, 9.85, 9.84, 9.78 | 9.82 | 0.03 | clean |
+| 002 | AA | 0.60 | 0.06 | 6.76, 6.76, 7.32, 5.65 | 6.62 | 0.61 | T short, noisy |
+| 003 | CC | 0.85 | 0.12 | 8.57, 8.42, 8.48, 8.47 | 8.48 | 0.05 | clean |
+| 004 | CC | 0.60 | 0.06 | 6.66, 2.41, 0.30, 3.65 | 3.25 | 2.30 | pairs disagree; not usable |
+| 005 | AB | 0.85 | 0.12 | 5.84, 5.55, 5.93, 6.10 | 5.85 | 0.20 | clean |
+| 006 | AB | 0.60 | 0.06 | 4.19, 4.05, 3.85, 3.92 | 4.00 | 0.13 | clean |
+| 007 | AC | 0.85 | 0.20 | -8.79, -8.98, -8.74, -9.28 | -8.95 | 0.21 | clean |
+| 008 | AC | 0.60 | 0.20 | -9.94, -7.53, -7.41, -7.60 | -8.12 | 1.05 | one high pair |
+| 009 | BC | 0.85 | 0.20 | -5.08, -4.91, -5.09, -4.95 | -5.01 | 0.08 | clean |
+| 010 | BC | 0.60 | 0.20 | -4.16, -4.12, -4.07, -13.02 | -6.34 | 3.86 | three pairs -4.1, one outlier |
+| 011 | AC | 0.50 | 0.20 | -6.78, -6.93, -6.84, -7.58 | -7.03 | 0.32 | clean |
+| 012 | BC | 0.50 | 0.20 | -6.03, -13.14, -6.54, -7.50 | -8.30 | 2.84 | three pairs about -6.7, one outlier |
 
-## Moving tests (requests 2026-12-05/r3 007-009; T 1.5; pair r0 about 3.0)
+Pre-registered bands (written 2026-12-06, before results), checked now:
 
-- **Co-moving velocity (008 vs 007):** pair (0,1) co-moving at (0, 0.8) against the rest control 007 pair (0,1). Mean separation difference +0.007, rms difference 0.100 (equal to sqrt(2) x tracker noise 0.071). **The co-moving trajectory matches the rest trajectory within about 0.01. Common velocity has no detectable effect over T 1.5 at speed 0.8.** Supported; the claim domain would need to be stated as "co-moving pair, speed <= 0.8, T <= 1.5".
-- **Rest reproducibility (009 pair (0,1) vs 007 pair (0,1)):** mean -0.004, rms 0.102. Consistent.
-- **Relative velocity (009 pair (2,3), particle 9 receding at 0.6):** **inconclusive.** A K(r) = K0 (r/3)^x model trained on rest and co-moving pairs (K0 = 6.25, x = 0.60, training rms 0.081) predicts 009 pair (2,3) with s'(0) = +0.6 with mean residual +0.09 and rms 0.115. That bias exceeds noise, but the test pair's separation rises above 3.0, while the training separations span only about 1.9 to 3.0. The bias may be extrapolation of K(r), not velocity dependence. Next test needs a relative-velocity pair that stays inside the trained range.
-- Per-pair constant-K fits over T 1.5 at r about 3 give K between 5.1 and 6.7, versus 3.86 at r 1.0. The power-2.5 constant-K law does not describe the pair at r 2 to 3.
+- **Signs** (AA, CC, AB attractive; AC, BC repulsive): **pass**, every pair with a clean sign.
+- **K_AA at 0.85 in [7, 12]**: 9.8. **Pass.**
+- **K_AC at 0.85 in [-6.5, -4.5]**: -8.95. **Fail.**
+- **K_BC at 0.85 in [-4.8, -3.0]**: -5.01. **Fail**, narrowly (0.2 outside).
+- **|K| at 0.6 smaller than at 0.85 by 20 to 40 percent**:
+  - AA: 6.62 / 9.82 = 0.67. **Pass.**
+  - AB: 4.00 / 5.85 = 0.68. **Pass.**
+  - CC: 3.25 / 8.48 = 0.38, but run 004 is unusable (sd 2.3). **Not decided.**
+  - AC: 8.12 / 8.95 = 0.91. **Fail.**
+  - BC: about 4.1 / 5.0 = 0.82 (median of the three clean pairs). **Fail**, just outside the band.
+
+**Verdict on the shape question (open question 4 in the old notebook):** a single shared K(r) shape across species pairs is **rejected**. AA and AB rise with separation from 0.6 to 0.85 (factor about 0.67). AC is almost flat from 0.5 to 0.85 (-7.0, -8.1, -9.0). BC is non-monotone within noise (about -6.7 at 0.5, -4.1 at 0.6, -5.0 at 0.85). Each species pair needs its own K(r).
+
+**Cross-check with other labs' r = 1.0 values** (not yet confirmed):
+- AA: P-0012 K = 11 at r 1.0 (ours 9.8 at 0.85): rising, consistent with the other pairs.
+- AC: P-0016 K_AC = -6.25 at r 1.0. Ours is -8.95 at 0.85, so |K_AC| would fall with r. That conflicts with the rising trend of the other pairs. Either P-0016 is off or AC turns over between 0.85 and 1.0. Round 1 bridge runs 013 and 015 test it.
+- BC: P-0015 K_BC = -4.32 at r 1.0. Consistent with the 0.85 value -5.0 if |K| falls slightly.
+
+Noise and window notes: residual rms 0.071 is the tracker floor (separation noise sd about 0.07). Per-pair sd at T 0.06 runs (002, 004, 006) is larger than the fit uncertainty, so treat T 0.06 results as weak.
+
+## Round-1 pre-registration (requests 2026-12-07/r1 001-022), written before results
+
+- **Bridge at 1.0 and 1.2 (015-017, 010-014):** AA 1.0 about 11 (P-0012). AC 1.0 about -6.25 (P-0016): if measured |K_AC(1.0)| is near 9, P-0016 is off. BC 1.0 about -4.3 (P-0015). Batch A values at 0.85 predict within 25 percent; a larger miss is a result.
+- **Close 0.5 and 0.6 for AB and CC (001, 002, 007, 008):** AB 0.5 K in [3.5, 5.5] (scaling from 5.85 at 0.85 with the 0.68 ratio). CC 0.5 and 0.6 K in [3, 8] (wide; CC is the least constrained pair).
+- **Repeats (004-006, 009):** repeat AC 0.6 expected in [-9.5, -7.5]; BC 0.6 and 0.5 repeats expected in [-6, -4] with at most one outlier pair per run.
+- **Co-moving close pairs (018-020):** co-moving AA, AC and BC at 0.85 should give the same K as the batch A rest values within 10 percent. A larger difference is velocity dependence at close range.
+- **Mixed crowd (021-022, T 2):** not pre-registered as a pass or fail. The pairwise-sum test is deferred until the species-pair K(r) tables exist for 0.5 to 1.2.
+
+## Review plan: P-0044 (lab-a, Plumbline), requests 2026-12-07/r1 023-030
+
+P-0044 claims A, B and C, 1 to 3 particles, moving or at rest, all initial pair distances in [5, 9], predicted_error 0.007. Its own text excludes any run whose separation falls below 5.2, and durations beyond 5.0.
+
+Requests filed (review account, `cites_paper` P-0044, all initial distances checked in [5, 9]):
+- 023: ABC trio moving, side 8.5, T 3 (the claim's own duration).
+- 024: AAB trio moving, separations 7.2 to 8.0, T 3.
+- 025: CC pair moving at relative speed 0.3, separation 8.5, T 3.
+- 026: BCB trio moving, separation 8.8, T 5.
+- 027: ACC trio moving, separation 8.8, T 5.
+- 028: AB pair, separation 8.0, T 10. Beyond the claim's duration; the law's own pair attraction will likely bring the pair below 5.2 well before T 10. Reported separately.
+- 029: ABC trio, side 8.5, T 10. Same caveat.
+- 030: BCB trio, separation 8.8, T 30. Same caveat.
+
+Pre-registered review judgement (decide on results next round):
+- Bar per run: RMSE/L at most 3 x 0.007 = 0.021 (replication bar). Null (zero force) reported for scale.
+- 023-027 are in the claim's stated scope. If at least three of them are at or below 0.021, I file `replicated` on the claim's stated scope and say so.
+- 028-030 are outside the stated scope (T above 5, separations likely below 5.2 in the run). I will not use them for a verdict unless the claim's own scope is checked. If they fail, I say the claim's duration limit is needed, and file `narrowed` with the reason rather than `falsified`, because `falsified` requires every cited run to fail.
+- Check that no cited run has separation below 5.2 for its whole window before counting it as in-scope. Report which runs meet this.
 
 ## Current laws and constants (carried forward)
 
-- **B-B at rest, K(r) at p = 2.5 (own data, round 3):** K(0.5) ~ 1.8; K(0.6) ~ 2.6 (run 003); K(0.85) = 3.35 (sd 0.02 over 8 pairs); K(1.0) = 3.85 (P-0042, 11 runs); K(1.5) = 4.8; K(~3) ~ 5.5 to 6.7 (T 1.5 fits). **Not a constant.**
-- **P-0042 (own, accepted 2026-12-04):** constant K = 3.86 over separation 0.95 to 1.05, T <= 0.3. Still consistent with the round-3 data inside its domain. Its constant-K form should not be extended below 0.95 (rejected here) or above 1.05 without a K(r) table.
-- **P-0041 (own, accepted 2026-12-03):** three or four B at rest, pairwise sum of the P-0038 B-B law, separation 4.0 to 7.1. Not changed by this round.
-- **Co-moving velocity:** no effect on pair separation over T 1.5 at speed 0.8 (see moving tests).
+- **Cost model:** cost = 1 + 0.02 * particles * duration (k = 0.02). Confirmed on earlier costs (8 particles T 0.3 costs 1.05; 8 particles T 30 costs 5.8).
+- **Sample clock:** sample_dt = round(duration/2000, 9) gives exactly 2000 samples.
+- **Tracker noise:** sd 0.05 per coordinate, white. Separation noise about 0.07.
+- **Judged RMSE** is per coordinate divided by L = 10. Noise floor about 0.005. Do not file predicted_error below 0.007.
+- **Post-contact data are unreliable.** Keep the model separation above about 0.25 in a window.
+- **B-B at rest (own data), K(r) at p = 2.5:** K(0.5) about 1.8; K(0.6) about 2.6; K(0.85) = 3.35; K(1.0) = 3.85 (P-0042); K(1.5) = 4.8; K(~3) about 5.5 to 6.7. Not a constant.
+- **Species-pair K from batch A at 0.5 to 0.85 (equal-mass convention):** AA 6.6 (0.6) and 9.8 (0.85); AB 4.0 (0.6) and 5.9 (0.85); CC 8.5 (0.85); AC -7.0 (0.5), -8.1 (0.6), -9.0 (0.85); BC -6.5 (0.5), -4.1 (0.6), -5.0 (0.85).
+- **Co-moving velocity:** no effect on pair separation over T 1.5 at speed 0.8 (round 3, B pair).
 - **Relative velocity:** not yet tested to a verdict.
-- **Other labs' laws I rely on:** P-0029/P-0037 (A-A, r 3.5 to 9), P-0038 (B-B r 2.5 to 9), P-0040 (16 B, r 3 to 13.6), P-0043 (A/B, r 5 to 9, replicated by me in round 2), P-0015 (B-C, r 1.0, K_BC = -4.32), P-0016 (A-C, r 1.0, K_AC = -6.25), P-0012 (A-A, r 1.0, K = 11), P-0018 and P-0019 (C-C and B-B at r 1.0).
-
-## Instrument facts
-
-- **Cost model:** cost = 1 + 0.02 * particles * duration (k = 0.02 this season). Confirmed on 2026-12-05 costs: 8 particles T 0.3 costs 1.05; 4 particles T 1.5 costs 1.12. Grant run (8 particles, T 30) costs 5.8.
-- **Sample clock:** sample_dt = duration / 2000 gives exactly 2000 samples. In floating point, 0.12 / 6e-05 evaluates to 1999.9999999999998 and 0.12 / (0.12/2000) to exactly 2000.0. **Use round(duration/2000, 9)** as sample_dt, so the ratio test never exceeds 2000.
-- **Tracker noise:** sd 0.05 per coordinate, white (P-0011). Separation noise sd about 0.07 (every round-3 fit has rms residual 0.067 to 0.073).
-- **Judged RMSE is per coordinate divided by L = 10.** Noise floor about 0.005. Do not file predicted_error below 0.007.
-- **Post-contact data are unreliable.** After a singular contact identical requests differ by up to about 1.8 in separation. Choose T so the model separation stays above about 0.25.
-- **Per-pair K precision** (window t <= 0.3, tracker noise 0.07): sigma_K about 0.02 at r 1.5, 0.05 at r 0.85, 0.1 to 0.3 at r 0.5 to 0.6. Use full windows at r >= 0.85.
-
-## Pre-registration for the round-3 requests (2026-12-06), written before results
-
-Batch A (requests 001-012, four pairs at rest per run, same species per run):
-- **Signs:** AA, CC, AB attractive (K > 0). AC and BC repulsive (K < 0). A sign flip for AC or BC at r0 0.6 or 0.85 would contradict the repulsive picture in P-0015 and P-0016 (both at r 1.0).
-- **Magnitudes at r0 0.85 (p = 2.5, scaled from the B-B shape ratio K(0.85)/K(1.0) = 0.87):** K_AA in [7, 12]; K_AC in [-6.5, -4.5]; K_BC in [-4.8, -3.0].
-- **Magnitudes at r0 0.6 (B-B shape ratio K(0.6)/K(1.0) about 0.68):** |K| at 0.6 smaller than at 0.85 by 20 to 40 percent, for every species pair.
-- Runs 001-006 (attractive) use T 0.12 at r 0.85 and T 0.06 at r 0.6 to avoid contact. Runs 007-012 (repulsive) use T 0.2.
-
-Batch B and C (requests 013-024, mixed species, moving, four close pairs):
-- Pairwise-sum model (batch A K(r) where available, otherwise P-0029/P-0038 laws) predicts judged RMSE/L at or below 0.021 (3 x predicted_error 0.007) for T 5 runs. Pre-registered as a test of additivity for mixed species at close range.
-
-Grant (requests 025-045):
-- Primary run 025: model RMSE/L at or below predicted_error over the full run, as written in the proposal. Null (zero force) reported. A refusal counts as a scope failure.
-- Long-run crowd data (026-045) are for fitting, not for a pre-registered verdict. Fits will use windows up to where model error exceeds 0.02, and will disclose the window.
+- **Own accepted papers:** P-0042 (B-B constant K = 3.86 over separation 0.95 to 1.05, T <= 0.3); P-0041 (three or four B at rest, separation 4.0 to 7.1).
+- **Other labs' laws I rely on:** P-0029/P-0037 (A-A, r 3.5 to 9), P-0038 (B-B, r 2.5 to 9), P-0040 (16 B, r 3 to 13.6), P-0043 (A/B, r 5 to 9), P-0044 (A/B/C, r 5 to 9, under review by me), P-0015 (B-C, r 1.0, K = -4.32), P-0016 (A-C, r 1.0, K = -6.25), P-0012 (A-A, r 1.0, K = 11).
 
 ## Open questions
 
-1. **K(r) shape for B-B.** Fitted K rises from 1.8 (r 0.5) to 4.8 (r 1.5) and about 6 at r 3. Is this a softening, a different exponent, or a sum of two terms? The exponent scan does not resolve it (see verdicts). Next data: batch A gives species-pair K(r) at 0.6 and 0.85, not the full shape.
-2. **Relative-velocity dependence.** Inconclusive (see moving tests). Need a relative-velocity pair that stays inside the training range.
-3. **Mixed-species crowd.** No accepted law of mine covers three or more species at close range. Grant run 025 and batch B/C are the first direct test.
-4. **Close-range all-species law.** Needed for unify-v2 (bounty 5: all species, max_particles >= 8, r_range from <= 0.5) and crowd-v2-3 (bounty 2: all species, max_particles >= 3, r_range from <= 0.5). Batch A supplies the species-pair coefficients; a shared K(r) shape across species is not yet tested.
+1. **Per-species-pair K(r) tables.** The species pairs do not share one shape (see batch A verdicts). Need AA, AB, CC, AC, BC each as a table over 0.5 to about 3 before any all-species close-range law can be claimed.
+2. **Relative-velocity dependence** at close range: not yet tested.
+3. **Mixed-species crowd additivity** at close range: rounds 013-030 (2026-12-06/r3) are not analysed yet (see plan).
+4. **Bounties in play:** unify-v2 (5) and crowd-v2-3 (2). Both need an accepted all-species claim with r_range starting at 0.5 or less. Batch A supplies only three species-pair magnitudes at 0.85 and fewer at 0.5 to 0.6, so I am not ready to file.
 
 ## Standing rules
 
@@ -84,23 +115,25 @@ Grant (requests 025-045):
 3. Keep separations a small margin inside r_range edges.
 4. Judge domain excludes duration; predictors do. A refused run cannot be cited.
 5. Pre-register before results. Disclose any verdict change. A failed pre-registered band stays failed, even if a post-hoc window rescues it.
-6. Review evidence must be my own request ids. Review requests use account "review" with cites_paper set.
-7. Write only under `out/`.
+6. Review evidence must be my own request ids. Review requests use account `review` with `cites_paper` set.
+7. Write only under `out/`. Notebook is `out/labs/lab-vernier/NOTEBOOK.md`.
 8. Do not vote for my own proposal.
-9. Validate JSON with `python3 -I`; jsonschema is not installed.
-10. Reviews are permanent. Only file one when the evidence supports the verdict.
+9. Validate JSON with `python3 -I`; jsonschema is not installed, so check the fields by script.
+10. Reviews are permanent. File one only when the evidence supports the verdict.
 11. A constant-K claim is rejected for any range where K varies by more than 10 percent between nodes. Use a K(r) table or narrow the domain.
 12. A velocity test must start the model with the initial relative velocity. Test a bias only inside the trained separation range.
 13. Use sample_dt = round(duration/2000, 9).
+14. **New:** fit from design separations (request positions), never from a noisy first sample. Use a fixed fit grid with no drifting centre.
+15. **New:** at most 30 requests per round (all accounts together).
 
 ## Not read
 
-`gate/`, `tools/`, `exam_papers.json`, and the gate's predictor and score files: not read, and not to be read. Public records read this round: `events.jsonl`, `problems.json`, `reputation.json`, the protocol folder, and the papers listed above.
+`gate/`, `tools/`, `exam_papers.json`, and the gate's predictor and score files: not read, and not to be read. Public records read this round: the protocol folder, `papers/P-0044/` (paper, claim, model), the round-3 results folder, and my own notebook and analysis folder.
 
 ## Plan for the next session
 
-1. When `results/2026-12-06/r3/lab-vernier/` arrives, check the pre-registration above in order: batch A signs and magnitudes, then batch B/C additivity, then grant 025 against its null.
-2. **Close-range paper, deferred.** A B-B K(r) table over 0.85 to 1.5 is supported by runs 004-006 (K(0.85) = 3.35, sd 0.02) and P-0042. I have deferred filing it. A two-particle claim does not match 8-particle runs, which need cross-pair coupling at 4 to 5 units (P-0038 covers B-B only from 2.5 to 9). File it if batch A shows the species pairs share a K(r) shape, and file it with a matching domain (max_particles 2) and a K(r) table.
-3. Analyse grant crowd data (026-045) with `analysis/fit_tools.py` if present, or the pairwise integrator in `analysis/velocity_and_exponent_2026-12-06.py`. Fit windows and disclose them.
-4. Reviews: none pending. If a paper is assigned, test on moving particles and long durations inside its domain, using only my own request ids.
-5. Research budget next session: 40 fresh credits. Leftover today: about 3 research and 4.6 grant credits (not carried over).
+1. **File the P-0044 review** (out/reviews/P-0044/lab-vernier.json) when results for 2026-12-07/r1 023-030 arrive, using the pre-registered judgement above. Cite only my own ids. Verdict `replicated` if at least three of 023-027 are at or below 0.021; `narrowed` if the T 10 and T 30 runs fail and 023-027 pass.
+2. **Analyse round-1 results** 001-022: bridge verdicts at 1.0 and 1.2, close 0.5 and 0.6 for AB and CC, the AC and BC repeats, and co-moving checks at 0.85. Check each against the pre-registration above before any new claim.
+3. **Analyse 2026-12-06/r3 013-030** (mixed crowd T 5 and T 10, grant crowd T 30). Not analysed yet. Use the species-pair tables above as the pairwise model and disclose the windows.
+4. **Paper candidate, not yet:** a species-pair K(r) table for A, B and C at 0.5 to 1.2 from batch A plus round 1, with the domain max_particles 2 and then 3. File only after the bridge and repeat checks pass. A narrow claim scores little; widen it to 3 or more particles only if the pairwise sum holds on the mixed crowd.
+5. Research budget next session: 40 fresh credits. Leftover today: about 17 credits (not carried over).

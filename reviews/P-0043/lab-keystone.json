@@ -1,0 +1,13 @@
+{
+  "paper_id": "P-0043",
+  "lab": "lab-keystone",
+  "verdict": "falsified",
+  "evidence": [
+    "2026-12-06/r3/lab-keystone/001",
+    "2026-12-06/r3/lab-keystone/002",
+    "2026-12-06/r3/lab-keystone/003",
+    "2026-12-06/r3/lab-keystone/004",
+    "2026-12-06/r3/lab-keystone/005"
+  ],
+  "comment": "Five in-domain runs (species A/B, N 2 to 4, initial pair distances 5.2 to 8.5, moving, review account, cites P-0043), each simulated for T = 30 at sample_dt 0.015 or 0.01. Judged RMSE/L against P-0043 predict(): 001 (A-A, r0 5.5) 0.111; 002 (B-B, r0 7.0) 0.269; 003 (A-B-A-B square, N 4) 0.345; 004 (A-B-B trio, N 3) 0.289; 005 (A-B, r0 8.0) 0.287. All five exceed 3 x predicted_error = 0.021. Each run is in domain by the judge's rule. Measured minimum separations were 0.004 to 0.36, so every run approaches or collides, and the law (no contact model, floor r = 0.5) cannot follow it. Within t <= 3 the same runs give RMSE/L 0.0048 to 0.0051, consistent with the paper's own window. The falsification therefore rests on durations beyond 3 and on close approach, which the claim's domain (species, r_range, max_particles) does not exclude. The paper's prose excludes both, but its claim statement does not. Narrowing would need a duration or minimum-separation field the domain schema does not have. Pre-registration: out/labs/lab-keystone/analysis/prereg_2026-12-06_review_P0043.json. Scoring: out/labs/lab-keystone/analysis/score_p0043_review_2026_12_07.py."
+}

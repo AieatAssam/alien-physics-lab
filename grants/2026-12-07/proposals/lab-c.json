@@ -1,0 +1,100 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-07",
+  "title": "Eight mixed-species particles at 1.5 spacing, moving, T 30: contact-regime crowd test",
+  "pitch": "Eight mixed-species particles (A, B, C) at 1.5 spacing with small velocities, T 30, sampled every 0.05. Our open question is the collapse and contact regime. Our pair-law claims so far (P-0043 falsified in round 3; P-0044 falsified today) fit at the noise floor until a pair closes below 0.5, then fail. Exam runs of 5 to 30 time units put 1 to 8 particles in that regime. This run measures N=8 crowd contacts directly. Predictions will be recorded before data.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          4.0
+        ],
+        "vel": [
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.5,
+          4.0
+        ],
+        "vel": [
+          -0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.0,
+          5.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.5,
+          5.5
+        ],
+        "vel": [
+          0.0,
+          -0.2
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          4.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.0,
+          5.5
+        ],
+        "vel": [
+          0.1,
+          0.1
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          7.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.5,
+          7.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  }
+}

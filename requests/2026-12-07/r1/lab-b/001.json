@@ -1,0 +1,49 @@
+{
+ "request_id": "2026-12-07/r1/lab-b/001",
+ "lab": "lab-b",
+ "account": "review",
+ "cites_paper": "P-0044",
+ "purpose": "Review of P-0044 (lab-a). Moving A-B-C trio, initial separations in [5.1, 8.5], T 3. Tests species C in a moving mixed trio, in domain.",
+ "setup": {
+  "particles": [
+   {
+    "species": "A",
+    "pos": [
+     8.670105774749453,
+     2.6344762427878727
+    ],
+    "vel": [
+     0.03896083785247095,
+     -0.0015975938745487195
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     4.411578171923988,
+     8.284586546177508
+    ],
+    "vel": [
+     0.25218709649046495,
+     0.16408895691820358
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     1.0855382100090516,
+     1.379536644014637
+    ],
+    "vel": [
+     0.023099763482773983,
+     0.2989965428583014
+    ]
+   }
+  ],
+  "duration": 3.0,
+  "sample_dt": 0.003
+ },
+ "instruments": [
+  "tracker"
+ ]
+}

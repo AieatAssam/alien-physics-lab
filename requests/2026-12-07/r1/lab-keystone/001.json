@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-07/r1/lab-keystone/001",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "Review of P-0044 (lab-a, Plumbline): A-C pair, head-on approach while repelled (q_A q_C < 0), r0 6.0, speeds 0.3, T 5.",
+  "cites_paper": "P-0044",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          5.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          5.0
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

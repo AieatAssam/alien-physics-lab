@@ -1,0 +1,49 @@
+{
+ "request_id": "2026-12-07/r1/lab-b/003",
+ "lab": "lab-b",
+ "account": "review",
+ "cites_paper": "P-0044",
+ "purpose": "Review of P-0044. Moving B-B-C layout, initial separations in [5.1, 8.5], T 3. Tests B-C pair law with moving particles.",
+ "setup": {
+  "particles": [
+   {
+    "species": "B",
+    "pos": [
+     5.331365008920498,
+     1.5222201837345155
+    ],
+    "vel": [
+     -0.0534745553170658,
+     -0.05691979400883168
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     1.215382774782725,
+     8.86113889950336
+    ],
+    "vel": [
+     -0.20930106849508912,
+     0.20734744039194225
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     8.933200490083575,
+     8.853153487986301
+    ],
+    "vel": [
+     0.25110559151100637,
+     -6.652054752936953e-05
+    ]
+   }
+  ],
+  "duration": 3.0,
+  "sample_dt": 0.003
+ },
+ "instruments": [
+  "tracker"
+ ]
+}
