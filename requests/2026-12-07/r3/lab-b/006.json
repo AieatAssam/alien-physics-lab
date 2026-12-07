@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-07/r3/lab-b/006",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Round-3 pre-registered mixed moving trio, pairs 3 to 5 at start, T 20. Exam-like duration for a three-particle mixed layout. Tracker.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.5,
+          0.2
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          2.5
+        ],
+        "vel": [
+          -0.3,
+          0.4
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.0,
+          6.5
+        ],
+        "vel": [
+          0.1,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.1
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

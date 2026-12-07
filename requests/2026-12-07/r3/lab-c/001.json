@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-07/r3/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "A-A at rest, sep 3.0, dt 0.01, T 3. Dense replicate of round-1 004 (A-A, sep 3, overshoot to sep ~9 after contact). Post-contact max sep vs initial 3.0.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

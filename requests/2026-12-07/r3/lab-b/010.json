@@ -1,0 +1,70 @@
+{
+  "request_id": "2026-12-07/r3/lab-b/010",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Round-3 pre-registered five-particle mixed moving layout, T 10. Mixed species, separations 2 to 6 at start. Tracker.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.5,
+          1.5
+        ],
+        "vel": [
+          0.4,
+          0.3
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.5,
+          1.5
+        ],
+        "vel": [
+          -0.2,
+          0.4
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.5,
+          3.6
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.5,
+          2.5
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.5,
+          6.5
+        ],
+        "vel": [
+          -0.2,
+          -0.4
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

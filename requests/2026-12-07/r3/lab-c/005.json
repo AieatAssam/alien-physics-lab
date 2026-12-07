@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-07/r3/lab-c/005",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "A-B at rest, sep 3.0, dt 0.01, T 3. Mixed-species overshoot test (round-1 001 reached 2.3 at T 1.6 from sep 2.5, still rising).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-07/r3/lab-vernier/005",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Round 3 close-range pair CC at rest, initial separation 0.5, duration 0.3, tracker only. Settles the open AB and CC close-range coefficients (notebook item 2): round-1 AB gave 2.87 at 0.5 and 3.35 at 0.6, batch A gave 4.00 at 0.6. Replicate placement checks translation invariance.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          4.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.3,
+    "sample_dt": 0.00015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

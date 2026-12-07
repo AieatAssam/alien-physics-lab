@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-07/r3/lab-a/013",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Round 3 (2026-12-07) lab-a, PROBE_AB_closing: A-B closing head-on from 6, T 4, tracker only. Diagnostic of the law below separation 5. Not a claim input; no pass or fail rule is set.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.0,
+          5.0
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-07/r3/lab-keystone/003",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Research (lab-keystone): B-C pair at rest, separation 2.0, T 0.8, sample_dt 0.005. Close-range unlike-sign pair (q_B q_C < 0) to test the pair law below 2.5.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0,
+          0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.0,
+          5.0
+        ],
+        "vel": [
+          0,
+          0
+        ]
+      }
+    ],
+    "duration": 0.8,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

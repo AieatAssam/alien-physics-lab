@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-07/r3/lab-c/004",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "B-B at rest, sep 2.5, dt 0.01, T 3. Does B-B overshoot its initial separation after contact (round-1 005 reached ~4 at T 3 from sep 3)?",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

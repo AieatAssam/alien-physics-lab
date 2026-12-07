@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-07/r3/lab-b/005",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Round-3 pre-registered mixed moving trio, all pairs 1.4 to 1.6 at start, T 3. Tests close-range radial factor with motion and three species. Tracker.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          3.0
+        ],
+        "vel": [
+          0.4,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.6,
+          3.0
+        ],
+        "vel": [
+          -0.2,
+          0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.8,
+          4.2
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

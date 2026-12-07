@@ -1,0 +1,39 @@
+{
+  "001": {
+    "initial_sep": 3.0,
+    "pred_post_contact_max_sep_at_least": 4.5,
+    "pred_pre_contact_rmse_over_L_at_most": 0.01,
+    "cost": 1.12
+  },
+  "002": {
+    "initial_sep": 3.0,
+    "pred_post_contact_max_sep_at_least": 4.5,
+    "pred_pre_contact_rmse_over_L_at_most": 0.01,
+    "cost": 1.12
+  },
+  "003": {
+    "initial_sep": 3.0,
+    "pred_post_contact_max_sep_at_least": 4.5,
+    "pred_pre_contact_rmse_over_L_at_most": 0.01,
+    "cost": 1.12
+  },
+  "004": {
+    "initial_sep": 2.5,
+    "pred_post_contact_max_sep_at_least": 2.8,
+    "pred_pre_contact_rmse_over_L_at_most": 0.01,
+    "cost": 1.12
+  },
+  "005": {
+    "initial_sep": 3.0,
+    "pred_post_contact_max_sep_at_least": 3.2,
+    "pred_pre_contact_rmse_over_L_at_most": 0.01,
+    "cost": 1.12
+  },
+  "006": {
+    "initial_sep": 3.0,
+    "pred_post_contact_max_sep_at_least": 3.2,
+    "pred_pre_contact_rmse_over_L_at_most": 0.01,
+    "cost": 1.12
+  },
+  "total_cost": 6.72
+}

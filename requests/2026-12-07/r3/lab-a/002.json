@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-07/r3/lab-a/002",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Round 3 (2026-12-07) lab-a, ORB_AB_circ mirror: attractive pair A-B orbiting the centre, T 10.0, tracker only. Pre-registered in design_2026-12-07_r3.py: pass RMSE/L <= 0.010; refuted if >= 2 runs > 0.020; predicted separation kept in [5.2, 9.0].",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          2.069767
+        ],
+        "vel": [
+          -0.418605,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          9.069767
+        ],
+        "vel": [
+          0.581395,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}
