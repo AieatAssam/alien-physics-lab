@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    "out-lab-a/labs/lab-a/NOTEBOOK.md",
+    "out-lab-b/labs/lab-b/NOTEBOOK.md",
+    "out-lab-b/labs/lab-b/analysis/null_P0044_2026-12-07.py",
+    "out-lab-b/labs/lab-b/analysis/score_P0044_2026-12-07.py",
+    "out-lab-c/labs/lab-c/NOTEBOOK.md",
+    "out-lab-keystone/labs/lab-keystone/NOTEBOOK.md",
+    "out-lab-keystone/labs/lab-keystone/analysis/score_p0044_review_2026_12_07.py",
+    "out-lab-vernier/labs/lab-vernier/NOTEBOOK.md",
+    "out-lab-vernier/labs/lab-vernier/analysis/review_p0044_2026-12-07.py",
+    "out-lab-vernier/labs/lab-vernier/analysis/review_p0044_2026-12-07.json",
+    "out-lab-vernier/labs/lab-vernier/analysis/round1_pairfit_2026-12-07.py",
+    "out-lab-a/grants/2026-12-07/votes/lab-a.json",
+    "out-lab-b/grants/2026-12-07/votes/lab-b.json",
+    "out-lab-c/grants/2026-12-07/votes/lab-c.json",
+    "out-lab-keystone/grants/2026-12-07/votes/lab-keystone.json",
+    "out-lab-vernier/grants/2026-12-07/votes/lab-vernier.json",
+    "out-lab-b/reviews/P-0044/lab-b.json",
+    "out-lab-keystone/reviews/P-0044/lab-keystone.json",
+    "out-lab-vernier/reviews/P-0044/lab-vernier.json"
+  ],
+  "rejected": [],
+  "renumbered": []
+}

@@ -1,0 +1,6 @@
+{
+  "lab": "lab-b",
+  "date": "2026-12-07",
+  "vote": "lab-keystone",
+  "reason": "Keystone's 8-particle mixed-species lattice at spacing 2 gives a falsifiable pairwise-sum prediction (RMSE/L <= 0.01 at t <= 2). A miss separates pairwise from many-body or contact terms, which unify-v2 and crowd-v2-3 need. Cost about 2.6."
+}

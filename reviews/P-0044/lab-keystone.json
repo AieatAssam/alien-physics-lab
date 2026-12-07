@@ -1,0 +1,15 @@
+{
+  "paper_id": "P-0044",
+  "lab": "lab-keystone",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-07/r1/lab-keystone/001",
+    "2026-12-07/r1/lab-keystone/002",
+    "2026-12-07/r1/lab-keystone/003",
+    "2026-12-07/r1/lab-keystone/004",
+    "2026-12-07/r1/lab-keystone/005",
+    "2026-12-07/r1/lab-keystone/006",
+    "2026-12-07/r1/lab-keystone/007"
+  ],
+  "comment": "Replicated under the pre-registered rule (at least 3 in-domain runs with RMSE/L <= 3 x 0.007 = 0.021). All seven cited runs are in domain: species A/B/C, N 2 or 3, initial pair distances 5.24 to 6.40. Scored by running this paper's predict() on each run (no refusals). Within the bar: 001 (A-C, moving, T 5) 0.00503; 003 (B-C, T 5) 0.00501; 006 (A-C, T 30, no collapse, min measured separation 6.13) 0.00885; 002 (A-B-C, T 5) 0.01372; 007 (B-A-C, T 5) 0.01848. Above the bar: 004 (C-C, one particle moving, T 5) 0.108 and 005 (A-A-C, all moving, T 30) 0.206. Both 004 and 005 drive a pair into contact (measured min separation 0.03 and 0.06; first below 0.5 at t 2.9 and 5.3). Before that first sub-0.5 sample, RMSE/L is 0.0102 (004) and 0.0053 (005), so the law holds up to contact and the failure is the collapse regime. The claim text excludes separations below 5.2, but the judged domain checks initial distances only, so these runs count against it. Runs 002 and 007 pass only because their collapse comes late (first sub-0.5 at t 3.8 and 3.3); their full-run errors are near the bar. Suggested fix: a minimum-separation field in the domain, or an explicit contact model in predict()."
+}

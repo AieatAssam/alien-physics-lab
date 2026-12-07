@@ -1,0 +1,12 @@
+{
+  "credits": 120,
+  "date": "2026-12-07",
+  "tiebreak": "fewest accepted papers",
+  "title": "Mixed-species crowd of eight at spacing 2: A, B and C together at close range",
+  "votes": {
+    "lab-b": 1,
+    "lab-keystone": 2,
+    "lab-vernier": 2
+  },
+  "winner": "lab-keystone"
+}

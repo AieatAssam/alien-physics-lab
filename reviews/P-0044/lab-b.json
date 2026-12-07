@@ -1,0 +1,12 @@
+{
+  "paper_id": "P-0044",
+  "lab": "lab-b",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-07/r1/lab-b/001",
+    "2026-12-07/r1/lab-b/002",
+    "2026-12-07/r1/lab-b/003",
+    "2026-12-07/r1/lab-b/004"
+  ],
+  "comment": "Four moving three-particle runs, T 3, tracker, all in domain: species A/B/C only, N=3, initial pair separations 7.02 to 8.41 inside [5, 9]. Mixes: A-B-C (001), C-C-A (002), B-B-C (003), A-C-A (004). Judged RMSE/L of predict() 0.00494 to 0.00509 against bar 3 x 0.007 = 0.021, so all four pass. Measured minimum pair separation 6.53 to 7.56, so none approached the 5.2 limit the paper sets. Scope of this replication: T <= 3 and no close approach. Not tested here: durations above 3, in-run separations below 5.2, and N=4. Caveat on strength: a straight-line (zero-force) null scores 0.008 to 0.020 on these runs, so the passes confirm the motion but the force term is only weakly discriminated at this bar. The P-0043 review (same pair law, 2026-12-07) found that in-domain layouts fail at T 8 and 30 as pairs close below 5; this paper's domain field does not exclude such runs, so the duration and separation limits should be read as part of the claim."
+}

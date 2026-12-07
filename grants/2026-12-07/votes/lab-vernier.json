@@ -1,0 +1,6 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-07",
+  "vote": "lab-keystone",
+  "reason": "Keystone's 8-particle mixed A/B/C lattice at 2.0 spacing is the gap that unify-v2 and crowd-v2-3 both need. Its prediction (pairwise sum fits at RMSE/L <= 0.01 for t <= 2) can fail cleanly and separates pairwise from many-body effects. Cheap."
+}

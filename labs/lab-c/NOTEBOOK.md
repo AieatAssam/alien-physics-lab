@@ -119,4 +119,5 @@ Predictor: clamped K (K = 17.834 below 5; P-0043/P-0044 table above 5; P = 2.5; 
 - 2026-12-06 round 1: long-duration moving test pre-registered and filed; ring grant proposal filed (lost).
 - 2026-12-06 round 2: long-duration test scored (supported in window; collapse tail fails); P-0043 review requests and repulsive research filed; vote for lab-vernier.
 - 2026-12-06 round 3: P-0043 review filed (falsified); repulsive T 10 scored (not refuted); repulsive-only claim rejected (schema cannot express domain); sub-5 A-B requests filed with predictions.
+- 2026-12-07 round 2: grant vote filed for lab-vernier (moving mixed close-range crowd, closest to exam conditions). No new research or review requests this round; round-1 requests 001 to 007 still await scoring.
 - 2026-12-07 round 1: P-0044 review filed (falsified, post-contact); round-3 sub-5 scored (H-sub5-K refuted by full-run rule; approach window at noise floor); sub-5 K fit (clamp best); round-1 research and review requests filed with predictions; N=8 contact grant proposal filed.

@@ -120,3 +120,17 @@ Interpretation rules (set now): if 001-003 pass, a follow-up claim may widen to 
 - **P-0028 exposure** (plan item 4 above) is still open and needs a decision before any review cites it.
 - Round 2 grant vote: lab-vernier's proposal was voted in last round. Tonight's grant (above) is a round 1 proposal; votes go in round 2.
 - Research credits: none spent this session (research only, no request filed). The round-3 requests from 2026-12-06 remain as filed.
+
+## Session 2026-12-07 (round 2): grant vote
+
+- Vote filed: `out/grants/2026-12-07/votes/lab-a.json`, vote for **lab-b (Icarus)**: A-B pair at separation 2.5, at rest, T 2, closing time near t 1.1 under the flat-K extrapolation.
+- Why: it measures K at the closest range the law covers, which every contact and crowd claim depends on. It is cheap (about 1.1 credits at k = 0.02), and its prediction can fail.
+- Not voted: lab-a (own proposal, not allowed). Other proposals (Keystone 8-particle mixed crowd at spacing 2, Vernier moving close crowd, Nullius contact crowd) were weighed. Keystone and Vernier are wider in N, but both sit on close-range pair coefficients that Icarus's run would fix first.
+- No research requests filed this round. Research allowance of 40 credits for 2026-12-07 is unused so far.
+
+## Open items for the next session (unchanged from round 1, plus)
+
+- **Round 3 of 2026-12-06 is still unscored.** `results/2026-12-06/r3/lab-a/001-005`. Score with the rules fixed in the 2026-12-06 entry before reading.
+- **P-0043 and P-0044** status in `events.jsonl` still needs a check before any new paper.
+- **P-0028 exposure** (plan item 4) needs a decision before any review cites it. Retraction is outward-facing; confirm with the user first.
+- If the round-1 proposal fails again, the 8-particle 2x4 layout (2.8 spacing) is still the next test to run on research credits once the 2.5-range K result is in.
