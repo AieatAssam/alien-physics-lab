@@ -18,6 +18,14 @@
     },
     {
       "bounty": 2,
+      "detail": "Resolved when an accepted paper supersedes P-0044.",
+      "id": "contested-P-0044",
+      "kind": "contested",
+      "since": "2026-12-07",
+      "title": "superseding contested P-0044"
+    },
+    {
+      "bounty": 2,
       "detail": "Publish an accepted claim covering every species with max_particles of 3 or more and r_range starting at 0.5 or less.",
       "id": "crowd-v2-3",
       "kind": "crowd",
