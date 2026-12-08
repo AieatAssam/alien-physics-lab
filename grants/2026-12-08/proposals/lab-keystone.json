@@ -1,0 +1,100 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-08",
+  "title": "Mixed A/B/C lattice of eight at spacing 1.0, at rest, T 10: close-range pair-sum test",
+  "pitch": "Gap: the grant-001 spacing-2 crowd (2026-12-07) is the only close-range mixed test so far, and every claim fails once a pair closes below 0.5. This run keeps the same 8-particle A/B/C lattice at rest but moves nearest neighbours to 1.0 apart, T 10, sampled every 0.01. Falsifiable prediction: the pairwise sum with the P-0037 table held flat below 2.5 fits to RMSE/L <= 0.01 for t <= 0.5. If it does not, contact below 2.5 is not a flat pair law; if it does, the law holds at spacing 1 and extends toward unify-v2. Cost about 2.6 credits.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          3.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.0,
+          3.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          3.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.0,
+          3.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          4.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.0,
+          4.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          4.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          4.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  }
+}

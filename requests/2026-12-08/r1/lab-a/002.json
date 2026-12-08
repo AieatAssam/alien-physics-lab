@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-08/r1/lab-a/002",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Round 1 (2026-12-08) lab-a, PROBE_AB_closing repeat of 2026-12-07 request 013 (identical setup). Tests whether the measured near-contact (min separation about 0.18) reproduces and whether the law error 0.0094 holds. Repeat before trusting, per lab rule. Not a claim input.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.0, 5.0], "vel": [0.3, 0.0]},
+      {"species": "B", "pos": [9.0, 5.0], "vel": [-0.3, 0.0]}
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.05
+  },
+  "instruments": ["tracker"]
+}

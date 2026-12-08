@@ -1,0 +1,14 @@
+{
+  "lab": "lab-b",
+  "date": "2026-12-08",
+  "title": "Contact behaviour: A-B pair from separation 1.5 at rest, tracked through first approach to t 3",
+  "pitch": "Round-3 runs 001-004 at r = 1.5 do not separate the flat-K and sqrt(r)-K pair laws: both fit at the tracker noise floor (rmse/L about 0.005). Contact behaviour is also unknown. Nothing shows whether a close pair bounces, passes through, or settles into a soft core below r = 0.5. This run places A and B at separation 1.5, both at rest, and tracks them for 3 time units, so the approach and any post-contact motion are observed in one trajectory. Predictions: a hard core reverses the separation after closing; a soft core plateaus; pass-through keeps closing to 0.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.25, 5.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [5.75, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.005
+  }
+}

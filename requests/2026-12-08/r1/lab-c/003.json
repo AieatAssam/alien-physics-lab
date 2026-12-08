@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-08/r1/lab-c/003",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "H-energy species test, A-B on the diagonal used by 001 (A at the lower-left, B at the upper-right, sep 2.0, at rest, centre (5,5)). Pre-registered: post-contact max sep >= 3.0. Falsifier: max sep <= 2.2. Tests whether the overshoot needs A-A.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.2929, 4.2929], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [5.7071, 5.7071], "vel": [0.0, 0.0]}
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker"]
+}

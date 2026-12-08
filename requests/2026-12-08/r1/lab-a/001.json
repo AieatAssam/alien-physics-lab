@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-08/r1/lab-a/001",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Round 1 (2026-12-08) lab-a, AB_circ_T30: circular A-B orbit at separation about 7, tracker only, 30 units. First long-time test of an attractive mixed pair (exam duration). Predicted separation 7.0 to 9.1 over the run. Pass rule: RMSE/L <= 0.010 against P-0044 integrator; null (zero K) must differ by >= 0.010.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.069767, 5.0], "vel": [0.0, -0.418605]},
+      {"species": "B", "pos": [9.069767, 5.0], "vel": [0.0, 0.581395]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": ["tracker"]
+}

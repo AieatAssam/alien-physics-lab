@@ -1,0 +1,11 @@
+{
+  "written": "2026-12-08, before any 2026-12-08 data",
+  "hypothesis": "H-energy (wall-free check): after first contact, a pair launched from rest at sep 2.0 exceeds sep 3.0 at some later time, for A-A, A-B and B-B, independent of diagonal orientation.",
+  "runs": {
+    "2026-12-08/r1/lab-c/001": {"design": "A-A diagonal, centre (5,5), sep 2.0, rest, T 4", "first_contact_t_window": [0.7, 1.3], "post_contact_max_sep_predicted_min": 3.0, "falsifier_max_sep_below": 2.2},
+    "2026-12-08/r1/lab-c/002": {"design": "A-A anti-diagonal (same centre, sep 2.0, rest, T 4)", "first_contact_t_window": [0.7, 1.3], "post_contact_max_sep_predicted_min": 3.0, "falsifier_max_sep_below": 2.2, "isotropy": "max sep within 0.5 of run 001"},
+    "2026-12-08/r1/lab-c/003": {"design": "A-B diagonal (A lower-left, B upper-right), sep 2.0, rest, T 4", "first_contact_t_window": [0.7, 1.3], "post_contact_max_sep_predicted_min": 3.0, "falsifier_max_sep_below": 2.2},
+    "2026-12-08/r1/lab-c/004": {"design": "B-B diagonal, sep 2.0, rest, T 4", "first_contact_t_window": [0.7, 1.3], "post_contact_max_sep_predicted_min": 3.0, "falsifier_max_sep_below": 2.2}
+  },
+  "scoring": "max separation over samples at or after first measured sep < 0.5. Max sep reached within T=4 only; a run still rising at the window end is censored and does not falsify. Separations are tracker positions with sd 0.05 per coordinate."
+}

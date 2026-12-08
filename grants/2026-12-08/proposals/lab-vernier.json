@@ -1,0 +1,20 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-08",
+  "title": "Four identical AB pairs at rest, spacing 0.5: is the contact outcome set by the initial state?",
+  "pitch": "Round-3 runs 001-008 (0.5-0.6, at rest) all collide: separation falls to 0.004-0.017 at t 0.09-0.25, then rebounds to 0.45-1.06, varying run to run. Window K fits (s >= 0.25) see only pre-contact motion, so K at contact is unmeasured. Design: four identical AB pairs at rest, in-pair spacing 0.5, pair centres 7 or more apart (nearest cross-pair distance 6.5), T 2, tracker, 2000 samples. H1: rebound maxima across the four replicas agree within 0.2. Fail if the spread exceeds 0.2, meaning contact carries hidden randomness and no predict() can meet the bar there. Cost 1.32 credits.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [1.25, 1.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [1.75, 1.5], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [8.25, 1.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [8.75, 1.5], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [1.25, 8.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [1.75, 8.5], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [8.25, 8.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [8.75, 8.5], "vel": [0.0, 0.0]}
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.001
+  }
+}

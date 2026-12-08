@@ -1,0 +1,14 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-08",
+  "title": "Long-time attractive pair: A and B on a circular orbit at separation 7, tracked 30 units",
+  "pitch": "Exam runs last up to 30 units, but our longest attractive-pair run is 10 (A-B and B-B orbits pass there, RMSE/L about 0.005; C-C orbits miss at 0.018-0.020). This is the first 30-unit test of an attractive mixed pair. Circular A-B orbit at separation 7 (speed as in lab-a 2026-12-07 request 001). Our predicted separation stays in 7.0 to 9.1 over the run. A pass supports long-time drift for A-B; a miss shows whether error grows with duration or with orbit shape. No claim is made for C.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.069767, 5.0], "vel": [0.0, -0.418605]},
+      {"species": "B", "pos": [9.069767, 5.0], "vel": [0.0, 0.581395]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  }
+}

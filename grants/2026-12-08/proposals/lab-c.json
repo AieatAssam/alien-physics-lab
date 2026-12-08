@@ -1,0 +1,16 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-08",
+  "title": "Mixed-species close-range quartet (A, B, C, B), moving, T 10: does post-contact energy overshoot?",
+  "pitch": "Round-3 pair runs (A-A, A-B, B-B from rest at sep 2.5 to 3) show pairs leaving contact at 7 to 9 units, well above their starting separation, which an attractive conservative pair law cannot do. This quartet tests whether the overshoot survives mixed species and motion, the regime exam runs use. Four particles, A, B, C and B, all moving, pairwise 1.0 to 2.3 apart, sampled every 0.05 to T=10. Prediction: after first contact, at least one pair's separation exceeds its starting value by 1.0 or more. A bounded run (no pair above its start plus 0.5) falsifies the overshoot as systematic.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.0, 3.0], "vel": [0.2, 0.0]},
+      {"species": "B", "pos": [4.0, 3.0], "vel": [-0.2, 0.0]},
+      {"species": "C", "pos": [3.0, 4.2], "vel": [0.0, -0.1]},
+      {"species": "B", "pos": [4.8, 4.5], "vel": [0.0, 0.1]}
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  }
+}

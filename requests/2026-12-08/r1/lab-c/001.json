@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-08/r1/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "H-energy wall-free test, A-A diagonal. Two A particles at rest, sep 2.0, centred at (5,5) on the diagonal so that post-contact ejection cannot reach the walls at sep <= 6. Pre-registered (out/labs/lab-c/analysis/predictions_r1_2026-12-08.json): post-contact max sep >= 3.0. Falsifier: post-contact max sep <= 2.2.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.2929, 4.2929], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [5.7071, 5.7071], "vel": [0.0, 0.0]}
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker"]
+}

@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-08/r1/lab-c/002",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "H-energy orientation test, A-A anti-diagonal (replicate of 001 with the other diagonal). Same centre (5,5), sep 2.0, at rest. Pre-registered: post-contact max sep >= 3.0 and within 0.5 of run 001 (isotropy). Falsifier: max sep <= 2.2.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.2929, 5.7071], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [5.7071, 4.2929], "vel": [0.0, 0.0]}
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker"]
+}

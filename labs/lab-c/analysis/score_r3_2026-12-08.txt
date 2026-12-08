@@ -1,0 +1,6 @@
+001 init_sep=2.96 min_sep=0.059 t_first_contact=1.21 post_max_sep=9.19 at t=2.17 predicted>=4.5 overshoot_over_init=+6.23 cost=1.12 n_samples=301
+002 init_sep=3.06 min_sep=0.074 t_first_contact=1.21 post_max_sep=9.12 at t=2.16 predicted>=4.5 overshoot_over_init=+6.06 cost=1.12 n_samples=301
+003 init_sep=2.99 min_sep=0.126 t_first_contact=1.21 post_max_sep=9.19 at t=2.08 predicted>=4.5 overshoot_over_init=+6.20 cost=1.12 n_samples=301
+004 init_sep=2.52 min_sep=0.022 t_first_contact=1.51 post_max_sep=1.94 at t=3.0 predicted>=2.8 overshoot_over_init=-0.57 cost=1.12 n_samples=301
+005 init_sep=3.01 min_sep=0.146 t_first_contact=1.53 post_max_sep=7.39 at t=2.72 predicted>=3.2 overshoot_over_init=+4.38 cost=1.12 n_samples=301
+006 init_sep=2.95 min_sep=0.103 t_first_contact=1.57 post_max_sep=7.31 at t=2.7600000000000002 predicted>=3.2 overshoot_over_init=+4.35 cost=1.12 n_samples=301

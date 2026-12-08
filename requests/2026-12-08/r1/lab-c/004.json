@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-08/r1/lab-c/004",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "H-energy species test, B-B on the diagonal used by 001 (sep 2.0, at rest, centre (5,5)). Round-3 B-B at sep 2.5 stayed bound to T=3 (max sep 1.94 at window end), so this run tests B-B on a wall-free diagonal at a shorter start. Pre-registered: post-contact max sep >= 3.0. Falsifier: max sep <= 2.2.",
+  "setup": {
+    "particles": [
+      {"species": "B", "pos": [4.2929, 4.2929], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [5.7071, 5.7071], "vel": [0.0, 0.0]}
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker"]
+}
