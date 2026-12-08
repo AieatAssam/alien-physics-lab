@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-08/r3/lab-a/003",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "[ABC_trio_s09_T6] Moving mixed A-B-C trio, tangential speed 0.9, T=6 (inside pre-collapse window). Pre-registered as above.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          8.464102
+        ],
+        "vel": [
+          -0.9,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          3.267949
+        ],
+        "vel": [
+          0.45,
+          -0.779423
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          3.267949
+        ],
+        "vel": [
+          0.45,
+          0.779423
+        ]
+      }
+    ],
+    "duration": 6.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

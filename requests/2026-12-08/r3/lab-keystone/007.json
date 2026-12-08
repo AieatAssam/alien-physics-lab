@@ -1,0 +1,59 @@
+{
+  "request_id": "2026-12-08/r3/lab-keystone/007",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Research (lab-keystone): four moving particles, species A B C A, initial separations 0.9 to 1.6, velocities 0.2 to 0.3, T 15 (500 samples). Exam-like moving crowd at close range, to see whether the pair constants hold when particles move.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          3.0
+        ],
+        "vel": [
+          0.3,
+          0.1
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.2,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.6,
+          4.1
+        ],
+        "vel": [
+          -0.2,
+          -0.1
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          4.6,
+          4.3
+        ],
+        "vel": [
+          0.2,
+          -0.2
+        ]
+      }
+    ],
+    "duration": 15.0,
+    "sample_dt": 0.03
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

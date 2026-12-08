@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-08/r3/lab-b/010",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Repeat of 002 (A-B rest, separation 1.5, T 1.0) for independent tracker noise. Averages the pass-through trajectory to test reproducibility before any contact claim.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

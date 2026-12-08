@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-08/r3/lab-a/005",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "[BB_circ_r7_T30] B-B model-circular pair at r=7, v_rel=0.7530, T=30 (long-time B-B; untested beyond 10).",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.376492
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.376492
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

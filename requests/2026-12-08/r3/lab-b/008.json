@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-08/r3/lab-b/008",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Three mixed moving particles (A, B, C) with starting separations 2 to 2.5, T 30, tracker. Exam-length duration for a trio: tests whether the law holds to 30 without contact in the first window.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          3.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.0,
+          3.0
+        ],
+        "vel": [
+          -0.3,
+          0.1
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.2
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.1
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

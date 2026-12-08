@@ -1,0 +1,60 @@
+{
+  "request_id": "2026-12-08/r3/lab-a/011",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "[ABCB_square_T3] Mixed four-particle square, side 6.3 (pairs 6.3 and 8.91), speed 0.3, T=3. Tests N=4 mixed, all pairs in [5,9].",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.85,
+          1.85
+        ],
+        "vel": [
+          0.212132,
+          -0.212132
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.15,
+          1.85
+        ],
+        "vel": [
+          0.212132,
+          0.212132
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.15,
+          8.15
+        ],
+        "vel": [
+          -0.212132,
+          0.212132
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.85,
+          8.15
+        ],
+        "vel": [
+          -0.212132,
+          -0.212132
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

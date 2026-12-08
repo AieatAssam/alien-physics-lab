@@ -1,0 +1,18 @@
+== run 001: A-A diag c(5,5) sep1.5 T4  samples=401 T_end=4.0 events=0
+  pair 0A-1A: start=1.540 min=0.017 contact_t=0.39 post_max=(14.157, 3.34) global_max=14.157 at t=3.34
+== run 002: A-A diag c(5,5) sep2.5 T4  samples=401 T_end=4.0 events=0
+  pair 0A-1A: start=2.490 min=0.067 contact_t=0.9 post_max=(14.133, 3.2600000000000002) global_max=14.133 at t=3.2600000000000002
+== run 003: C-C diag c(5,5) sep2.0 T4  samples=401 T_end=4.0 events=0
+  pair 0C-1C: start=1.927 min=0.138 contact_t=0.7000000000000001 post_max=(14.187, 3.19) global_max=14.187 at t=3.19
+== run 004: B-B diag c(5,5) sep3.0 T4  samples=401 T_end=4.0 events=0
+  pair 0B-1B: start=2.898 min=0.067 contact_t=2.05 post_max=(7.201, 3.99) global_max=7.201 at t=3.99
+== run 005: A,B,C triangle side2.0 T4  samples=401 T_end=4.0 events=0
+  pair 0B-1A: start=1.920 min=0.039 contact_t=0.92 post_max=(2.495, 3.99) global_max=2.495 at t=3.99
+  pair 0C-2A: start=1.913 min=1.892 contact_t=None post_max=None global_max=6.979 at t=1.67
+  pair 1C-2B: start=1.935 min=1.935 contact_t=None post_max=None global_max=6.075 at t=1.67
+== run 006: A-A diag c(5,5) sep2.0 T10 dt0.05  samples=201 T_end=10.0 events=0
+  pair 0A-1A: start=1.931 min=0.030 contact_t=0.65 post_max=(14.025, 2.6500000000000004) global_max=14.025 at t=2.6500000000000004
+== run 007: A-A diag c(4,6) sep1.5 T4  samples=401 T_end=4.0 events=0
+  pair 0A-1A: start=1.576 min=0.023 contact_t=0.37 post_max=(11.493, 3.37) global_max=11.493 at t=3.37
+== run 008: A-C diag c(5,5) sep2.0 T4  samples=401 T_end=4.0 events=0
+  pair 0C-1A: start=1.997 min=1.929 contact_t=None post_max=None global_max=10.756 at t=3.0300000000000002

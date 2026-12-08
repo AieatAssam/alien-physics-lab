@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-08/r3/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "A-B diagonal sep 2.0 centre (5,5), rest, with a far C at (1,9): does a distant third particle change the A-B post-contact overshoot (round-1 pure A-B gave max 11.93 by T4).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.2929,
+          4.2929
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.7071,
+          5.7071
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          1.0,
+          9.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

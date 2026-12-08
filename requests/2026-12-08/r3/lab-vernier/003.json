@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-08/r3/lab-vernier/003",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Cross-pair control for H1: a single isolated AB pair at rest, in-pair spacing 0.5, centred at (5, 5) with no other particles. Compare its rebound maximum and minimum separation with the replicas in 001 and 002 to bound the cross-pair contribution. T 2, dt 0.001, tracker only.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.75, 5.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [5.25, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.001
+  },
+  "instruments": ["tracker"]
+}

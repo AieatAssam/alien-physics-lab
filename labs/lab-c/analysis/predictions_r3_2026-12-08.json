@@ -1,0 +1,30 @@
+{
+  "written": "2026-12-08, before 2026-12-08/r3/lab-c results exist",
+  "summary": "Predictions for the round-3 requests. Falsifiers are stated per run.",
+  "runs": {
+    "001": {"design": "A-B diag sep 2.0 (5,5) + far C at (1,9), rest, T4",
+      "prediction": "A-B post-contact max sep >= 9.0 by T4 (pure A-B round-1 gave 11.93). A far C does not remove the overshoot.",
+      "falsifier": "A-B post-contact max < 5.0, or differs from 11.93 by more than 4 (third particle at distance ~5.6 would then matter)."},
+    "002": {"design": "A,B,C triangle side 2 (round-2 005 setup), T10, dt 0.05",
+      "prediction": "Exploratory. Every pair max sep <= 14.2 (box diagonal). Mixed crowd does not blow up (no NaN, no sample outside chamber).",
+      "falsifier": "Any sample outside [0,10]^2, or any pair sep > 14.3."},
+    "003": {"design": "B-B diag sep 3.0 (5,5), rest, T10, dt 0.05",
+      "prediction": "B-B max sep >= 7.0 at some t <= 10 (round-2 004 gave 7.20 at T4 and was still rising).",
+      "falsifier": "B-B max sep stays below 7.0 for all t <= 10."},
+    "004": {"design": "A-A diag sep 0.8 (5,5), rest, T4",
+      "prediction": "First contact (sep < 0.5) before t 0.4. Post-contact max sep >= 8.0 (overshoot >= 7 over start).",
+      "falsifier": "Post-contact max < 5.0, or no contact before t 0.6."},
+    "005": {"design": "A-B diag sep 0.8 (5,5), rest, T4",
+      "prediction": "First contact before t 0.4. Post-contact max sep >= 8.0.",
+      "falsifier": "Post-contact max < 5.0, or A-B differs from A-A by more than 3 units (species-specific at close start)."},
+    "006": {"design": "Four-particle square side 1.5, A,B,A,B at rest, T4",
+      "prediction": "Exploratory. At least one pair reaches sep < 0.5 before t 1.5.",
+      "falsifier": "No pair reaches sep < 0.5 before t 1.5."},
+    "007": {"design": "C-C diag sep 0.8 (5,5), rest, T4",
+      "prediction": "Like A-A: first contact before t 0.4, post-contact max >= 8.0.",
+      "falsifier": "Post-contact max < 5.0 (C-C differs from A-A at close start)."},
+    "008": {"design": "A-C diag sep 0.8 (5,5), rest, T4 (repulsive)",
+      "prediction": "No contact: min sep >= 0.8 - 0.05 over the run. Sep grows to >= 6.0 by t 2 and is not attractive-like.",
+      "falsifier": "Min sep < 0.5 (A-C attracts or contacts), or sep decreases before t 1."}
+  }
+}

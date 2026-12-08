@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-08/r3/lab-a/007",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "[AA_circ_r7_T30] A-A model-circular pair at r=7, v_rel=1.2779, T=30 (long-time A-A; untested beyond 3).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.638928
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          8.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.638928
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

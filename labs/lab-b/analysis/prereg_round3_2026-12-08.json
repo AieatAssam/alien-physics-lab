@@ -1,0 +1,21 @@
+{
+  "lab": "lab-b",
+  "filed": "2026-12-08",
+  "scoring_model": "lawlib.py: pair law a_i = q_i q_j K(r) / (r^2.5 m_i), K from P-0037 nodes, flat outside [2.5, 9]; sqrt variant K ~ sqrt(r) below 2.5 (both written before results)",
+  "noise": "tracker sd about 0.05 per coordinate: RMS sample error about 0.05 length; sustained error threshold 0.12 length (5 consecutive samples)",
+  "requests": {
+    "2026-12-08/r3/lab-b/001": {"setup": "A-B rest, sep 2.5, T 1.5", "flat_first_sub05": 1.13, "sqrt_first_sub05": 1.18, "rule": "flat supported if flat error <= 0.12 length over the whole window before first sub-0.5; sqrt supported if flat exceeds 0.12 sustained there and sqrt does not"},
+    "2026-12-08/r3/lab-b/002": {"setup": "A-B rest, sep 1.5, T 1.0", "flat_first_sub05": 0.445, "sqrt_first_sub05": 0.52, "rule": "compare pre-crossing window (to first sub-0.5) for both models; crossing is a pass-through if A changes side of B (x-order flips) with min sep < 0.3"},
+    "2026-12-08/r3/lab-b/003": {"setup": "A-B approaching at 0.4 each, sep 1.5, T 1.0", "flat_first_sub05": 0.355, "sqrt_first_sub05": 0.405, "rule": "velocity test: flat predicts the same crossing physics with the faster approach; a timing shift of more than 0.05 vs flat without a matching sqrt shift counts against flat"},
+    "2026-12-08/r3/lab-b/004": {"setup": "A-A rest, sep 1.5, T 1.0", "flat_first_sub05": 0.345, "sqrt_first_sub05": 0.405, "rule": "same-species pass-through test using the A-A law (K(1) 11.3 from P-0012 is the comparison)"},
+    "2026-12-08/r3/lab-b/005": {"setup": "A-C rest, sep 1.0, T 1.0 (repulsive)", "flat_first_sub05": null, "sqrt_first_sub05": null, "rule": "flat law predicts monotone separation growth from 1.0. Any sample with sep < 0.5 means repulsion does not hold at close range"},
+    "2026-12-08/r3/lab-b/006": {"setup": "4 mixed moving, T 8", "rule": "score pre-contact window (before first sub-1.0) and full run; report full-run error without claim beyond the window"},
+    "2026-12-08/r3/lab-b/007": {"setup": "8 mixed, spacing 1.5, T 10", "rule": "score pre-contact window and full run"},
+    "2026-12-08/r3/lab-b/008": {"setup": "3 mixed moving, T 30", "rule": "score pre-contact window and full run; if the trio stays above 1.0 throughout, full-run error decides whether the flat law holds at 30"},
+    "2026-12-08/r3/lab-b/009": {"setup": "8 mixed, two rows at 1.1, T 30", "rule": "contact regime; score pre-contact window only, report full-run error"}
+  },
+  "round_2_scored_2026-12-08": {
+    "2026-12-08/r2/lab-b/001": {"flat_rmse_over_L": 0.01044, "sqrt_rmse_over_L": 0.00824, "min_sep_meas": 0.079},
+    "2026-12-08/r2/lab-b/002": {"flat_rmse_over_L": 0.01728, "sqrt_rmse_over_L": 0.01115, "min_sep_meas": 0.017}
+  }
+}

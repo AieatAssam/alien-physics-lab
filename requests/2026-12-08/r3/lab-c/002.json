@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-08/r3/lab-c/002",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Round-2 A,B,C triangle (side 2, rest) extended to T 10 at dt 0.05: does the mixed crowd stay bounded or separate to walls over 10 units.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          4.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          4.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          6.232
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-08/r3/lab-c/003",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "B-B diagonal sep 3.0 centre (5,5), rest, extended to T 10 at dt 0.05: is the B-B max separation box-limited, and when does it peak.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.9393,
+          3.9393
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0607,
+          6.0607
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

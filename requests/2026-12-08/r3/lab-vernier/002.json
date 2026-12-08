@@ -1,0 +1,21 @@
+{
+  "request_id": "2026-12-08/r3/lab-vernier/002",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Run-to-run determinism check for H1: exact repeat of request 001 (same initial state, same sampling). If contact outcomes differ between 001 and 002 beyond tracker noise, the contact outcome is not a function of the initial state.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [1.25, 1.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [1.75, 1.5], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [8.25, 1.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [8.75, 1.5], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [1.25, 8.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [1.75, 8.5], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [8.25, 8.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [8.75, 8.5], "vel": [0.0, 0.0]}
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.001
+  },
+  "instruments": ["tracker"]
+}

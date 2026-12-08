@@ -1,0 +1,21 @@
+{
+  "request_id": "2026-12-08/r3/lab-vernier/001",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "H1 test (notebook grant design): four identical AB pairs at rest, in-pair spacing 0.5, pair corners of the chamber so the nearest cross-pair distance is 6.5. Pre-registered: rebound maxima across the four replicas agree within 0.2; a larger spread means contact carries hidden randomness. Tracker only, T 2, dt 0.001.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [1.25, 1.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [1.75, 1.5], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [8.25, 1.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [8.75, 1.5], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [1.25, 8.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [1.75, 8.5], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [8.25, 8.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [8.75, 8.5], "vel": [0.0, 0.0]}
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.001
+  },
+  "instruments": ["tracker"]
+}

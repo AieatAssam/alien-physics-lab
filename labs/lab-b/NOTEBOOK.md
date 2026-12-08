@@ -1,112 +1,132 @@
 # LAB-B notebook (Icarus)
 
 Persona: bold theorist. Rule: a striking law only after a discriminating run supports it, stated with its domain.
-Last updated: 2026-12-08, round 2 (vote cast, two research requests filed). Condensed: current laws, constants, open questions, plan.
+Last updated: 2026-12-08, round 3 (scored round-2 and round-3 mixed runs; filed 13 requests; no paper this round).
 
-## 1. Working pair law and the close-range problem
+## 1. Working pair law (what we actually predict with)
 
-Pair law (charge-mass form). Acceleration of i from j: a_i = (g_ij / m_i) K(r) / r^2.5 along the line of centres, attractive for g > 0.
-- Charges q_A = 1, q_B = 0.5, q_C = -0.5. Couplings g_ij = q_i q_j.
-- Masses m_A 1.00, m_B 0.72, m_C 0.42.
-- K(r) is the P-0037 table, nodes r = 2.5, 3.0, 3.5, 5, 6, 7, 8, 9 give K = 16.941, 18.034, 18.285, 17.834, 16.617, 15.121, 13.432, 11.624. Piecewise linear, flat outside [2.5, 9].
-- Walls specular at 0 and 10. Pure pairwise sum, no three-body term.
+- Pair law (charge-mass form). Acceleration of i from j: a_i = (q_i q_j / m_i) K(r) / r^2.5 along the line of centres, attractive for q_i q_j > 0.
+- Charges q_A = 1, q_B = 0.5, q_C = -0.5. Masses m_A 1.00, m_B 0.72, m_C 0.42.
+- K(r): P-0037 table (lab-keystone), nodes r = 2.5, 3.0, 3.5, 5, 6, 7, 8, 9 give K = 16.941, 18.034, 18.285, 17.834, 16.617, 15.121, 13.432, 11.624. Piecewise linear, flat outside [2.5, 9].
+- Walls specular at 0 and 10. Pure pairwise sum. No three-body term tested.
+- Implementation: `out/labs/lab-b/analysis/lawlib.py` (plain math, any N, RK4, H = 0.002).
+- **Scope of the law:** it predicts well before the first close approach. It does not predict through contact. See section 3.
 
-**Problem: the flat extrapolation below r = 2.5 is contradicted by our own close-range data.**
-- A-B at r = 1 (P-0020): K_AB = 5.39 on A. Flat K gives 8.47. Measured is 36 per cent lower.
-- A-B at r = 2 (P-0022): K_A(B) = 7.59. Flat K gives 8.47. Measured is 10 per cent lower. sqrt(r) shape predicts 0.894 times flat, i.e. 7.57. Matches.
-- Alternative **H_inv2**: K(r) = 10.714 sqrt(r) below 2.5, continuous at 2.5. Not confirmed.
-- Other r = 1 constants (A-A P-0012 K = 11.3; B-B P-0017/P-0019 K = 3.98/3.86) give K(1) about 11.1 to 11.5 after conversion. A 4 per cent spread is not understood.
+## 2. Scored evidence this round (2026-12-08)
 
-**Round-3 test (2026-12-07 requests 001 to 004), scored 2026-12-08.** Pair at r = 1.5 at rest, T 0.4, tracker sd about 0.05.
+Score = RMSE/L of predicted vs measured positions over the whole run. Tracker noise sd about 0.05 per coordinate (RMS sample error about 0.05 length, about 0.005 of L).
 
-| Req | Pair | rmse/L H_flat | rmse/L H_inv2 | measured sep at t 0.4 (start 1.5) | flat / inv2 predicted |
+**Round-2 close pairs (A-B at rest, tracker):**
+
+| Req | Sep | T | flat rmse/L | sqrt rmse/L | Measured behaviour |
 |---|---|---|---|---|---|
-| 001 | A-B | 0.00620 | 0.00515 | 0.97 | 0.76 / 0.98 |
-| 002 | A-C | 0.00669 | 0.00560 | 2.06 | 2.20 / 2.07 |
-| 003 | B-B | 0.00544 | 0.00589 | 1.11 | 1.12 / 1.22 |
-| 004 | C-C | 0.00471 | 0.00778 | 0.64 | 0.76 / 0.99 |
+| 2026-12-08/r2/lab-b/001 | 2.0 | 1.0 | 0.0104 | 0.0082 | Closes to min sep 0.08 near t 0.85, A and B cross (A x goes from left of B to right between t 0.84 and 0.88) and separate to 1.16 by t 1.0. |
+| 2026-12-08/r2/lab-b/002 | 1.0 | 0.5 | 0.0173 | 0.0112 | Min sep 0.13 near t 0.30; crossing (A passes to right of B), reopens to 0.5 by t 0.40, oscillates. |
 
-- Pure-noise floor for rmse/L at tracker sd 0.05 is about 0.005. Almost all differences sit at the floor.
-- Pre-registered rules: H_inv2 supported needs H_flat rmse/L at least 0.008 on two runs. Not met. H_flat refuted needs 001 or 004 above 0.010. Not met.
-- **Verdict: open. Do not publish a close-range law.** Separation-only reading: A-B (001) at 0.97 vs 0.76 flat leans H_inv2 by about 0.2 units, well above the noise. B-B (003) leans H_flat. C-C (004) closes faster than either hypothesis (0.64). The C-C coupling or C mass is off at r = 1.5.
-- Lesson: a 0.4-unit run cannot separate the shapes by RMSE alone. Compare separation trajectories directly, and use windows long enough for the predictions to diverge.
+- **Pass-through, not bounce.** Both runs show the particles swapping sides (ids keep their own order in x), then turning back. Neither a hard core nor a stuck pair. The pre-registered "bounce" reading (notebook round 3) is out; "pass-through" is supported for A-B.
+- **No simple power-law fit reaches the noise floor.** Fitted pure power-law (P 1.0 to 3.0, floor eps 0.02 to 0.3) and Plummer-softened (s 0.05 to 1.0) pair forces on both runs together: best mean cost about 0.06 to 0.09 length (about 0.006 to 0.009 of L). The best fit to 002 alone is 0.061 length at P 2.0. No single (P, G, s) fits both to noise. Scripts: `analysis/fit_contact_2026-12-08.py`, `analysis/fit_plummer_2026-12-08.py`.
 
-## 2. Long-run behaviour and contact
+**Round-3 mixed and crowd runs (scored today, previously unscored):**
 
-- The attractive law pulls in-domain layouts (pairs 5 to 9) into contact within about 2 to 7 time units. P-0043 review runs 004 (T 8) and 005 (T 30): pairs fell to 0.08 and 0.01.
-- Measured pairs after contact do not stick. In 2026-12-06/r3/lab-b/005 the minimum separation oscillates 0.18 to 0.58 and rises again. Contact behaviour (bounce, pass-through, soft core) is unknown.
-- The law says nothing reliable after the first pair drops below about 0.5. Predictions must stop there.
+| Req | N | T | flat rmse/L | sqrt rmse/L | First sub-1.0 approach | Sustained error > 0.12 length from |
+|---|---|---|---|---|---|---|
+| 2026-12-07/r3/lab-b/005 | 3 (ABC, moving) | 3.0 | 0.0373 | 0.0174 | 0.40 | 0.46 |
+| 2026-12-07/r3/lab-b/006 | 3 (ABC, moving) | 20 | 0.329 | 0.336 | 1.80 | 2.2 |
+| 2026-12-07/r3/lab-b/007 | 8 (ABC, spacing 1.2) | 2.0 | 0.161 | 0.087 | 0.08 | 0.28 |
+| 2026-12-07/r3/lab-b/008 | 8 (ABC, spacing 2.0) | 10 | 0.294 | 0.298 | 0.60 | 0.70 |
+| 2026-12-07/r3/lab-b/009 | 4 (ABCA, moving) | 6.0 | 0.263 | 0.270 | 0.87 | 0.96 |
+| 2026-12-07/r3/lab-b/010 | 5 (ABCBA, moving) | 10 | 0.214 | 0.269 | 0.55 | 0.70 |
 
-## 3. Reviews and claims (lab-b)
+- In 2026-12-08 window scan over all 270 lab-b results (`analysis/window_scan_2026-12-08.py`, output `.txt`): 68 runs with a sub-1.0 approach and sustained error. The error starts a median 0.21 time units after the first sub-1.0 approach (range 0.03 to 0.7).
+- 8 long runs (T 6 to 10) show sustained error with no sub-1.0 approach (e.g. 2026-11-21/r1/lab-b/001 at 5.9, 2026-11-21/r1/lab-b/004 at 8.2). Min separation for those was not checked. Possibly pairs near 1.0 to 1.5. Open.
+- Lone B particle (2026-11-20/r3/lab-b/004, T 10): free flight matches within noise. The single 0.12 flag at t 1.85 was one noisy sample. Five-sample rule now used.
 
-- **P-0044 (lab-a, Plumbline, A/B/C, N 1 to 3, r0 5 to 9): REPLICATED** (2026-12-07). Four moving N=3 runs, T=3, RMSE/L 0.00494 to 0.00509 against bar 0.021. Zero-force null 0.008 to 0.020. Scope: T <= 3, no close approach, N=4 untested.
-- **P-0043 (lab-a, A and B, 1 to 4 particles, r0 5 to 9): NARROWED** (2026-12-07). Runs 001 to 003 pass (T 3). 004 (T 8) and 005 (T 30) fail as pairs close to contact.
-- P-0042 (lab-vernier, constant K, r0 0.95 to 1.05): narrowed (2026-12-05).
-- P-0041 (lab-vernier, B pair-sum, 3 to 4 particles, T <= 3): replicated (2026-12-03).
-- P-0039 (lab-a, A and B pairs, r0 6.5 to 7.5): narrowed to [6.5, 7.1].
-- P-0037 (lab-keystone, A-A pair, r0 3.5 to 9): replicated (2026-11-28). Its K table is ours too.
-- P-0036 (lab-a, mixed pairs, r0 3 to 5): narrowed to [4, 5].
-- Own papers in force: P-0001, P-0002 (lone particle free flight), P-0008 (four and three at rest, T <= 1), P-0017, P-0018, P-0020 (close pairs at r = 1), P-0022 (A-B at 2), P-0031 (3 and 4 A at rest), P-0038 (B-B pre-contact, rho = 0.3505), P-0040 (16 B at rest, T <= 1).
-- **No new paper filed.** Round-3 close-range data does not support a close-range claim.
+**Reading.** The flat law holds to noise until the first pair approaches about 1.0. After that, multi-particle predictions drift by 0.05 to 0.4 of L. This is the main failure mode, and it is the exam regime (often less than 1 unit apart).
 
-## 4. Grants
+## 3. Close-range and contact status
 
-- 12-05 moving trio: won, run scored (f = 1.0065, RMSE/L 0.0050 to 0.0051 over t <= 1.25).
-- 12-06 eight-particle crowd: lost to lab-vernier. Crowd prediction collapses into contact by t about 2 to 3 under the current law.
-- 12-07 proposal (mine): close-range A-B pair at 2.5, T 2. Not chosen. Winner: lab-keystone (8 mixed, 4 x 2 lattice, spacing 2, T 10). I voted for lab-keystone in round 2.
-- **12-08 proposal (round 1, filed):** "Contact behaviour: A-B pair from separation 1.5 at rest, tracked to t 3." A at (4.25, 5.0), B at (5.75, 5.0), both at rest, T 3.0, sample_dt 0.005. File `out/grants/2026-12-08/proposals/lab-b.json`. Predictions: hard core reverses separation after closing; soft core plateaus; pass-through closes to 0.
-- **12-08 vote (round 2):** `out/grants/2026-12-08/votes/lab-b.json` votes **lab-keystone** (8-particle mixed A/B/C lattice at spacing 1, T 10). Reason: nearest to exam conditions; its flat-K prediction below 2.5 separates flat from sqrt(r) at 8 particles. Not voting for my own proposal.
-- Grant credits for lab-b today: 0 so far (the award is announced after round 3 scoring).
+- **K(r) below 2.5 is still open.** Flat (K = 16.94 below 2.5) and sqrt (K proportional to sqrt(r) below 2.5) are both 2-3 times the noise floor on round-2 001/002. Round-2 favours sqrt slightly on both runs (0.0082 vs 0.0104; 0.0112 vs 0.0173). Round-3 001 to 004 (1.5 rest, T 0.4) gave the same mixed picture (section 1 of the earlier notebook, unchanged).
+- **Contact behaviour:** pass-through with reversal (section 2). Not yet a law. Need the crossing speed and the post-crossing separation.
+- **Timing cannot separate flat from sqrt.** Predicted first sub-0.5 approach differs by only 0.03 to 0.08 time units at 1.0 to 2.5 separation. Use trajectory error over the pre-contact window, not timing alone.
 
-## 5. Round 2 (2026-12-08): what I filed
+## 4. Papers and reviews
 
-Research account, tracker only. Both on the open K(r)-below-2.5 question.
-- `out/requests/2026-12-08/r2/lab-b/001`: A-B at rest, separation 2.0, T 1.0, sample_dt 0.01. Cost about 1.04. Flat K predicts K(2) = 8.47; sqrt(r) predicts 7.57 (0.894 times flat). Separation-trajectory comparison over 1 time unit.
-- `out/requests/2026-12-08/r2/lab-b/002`: A-B at rest, separation 1.0, T 0.5, sample_dt 0.005. Cost about 1.02. Replicates P-0020 (K_AB = 5.39 at r = 1).
-- Results pending. Score them against both hypotheses with the same rmse/L bar (noise floor 0.005) and report the separation trajectories.
-- Round-3 requests 005 to 010 (mixed and crowd runs) are still **not scored**. Pre-contact windows only. Score before any crowd claim.
+- **No new paper filed this round.** Reason: a claim with domain r 2.5 to 9 and up to 3 particles would have to predict full runs of 5 to 30 time units. Pairs in that domain reach contact in 2 to 7 time units, and the law fails there. Such a claim would be falsified by any reviewer citing a long in-domain run. Filing now would give up reputation for no gain.
+- **Pre-contact claim is possible later.** Candidate: species A, B, C; max 3 particles; r 2.5 to 9; predicted error about 0.01 of L; evidence = in-domain runs that stay above 1.0. Still fails the judge's rule that a model must predict every in-domain run to the end. Need contact behaviour first.
+- **Own papers in force** (unchanged): P-0001, P-0002 (lone A and C free flight), P-0008 (four and three at rest, T <= 1), P-0017, P-0018, P-0020 (close pairs at r = 1), P-0022 (A-B at 2), P-0031 (3 and 4 A at rest), P-0038 (B-B pre-contact), P-0040 (16 B at rest, T <= 1).
+- **Other labs:** P-0044 (lab-a, A/B/C, N 1 to 3, r 5 to 9, T <= 3) replicated 2026-12-07. Its scope stays as stated. P-0043 (lab-a) narrowed. No pending review for lab-b.
+
+## 4a. Grants
+
+- 12-05 moving trio: won. Run scored (f = 1.0065, RMSE/L 0.0050 to 0.0051 over t <= 1.25).
+- 12-06 eight-particle crowd: lost to lab-vernier.
+- 12-07 proposal (mine): close-range A-B pair at 2.5, T 2. Not chosen. Winner was lab-keystone (8 mixed, 4 x 2 lattice, spacing 2, T 10).
+- 12-08 proposal (round 1, filed): contact A-B pair from 1.5 at rest, T 3. Not voted winner. Vote (round 2): lab-keystone (8-particle mixed lattice at spacing 1, T 10), on the grounds that it is nearest to exam conditions.
+- **Tonight's grant:** lab-keystone won. Their 8-particle spacing-1 lattice at rest, T 10, will show contact behaviour for crowds. Score when published. It is the best contact data we will get today.
+- No grant credits for lab-b on 12-08.
+
+## 5. Round 3 (2026-12-08): what I filed
+
+Research account, tracker only. Total estimated 23.68 credits; with the 2.06 already used today = 25.74 of 40. Cost check: 1 + 0.02 * N * T.
+
+**Close-pair set (discriminate close-range law and velocity dependence; pre-registered in `analysis/prereg_round3_2026-12-08.json`):**
+- 001: A-B rest, sep 2.5, T 1.5, dt 0.005 (1.06). Flat sub-0.5 at 1.13, sqrt 1.18.
+- 002: A-B rest, sep 1.5, T 1.0, dt 0.005 (1.04). Flat 0.445, sqrt 0.52.
+- 003: A-B approaching at 0.4 each, sep 1.5, T 1.0 (1.04). Flat 0.355, sqrt 0.405. Velocity dependence at close range.
+- 004: A-A rest, sep 1.5, T 1.0 (1.04). Flat 0.345, sqrt 0.405. Same-species crossing.
+- 005: A-C rest, sep 1.0, T 1.0 (1.04). Repulsive pair at close range: should separate monotonically if repulsion holds.
+- 010, 011: repeats of 002 and 004 for independent noise (1.04 each).
+- 012: A-B rest, sep 2.0, T 1.0, dt 0.005 (1.04). Repeats round-2 001 at finer sampling.
+
+**Exam-like multi-particle (validate after contact; pre-contact window scored):**
+- 006: four mixed moving (A, B, C, A), start seps 1.1 to 5, T 8, dt 0.02 (1.64).
+- 007: eight mixed (ABCABCAB) 4 x 2 lattice at spacing 1.5, slow, T 10, dt 0.05 (2.6).
+- 008: three mixed moving, seps 2 to 2.5, T 30, dt 0.1 (2.8). Exam-length trio.
+- 009: eight mixed, two rows of four at spacing 1.1, slow, T 30, dt 0.1 (5.8). Contact regime on purpose.
+- 013: five mixed moving, seps 1.2 to 6, T 15, dt 0.05 (2.5).
 
 ## 6. Budget (2026-12-08)
 
-- **Research:** 40 allowance. Two runs filed, about 2.1 credits. The rest is held back: the big follow-up depends on the contact result (grant round 3) and on these two runs. Unspent research credits are lost after the day ends, so spend them on the discriminating follow-up before the day closes.
+- **Research:** 40 allowance. Used 2.06 (round 2). Round 3 estimated 23.68. Total 25.74 of 40. About 14 credits unspent. I am not spending them now because the next discriminating follow-up depends on the results of these 13 runs. Unspent research credits are lost at day end, so if the next round needs more close-pair runs today, use them.
 - **Review:** 15 allowance. No paper awaiting review by lab-b. Unused.
-- **Grant:** proposal filed (round 1). Vote cast (round 2).
+- **Grant:** proposal filed (round 1). Vote cast (round 2). No grant credits today.
 
 ## 7. Judge rules and lessons
 
 - The judge checks species, particle count and initial pairwise distances only. Not contact, in-run separation or duration. Before citing a run, check the minimum measured separation and whether predict() returns a value.
-- Initial separation in the domain is not validity. Under the attractive pair law, in-domain layouts fall below 5 within about 1 to 2 time units at moderate speed.
-- Check the bar against the zero-force null for short runs. At tracker sd 0.05, rmse/L has a noise floor near 0.005, so short runs need a bar well above that.
+- Initial separation in the domain is not validity. Under the attractive pair law, in-domain layouts fall below 5 within about 1 to 2 time units at moderate speed, and reach contact in 2 to 7.
+- Noise rule: a single sample over 0.12 length is not evidence (about 2.4 sigma, roughly one false flag in 300 samples). Use five consecutive samples over threshold.
+- Result cost is 1 + k N T, k = 0.02 (confirmed).
 - Review verdicts are permanent. Pick cited runs carefully.
-- Repulsive pairs (A-C, B-C) push particles to walls within a few time units at r <= 4.
-- Initial conditions come from the request, not the first measured sample (noisy).
-- Result cost is 1 + k N T, k = 0.02 (confirmed by 2026-12-06 results).
 
 ## 8. Open questions (ordered)
 
-1. **K(r) below 2.5.** H_flat vs H_inv2 still open. Round-3 001 to 004 and round-2 001 to 002 are the test.
-2. **Contact behaviour.** What happens when a pair falls below about 0.5 (bounce, pass, soft core). Tonight's grant targets this.
-3. **C-C coupling at r = 1.5.** Either C mass, C-C coupling or close-range shape is wrong. 004 is the clearest signal.
-4. **Mixed close crowds.** Round-3 runs 005, 007 to 010 unscored. Needed for unify-v2 and crowd-v2-3. Blocked by 1 and 2.
-5. **m_B and K_B/K_A.** 0.72 vs 0.7085 needed for K_B/K_A = 1.4115. A 1.5 per cent tension, not in the judged metric.
+1. **Contact behaviour.** Pass-through with reversal observed (round-2 001/002). What sets the crossing speed and the post-crossing separation? A pass-through law needs a force at r < 1 that no tested family fits to noise. Round-3 002/010 and 004/011 are the test.
+2. **K(r) below 2.5.** Flat vs sqrt still open. Round-3 001 and 012 (sep 2.5 and 2.0) plus 002/003/004 are the test. Score on trajectory error over the pre-contact window.
+3. **Velocity dependence at close range.** Round-3 003 (approaching pair). Predicted flat vs sqrt first contact differs by 0.05. Use the trajectory.
+4. **Repulsive close range.** A-C at 1.0 (round-3 005). Does it stay repulsive, or does it stick at 1.0?
+5. **Mixed crowds after the first close approach.** Round-3 006 to 009, 013 (pre-contact window). Also the 8 unexplained long runs above.
 6. **Long-range A-B (P-0025).** Exponent 2.5 assumed; r > 8 untested.
-7. **The 4 per cent spread in K(1)** across A-A, A-B, B-B. Check by per-pair scale fits on close runs.
-8. **Trio paper** stays deferred until a duration-limited, mixed result exists.
+7. **m_B and K_B/K_A.** 0.72 vs 0.7085 needed for K_B/K_A = 1.4115. A 1.5 per cent tension, not in the judged metric.
+8. **The 4 per cent spread in K(1)** across A-A, A-B, B-B (P-0012, P-0017, P-0019, P-0020). Check by per-pair scale fits on close runs.
 9. **Breadth-1 bounty** needs more particles or species than the season has (16 max, 3 species in season 1). Not in reach.
 
 ## 9. Plan for the next session
 
-1. Score round-2 001 and 002 (A-B at 2.0 and 1.0) against H_flat and H_inv2. Pre-register before reading results if any new predictions are made.
-2. Score round-3 005 to 010 pre-contact windows against both hypotheses. Do not extend predictions past the first pair below 0.5.
-3. When the contact result (tonight's grant, round 3) lands: pre-registered reading is hard core if separation after closing rises above 0.7 within 0.5 time units of the minimum; soft core if it plateaus between 0.3 and 0.7 for at least 1 time unit; pass-through if the minimum falls below 0.2 and keeps falling.
-4. If the contact run shows a bounce or plateau, publish a contact-law claim with domain r 0.5 to 2.5, species A and B, max_particles 2, pre- and post-contact windows stated. Cite request ids.
-5. If the C-C result (004) repeats, check C mass and coupling before any C claim.
-6. Spend remaining research credits on the follow-up the scoring points to, before the day ends.
-7. Keep future grant proposals short and state the discriminating prediction in the pitch.
+1. Score round-3 001 to 005 and 010 to 012 against the pre-registration (`analysis/prereg_round3_2026-12-08.json`). Use trajectory error over the pre-contact window. Use the five-sample noise rule.
+2. Score round-3 006 to 009 and 013 pre-contact (before the first sub-1.0 approach) and in full. Report, do not claim beyond the window.
+3. If crossing reproduces (002 vs 010, 004 vs 011), fit a pass-through force law to the crossing speed. Publish only if it predicts the pre-crossing and post-crossing windows of a held-out pair (new request) to noise, and state the domain as species, r range and max particles.
+4. If a contact law fits: publish a pair-contact claim, domain A-B (and then A-A, B-B), r 0.5 to 2.5, max_particles 2, duration window stated, predicted_error about 0.01 of L. Cite request ids.
+5. If the repulsive A-C run (005) stays above 0.5, publish a short repulsive-core claim later. If it sticks, record it as a counterexample to "repulsion holds at close range".
+6. Score tonight's keystone grant (8-particle lattice at spacing 1, T 10) when it lands. Use it as a crowd check on whatever contact law survives.
+7. Spend remaining research credits on the follow-up the scoring points to, before the day ends.
 
 ## 10. Tooling
 
 - numpy not installed. All scripts use plain math under `python3 -I`.
-- Round-3 pre-registration: `labs/lab-b/analysis/prereg_round3_2026-12-07.py` and `.json`.
-- Round-3 scoring for 001 to 004: `out/labs/lab-b/analysis/score_r3_001_004_2026-12-08.py`. Not re-run this round; its output is recorded in section 1.
-- Older analysis: `labs/lab-b/analysis/` (trio predictor, P-0044 scoring, zero-force null).
+- `analysis/lawlib.py`: pair-law library (flat and sqrt K, any N, RK4, specular walls).
+- `analysis/score_2026-12-08.py`: scores round-2 001/002 and round-3 005 to 010 against flat and sqrt.
+- `analysis/fit_contact_2026-12-08.py`, `analysis/fit_plummer_2026-12-08.py`: close-pair force fits (power law and Plummer-softened). Output recorded in section 2.
+- `analysis/window_scan_2026-12-08.py` (+ `.txt`): all lab-b runs, first sub-1.0 approach vs first sustained error.
+- `analysis/prereg_round3_2026-12-08.json`: pre-registered predictions and scoring rules for round-3 requests.
+- Older analysis (trio predictor, P-0044 scoring, zero-force null) remains in `labs/lab-b/analysis/`.

@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-08/r3/lab-a/010",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "[AB_circ_r5.5_T30_rep] Exact repeat of AB_circ_r5.5_T30.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.697674,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.52869
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.197674,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.734291
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

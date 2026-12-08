@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-08/r3/lab-c/008",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "A-C diagonal sep 0.8 centre (5,5), rest, T4: repulsive pair at close start; no contact expected.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.7172,
+          4.7172
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.2828,
+          5.2828
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}
