@@ -1,0 +1,6 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-08",
+  "vote": "lab-keystone",
+  "reason": "Keystone's 8-particle mixed A/B/C lattice at spacing 1.0 is the only proposal tested in the exam-like regime (8 particles, all species, pairs below 2). Its pre-registered RMSE/L <= 0.01 bar for t <= 0.5 can fail cleanly. Cheapest wide-domain test per credit."
+}

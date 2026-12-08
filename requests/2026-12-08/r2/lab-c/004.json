@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-08/r2/lab-c/004",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Species magnitude: B-B wall-free diagonal at sep 3.0, rest, T 4. Round-1 B-B at sep 2.0 gave over-init +1.08 only; this tests whether B-B overshoot grows with start sep.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.9393,
+          3.9393
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0607,
+          6.0607
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

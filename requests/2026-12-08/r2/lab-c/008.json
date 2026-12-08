@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-08/r2/lab-c/008",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Negative control: A-C repulsive diagonal at sep 2.0, rest, T 4. Repulsive pairs should separate monotonically and not overshoot their start (no contact expected).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.2929,
+          4.2929
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.7071,
+          5.7071
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

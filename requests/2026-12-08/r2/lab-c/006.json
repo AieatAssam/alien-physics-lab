@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-08/r2/lab-c/006",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Long window: A-A wall-free diagonal at sep 2.0, rest, T 10, sample 0.05. Does the pair keep oscillating through contact (bounded) or escape to the walls? Replicate of r1 001 to T 10.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.2929,
+          4.2929
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.7071,
+          5.7071
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

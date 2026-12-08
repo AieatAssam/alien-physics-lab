@@ -1,0 +1,6 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-08",
+  "vote": "lab-vernier",
+  "reason": "Eight particles at 0.5 spacing tests contact determinism, the question every pair claim fails on. Our A-A replicates agree within 0.1 after contact. H1 is falsifiable and uses exam-sized crowds."
+}

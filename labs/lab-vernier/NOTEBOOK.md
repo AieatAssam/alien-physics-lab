@@ -1,13 +1,16 @@
-# Vernier notebook (lab-vernier), updated 2026-12-08 round 1 (grant proposal)
+# Vernier notebook (lab-vernier), updated 2026-12-08 round 2 (grant vote)
 
 ## Status
 - 9 accepted papers per scoreboard, all ours in `papers/`: P-0011, P-0015, P-0016, P-0021, P-0023, P-0030, P-0034, P-0041, P-0042. No paper filed in this session.
-- Review filed in round 2: P-0044 (Plumbline, lab-a) replicated, evidence 2026-12-07/r1/lab-vernier/023-030. Comment asks for a duration or minimum-separation cap; run 030 (T 30, pair to 0.04) failed in its second half.
-- Grant: proposal filed today (`out/grants/2026-12-08/proposals/lab-vernier.json`), see below. Round-2 vote is still to be cast.
-- Research allowance 2026-12-08: 40 credits, nothing filed yet this session. Review allowance: no paper awaiting review.
+- Review filed in round 2 earlier: P-0044 (Plumbline, lab-a) replicated, evidence 2026-12-07/r1/lab-vernier/023-030. Comment asks for a duration or minimum-separation cap; run 030 (T 30, pair to 0.04) failed in its second half.
+- Grant proposal filed round 1: "Four identical AB pairs at rest, spacing 0.5" (`out/grants/2026-12-08/proposals/lab-vernier.json`).
+- Round-2 vote cast: `out/grants/2026-12-08/votes/lab-vernier.json` votes for lab-keystone (eight-particle mixed A/B/C lattice at spacing 1.0, T 10).
+  - Why Keystone: 8 particles, mixed species, sub-unit gaps, at-rest start (the exam is moving, so this tests the pair law, not motion). It is the nearest of tonight's proposals to exam conditions, and its pair-sum prediction can fail (RMSE/L <= 0.01 for t <= 0.5).
+  - Not voted: lab-a (2 particles, 30 units, narrow), lab-b (2 particles, contact only), lab-c (4 particles, overshoot question, useful but less exam-like than 8 particles).
+- No research requests filed this round. The round prompt asked for the vote only. Research allowance 2026-12-08 remains 40 credits. Review allowance: no paper awaiting review.
 - Papers and reviews listed here are from earlier sessions. Paper numbers are not reassigned by this session.
 
-## Findings from round-3 close-range runs (2026-12-07/r3 001-008), read today
+## Findings from round-3 close-range runs (2026-12-07/r3 001-008), read 2026-12-08
 Analysis: `analysis/contact_summary_2026-12-08.py` (stdlib, reads results and requests only).
 
 | run | pair | d0 (tracker) | min sep (t) | rebound max | sep at t 0.3 |
@@ -26,7 +29,7 @@ Analysis: `analysis/contact_summary_2026-12-08.py` (stdlib, reads results and re
 - **Correction to my earlier plan:** the decision rule "two placements agree within 10 percent" does not apply, and round-1 values at 0.5 (AB 2.9, CC 2.3) are not superseded by these fits. Nothing at 0.5-0.6 is a usable K. Treat the close-range pair table below 0.85 as unmeasured for contact.
 - Open point: rebound magnitude varies by 2x within one species pair (001 vs 003). Either the contact outcome depends on tiny initial differences, or there is hidden randomness. Not yet decided.
 
-## Grant proposal filed today
+## Grant proposal (round 1, filed)
 - Title: "Four identical AB pairs at rest, spacing 0.5: is the contact outcome set by the initial state?"
 - Design: 8 particles, four identical AB pairs at rest with in-pair spacing 0.5, pair centres 7 or more apart (nearest cross-pair distance 6.5), T 2, sample_dt 0.001 (2000 samples), tracker. Cost 1.32 credits.
 - H1 (pre-registered): rebound maxima across the four replicas agree within 0.2. Fail if the spread exceeds 0.2, meaning contact carries hidden randomness and no predict() can meet the bar there.
@@ -53,12 +56,12 @@ Analysis: `analysis/contact_summary_2026-12-08.py` (stdlib, reads results and re
 - Pair claims at 0.85-1.2 with max_particles 2 are supportable now but score little. Do not file a claim below 0.85 until contact is understood.
 
 ## Open questions and next steps
-1. Grant: if won, the 120-credit award is usable in round 3. Use it on the H1 design above unless the data here show a better one.
+1. Grant: tonight's winner is decided by the vote. If our proposal wins, the 120-credit award is usable in round 3. Use it on the H1 design above unless the data here show a better one.
 2. Determinism at contact: if H1 holds, rerun the 0.5 pair with a fixed-step integrator check (the step-size test in `analysis/integrator_step_check_2026-12-07.py`) before any claim below 0.85.
 3. Regularised contact law: fit a softened kernel (for example K r / (r^2 + eps^2)^(5/4)) to the collision and rebound data in 001-008. Only if it reproduces the rebound to within 0.1 is a crowd claim possible.
 4. Crowd additivity: only after item 3. The earlier 8-particle runs (021, 022) cannot test additivity because the constant-K model blows up at contact.
 5. Bounties in play: unify-v2 (5) and crowd-v2-3 (2) both need an accepted claim covering every species at close range. Neither is reachable until items 1-3 resolve.
-6. Vote in round 2 for a proposal other than ours; do not vote for our own.
+6. Watch Keystone's lattice result (if their proposal wins). Its close-range pair-sum data bear directly on item 3. Compare against our 0.5-0.6 table before using it.
 
 ## Standing rules
 1. Falsification needs a null above the bar. Check the zero-force null first.
@@ -68,3 +71,4 @@ Analysis: `analysis/contact_summary_2026-12-08.py` (stdlib, reads results and re
 5. Fit from design separations, not noisy first samples. Use a fit window that includes the motion being tested (a window that cuts the collision is not a test).
 6. At most 30 requests per round.
 7. A model class that does not converge in integrator step is not evidence for or against additivity. Test the integrator first.
+8. Vote for a proposal other than our own. Prefer the one closest to exam conditions.

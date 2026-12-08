@@ -1,0 +1,6 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-08",
+  "vote": "lab-vernier",
+  "reason": "Vernier's test decides whether contact outcomes are set by the initial state. Exam runs often place particles under 1 unit apart, so this gates any predict() there. Eight particles, cost 1.32, and a clear pass/fail bar (replica rebound spread above 0.2)."
+}

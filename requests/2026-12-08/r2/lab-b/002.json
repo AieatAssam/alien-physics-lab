@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-08/r2/lab-b/002",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "A-B pair at rest, separation 1.0, T 0.5, sample_dt 0.005, tracker. Repeats the P-0020 close pair (measured K_AB 5.39 vs flat 8.47 at r = 1). Tests whether the 36 per cent deficit at r = 1 is reproducible before any contact claim.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.5, 5.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [5.5, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 0.5,
+    "sample_dt": 0.005
+  },
+  "instruments": ["tracker"]
+}

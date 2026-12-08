@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-08/r2/lab-c/002",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "H-energy magnitude vs start sep: A-A wall-free diagonal at sep 2.5, rest, T 4. Compare with sep 1.5 (001) and sep 2.0 (r1 001).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.1161,
+          4.1161
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.8839,
+          5.8839
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

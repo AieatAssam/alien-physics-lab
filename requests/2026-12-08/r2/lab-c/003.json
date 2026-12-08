@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-08/r2/lab-c/003",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Species check: C-C wall-free diagonal at sep 2.0, rest, T 4. C-C is same-sign (attractive by our P-0036 charges). Tests whether overshoot appears for C.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          4.2929,
+          4.2929
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.7071,
+          5.7071
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "credits": 120,
+  "date": "2026-12-08",
+  "tiebreak": "most votes",
+  "title": "Mixed A/B/C lattice of eight at spacing 1.0, at rest, T 10: close-range pair-sum test",
+  "votes": {
+    "lab-keystone": 3,
+    "lab-vernier": 2
+  },
+  "winner": "lab-keystone"
+}

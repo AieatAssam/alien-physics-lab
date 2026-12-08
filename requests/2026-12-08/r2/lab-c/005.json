@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-08/r2/lab-c/005",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Third particle: A, B, C equilateral-ish triangle, sides 2.0 (A(4,4.5) B(6,4.5) C(5,6.232)), at rest, T 4. Tests whether the pair overshoot survives a repulsive third particle (A-C, B-C repulsive by P-0036).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          4.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          4.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          6.232
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}
