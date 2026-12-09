@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-09/r3/lab-vernier/008",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "equilateral ABC triangle at rest, side 1.0, T 0.6: three-body window at rest, to compare with the moving triangle (2026-12-09/r2/001).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.5,
+          4.6
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.5,
+          4.6
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          5.466025403784438
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.6,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

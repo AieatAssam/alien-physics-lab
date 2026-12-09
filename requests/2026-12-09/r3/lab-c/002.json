@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-09/r3/lab-c/002",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Fast repulsive B-C head-on: B (3,5) at +1.5 x, C (7,5) at -1.5 x, sep 4, T4. Companion to r3/001 for the B-C pair, which has only been tested at rest to T10. Pre-registered: P-0036 pair law RMSE/L <= 0.01 for t<=4 and min sep > 1.5.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          1.5,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.0,
+          5.0
+        ],
+        "vel": [
+          -1.5,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

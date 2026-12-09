@@ -1,0 +1,81 @@
+{
+  "request_id": "2026-12-09/r3/lab-b/011",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Six mixed moving particles in two triangles (A,B,C each), sides 1.0 to 1.4, T 10. Two separated clusters.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.2,
+          0.1
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          2.2
+        ],
+        "vel": [
+          -0.1,
+          0.2
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.5,
+          3.3
+        ],
+        "vel": [
+          0.0,
+          -0.2
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.0,
+          6.0
+        ],
+        "vel": [
+          -0.2,
+          -0.1
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          6.2
+        ],
+        "vel": [
+          0.1,
+          -0.2
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.5,
+          7.3
+        ],
+        "vel": [
+          0.2,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

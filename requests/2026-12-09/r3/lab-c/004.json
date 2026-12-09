@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-09/r3/lab-c/004",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Far-B species control at fixed geometry: as r3/003 with the far particle B at (1,5) instead of C. Pre-registered: if the suppression is species-specific to C as r2/001 suggests, post-contact A-B max sep is large (> 8); if B suppresses as in r2/002, it is < 5.0.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.2929,
+          4.2929
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.7071,
+          5.7071
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

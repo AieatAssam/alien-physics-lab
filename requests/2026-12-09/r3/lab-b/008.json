@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-09/r3/lab-b/008",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Two A-B particles moving, separation 4.0, T 30. Long-range A-B attraction at r 4 for the full exam duration.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.2,
+          0.2
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          2.0
+        ],
+        "vel": [
+          -0.2,
+          0.2
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

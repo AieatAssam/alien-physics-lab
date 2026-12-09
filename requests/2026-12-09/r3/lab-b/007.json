@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-09/r3/lab-b/007",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Three particles A,B,C at rest, separations 3.0 to 3.4, T 30. Far-field long run with no close approach: tests whether drift needs a sub-1 approach.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          7.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          7.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.5,
+          4.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

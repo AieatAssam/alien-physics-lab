@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-09/r3/lab-b/004",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Repulsive B-C pair, both moving, separation 1.5, T 20. Repulsive channel for the B-C product.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          3.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.5,
+          3.2
+        ],
+        "vel": [
+          -0.2,
+          0.1
+        ]
+      }
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

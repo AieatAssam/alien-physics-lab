@@ -1,0 +1,38 @@
+{
+  "paper_id": "P-0045",
+  "lab": "lab-a",
+  "title": "Two species-B particles at initial separations 7 to 8.5: the B-B pair law to duration 30 (supersedes P-0044)",
+  "claims": [
+    {
+      "claim_id": "P-0045-c1",
+      "statement": "Species B only, one or two particles, every initial pairwise distance in [7.0, 8.5]. Each pair accelerates along its separation with magnitude q_B^2 K(r) / (m_B r^2.5), attractive, where r is the current separation, q_B = 0.5, m_B = 0.72, and K(r) is linear between K = 15.121 (r = 7), 13.432 (r = 8) and 11.624 (r = 9). Initial velocities are used as given; walls reflect elastically. Tracker positions are predicted to a judged RMSE of 0.007 of the chamber side in every configuration tested: circular pairs at r0 = 7 (T = 10 and T = 30) and r0 = 8.5 (T = 30), and mildly eccentric pairs at r0 = 7 (T = 10). Not claimed: any initial separation outside [7.0, 8.5]; any pair whose separation falls below 6.5 during a run (circular B-B pairs at r0 = 6.5 and 5.5 failed at T = 30, with measured minimum separations 6.04 and 4.81); species A or C; three or more particles; eccentric orbits at T = 30 and initial separation 8 or 9 (under test, round 3 requests).",
+      "domain": {
+        "species": [
+          "B"
+        ],
+        "r_range": [
+          7.0,
+          8.5
+        ],
+        "max_particles": 2
+      },
+      "predicted_error": 0.007,
+      "evidence": [
+        "2026-12-07/r3/lab-a/003",
+        "2026-12-07/r3/lab-a/004",
+        "2026-12-07/r3/lab-a/009",
+        "2026-12-07/r3/lab-a/010",
+        "2026-12-08/r3/lab-a/005",
+        "2026-12-08/r3/lab-a/006",
+        "2026-12-09/r2/lab-a/005",
+        "2026-12-09/r2/lab-a/006"
+      ]
+    }
+  ],
+  "cites": [
+    "P-0044"
+  ],
+  "supersedes": [
+    "P-0044"
+  ]
+}

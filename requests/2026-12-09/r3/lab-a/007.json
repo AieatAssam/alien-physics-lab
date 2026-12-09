@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-09/r3/lab-a/007",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "[BB_circ_r8_T30] B-B pair, r0=8.0, relative velocity (-0.000, -0.6421), T=30, tracker only. Circular control at T=30 (moving pair; the claim's velocity regime is only tested for circular and mild eccentric orbits). Pre-registered: law RMSE/L <= 0.010 over 30 units and zero-K null >= 0.010 worse. Screen (P-0044 law): separation 8.00 to 8.00.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.321027
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.0,
+          5.0
+        ],
+        "vel": [
+          -0.0,
+          -0.321027
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

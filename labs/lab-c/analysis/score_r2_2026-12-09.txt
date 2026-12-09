@@ -1,0 +1,109 @@
+== 2026-12-09/r2/lab-c/001 species=ABA n=3 T=4.0 dt=0.01 samples=401 cost=1.24 events=0 budget_left=38.76
+   purpose: Far-third-particle control, species A: A-B diagonal sep 2.0 centred (5,5) at rest as 2026-12-08/r3/lab-c/001 and r1/003, plus a far A at (1,9). Tests whether th...
+   A0-B1: init=2.01 min=0.082 contact_t=0.79 post_max_sep=11.41 at t=3.14 end=8.14
+   A0-A2: init=5.61 min=5.327 no contact end=6.76
+   B1-A2: init=5.68 min=5.234 no contact end=6.61
+   coordinates outside [-0.1, 10.1]: 0
+   pair-summed P-0036 law: RMSE/L all t=0.3158  t<=4 0.3158
+     t= 1.00 RMSE/L=0.1846
+     t= 2.00 RMSE/L=0.2209
+     t= 3.00 RMSE/L=0.3622
+     t= 4.00 RMSE/L=0.4502
+     t= 4.00 RMSE/L=0.4502
+   any-pair contact (<0.5) first at t=0.79; pre-contact RMSE/L (t<tcon)=0.0205
+   first t with RMSE/L > 0.02: t=0.77
+   per-particle RMSE (t<=4, abs units): A0=3.889, B1=3.799, A2=0.597
+== 2026-12-09/r2/lab-c/002 species=ABB n=3 T=4.0 dt=0.01 samples=401 cost=1.24 events=0 budget_left=37.52
+   purpose: Far-third-particle control, species B: same A-B diagonal pair (sep 2.0, centre (5,5), at rest) with a far B at (1,9). Completes the far-particle species map sta...
+   A0-B1: init=2.08 min=0.020 contact_t=0.79 post_max_sep=1.26 at t=2.12 end=0.14
+   A0-B2: init=5.68 min=1.923 no contact end=1.92
+   B1-B2: init=5.75 min=1.820 no contact end=1.88
+   coordinates outside [-0.1, 10.1]: 0
+   pair-summed P-0036 law: RMSE/L all t=0.2144  t<=4 0.2144
+     t= 1.00 RMSE/L=0.0958
+     t= 2.00 RMSE/L=0.2730
+     t= 3.00 RMSE/L=0.1815
+     t= 4.00 RMSE/L=0.2490
+     t= 4.00 RMSE/L=0.2490
+   any-pair contact (<0.5) first at t=0.79; pre-contact RMSE/L (t<tcon)=0.0203
+   first t with RMSE/L > 0.02: t=0.77
+   per-particle RMSE (t<=4, abs units): A0=2.618, B1=2.618, B2=0.284
+== 2026-12-09/r2/lab-c/003 species=AC n=2 T=30.0 dt=0.015 samples=2001 cost=2.2 events=0 budget_left=35.32
+   purpose: Long-duration repulsive mixed pair, moving: A and C at sep 4, tangential velocities 0.3 along y, T30 (exam duration). Tests wall handling and long-time stabilit...
+   A0-C1: init=4.05 min=3.927 no contact end=6.74
+   coordinates outside [-0.1, 10.1]: 0
+   pair-summed P-0036 law: RMSE/L all t=0.0060  t<=4 0.0052
+     t= 1.00 RMSE/L=0.0050
+     t= 1.99 RMSE/L=0.0060
+     t= 3.00 RMSE/L=0.0037
+     t= 4.00 RMSE/L=0.0064
+     t=30.00 RMSE/L=0.0061
+   per-particle RMSE (t<=4, abs units): A0=0.052, C1=0.053
+== 2026-12-09/r2/lab-c/004 species=AB n=2 T=6.0 dt=0.01 samples=601 cost=1.24 events=0 budget_left=34.08
+   purpose: Head-on moving A-B approach: A at (3.5,5) moving +x at 0.3, B at (6.5,5) moving -x at 0.3, sep 3, T6. Moving contact, the exam regime (r3 runs were at rest). Te...
+   A0-B1: init=2.86 min=0.074 contact_t=1.21 post_max_sep=6.99 at t=5.98 end=6.90
+   coordinates outside [-0.1, 10.1]: 0
+   pair-summed P-0036 law: RMSE/L all t=179889.2506  t<=4 92457.6808
+     t= 1.00 RMSE/L=0.0069
+     t= 2.00 RMSE/L=43053.5943
+     t= 3.00 RMSE/L=121691.0469
+     t= 4.00 RMSE/L=200328.4066
+     t= 6.00 RMSE/L=357603.0861
+   any-pair contact (<0.5) first at t=1.21; pre-contact RMSE/L (t<tcon)=0.0052
+   first t with RMSE/L > 0.02: t=1.22
+   per-particle RMSE (t<=4, abs units): A0=759592.927, B1=1064285.268
+== 2026-12-09/r2/lab-c/005 species=ABC n=3 T=20.0 dt=0.02 samples=1001 cost=2.2 events=0 budget_left=31.88
+   purpose: Long moving mixed triple, T20: A and B co-moving at (0.2,0) at sep 2.5 along x, C at (3.25,7.5) moving (0,-0.2). Exam-length run with mixed species and all movi...
+   A0-B1: init=2.51 min=0.029 contact_t=1.18 post_max_sep=8.51 at t=11.56 end=1.00
+   A0-C2: init=5.70 min=2.301 no contact end=4.05
+   B1-C2: init=5.71 min=3.358 no contact end=3.36
+   coordinates outside [-0.1, 10.1]: 1
+   pair-summed P-0036 law: RMSE/L all t=0.4082  t<=4 0.3507
+     t= 1.00 RMSE/L=0.0067
+     t= 2.00 RMSE/L=0.5582
+     t= 3.00 RMSE/L=0.4440
+     t= 4.00 RMSE/L=0.5432
+     t=20.00 RMSE/L=0.3295
+   any-pair contact (<0.5) first at t=1.18; pre-contact RMSE/L (t<tcon)=0.0265
+   first t with RMSE/L > 0.02: t=1.16
+   per-particle RMSE (t<=4, abs units): A0=3.472, B1=3.944, C2=3.046
+== 2026-12-09/r2/lab-c/006 species=ABCABCAB n=8 T=10.0 dt=0.05 samples=201 cost=2.6 events=0 budget_left=29.28
+   purpose: Pre-registered N=8 mixed moving crowd, copied verbatim from the 2026-12-09 grant proposal (lab-c): checkerboard spacing 2.5, speed 0.3, T10. Falsifier fixed in ...
+   A0-B1: init=4.92 min=4.918 no contact end=5.13
+   A0-C2: init=3.32 min=2.788 no contact end=3.58
+   A0-A3: init=7.75 min=2.814 no contact end=2.81
+   A0-B4: init=4.92 min=0.050 contact_t=5.95 post_max_sep=4.79 at t=8.15 end=0.51
+   A0-C5: init=6.97 min=2.518 no contact end=3.90
+   A0-A6: init=7.86 min=0.284 contact_t=4.75 post_max_sep=4.99 at t=7.60 end=1.71
+   A0-B7: init=10.43 min=1.177 no contact end=2.14
+   B1-C2: init=3.62 min=3.293 no contact end=7.23
+   B1-A3: init=3.48 min=0.056 contact_t=2.10 post_max_sep=2.44 at t=5.35 end=2.32
+   B1-B4: init=7.03 min=3.615 no contact end=4.87
+   B1-C5: init=5.01 min=2.871 no contact end=6.06
+   B1-A6: init=7.98 min=4.010 no contact end=4.41
+   B1-B7: init=7.80 min=6.257 no contact end=6.26
+   C2-A3: init=5.09 min=4.210 no contact end=5.17
+   C2-B4: init=3.42 min=1.483 no contact end=3.30
+   C2-C5: init=3.66 min=0.176 contact_t=1.45 post_max_sep=10.95 at t=7.55 end=7.43
+   C2-A6: init=5.09 min=1.229 no contact end=2.94
+   C2-B7: init=7.11 min=1.742 no contact end=5.35
+   A3-B4: init=7.82 min=2.549 no contact end=2.55
+   A3-C5: init=3.53 min=2.930 no contact end=4.68
+   A3-A6: init=7.13 min=2.240 no contact end=2.24
+   A3-B7: init=4.91 min=4.214 no contact end=4.21
+   B4-C5: init=4.96 min=3.463 no contact end=4.31
+   B4-A6: init=3.53 min=0.204 contact_t=2.75 post_max_sep=3.64 at t=5.05 end=1.20
+   B4-B7: init=7.85 min=2.547 no contact end=2.65
+   C5-A6: init=3.61 min=3.075 no contact end=5.32
+   C5-B7: init=3.46 min=2.274 no contact end=2.27
+   A6-B7: init=5.06 min=2.464 no contact end=3.84
+   coordinates outside [-0.1, 10.1]: 0
+   pair-summed P-0036 law: RMSE/L all t=0.3427  t<=4 0.2356
+     t= 1.00 RMSE/L=0.0056
+     t= 2.00 RMSE/L=0.1207
+     t= 3.00 RMSE/L=0.3341
+     t= 4.00 RMSE/L=0.3123
+     t=10.00 RMSE/L=0.3331
+   any-pair contact (<0.5) first at t=1.45; pre-contact RMSE/L (t<tcon)=0.0063
+   first t with RMSE/L > 0.02: t=1.50
+   per-particle RMSE (t<=4, abs units): A0=0.543, B1=3.358, C2=2.522, A3=3.273, B4=0.859, C5=3.051, A6=2.313, B7=0.601

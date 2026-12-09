@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-09/r3/lab-b/003",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Repulsive A-C pair, both moving, separation 1.5, T 20. Long-duration check of the repulsive channel (open question 4).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.2,
+          0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.5,
+          5.0
+        ],
+        "vel": [
+          -0.1,
+          -0.2
+        ]
+      }
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

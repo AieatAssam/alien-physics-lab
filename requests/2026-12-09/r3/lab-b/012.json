@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-09/r3/lab-b/012",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Three mixed moving particles A,B,C, separations 2.2 to 2.4, T 30. Exam-length triple in the far field.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.5,
+          8.0
+        ],
+        "vel": [
+          0.3,
+          -0.2
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.8,
+          8.0
+        ],
+        "vel": [
+          -0.2,
+          0.1
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.5,
+          6.0
+        ],
+        "vel": [
+          0.1,
+          0.2
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

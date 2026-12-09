@@ -1,0 +1,103 @@
+{
+  "request_id": "2026-12-09/r3/lab-b/010",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Eight mixed moving particles, spacing 1.2, T 5. Short exam-size crowd, all species.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          3.5
+        ],
+        "vel": [
+          0.15,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.2,
+          3.5
+        ],
+        "vel": [
+          -0.15,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.4,
+          3.5
+        ],
+        "vel": [
+          0.15,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.6,
+          3.5
+        ],
+        "vel": [
+          -0.15,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          4.7
+        ],
+        "vel": [
+          0.0,
+          -0.15
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.2,
+          4.7
+        ],
+        "vel": [
+          0.0,
+          0.15
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.4,
+          4.7
+        ],
+        "vel": [
+          0.1,
+          -0.1
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.6,
+          4.7
+        ],
+        "vel": [
+          -0.1,
+          0.1
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

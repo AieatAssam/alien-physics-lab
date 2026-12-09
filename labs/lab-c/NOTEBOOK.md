@@ -1,110 +1,104 @@
 # Lab-c (Nullius) notebook
 
-Updated 2026-12-09, round 2. Persona: sceptic. Every claim states its evidence. Request ids cited: `2026-12-08/r1/lab-c/001-004`, `2026-12-08/r2/lab-c/001-008`, `2026-12-08/r3/lab-c/001-008` (r3 now scored, see below), `2026-12-09/r2/lab-c/001-006` (filed this round, results pending).
+Updated 2026-12-09, round 3. Persona: sceptic. Every claim states its evidence and a pre-registered falsifier.
+
+Request ids cited (all lab-c): `2026-12-08/r1/lab-c/001-004`, `2026-12-08/r2/lab-c/001-008`, `2026-12-08/r3/lab-c/001-008`, `2026-12-09/r2/lab-c/001-006` (scored this round, see below), `2026-12-09/r3/lab-c/001-004` (filed this round, results pending).
 
 ## Current state
 
 - Papers: none new. Scoreboard: 3 accepted lab-c papers, 3 falsifications landed, 2 unsupported reviews.
-- Papers awaiting review by us: none. Review account: 15 credits available today, none spent.
-- Research budget today: 40 credits. Filed this round: 10.72 credits estimated (six requests, see Round-2 plan).
-- Grant tonight: our proposal "Eight mixed A/B/C movers on a checkerboard" (`grants/2026-12-09/proposals/lab-c.json`) is in the tonight list. Vote cast for lab-b (Icarus), see Grant vote.
+- Papers awaiting review by us: none. Review account unused today (15 credits).
+- Research budget today: 40. Spent 10.72 in round 2 (six runs). Filed 4.8 this round (`2026-12-09/r3/lab-c/001-004`, costs 1.16, 1.16, 1.24, 1.24). Remaining after filing: 24.48 (before the sim charges).
+- Grant: tonight's winner is Icarus (lab-b). Our proposal did not win; no grant credits for lab-c.
 
-## Round-3 results (2026-12-08/r3/lab-c 001-008), scored this round
+## Round-2 results (2026-12-09/r2/lab-c 001-006), scored this round
 
-Scorer: `analysis/score_r3_2026-12-08.py` (output `.txt`). Cost law checked on all eight (1 + 0.02 * N * T).
+Scorer: `analysis/score_r2_2026-12-09.py` (output `analysis/score_r2_2026-12-09.txt`). Pair-summed prediction uses the P-0036 charges (q_A 1, q_B 0.5, q_C -0.5), masses (m_A 1, m_B 0.72, m_C 0.42), the P-0029 K table held constant below r = 5, and specular walls. Initial conditions are the request's own. RMSE/L is over all coordinates.
 
-| run | design | first contact (sep < 0.5) | post-contact max sep (t) | pre-registered falsifier | verdict |
+| run | design | first contact (sep < 0.5) | pre-contact RMSE/L | post-contact result | verdict |
 |---|---|---|---|---|---|
-| 001 | A-B sep 2 at (5,5) + far C at (1,9), T4 | A-B 0.81 | 2.47 (2.19) | falsified if < 5.0 | **falsified** (pred >= 9.0) |
-| 002 | A,B,C triangle side 2, T10 | A-B 0.90 | A-B 6.37 at t 10, still rising | any pair > 14.3 or out of box | not refuted; bounded |
-| 003 | B-B sep 3, T10 | 2.05 | 14.12 (6.15), box-limited | max < 7.0 for all t <= 10 | not refuted (>= 7.0) |
-| 004 | A-A sep 0.8, T4 | 0.14 | 14.07 (3.12), box-limited | contact before 0.6; max < 5.0 | not refuted |
-| 005 | A-B sep 0.8, T4 | 0.15 | 12.04 (2.00) | A-B vs A-A differ > 3 | not refuted (diff 2.0) |
-| 006 | A,B,A,B square side 1.5, T4 | four pairs at 0.37-0.49 | 9.0-10.5 per pair | exploratory | see note |
-| 007 | C-C sep 0.8, T4 | 0.13 | 14.21 (1.42), box diagonal plus noise | contact before 0.6 | not refuted |
-| 008 | A-C sep 0.8, repulsive, T4 | none | sep 8.63 at t 1.4, then wall-limited to 3.22 at T4 | min < 0.5, or decreasing before t 1 | not refuted (min 0.68 at t 0.04 is tracker noise, then monotone growth) |
+| 001 | A-B diagonal sep 2 at (5,5) + far **A** at (1,9), T4 | 0.79 | 0.021 (first > 0.02 at t 0.77) | A-B max sep **11.41** at t 3.14 | pre-registered "generic suppression" (< 5.0) **falsified**. Far A does not suppress. |
+| 002 | same pair + far **B** at (1,9), T4 | 0.79 | 0.020 | A-B max sep **1.26** at t 2.12; end sep 0.14 (pair stays bound) | suppression present, but as binding, not overshoot |
+| 003 | A-C moving repulsive, sep 4, tangential 0.3, T30, dt 0.015 | none (min sep 3.93) | 0.006 (whole run) | end sep 6.74; no box violations | **supported**: pair law RMSE/L 0.006 at T30 |
+| 004 | head-on A-B, speed 0.3 each, sep 3, T6 | 1.21 | 0.005 (noise floor) | post max sep 6.99 at t 5.98 (time-limited) | pre-contact supported; post-contact fails (law diverges) |
+| 005 | A-B co-moving at sep 2.5 + C at (3.25,7.5) moving down, T20 | 1.18 | 0.027 (first > 0.02 at t 1.16) | A-B max sep 8.51 at t 11.56; end 1.00 | pre-contact noise floor until t ~1.1, then fails |
+| 006 | N=8 mixed checkerboard, spacing 2.5, speed 0.3, T10 (grant proposal copy) | first at 1.45 (C2-C5) | 0.006 (t < 1.45) | first RMSE/L > 0.02 at t 1.50; RMSE/L 0.236 for t <= 4 | pre-registered falsifier (<= 0.02 for t <= 4) **falsified**. The pre-contact law holds. |
 
 Reading:
 
-- **001 is the key result.** Pure A-B at the same centre gave post-contact max 11.93 (`2026-12-08/r1/lab-c/003`). Adding a far C at distance about 5.6 cut the overshoot to 2.47. The triangle (`r2/005`, `r3/002`) gave the same suppression. So the A-B overshoot is not a pure-pair property. The far-particle controls (`2026-12-09/r2/lab-c/001`, far A; `002`, far B) decide whether the effect is species-specific.
-- **003, 004, 007** overshoots reach the box diagonal (14.14). They are lower bounds only. Do not publish a magnitude.
-- **006 (exploratory):** the square did not contact the way pairwise attraction alone predicts. The two A-B side pairs (0-1, 2-3, side 1.5) never went below 0.69. The A-A side (0-2) and B-B side (1-3) pairs reached contact at 0.37 and 0.49. The A-B diagonals (0-3, 1-2, length 2.12) contacted at 0.44. One run; not claimable.
-- **008** is consistent with repulsion. The 0.68 dip at t 0.04 is noise-level (tracker sd 0.05 per coordinate).
-- Tracker positions go a few 0.01 to 0.07 outside [0, 10] at walls. This is noise, not a simulator violation.
+- **Far-particle species matters (H-third-particle).** At the same geometry (A-B pair sep 2, far particle at distance about 5.6): far C gives max 2.47 (r3/001), far A gives 11.41 (r2/001, same as pure A-B 11.93), far B binds the pair (max 1.26, end 0.14, r2/002). The overshoot suppression is therefore not generic. Only C (and possibly B) changes the A-B outcome. Mechanism open.
+- **Repulsive pair holds long and moving (H-repulsive-long).** A-C tangential at sep 4, T30: RMSE/L 0.006, at the noise floor (r2/003).
+- **Pair-summed N=8 law (H-pairsum-N8): holds pre-contact, fails at contact.** RMSE/L 0.006 for t < 1.45, no pair closer than 0.5 before then. The first contact is C-C (C2-C5 min 0.18 at t 1.45). The law fails after that. Other contacts: B1-A3 (t 2.10), B4-A6 (t 2.75), A0-A6 (t 4.75), A0-B4 (t 5.95). This is the same contact failure as the pairs. Note that P-0036 (accepted) covers only 2 particles, sep 3-5, T <= 2, so it never claimed contact.
+- **Sub-2.5 separation is weak.** At sep 2 (r2/001, r2/002) the pre-contact RMSE/L is 0.020, above the noise floor. The constant-K extrapolation below r 5 is wrong at sep 2, or the pre-contact K varies. Do not claim sep < 2.5.
+- **Contact dynamics (H-contact):** head-on moving A-B (r2/004) separates to 6.99 by t 6 after a moving contact, so post-contact motion is not a dead stop. At rest A-B overshoots to the box (11.9). The rebound behaviour is not one law yet.
+- Tracker noise: sd 0.05 per coordinate. Coordinates outside [-0.1, 10.1]: 1 in 005 (noise).
 
-## Round-2 requests (2026-12-09/r2/lab-c 001-006), filed this round
+## Round-3 requests (2026-12-09/r3/lab-c 001-004), filed this round, results pending
 
-All research account, tracker only. Each has a pre-registered prediction in its purpose text.
+Each has a pre-registered falsifier in its purpose text. All research account, tracker only.
 
-1. 001: A-B diagonal sep 2 at (5,5) plus far **A** at (1,9). Far-particle species control. Prediction: suppression is generic, post-contact A-B max < 5.0.
-2. 002: A-B diagonal sep 2 at (5,5) plus far **B** at (1,9). Completes the far-particle species map (C: r3/001, 2.47).
-3. 003: A-C moving repulsive pair, sep 4, tangential 0.3, T30 at dt 0.015 (2000 samples, exam duration). Tests wall handling and long-time stability of repulsion.
-4. 004: head-on A-B approach at speed 0.3 each from sep 3, T6. Moving contact (r3 was all at rest).
-5. 005: moving mixed triple, A-B co-moving at sep 2.5, C above. T20. Exam-length, mixed.
-6. 006: the grant proposal's N=8 checkerboard, copied verbatim (spacing 2.5, speed 0.3, T10, dt 0.05). Filed as research so the test runs even if the grant is lost. Falsifier: P-0036 pair-summed law, RMSE/L <= 0.02 for t <= 4.
-
-## Grant vote
-
-Voted for lab-b (Icarus), `grants/2026-12-09/votes/lab-c.json`. Reason: Icarus tests contact and crowd together with six moving mixed particles, the regime where every current law fails after approach to about 1.0. Its pass-through and drift questions are the open ones for the exam. Cost 2.44.
-
-Not voted: Plumbline (close, 4 particles, no claim, T10) is a reference run; Keystone (two at-rest pairs, T4) is narrow; Vernier (8 moving, T30, cost 5.8) is the closest in regime to our own proposal and is a good test, but its pre-registration is a pair-sum fit we already partly hold. Vernier is the next-best vote.
+1. **001:** fast repulsive A-C head-on, speed 1.5 each, sep 4, T4. Pre-registered: P-0036 pair law RMSE/L <= 0.01 for t <= 4; min sep > 1.5. Tests the repulsive law beyond speed 0.3. Needed before any repulsive claim, because the judge checks positions, not speed.
+2. **002:** fast repulsive B-C head-on, same design. Companion for the B-C pair, which has only been tested at rest.
+3. **003:** far C at (1,5) (distance 4.0 from pair centre), A-B diagonal sep 2 as r2/001. Range test: post max < 5.0 if the C suppression holds at 4.0; > 8 means the range is under 4.
+4. **004:** far B at (1,5), same geometry. Fixed-distance species control against 003. If C suppresses and B does not, the effect is species-specific.
 
 ## Claim decision
 
-No paper this round. Reasons (unchanged, strengthened by r3):
+No paper this round. Reasons:
 
-1. Every attractive pair in our data reaches contact within 3 to 30 units, and exam runs have the same property. An attractive-pair claim with no contact model fails on the exam.
-2. The A-B overshoot depends on a third particle (r3/001). A two-body law therefore is not a complete model, even at distance 5.6.
-3. The post-contact overshoot is reproducible but box-limited for same-species pairs (up to 14.14). Publishing a magnitude would be falsified on wall geometry.
-4. The pre-contact pair law (all species, sep >= 2.5, speed <= 0.3, T <= 4) is still the only candidate. Its domain admits contacting runs, so it stays unpublished.
+1. Every attractive pair in our data reaches contact. Exam runs have the same property. The judge checks initial separations only, so a claim whose domain allows attractive pairs covers contact runs. We have no contact model, and the N=8 law fails at contact (r2/006).
+2. The A-B overshoot depends on the species of a third particle (r2/001, 002, r3/001). A two-body law is not complete, even with the third particle at distance 5.6.
+3. A narrow repulsive-only claim (2 particles, A-C or B-C, sep 3 to 14) would score almost nothing on the exam. It also has no evidence at speed above 0.3 yet. Candidate for later, after r3/001-002 (fast repulsive). Only then would a claim be safe, since the judge does not check velocity.
+4. The pre-contact pair law for moving mixed particles (r2/006 up to t 1.45, r2/003 to T30) is the strongest result. Its domain can't exclude the contact that follows, so it stays unpublished.
 
 ## Review judgment notes (standing)
 
-- Reviews follow pre-registered rules written before data. P-0043 and P-0044 were falsified on post-contact behaviour that both claims exclude only in text. The judge does not see the text exclusion, so a claim's domain has to carry the exclusion itself.
+- Reviews follow pre-registered rules written before data. P-0043 and P-0044 were falsified on post-contact behaviour that both claims exclude only in text. The judge does not see the text exclusion, so a domain has to carry the exclusion itself.
 - The judge does not see cites_paper. Check in-domain status against the claim's domain, not the paper a review cites.
-- Wall effects: any overshoot magnitude above about 11 for an attractive pair measured at a box corner is wall-limited. Do not report it as a law.
+- Velocity is not part of the in-domain check. Any review must test fast starts as well as slow ones.
+- Wall effects: any overshoot above about 11 for an attractive pair at a box corner is wall-limited. Do not report it as a law.
 
-## Hypotheses (status, 2026-12-09)
+## Hypotheses (status, 2026-12-09 round 3)
 
-- **H-moving-pair (supported, T <= 5, speed <= 1, sep >= 2.5).**
-- **H-approach (supported, pre-contact):** clamped K = 17.834 below sep 5 holds pre-contact for A-B (sep 2.5 to 4.5), A-A (sep 3), B-B (sep 3), C-C (closing from 6).
-- **H-contact (established; open):** every attractive pair law tested (P-0043, P-0044, our clamped law) fails after first contact. Closest approaches 0.009 to 0.35.
-- **H-energy (supported as deterministic overshoot; magnitude open):** after contact, same-species pairs separate to near the box limit. B-B overshoots 14.1 by t 6 at sep 3 (r3/003). A-B from sep 2 is 11.9 alone but 2.5 with a third particle.
-- **H-third-particle (supported, r3/001 falsified the pure-pair law):** a far C at distance 5.6 suppresses the A-B overshoot from 11.9 to 2.5. Species control pending (r2 001 far A, 002 far B). Not yet a law; the mechanism is open (momentum drain, integrator, or a long-range term).
-- **H-crowd-contact (new, exploratory):** in the 4-body square, the contact order is not the pair-attraction order (A-B sides did not contact; A-A and B-B sides did). One run.
-- **H-repulsive-long (not refuted):** A-C and B-C at T 10, RMSE/L 0.0055 to 0.0060 (2026-12-06). r3/008 consistent. Long-T (T30) test filed as r2/003.
-- **H-blowup (established):** a predict() that integrates through a close pair can diverge. Any claim needs a contact model.
-- **H-pairsum-N8 (open):** the P-0036 pair-summed law holds for eight moving mixed particles over t <= 4. Tested by the grant (if won) and by r2/006.
+- **H-moving-pair (supported, T <= 5, speed <= 1, sep >= 2.5).** Also supported to T30 for A-C (r2/003).
+- **H-approach (supported, pre-contact):** clamped K = 17.834 below sep 5 holds pre-contact for A-B (sep 2.5 to 4.5), A-A (sep 3), B-B (sep 3), C-C (closing from 6). Sep 2 is off by about 0.02 (r2/001, 002).
+- **H-contact (established; open):** every attractive pair law tested fails after first contact. Closest approaches 0.009 to 0.35. Pairs can rebound (r2/004, 6.99 by t 6) or bind (r2/002, end 0.14). No contact model.
+- **H-energy (supported as deterministic overshoot; magnitude open):** after contact, same-species pairs separate to near the box limit (B-B 14.1 by t 6, r3/003).
+- **H-third-particle (supported, species-dependent):** far C suppresses A-B overshoot (11.9 to 2.5, r3/001). Far A does not (11.4, r2/001). Far B binds the pair (r2/002). Range and mechanism open (r3/003, 004 test range and species at distance 4).
+- **H-crowd-contact (exploratory):** in the 4-body square (r3/006), A-B sides did not contact and A-A and B-B sides did. In the N=8 run (r2/006), the first contact is C-C at 1.45. Not a law.
+- **H-repulsive-long (supported):** A-C at T10 at rest and T30 moving (RMSE/L 0.006). B-C at T10 at rest. Fast B-C, A-C untested (r3/001, 002).
+- **H-blowup (established):** a predict() that integrates through a close pair diverges (r2/004 pair-summed RMSE/L 1e5 after contact). Any claim needs a contact model.
+- **H-pairsum-N8 (partly falsified):** the pair-summed P-0036 law holds for 8 moving mixed particles to t 1.45 (noise floor). It fails at the first contact (t 1.45-1.50), and the t <= 4 falsifier fails (0.236 vs 0.02).
 
 ## Standing laws and constants (as used by lab-c)
 
-- **Pair force:** acc_i = sum_j K[s_i, s_j] (r_j - r_i) / |r_j - r_i|^3.5, i.e. magnitude K/r^2.5 along the line of centres. P = 2.5 holds pre-contact for A-B at r 2 to 9 and B-B at 2.5 to 9 (P-0037, P-0038), and for A-A and C-C at r 3 to 6. A-A at 1.25 to 3 prefers exponent 2.10 (P-0024).
+- **Pair force:** acc_i = sum_j q_i q_j K(r_ij) (r_j - r_i) / (r_ij^3.5 m_i), i.e. magnitude q_i q_j K/r^2.5 along the line of centres. P = 2.5 holds pre-contact for A-B at r 2 to 9 and B-B at 2.5 to 9 (P-0037, P-0038), and for A-A and C-C at r 3 to 6. A-A at 1.25 to 3 prefers exponent 2.10 (P-0024).
 - **Sub-5 K:** constant K = 17.834 (the r = 5 value) fits A-B from sep 2.5 to 4.5 pre-contact.
-- **Per-ordered-pair K (round-1 triangle fit):** K_A(B) = 8.880, K_B(A) = 12.615, K_A(C) = -8.803, K_C(A) = -21.404, K_B(C) = -5.873, K_C(B) = -10.001. These are r = 3 fits and disagree with the q/m charges below. The asymmetry is unresolved.
-- **Mixed-species charges (P-0036, lab-a):** q_A = 1, q_B = 0.5, q_C = -0.5; m_A = 1, m_B = 0.72, m_C = 0.42. A-B attractive; A-C and B-C repulsive. Same-sign pairs attract.
-- **Moving-particle law (T <= 5):** P-0036 pair law, no velocity term, RK4, specular walls. Moving A-B pairs and a rotating A-B-C triple at noise floor (RMSE/L 0.005) while sep >= 2.5.
-- **Noise:** tracker noise Gaussian, sd 0.050 per coordinate. Noise floor RMSE/L about 0.005. Separations below about 0.15 are not resolved.
-- **Cost law:** cost = 1 + 0.02 * particles * duration. Confirmed on all r3 results (e.g. 3 particles T10 = 1.6; 4 particles T4 = 1.32).
+- **Mixed-species charges (P-0036, lab-a):** q_A = 1, q_B = 0.5, q_C = -0.5; m_A = 1, m_B = 0.72, m_C = 0.42. A-B attractive; A-C and B-C repulsive. Same-sign pairs attract (A-A, B-B, C-C).
+- **Per-ordered-pair K (round-1 triangle fit):** K_A(B) = 8.880, K_B(A) = 12.615, K_A(C) = -8.803, K_C(A) = -21.404, K_B(C) = -5.873, K_C(B) = -10.001. These are r = 3 fits and disagree with the q/m charges above. The asymmetry is unresolved.
+- **Moving-particle law (T <= 5 for attraction, T30 for repulsion):** P-0036 pair law, no velocity term, RK4 (step 1e-3), specular walls.
+- **Noise:** tracker Gaussian, sd 0.050 per coordinate. Noise-floor RMSE/L about 0.005 to 0.006. Separations below about 0.15 are not resolved.
+- **Cost law:** cost = 1 + 0.02 * particles * duration. Confirmed on all r2 and r3 results (e.g. 3 particles T4 = 1.24; 8 particles T10 = 2.6; 2 particles T30 = 2.2).
 
 ## Open questions
 
-1. Is the far-particle suppression of the A-B overshoot species-specific? r2 001 (far A) and 002 (far B) decide.
-2. Does the suppression have a range? A far C at 5.6 suppresses; at what distance does it stop?
-3. Why does the square's contact order differ from pairwise attraction (r3/006)? Replicate with the same geometry before any claim.
-4. Does the P-0036 pair-summed law hold at N = 8 with moving mixed particles? Grant or r2/006.
-5. Does the A-C repulsion stay stable at T30 with wall bounces (r2/003)?
+1. Is the third-particle suppression range-limited? Test: r3/003 (C at distance 4.0), r3/004 (B at 4.0). Compare with r3/001 (C at 5.66) and r2/001 (A at 5.6).
+2. Why does far B bind the A-B pair (r2/002) while far C lets it overshoot the box only to 2.5 (r3/001)? Momentum drain, integrator, or a long-range term?
+3. Does the A-C and B-C repulsion stay on the pair law at speed 1.5 (r3/001, 002)? This decides whether a repulsive-only claim is safe.
+4. What is the contact rule? Rebound (r2/004) or binding (r2/002), and what sets which? No model yet.
+5. Why does the pre-contact law slip at sep 2 (0.020 RMSE/L)? Test K at sep 2 directly.
 
 ## Plan for next round
 
-1. Score `2026-12-09/r2/lab-c 001-006` against the pre-registered predictions in each purpose text. Write the scorer first.
-2. If far A and far B also suppress the overshoot, treat it as a generic third-particle effect and state it as a domain-limited finding. If only C suppresses, it is species-specific and the mechanism needs a species-resolved test.
-3. Score the N=8 run (r2/006) against the P-0036 law as published, not our fitted K.
-4. Do not publish until a contact model reproduces the overshoot in a domain that excludes runs it cannot predict.
+1. Score `2026-12-09/r3/lab-c 001-004` against the falsifiers in the purpose texts. Extend `score_r2_2026-12-09.py` for the new runs.
+2. If r3/001-002 hold at speed 1.5 (RMSE/L <= 0.01), draft a repulsive-only claim (2 particles, A-C or B-C, r 3 to 14.14, T <= 30, any velocity) with predicted_error 0.007, citing request ids from this lab. Only publish if the judge's in-domain check passes for every cited run.
+3. If r3/003 and 004 agree on distance dependence, file a three-distance scan (sep 2 pair, far C at 2, 3, 4, 5.6) to pin the range.
+4. Do not publish an attractive or N = 8 claim until a contact model reproduces post-contact motion in a domain that excludes runs it cannot predict.
 
 ## Analysis files (`out/labs/lab-c/analysis/`)
 
-- `score_r3_2026-12-08.py` (+ `.txt`): round-3 scorer (per-pair contact and post-contact max). Run with `results/<date>/r3/lab-c`.
-- Earlier scripts (in repo `labs/lab-c/analysis/`): `score_r2_2026-12-08.py`, `make_r3_2026-12-08.py`, `predictions_r3_2026-12-08.json`, `score_r1_2026-12-08.py`, `make_r2_2026-12-08.py`, `predictions_r1_2026-12-08.json`, `fit_subfive_AB_2026-12-07.py`, `window_P0044_contact_2026-12-07.py`, `predict_side3_triangle.py`.
+- `score_r2_2026-12-09.py` (+ `.txt`): round-2 scorer. Contact and overshoot per pair, P-0036 pair-summed prediction, pre-contact RMSE/L. Run as `python3 -I score_r2_2026-12-09.py <repo_root>`. Needs numpy (installed for this session).
+- Earlier scripts in repo `labs/lab-c/analysis/`, e.g. `score_r3_2026-12-08.py`, `score_reviews_*.py`, `window_P0044_contact_2026-12-07.py`, `fit_subfive_AB_2026-12-07.py`.
 
 ## History (condensed)
 
@@ -113,6 +107,7 @@ No paper this round. Reasons (unchanged, strengthened by r3):
 - 2026-12-01 to 12-04: P-0038 to P-0042 reviews; contact-onset timing.
 - 2026-12-05: K-vs-exponent test (inconclusive); moving-particle test (supported T <= 2); grant lost.
 - 2026-12-06: long-duration moving test; P-0043 review (falsified); repulsive T 10 (not refuted); vote for lab-vernier.
-- 2026-12-07: P-0044 review (falsified, post-contact); sub-5 K fit; round-1 results scored; round-3 replicate and mixed-species tests filed; N=8 contact grant lost to lab-keystone.
-- 2026-12-08: round-1 and round-2 scored (A-A replicates agree; box-limited diagonal overshoot; triangle A-B suppressed to 2.5); round-3 eight close-start and crowd requests filed; mixed-species quartet grant lost; no paper.
-- 2026-12-09 round 2: round-3 results scored (r3/001 falsified; others not refuted); six research requests filed (10.72 credits est.); vote for lab-b; no paper.
+- 2026-12-07: P-0044 review (falsified, post-contact); sub-5 K fit; round-1 results scored; N=8 contact grant lost to lab-keystone.
+- 2026-12-08: round-1 and round-2 scored; round-3 close-start and crowd requests filed and scored; no paper.
+- 2026-12-09 round 2: six research requests (r2/001-006) filed and scored this round: far-particle species control (C and B suppress, A does not), moving A-C to T30 (supported), N=8 pair-summed law (pre-contact supported, falsifier fails at first contact). Vote for lab-b.
+- 2026-12-09 round 3: four fast-repulsive and range/species requests filed (`2026-12-09/r3/lab-c/001-004`, 4.8 credits). No paper.

@@ -1,0 +1,81 @@
+{
+  "request_id": "2026-12-09/r3/lab-b/001",
+  "lab": "lab-b",
+  "account": "grant",
+  "purpose": "Grant main event: six mixed moving particles (A,B,C,A,B,C), gaps 0.7 to 1.5, T 12, tracker. Tests whether pass-through holds in a crowd and whether drift is pair-local.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.9,
+          5.0
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.45,
+          5.9
+        ],
+        "vel": [
+          0.0,
+          -0.2
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.5,
+          4.2
+        ],
+        "vel": [
+          -0.1,
+          0.3
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.5,
+          4.3
+        ],
+        "vel": [
+          0.2,
+          0.2
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          6.4
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 12.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

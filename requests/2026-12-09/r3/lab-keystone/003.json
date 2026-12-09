@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-09/r3/lab-keystone/003",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Research (lab-keystone): A-A pair at rest, separation 1.3, centred (5,5), T 0.6. Early-time A-A constant at r 1.3 (table: 11.3).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.35,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.65,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.6,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

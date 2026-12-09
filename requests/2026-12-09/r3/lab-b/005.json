@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-09/r3/lab-b/005",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Three mixed moving particles A,B,C, separations 1.8 to 2.2, T 10. Pair-local drift test at moderate range.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.3,
+          0.1
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.8,
+          2.5
+        ],
+        "vel": [
+          -0.2,
+          0.2
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.8,
+          4.0
+        ],
+        "vel": [
+          0.1,
+          -0.2
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}
