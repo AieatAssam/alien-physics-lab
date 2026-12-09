@@ -1,0 +1,16 @@
+{
+  "request_id": "2026-12-09/r2/lab-vernier/001",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Moving mixed-species test in the trusted pair band (0.85-1.2), the cheapest exam-like check of the pair-sum for moving particles. Equilateral A/B/C triangle, side 1.0 (all three pairs tabulated at 0.85-1.2), co-moving at (0.1, 0), centre (5, 4.9). Pre-registered: a pair-sum model fitted to our 0.85-1.2 table predicts the 10-unit trajectory with RMSE/L below 0.02. Tracker only, T 10, dt 0.005.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.5, 4.6], "vel": [0.1, 0.0]},
+      {"species": "B", "pos": [5.5, 4.6], "vel": [0.1, 0.0]},
+      {"species": "C", "pos": [5.0, 5.466], "vel": [0.1, 0.0]}
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.005
+  },
+  "instruments": ["tracker"]
+}

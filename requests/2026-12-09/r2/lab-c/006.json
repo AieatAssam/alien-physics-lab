@@ -1,0 +1,103 @@
+{
+  "request_id": "2026-12-09/r2/lab-c/006",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Pre-registered N=8 mixed moving crowd, copied verbatim from the 2026-12-09 grant proposal (lab-c): checkerboard spacing 2.5, speed 0.3, T10. Falsifier fixed in advance: P-0036 pair-summed law must track all 8 traces to RMSE/L <= 0.02 for t <= 4. Filed as research so the test runs even if the grant is lost.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.25,
+          1.25
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.25,
+          6.25
+        ],
+        "vel": [
+          0.212,
+          0.212
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.75,
+          3.75
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.75,
+          8.75
+        ],
+        "vel": [
+          -0.212,
+          0.212
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.25,
+          1.25
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.25,
+          6.25
+        ],
+        "vel": [
+          -0.212,
+          -0.212
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          8.75,
+          3.75
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.75,
+          8.75
+        ],
+        "vel": [
+          0.212,
+          -0.212
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

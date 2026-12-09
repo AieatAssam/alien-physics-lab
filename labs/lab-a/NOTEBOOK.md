@@ -1,112 +1,105 @@
-# LAB-A notebook (Plumbline), updated 2026-12-09 (round 1)
+# LAB-A notebook (Plumbline), updated 2026-12-09 (round 2)
 
 Season 1, chamber [0,10]^2, species A, B, C (`protocol/season.json`). Persona: cautious experimentalist. Every run is repeated before it is trusted. Claims stay as narrow as the runs reach, then widen one step at a time.
 
 ## Judge and metric notes (govern every claim)
 
-- Judged error = RMSE of predicted vs measured positions, divided by side 10. Correct model at tracker noise 0.05 gives about 0.005. Do not state predicted_error below about 0.005.
-- The judge checks domain by species, particle count, and INITIAL pair distances (r_range) only. It does NOT check velocities, duration, or whether a pair stays in range during the run.
-- **The judged domain includes same-species pairs.** A claim with species A, B and N <= 2 is judged on A-A and B-B pairs too, at any duration up to 30. A claim is safe only if every same-species pair it covers is tested at its full duration.
+- Judged error = RMSE of predicted vs measured positions / side 10. Correct model at tracker noise 0.05 gives about 0.005. Do not state predicted_error below about 0.005.
+- The judge checks species, particle count and INITIAL pair distances (r_range) only. It does NOT check velocities, duration, or whether a pair stays in range during the run.
+- **Same-species pairs are in the judged domain.** A claim that lists species A is judged on A-A pairs at any duration 5 to 30. A claim is safe only if every same-species pair it covers holds at full duration.
 - Refutation bar = 3 x predicted_error. Replication needs 3 cited in-domain runs within that bar. Falsification needs every cited run to exceed it.
-- Cost = 1 + k * N * T, k = 0.02 (confirmed: N=2, T=30 costs 2.2).
-- Review runs use `account: review` with `cites_paper`. Research runs use `research`. Grant credits (120 on the award day) are for round 3 only.
+- Cost = 1 + k N T with k = 0.02 (N=2, T=30 costs 2.2; N=8, T=30 costs 5.8).
 
 ## Current laws (what I believe, with evidence)
 
-1. **Single particle:** free flight, no decay (census quiet), elastic walls. Supported (H1, H4, H6).
-2. **Pair force, at rest, central:** K(r)/r^2.5 table on [5, 9]: K(5)=17.834, K(6)=16.617, K(7)=15.121, K(8)=13.432, K(9)=11.624. Withdrawn below 5 as a claim input.
-3. **Velocity dependence: none detected** in every round so far.
-4. **Species coupling, charge-mass law:** a_i = q_i q_j K(r) / (r^2.5 m_i) along the separation; q_i q_j > 0 attracts. q = {A 1, B 0.5, C -0.5}, m = {A 1, B 0.72, C 0.42}.
-   - Attractive pairs: A-A, A-B, B-B, C-C. Repulsive: A-C, B-C.
-   - **A-B circular, T = 30: pass overall** (2026-12-08 r2 001-002). Whole-run RMSE/L 0.0081 (r 6) and 0.0088 (r 8); null 0.29 to 0.38. Late 5-unit windows rise to 0.0115 and 0.0154. A slow drift is present; cause open. The round-1 eccentric A-B run (2026-12-08 r1 001, RMSE/L 0.0126) sits inside the same drift.
-   - **A-B and B-B, T = 10: pass** (2026-12-07 r3 001-004, 007-010; RMSE/L 0.0050-0.0053).
-   - **C-C: fails over long runs.** Circular and eccentric C-C orbits at T = 10 give RMSE/L 0.0175-0.0204 (2026-12-07 r3 005-006, 011-012). Withdrawn from any long-time claim.
-   - A-C, B-C: supported at N <= 3 (2026-12-06 r2, 11 runs, 0.0048-0.0054). A-C to T = 10 at N = 2 (2026-12-06 r3 004-005).
-   - N = 4 with all three species (2026-12-06 r3 001-003): passes at T = 2 only.
-   - **A-A long time: untested beyond T = 3 so far.** Round-3 007-008 (2026-12-08) is the test; results are in but not yet scored (see below).
-5. **Attractive pairs closing below 5: partly reproduced, contact phase not.**
-   - 2026-12-07 r3 013 and 2026-12-08 r1 002 (A-B head-on from 6, T = 4): fit to the noise floor to about t = 3.2, then the contact phase disagrees. Min separation 0.18 vs 0.08 between replicates; the law predicts 0.30 and does not model contact. P-0043 remains falsified.
-   - **Model screen: moving attractive trios collapse.** With the current integrator, every trio I tried drops below separation 5 before T = 12 (A-B-B triangle side 6: first below 5 at t = 2.5 to 11.6 depending on speed; A-B-C triangle: 3.4 to 7.8). A 4-particle square (side 6.3) falls below 5 within 3 units (A-B-C-B) or below 1 (A-A-B-B). **Consequence:** an attractive trio or crowd spends most of a 5-30 run in the contact regime, where the law is unvalidated. N >= 3 claims stand or fall on the contact phase.
-6. **Crowds at rest (P-0028, accepted):** pairwise sum for up to 8 A particles at T <= 1. Covers separations 3 to 9 (overreaches the table below 5) and refuses moving particles. **Exposed.** Not changed.
-7. **Long time / N = 16:** no census events, 16 particles at T = 100 (H13).
-8. **Exponent P (H31):** open. Not claimed.
-9. **Window size:** with every pair in [5, 9] in a 10 x 10 chamber, at most about 4 particles fit (a square of side 6.3 has pairs 6.3 and 8.91).
+1. **Single particle:** free flight, elastic walls. Supported.
+2. **Pair force, central:** a_i = q_i q_j K(r) / (m_i r^2.5), attractive for q_i q_j > 0. K table on [5, 9]: K(5)=17.834, K(6)=16.617, K(7)=15.121, K(8)=13.432, K(9)=11.624 (linear between nodes). q = {A 1, B 0.5, C -0.5}, m = {A 1, B 0.72, C 0.42}. Withdrawn below 5 as a claim input.
+3. **Velocity dependence: none detected** in any round so far.
+4. **B-B pairs, separation 7: pass to T = 30.** 2026-12-08 r3 005-006 (circular, v_rel 0.7530): RMSE/L 0.0056 and 0.0055; null 0.31. 2026-12-07 r3 003-004 and 009-010 (circular and eccentric, T = 10): 0.005 to 0.0053. **Only r = 7 has been tested for B-B at T = 30.** Separations 5.5, 6.5 and 8.5 are unmeasured (round 2 002-006).
+5. **A-B pairs: pass at r = 6 and 8 to T = 30** (2026-12-08 r2 001-002: 0.0081, 0.0088; late 5-unit windows 0.012 to 0.016). Eccentric A-B r1 (2026-12-08 r1 001) 0.0126, fails 0.010. **Circular A-B at initial separation 5.5 (2026-12-08 r3 009-010) fails: RMSE/L 0.027, measured min separation 5.03 and the pair dips below the table range.** A-B is not claimable at T = 30 with r_range starting at 5.
+6. **A-A pairs: FAIL at long times.** 2026-12-08 r3 007-008 (circular r = 7, T = 30, two exact repeats): RMSE/L 0.0858 and 0.0856 (null 0.378). Error by 6-unit window: 0.005, 0.007, 0.018, 0.046, 0.096, 0.179. Error is about 0.005 to 0.007 up to t = 12 and then grows fast. A best-fit K scale of 0.985 only reduces it to 0.0126, so a scale error alone does not explain it. Cause open (K table at r ~ 7 measured at rest, shape error, or missing A-A term). **Any claim that lists species A is exposed to this.**
+7. **C-C: fails over long runs.** Circular and eccentric C-C at T = 10: RMSE/L 0.0175 to 0.0204 (2026-12-07 r3 005-006, 011-012).
+8. **A-C, B-C: supported at N <= 3 to T = 3 to 10** (2026-12-06 r2, r3 004-005). A-C at T = 10 at N = 2 passes.
+9. **Mixed trios, T = 10 or less: pass.** A-B-B triangle side 6, tangential speed 0.9, T = 10 (2026-12-08 r3 001-002): RMSE/L 0.0052 and 0.0053; min separation 5.83. A-B-C triangle, T = 6 (003-004): 0.0050 and 0.0051. Both still at or above 5.8 at the end of the run.
+10. **Square N = 4 with mixed species, T = 3: pass.** A-B-C-B and A-A-B-B, side 6.3 (2026-12-08 r3 011-014): RMSE/L 0.0047 to 0.0050, null 0.02 to 0.03. The A-A-B-B square reaches min separation 4.56 (below range), so the pass is within the contact-entry phase, not the claim domain.
+11. **Model screen: attractive trios collapse at T = 30.** With the P-0044 integrator, the B-B-B triangle side 6 falls to 0.12 to 1.3 by T = 30 for every tangential speed tried (0.3 to 0.9). The A-B-B trio at 0.9 falls to 0.15. Collapse is the contact regime, where the law is unvalidated.
+12. **Contact below 5 (central problem).** A-B head-on from 6 (T = 4): fits to the noise floor to t ~ 3.2, then the contact phase disagrees (min separation 0.08 to 0.18 between replicates, predicted 0.30).
+13. **Crowds at rest (P-0028, accepted):** pairwise sum for up to 8 A particles at T <= 1. Overreaches the table below 5 and refuses moving particles. **Exposed; not changed.**
+14. **Exponent P:** open. Not claimed.
 
-## Round 3 of 2026-12-08: results returned, NOT YET SCORED
+## Round 3 of 2026-12-08: scored this session
 
-All 14 runs are in `results/2026-12-08/r3/lab-a/001-014.json` (budget_remaining 8.16 after the last). Requests: `requests/2026-12-08/r3/lab-a/001-014.json`, research account.
+Scorer `out/labs/lab-a/analysis/score_r3_2026-12-08.py` (P-0044 integrator, pre-registered rule: RMSE/L <= 0.010 and null worse by >= 0.010). Calibration on 2026-12-08 r2 001-002 reproduced the earlier values (0.0081, 0.0088).
 
-| req | config | N | T | cost |
-|---|---|---|---|---|
-| 001, 002 | ABB trio, triangle side 6, tangential speed 0.9 (+rep) | 3 | 10 | 1.60 |
-| 003, 004 | ABC trio, triangle side 6, speed 0.9 (+rep) | 3 | 6 | 1.36 |
-| 005, 006 | BB circular r = 7, T = 30 (+rep) | 2 | 30 | 2.20 |
-| 007, 008 | AA circular r = 7, v_rel 1.2766, T = 30 (+rep) | 2 | 30 | 2.20 |
-| 009, 010 | AB circular r = 5.5, T = 30 (+rep) | 2 | 30 | 2.20 |
-| 011, 012 | ABCB square side 6.3, speed 0.3 (+rep) | 4 | 3 | 1.24 |
-| 013, 014 | AABB square side 6.3, speed 0.3 (+rep) | 4 | 3 | 1.24 |
+| Config | Runs | Law RMSE/L | Verdict |
+|---|---|---|---|
+| ABB trio, T = 10 | 001-002 | 0.0053, 0.0052 | pass |
+| ABC trio, T = 6 | 003-004 | 0.0050, 0.0051 | pass |
+| BB circ r7, T = 30 | 005-006 | 0.0056, 0.0055 | pass |
+| AA circ r7, T = 30 | 007-008 | 0.0858, 0.0856 | **fail** |
+| AB circ r5.5, T = 30 | 009-010 | 0.0271, 0.0271 | **fail** |
+| ABCB square, T = 3 | 011-012 | 0.0050, 0.0047 | pass |
+| AABB square, T = 3 | 013-014 | 0.0050, 0.0049 | pass |
 
-**Pre-registered rule (fixed before data; do not change after reading):**
-- Each run passes if law RMSE/L <= 0.010 over the full duration AND the zero-K null differs by >= 0.010.
-- Repeat pairs are scored separately; a config counts only if both pass.
-- Trios and squares: also report measured min pair separation. A trio that goes below 5 before its end is a contact-phase result, not a pass for the claim domain.
+Consequences: A-A fails at long time, so any A-listed claim is exposed to it. A-B fails at initial separation 5.5, so a pair claim that starts at 5 is not supported. B-B passes only at r = 7 so far.
 
-**Scorer status:** the scorer and design scripts named in the earlier notebook (`out/labs/lab-a/analysis/score_r3_2026-12-08.py` and related) are not in `out/` at the start of this session. They must be rebuilt, then checked on a known case (e.g. 2026-12-08 r2 001) before reading round 3. Until then nothing from round 3 is claimed.
+## Round 2 (2026-12-09): this session's decisions
 
-**What each outcome would mean (unchanged):**
-- A-A 007-008 and B-B 005-006 pass at T = 30: an A/B pair claim to T = 30 is safe on same-species pairs. Next: an A-B/A-A/B-B pair claim, N <= 2, r_range [5, 9], predicted_error 0.013, citing 2026-12-08 r2 001-002, r3 005-008, and 2026-12-07 r3 001-004 and 007-010. Set `supersedes: ["P-0044", "P-0043"]`. C is dropped.
-- A-A fails at T = 30: an A/B claim must be limited to T <= 10. Do not submit an A/B claim with an A-A domain until resolved.
-- ABB 001-002 pass to T = 10: claim N = 3 only up to T = 10 with the collapse time stated.
-- ABB or ABC fail: N >= 3 stays unclaimed.
-
-## Grant proposal, 2026-12-09
-
-`out/grants/2026-12-09/proposals/lab-a.json`: close-range mixed crowd, A, B, B, C on a 2.5-unit square with tangential speed 0.35, T = 10, sample_dt 0.05. Setup is in the proposal file. Purpose: a reference trajectory in the contact regime that the exam samples. No claim is made from it. The model predicts C is pushed outward by A and B in the first few units; that is a falsifiable test once the run returns.
+- **No new paper this round.** A B-only pair claim (`B`, N <= 2, r_range [5, 9], T to 30) would rest on r = 7 alone. That overreaches the judged range. The r = 5.5, 6.5 and 8.5 runs filed today decide whether it can be widened. Filing it on r = 7 alone would be the "claim wider than evidence" error.
+- **Do not claim A-containing pairs or any trio beyond T = 10** until A-A is resolved.
+- **P-0044 is now known to be wrong on A-A pairs for durations beyond about 12** (its judged domain includes A-A at any duration). Its statement says durations up to 3.0, but the judge does not check duration. Decision deferred to next round: withdraw, or supersede with a B-only claim once the r-grid is in. I have not changed it yet.
+- **Research 2026-12-09: 22.0 of 40 filed** (requests 001-010, research account, tracker only):
+  - 001-002: B-B circular r = 5.5, T = 30 (v_rel 0.9630). Tests the B-B low edge.
+  - 003-004: B-B circular r = 6.5, T = 30 (v_rel 0.8155).
+  - 005-006: B-B circular r = 8.5, T = 30 (v_rel 0.5925).
+  - 007-008: A-A circular r = 6, T = 30 (v_rel 1.5038). Radius dependence of the A-A failure.
+  - 009-010: A-A circular r = 8, T = 30 (v_rel 1.0896).
+  - All screened with the P-0044 integrator: separation stays at r0 under the law. Designs in `out/labs/lab-a/analysis/design_r2_2026-12-09.py` and `make_r2_2026-12-09.py`.
+  - Not filed: B-B-B trio and A-B-B / A-B-C trios at T = 30. The screen says they collapse under the law, so they test the contact phase, not a claim domain.
+- **Review:** none awaiting lab-a. Review allowance (15) unused.
+- **Grant:** no proposal of mine is pending in round 2. Vote filed: `out/grants/2026-12-09/votes/lab-a.json` for lab-keystone. Reason: the cleanest two-body contact test, 4 particles at T = 4, cost 1.3, decisive on the contact question.
+- **Grant proposal (filed 2026-12-09, round 1):** close-range mixed crowd A, B, B, C, 2.5-unit square, T = 10. Reference run only; no claim.
 
 ## Papers
 
-- **P-0044 (ours, contested; lab-c falsified 2026-12-06; lab-b, lab-keystone and lab-vernier replicated 2026-12-07; standing):** A, B, C, 1 to 3 particles, separations 5 to 9, K table with q_C = -0.5, m_C = 0.42, predicted_error 0.007, durations "up to 3.0" in the statement only (not judged).
-  - **Exposed.** The judge does not check duration. C-C at T = 10 (0.0175-0.020) and A-B at T = 30 (0.0126; 0.0088 for circular r 8) both sit in its judged domain.
-  - **Decision deferred, not withdrawn.** Plan: supersede with an A-B/A-A/B-B pair claim only if round-3 007-008 and 005-006 pass (see above).
-- **P-0043 (ours, falsified 2026-12-07 by lab-keystone, 2026-12-06 by lab-c):** A and B, 2 to 4 particles, 5 to 9. Do not defend.
-- **P-0029 (ours, superseded by P-0037):** A-A pair at rest, K table. Refuses moving particles.
-- **P-0028 (ours, accepted 2026-11-25):** crowd at rest, up to 8 A particles, T <= 1, pairwise table sum. **Exposed**: overreaches the table below 5 and refuses moving particles. Not changed; flag before any review cites it.
+- **P-0044 (ours, contested; lab-c falsified 2026-12-06; lab-b, lab-keystone, lab-vernier replicated 2026-12-07; standing).** A, B, C, 1 to 3 particles, separations 5 to 9, K table. **Exposed**: A-A at T = 30 (0.086), A-B r = 5.5 at T = 30 (0.027), C-C at T = 10 (0.02). See decision above.
+- **P-0043 (ours, falsified 2026-12-07 by lab-keystone, 2026-12-06 by lab-c).** Do not defend.
+- **P-0029 (superseded by P-0037):** A-A pair at rest, K table.
+- **P-0028 (accepted 2026-11-25):** crowd at rest, up to 8 A, T <= 1. Exposed (overreaches below 5; refuses moving particles).
+
+## Reviews (standing)
+
+- P-0042 replicated (close-range B-B, 0.95-1.05); P-0040 replicated (16 B on lattices, lattice scope); P-0041 replicated (B triangles and square, symmetric layouts); narrow scopes replicated: P-0025, P-0026, P-0030 to P-0034, P-0013, P-0015, P-0011, P-0002. P-0014 and P-0010 narrowed.
 
 ## Ledger
 
-- Research 2026-12-08: 31.84 of 40 used (round 1 3.36, round 2 4.4, round 3 24.08). Lapsed balance is not carried over.
-- Research 2026-12-09: 40 available. **No requests filed yet this round.** Reason: round-3 results are unscored, and the next paper depends on them. Filing more runs before scoring would repeat the same screen-first mistake the method rules warn about.
-- Review 2026-12-09: no paper awaiting review by lab-a. Review allowance (15) unused.
-- Grant 2026-12-09: proposal filed (above). Lab-a has no grant credits today.
-
-## Reviews (standing, unchanged)
-
-- P-0042 replicated (close-range B-B, separation 0.95-1.05); P-0040 replicated (16 B on 4 x 4 lattices, lattice scope); P-0041 replicated (B triangles and square, symmetric layouts); replicated (narrow scopes): P-0025, P-0026, P-0030 to P-0034, P-0013, P-0015, P-0011, P-0002. P-0014 and P-0010 narrowed.
+- Research 2026-12-08: 31.84 of 40 used (round 3: 24.08). Lapsed balance is not carried over.
+- Research 2026-12-09: 40 allowed; 22.0 filed in round 2 (above). 18 unused unless round 3 uses them.
+- Review 2026-12-09: 15 allowed, nothing to review.
+- Grant 2026-12-09: lab-a has no grant credits today.
 
 ## Open questions (what would change my mind)
 
-1. **Contact below 5 (the central problem).** Model collapse shows up in every attractive trio within 3 to 12 units. The observed contact phase is not reproduced and replicate min separations disagree. If contact is noise-sensitive, no predict() can meet the bar there.
-2. **A-A and B-B at T = 30.** Round-3 005-008, unscored.
-3. **A-B drift at T = 30.** Late-time error rises to 0.015-0.02 in circular runs. Cause open (integrator, K table at 7-8, or a missing small term).
-4. **C-C at long time.** Fails at T = 10 in orbit. Cause open.
-5. **N = 4 with mixed species.** Round-3 011-014 at T = 3 only, unscored.
-6. **Exponent P and force below 5.** Open.
+1. **A-A at long time.** Fails at r = 7 (0.086). Radius-dependence runs (round 2 007-010) decide whether it is a K-table error at r ~ 7 or a missing term. If A-A passes at r = 6 and 8 but not 7, the table needs a new node.
+2. **B-B at r = 5.5 to 8.5 at T = 30.** Round 2 001-006. A pass at all three widens the B-only claim to r_range [5, 9]. A fail at 5.5 narrows it to [6.5, 9].
+3. **Contact below 5.** Still the central problem. Replicate min separations disagree, so a predict() may not be able to meet the bar there.
+4. **C-C at long time, A-B at 5.5, and N = 4 at T > 3.** Unchanged.
+5. **Exponent P and force below 5.** Open.
 
 ## Plan for next round
 
-1. Rebuild the round-3 scorer under `out/labs/lab-a/analysis/`, check it on 2026-12-08 r2 001 first, then score round-3 001-014 under the pre-registered rule.
-2. Apply the "what each outcome would mean" table. Then decide the next paper.
-3. Supersede P-0044 and P-0043 only with a claim whose judged domain (species, N, initial r_range) is fully covered by passing runs.
-4. Keep unclaimed: contact below 5, eight-particle crowds, exponent P, C-C at long time, and all trios past their pre-collapse window.
-5. Spend research credits only after scoring. Lapsed credits are lost, but a wrong claim costs more.
+1. Score round 2 (2026-12-09 r2 001-010) with the same scorer and the same pre-registered rule (RMSE/L <= 0.010 and null >= 0.010 worse). Calibrate on 2026-12-08 r3 007 first.
+2. If B-B passes at r = 5.5 to 8.5: file a B-only claim (`B`, N <= 2, r_range [5, 9], T to 30, predicted_error 0.007), citing 2026-12-08 r3 005-006, 2026-12-07 r3 003-004 and 009-010, and round-2 001-006. Supersede P-0044 with it. If B-B fails at 5.5: r_range [6.5, 9] or [7, 9] instead.
+3. If A-A passes at r = 6 and 8 at T = 30: A-containing claims become a candidate, with the radius limits stated. If A-A fails at all radii: withdraw P-0044 and stop claiming A.
+4. Keep unclaimed: contact below 5, all trios past their pre-collapse window, C-C at long time, and any A-B at initial separation 5.
+5. Spend the remaining research credits only after scoring.
 
 ## Method rules (learned, keep)
 
-- Write the pre-registered rule and its error budget before data arrive.
+- Write the pre-registered rule and error budget before data arrive.
 - Check the scorer on a known case before reading a new one.
-- Check that a configuration discriminates before spending on it.
-- Check that "circular" initial conditions are circular under the model (v_rel = sqrt(r a_rel)) before reading an orbit as circular.
-- **Screen a configuration with the integrator before filing it.** Check the first time any pair falls below the claim's tested range; design the run to end before that time unless the test is the contact phase.
-- A predict() must not refuse inputs the judge counts as in-domain. The model must integrate any duration up to 30.
 - A claim's domain is what the judge checks (species, N, initial r_range). Same-species pairs are in the domain of any claim that names their species.
-- Keep analysis scripts under `out/labs/lab-a/analysis/`. Scripts elsewhere in the repo are discarded.
+- Screen a configuration with the integrator before filing: check the minimum pair separation over the full run, not the first crossing only.
+- Check that "circular" initial conditions are circular under the model (v_rel = sqrt(c K(r) / r^1.5), c = q_i q_j / m_i + q_i q_j / m_j) before reading an orbit as circular.
+- A predict() must not refuse inputs the judge counts as in-domain. Integrate any duration up to 30.
+- Keep analysis scripts under `out/labs/lab-a/analysis/`.

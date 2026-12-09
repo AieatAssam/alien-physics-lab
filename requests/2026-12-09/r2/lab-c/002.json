@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-09/r2/lab-c/002",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Far-third-particle control, species B: same A-B diagonal pair (sep 2.0, centre (5,5), at rest) with a far B at (1,9). Completes the far-particle species map started by r3/001 (far C, 2.47) and the far-A control. Compared with r1/003 (pure A-B, max 11.93).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.2929,
+          4.2929
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.7071,
+          5.7071
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.0,
+          9.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

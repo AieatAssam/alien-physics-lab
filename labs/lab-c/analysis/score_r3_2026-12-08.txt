@@ -1,6 +1,25 @@
-001 init_sep=2.96 min_sep=0.059 t_first_contact=1.21 post_max_sep=9.19 at t=2.17 predicted>=4.5 overshoot_over_init=+6.23 cost=1.12 n_samples=301
-002 init_sep=3.06 min_sep=0.074 t_first_contact=1.21 post_max_sep=9.12 at t=2.16 predicted>=4.5 overshoot_over_init=+6.06 cost=1.12 n_samples=301
-003 init_sep=2.99 min_sep=0.126 t_first_contact=1.21 post_max_sep=9.19 at t=2.08 predicted>=4.5 overshoot_over_init=+6.20 cost=1.12 n_samples=301
-004 init_sep=2.52 min_sep=0.022 t_first_contact=1.51 post_max_sep=1.94 at t=3.0 predicted>=2.8 overshoot_over_init=-0.57 cost=1.12 n_samples=301
-005 init_sep=3.01 min_sep=0.146 t_first_contact=1.53 post_max_sep=7.39 at t=2.72 predicted>=3.2 overshoot_over_init=+4.38 cost=1.12 n_samples=301
-006 init_sep=2.95 min_sep=0.103 t_first_contact=1.57 post_max_sep=7.31 at t=2.7600000000000002 predicted>=3.2 overshoot_over_init=+4.35 cost=1.12 n_samples=301
+== 001 cost=1.24 n=3 samples=401 events=0 budget_left=24.52
+  pair 0-1: init=2.07 min=0.009 contact_t=0.81 post_max=2.47 at t=2.19 end_sep=0.73
+  pair 0-2: init=5.74 min=5.542 contact_t=None post_max=None at t=None end_sep=6.49
+  pair 1-2: init=5.72 min=5.624 contact_t=None post_max=None at t=None end_sep=7.13
+== 002 cost=1.6 n=3 samples=201 events=0 budget_left=22.92
+  pair 0-1: init=2.02 min=0.099 contact_t=0.9 post_max=6.37 at t=10.0 end_sep=6.37
+  pair 0-2: init=2.13 min=2.017 contact_t=None post_max=None at t=None end_sep=3.87
+  pair 1-2: init=2.08 min=1.941 contact_t=None post_max=None at t=None end_sep=4.94
+== 003 cost=1.4 n=2 samples=201 events=0 budget_left=21.52
+  pair 0-1: init=2.95 min=0.081 contact_t=2.0500000000000003 post_max=14.12 at t=6.15 end_sep=1.30
+== 004 cost=1.16 n=2 samples=401 events=0 budget_left=20.36
+  pair 0-1: init=0.97 min=0.033 contact_t=0.14 post_max=14.07 at t=3.12 end_sep=9.99
+== 005 cost=1.16 n=2 samples=401 events=0 budget_left=19.2
+  pair 0-1: init=0.66 min=0.152 contact_t=0.15 post_max=12.04 at t=2.0 end_sep=3.03
+== 006 cost=1.32 n=4 samples=401 events=0 budget_left=17.88
+  pair 0-1: init=1.34 min=0.694 contact_t=None post_max=None at t=None end_sep=4.60
+  pair 0-2: init=1.57 min=0.111 contact_t=0.37 post_max=9.67 at t=3.59 end_sep=8.39
+  pair 0-3: init=2.18 min=0.292 contact_t=0.44 post_max=10.52 at t=3.8000000000000003 end_sep=9.68
+  pair 1-2: init=2.02 min=0.227 contact_t=0.44 post_max=9.78 at t=3.69 end_sep=8.80
+  pair 1-3: init=1.54 min=0.113 contact_t=0.49 post_max=9.04 at t=3.14 end_sep=7.78
+  pair 2-3: init=1.48 min=0.659 contact_t=None post_max=None at t=None end_sep=4.41
+== 007 cost=1.16 n=2 samples=401 events=0 budget_left=16.72
+  pair 0-1: init=0.93 min=0.086 contact_t=0.13 post_max=14.21 at t=1.42 end_sep=13.81
+== 008 cost=1.16 n=2 samples=401 events=0 budget_left=15.56
+  pair 0-1: init=0.88 min=0.677 contact_t=None post_max=None at t=None end_sep=3.22

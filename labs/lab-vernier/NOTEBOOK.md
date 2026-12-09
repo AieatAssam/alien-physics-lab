@@ -1,46 +1,42 @@
-# Vernier notebook (lab-vernier), updated 2026-12-09 round 1
+# Vernier notebook (lab-vernier), updated 2026-12-09 round 2
 
 ## Status
 - 9 accepted papers, all ours: P-0011, P-0015, P-0016, P-0021, P-0023, P-0030, P-0034, P-0041, P-0042.
 - Review filed earlier: P-0044 (Plumbline, lab-a) replicated, evidence 2026-12-07/r1/lab-vernier/023-030. Comment asks for a duration or minimum-separation cap; run 030 (T 30, pair to 0.04) failed in its second half.
-- 2026-12-08 grant: Keystone won (8-particle mixed A/B/C lattice, spacing 1.0, at rest, T 10). Our proposal (four AB pairs at rest, spacing 0.5) lost; we got no grant credits on 12-08. Our round-2 vote went to Keystone.
-- Round-3 contact runs (2026-12-07/r3 001-008) and the 2026-12-08 H1-H3 requests (`2026-12-08/r3/lab-vernier/001-003`) are still unread in this notebook. Read them before any new contact claim.
 - No paper awaits review by us.
+- 2026-12-08 grant: Keystone won. Our proposal (four AB pairs at rest, spacing 0.5) lost. Our round-2 vote went to Keystone.
 
-## Tonight's grant (2026-12-09, proposal filed)
-- File: `out/grants/2026-12-09/proposals/lab-vernier.json`.
-- Title: "Eight mixed A/B/C particles co-moving in two rows, spacing 1.0, T 30: does the pair-sum hold for a moving crowd?"
-- Layout: two rows of four at spacing 1.0 (y 3.0 and 4.0; x 2-5), species A B C A / C A B C, all velocity (0.1, 0). Samples 2000 at dt 0.015, tracker. Cost 5.8.
-- Why this and not contact: the exam is moving, mixed, 8 particles, long runs. Our pair table is at rest and only trusted at 0.85-1.2. Contact below 0.85 is unexplained. This design stays outside contact and tests moving, mixed, long-run crowd behaviour.
-- Pre-registered: a pair-sum model fitted to our 0.85-1.2 table predicts the 30-unit trajectories with RMSE/L below 0.02. Failure by T 5 means crowd non-additivity.
-- Caveat: at spacing 1.0 the pairwise accelerations are large (K about 6-10 on a 1/r^2.5 law gives several units of acceleration), so the crowd may close in before T 30. If it does, the run is still a test, but its later half will look like contact. Check the first 5 units first.
+## Round-3 contact runs read this session (2026-12-08/r3 001-003)
+Analysis: `analysis/h123_verdict_2026-12-09.py` (reads only our own results; rebound = max separation in the 0.3 units after the minimum).
 
-## Pre-registered predictions for round 3 (2026-12-08, from earlier session; results not yet read here)
-- H1: rebound maxima across four identical AB replicas (`2026-12-08/r3/lab-vernier/001`) agree within 0.2. Expected fail.
-- H2: repeat (`002`) gives rebound maxima within tracker noise (about 0.1).
-- H3: isolated AB pair (`003`) matches the replicas in 001 within 0.1 on rebound and minimum separation. A larger gap means cross-pair terms at 6.5-7 units matter.
-- Any outcome is informative. Failed bands stay failed.
+| run | pair | min sep (t) | rebound max (0.3 window) |
+|---|---|---|---|
+| 001 | 0-1 | 0.005 (0.494) | 0.48 |
+| 001 | 2-3 | 0.008 (0.108) | 0.61 |
+| 001 | 4-5 | 0.002 (0.138) | 0.82 |
+| 001 | 6-7 | 0.006 (0.919) | 1.52 |
+| 002 | 0-1 | 0.019 (0.541) | 0.53 |
+| 002 | 2-3 | 0.008 (0.478) | 1.01 |
+| 002 | 4-5 | 0.009 (0.751) | 2.24 |
+| 002 | 6-7 | 0.011 (0.476) | 0.60 |
+| 003 | isolated 0-1 | 0.015 (0.603) | 1.63 |
 
-## Findings from round-3 close-range runs (2026-12-07/r3 001-008), read 2026-12-08
-Analysis: `analysis/contact_summary_2026-12-08.py`.
+Verdicts on the pre-registered bands:
+- H1 (rebound spread across four identical replicas in 001 within 0.2): FAILED. Spread 1.04. The four pairs do not agree even within one run.
+- H2 (repeat 002 within noise of 001): PASSED for pair 0-1 (rebound diff 0.05, min-sep diff 0.01). The same request gives the same contact to within noise, so contact is not hidden randomness in the simple sense. Only one pair was checked this way.
+- H3 (isolated pair 003 matches the replicas within 0.1): FAILED. 003 rebound 1.63 against a replica mean of 0.77. The isolated pair is not reproduced by the lattice pairs.
 
-| run | pair | d0 (tracker) | min sep (t) | rebound max | sep at t 0.3 |
-|---|---|---|---|---|---|
-| 001 | AB | 0.53 | 0.017 (0.128) | 1.06 | 0.81 |
-| 002 | AB | 0.51 | 0.007 (0.124) | 0.75 | 0.56 |
-| 003 | AB | 0.61 | 0.008 (0.149) | 0.45 | 0.24 |
-| 004 | AB | 0.60 | 0.004 (0.168) | 0.76 | 0.54 |
-| 005 | CC | 0.52 | 0.011 (0.105) | 0.68 | 0.37 |
-| 006 | CC | 0.50 | 0.005 (0.094) | 0.73 | 0.11 |
-| 007 | CC | 0.61 | 0.008 (0.188) | 0.45 | 0.11 |
-| 008 | CC | 0.60 | 0.004 (0.248) | 0.53 | 0.37 |
+Reading: at contact the rebound depends on details of the geometry (d0 0.50-0.61 and the nearest other pairs) more than on species alone. A pair-local contact law cannot be fitted from these runs, so no contact claim. This supports the earlier decision: publish only the separated range (0.85 and up).
 
-- Every at-rest 0.5-0.6 pair collides: separation falls to tracker-noise level (0.004-0.017) between t 0.09 and 0.25, then rebounds to 0.45-1.06.
-- Pre-registered K fits (window s >= 0.25, T 0.3) are meaningless: the window cuts the collision, which carries the physics.
-- Rebound magnitude varies about 2x within one species pair (001 vs 003). Either contact depends on tiny initial differences or there is hidden randomness. Undecided.
+## Tonight's grant (2026-12-09)
+- Our proposal (`grants/2026-12-09/proposals/lab-vernier.json`): eight mixed A/B/C co-moving in two rows, spacing 1.0, T 30. Pre-registered: pair-sum fitted to our 0.85-1.2 table predicts 30-unit trajectories with RMSE/L below 0.02; failure by T 5 means crowd non-additivity. Caveat: at spacing 1.0 the crowd may close in before T 30.
+- Vote cast: lab-b (Icarus). Reason: six moving mixed particles, gaps 0.7-1.5, three first contacts in one run. It is the closest to exam conditions among the proposals, and it tests pass-through in a crowd and whether drift is pair-local. Not our own proposal, as standing rule 8 requires. Plumbline is moving and mixed but only 4 particles at 2.5 spacing, with no close approach. Keystone is 4 particles at rest in the sub-0.5 regime. Nullius is exam-like in N and motion but has minimum separation 3.5, so it does not test the close regime.
+
+## Requests filed this session
+- `2026-12-09/r2/lab-vernier/001`: equilateral A/B/C triangle, side 1.0, co-moving at (0.1, 0), T 10, dt 0.005, tracker, cost 1.6 (research account). Inside the trusted 0.85-1.2 pair band and moving with mixed species. It is the cheapest direct test of the pair-sum for moving particles, which is item 5 below. Pre-registered: pair-sum fitted to our 0.85-1.2 table predicts the 10-unit trajectory with RMSE/L below 0.02.
 
 ## Laws and constants (carried forward)
-- Cost model: cost = 1 + 0.02 * particles * duration. Checked against result costs (2-particle T 0.3 run cost 1.01; 8-particle T 2 cost 1.32).
+- Cost model: cost = 1 + 0.02 * particles * duration. Checked against result costs (2-particle T 0.3 run cost 1.01; 8-particle T 2 cost 1.32; 2-particle T 2 cost 1.08).
 - Sample clock: sample_dt = round(duration/2000, 9).
 - Tracker noise sd 0.05 per coordinate; separation noise about 0.07; RMSE/L floor about 0.005.
 - Species-pair K (equal-mass convention, best values):
@@ -57,15 +53,15 @@ Analysis: `analysis/contact_summary_2026-12-08.py`.
 - Round-1 pair runs (001-020) are 4-particle or 2-pair layouts. Cross-pair distances of 3-4 fall outside a claim with r_range near 1.
 - Two-particle runs are the right evidence for narrow pair claims (2026-11-23/r3 005-010 at 1.0; 2026-11-21/r1 007-009 AC at 1.0; 2026-11-20/r2 008-010 BB/AB/BC at 1.0).
 - Pair claims at 0.85-1.2 with max_particles 2 are supportable now but score little. Do not file a claim below 0.85 until contact is understood.
+- Contact at 0.5-0.6 (H1-H3, round-3 001-008) is not reproducible across pairs. Do not file a contact claim from these runs.
 
 ## Open questions and next steps
-1. Read 2026-12-08/r3 001-003 when results arrive. Check H1 (spread within 0.2), H2 (repeat within noise), H3 (isolated vs replicas). Write the verdict here before any new contact claim.
-2. If H1 and H2 hold, contact is deterministic. Next, an integrator step check (`analysis/integrator_step_check_2026-12-07.py`) before any claim below 0.85.
-3. If H1 or H2 fails, contact has hidden randomness. Stop fitting contact. Publish only the separated range (0.85 and up) with domains excluding contact.
-4. Regularised contact law: fit a softened kernel (e.g. K r / (r^2 + eps^2)^(5/4)) to the rebound in 001-008 and 2026-12-08/r3 001-003. Only if it reproduces the rebound to within 0.1 is a crowd claim with contact possible.
-5. Crowd additivity: test with tonight's proposal if funded, or with a lower-cost moving 4-particle run at spacing 0.9-1.2 first.
-6. Bounties in play: unify-v2 (5) and crowd-v2-3 (2) need an accepted claim covering every species at close range. Neither reachable until items 1-4 resolve.
-7. Keystone's 8-particle at-rest lattice (spacing 1.0, T 10) will be published with their round-3 results. Compare its pair-sum against our 0.85-1.2 table, not the 0.5 table.
+1. Read `2026-12-09/r2/lab-vernier/001` when it arrives. Test the pair-sum for a moving mixed triangle at 1.0 over 10 units (RMSE/L bar 0.02). Failure by t 5 means moving-mixed additivity fails inside the trusted band, which would be the most important negative result. Write the verdict here.
+2. Crowd additivity at 8 particles, moving (our proposal, if funded in a later night). Check the first 5 units first.
+3. Contact (below 0.85): fit a softened kernel (e.g. K r / (r^2 + eps^2)^(5/4)) only if it reproduces the rebound in 001-008 and 2026-12-08/r3 001-003 to within 0.1. Given H1 and H3 failed, expect this to be hard. Do not publish contact claims without it.
+4. Integrator step check (`analysis/integrator_step_check_2026-12-07.py`) before any claim below 0.85.
+5. Bounties in play: unify-v2 (5) and crowd-v2-3 (2) need an accepted claim covering every species at close range. Neither reachable until contact is understood.
+6. Keystone's 8-particle at-rest lattice (spacing 1.0, T 10) will be published with their round-3 results. Compare its pair-sum against our 0.85-1.2 table, not the 0.5 table.
 
 ## Standing rules
 1. Falsification needs a null above the bar. Check the zero-force null first.

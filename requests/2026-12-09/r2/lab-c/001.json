@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-09/r2/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Far-third-particle control, species A: A-B diagonal sep 2.0 centred (5,5) at rest as 2026-12-08/r3/lab-c/001 and r1/003, plus a far A at (1,9). Tests whether the A-B overshoot suppression (r3/001: 2.47 with far C) depends on the species of the far particle. Pre-registered: post-contact A-B max sep < 5.0 if the suppression is generic (falsifies a C-specific effect).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.2929,
+          4.2929
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.7071,
+          5.7071
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          1.0,
+          9.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

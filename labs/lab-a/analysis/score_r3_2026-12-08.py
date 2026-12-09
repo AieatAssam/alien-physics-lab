@@ -1,51 +1,90 @@
-"""Score lab-a round-3 (2026-12-08) runs 001-014 against the P-0044 law (law vs zero-K null).
-Pre-registered rule (NOTEBOOK Round 3 section, fixed before data):
-  pass if law RMSE/L <= 0.010 over the full duration AND null - law >= 0.010.
-  Trios (001-004) also report whether the measured min pair separation stays >= 5 for the whole run.
-Run: python3 -I labs/lab-a/analysis/score_r3_2026-12-08.py  (prints nothing and skips a run whose result is absent)
-Note: untested against real results at time of writing. Check the first run against its design screen
-(make_r3_2026-12-08.py) before trusting the output.
+"""Score lab-a round-3 (2026-12-08) runs 001-014 against the P-0044 integrator.
+
+Pre-registered rule (labs/lab-a/NOTEBOOK.md, 2026-12-08, fixed before data):
+  pass per run: law RMSE/L <= 0.010 over the full duration AND (null - law) >= 0.010,
+  null = same integrator with K = 0. Repeats scored separately; a config passes only if both pass.
+  Trios/squares: also report measured min pair separation.
+Calibration check first: 2026-12-08 r2 001-002 (A-B circular T=30), expected whole-run RMSE/L ~0.008-0.009.
+Run: python3 -I out/labs/lab-a/analysis/score_r3_2026-12-08.py
 """
-import importlib.util, json, math, os
+import importlib.util
+import json
+import math
+import os
+
 ROOT = "/home/runner/work/alien-physics-lab/alien-physics-lab"
 spec = importlib.util.spec_from_file_location("p44", os.path.join(ROOT, "papers/P-0044/model.py"))
-m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
-K_SAVED = m.K_TAB; L = 10.0
+m = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(m)
+K_SAVED = m.K_TAB
+L = 10.0
+
 
 def run_model(setup, k_tab):
     m.K_TAB = k_tab
-    species = [p["species"] for p in setup["particles"]]
-    pos = [list(map(float, p["pos"])) for p in setup["particles"]]
-    vel = [list(map(float, p["vel"])) for p in setup["particles"]]
+    parts = setup["particles"]
+    species = [p["species"] for p in parts]
+    pos = [[float(p["pos"][0]), float(p["pos"][1])] for p in parts]
+    vel = [[float(p["vel"][0]), float(p["vel"][1])] for p in parts]
     dur, dt = float(setup["duration"]), float(setup["sample_dt"])
-    n = int(round(dur / dt)); out = []; t = 0.0
-    for i in range(n + 1):
+    n_samp = int(round(dur / dt))
+    out = []
+    t = 0.0
+    for i in range(n_samp + 1):
         target = round(i * dt, 9)
         while t < target - 1e-12:
-            h = min(m.H, target - t); pos, vel = m._step(pos, vel, species, h); t += h
+            h = min(m.H, target - t)
+            pos, vel = m._step(pos, vel, species, h)
+            t += h
         t = target
         out.append([list(p) for p in pos])
     m.K_TAB = K_SAVED
     return out
 
+
+def meas_traj(samples):
+    ss = sorted(samples, key=lambda s: s["t"])
+    return [[p["pos"] for p in sorted(s["particles"], key=lambda q: q["id"])] for s in ss]
+
+
 def rmse_over_L(pred, meas):
-    s, k = 0.0, 0
+    s, n = 0.0, 0
     for pp, mm in zip(pred, meas):
         for a, b in zip(pp, mm):
-            s += (a[0]-b[0])**2 + (a[1]-b[1])**2; k += 2
-    return math.sqrt(s / k) / L
+            s += (a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2
+            n += 2
+    return math.sqrt(s / n) / L
 
-for i in range(1, 15):
-    rp = os.path.join(ROOT, f"requests/2026-12-08/r3/lab-a/{i:03d}.json")
-    up = os.path.join(ROOT, f"results/2026-12-08/r3/lab-a/{i:03d}.json")
-    if not (os.path.exists(rp) and os.path.exists(up)):
-        continue
-    req = json.load(open(rp)); res = json.load(open(up))
-    setup = req["setup"]
-    meas = [[p["pos"] for p in sorted(s["particles"], key=lambda q: q["id"])]
-            for s in sorted(res["samples"], key=lambda s: s["t"])]
-    pred = run_model(setup, K_SAVED); null = run_model(setup, (0.0,)*5)
-    el, en = rmse_over_L(pred, meas), rmse_over_L(null, meas)
-    mins = min(math.dist(p[a], p[b]) for p in meas for a in range(len(p)) for b in range(a+1, len(p)))
-    verdict = "PASS" if (el <= 0.010 and en - el >= 0.010) else "FAIL"
-    print(f"{i:03d} {req['purpose'][:40]:40s} law {el:.4f} null {en:.4f} meas-min-sep {mins:.3f} events {len(res.get('events', []))} {verdict}")
+
+def min_sep(tr):
+    best = 1e9
+    for pp in tr:
+        for i in range(len(pp)):
+            for j in range(i + 1, len(pp)):
+                best = min(best, math.dist(pp[i], pp[j]))
+    return best
+
+
+def score(day, rnd, idxs, label):
+    print(f"== {label}")
+    for i in idxs:
+        req = json.load(open(os.path.join(ROOT, f"requests/{day}/r{rnd}/lab-a/{i:03d}.json")))
+        res = json.load(open(os.path.join(ROOT, f"results/{day}/r{rnd}/lab-a/{i:03d}.json")))
+        setup = req["setup"]
+        meas = meas_traj(res["samples"])
+        pred = run_model(setup, K_SAVED)
+        null = run_model(setup, (0.0,) * 5)
+        e_law, e_null = rmse_over_L(pred, meas), rmse_over_L(null, meas)
+        # windowed late-time error (last 5 units)
+        k0 = max(0, len(meas) - int(round(5.0 / float(setup["sample_dt"]))))
+        e_late = rmse_over_L(pred[k0:], meas[k0:])
+        ok = e_law <= 0.010 and (e_null - e_law) >= 0.010
+        print(f"{day} r{rnd} {i:03d} {req['purpose'][:28]:28s} N={len(setup['particles'])} T={setup['duration']:<5} "
+              f"law {e_law:.4f} late5 {e_late:.4f} null {e_null:.4f} disc {e_null-e_law:+.4f} "
+              f"meas_min {min_sep(meas):.3f} pred_min {min_sep(pred):.3f} n={len(meas)}/{len(pred)} "
+              f"ev={len(res.get('events', []))} {'PASS' if ok else 'FAIL'}")
+
+
+score("2026-12-08", 2, [1, 2], "calibration: known case")
+score("2026-12-08", 1, [1, 2], "round-1 check")
+score("2026-12-08", 3, range(1, 15), "round-3 pre-registered")

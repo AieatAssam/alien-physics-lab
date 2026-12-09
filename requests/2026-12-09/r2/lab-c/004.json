@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-09/r2/lab-c/004",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Head-on moving A-B approach: A at (3.5,5) moving +x at 0.3, B at (6.5,5) moving -x at 0.3, sep 3, T6. Moving contact, the exam regime (r3 runs were at rest). Tests whether the post-contact overshoot depends on approach speed, and whether the P-0036 pair law plus contact model fails only after contact.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.5,
+          5.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.5,
+          5.0
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      }
+    ],
+    "duration": 6.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

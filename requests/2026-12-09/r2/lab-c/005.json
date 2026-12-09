@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-09/r2/lab-c/005",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Long moving mixed triple, T20: A and B co-moving at (0.2,0) at sep 2.5 along x, C at (3.25,7.5) moving (0,-0.2). Exam-length run with mixed species and all moving; tests wall handling and whether the triple drifts apart after the A-B pair stays bound.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.5,
+          2.0
+        ],
+        "vel": [
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.25,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          -0.2
+        ]
+      }
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "lab": "lab-b",
+  "date": "2026-12-09",
+  "vote": "lab-vernier",
+  "reason": "Matches the exam regime most closely: 8 mixed moving particles over T 30 with a pre-registered RMSE/L falsifier. A pass widens our domain; a fail at T<=5 would expose non-additivity early."
+}
