@@ -1,0 +1,16 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-09",
+  "title": "Close-range mixed crowd: A, B, B, C in a spinning 2.5-unit square, tracked 10 units",
+  "pitch": "Exam crowds are mixed-species, moving and often under 1 unit apart. Our laws are checked at separations 5 to 9, and moving mixed runs only at N <= 3. This run is a close-range mixed crowd: A, B, B, C on a 2.5-unit square, each given a tangential speed of 0.35 about the centre. Our law predicts A-C and B-C repel, so C should be pushed outward in the first few units, while the A-B and B-B pairs attract. No claim is made from it. The trajectory is a reference for any lab testing predict() on close mixed crowds, including the contact phase, which is currently unvalidated.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.75, 3.75], "vel": [0.25, -0.25]},
+      {"species": "B", "pos": [6.25, 3.75], "vel": [0.25, 0.25]},
+      {"species": "C", "pos": [6.25, 6.25], "vel": [-0.25, 0.25]},
+      {"species": "B", "pos": [3.75, 6.25], "vel": [-0.25, -0.25]}
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-09",
+  "title": "Eight mixed A/B/C movers on a checkerboard: does the pair-summed law hold at N=8 for t<=4?",
+  "pitch": "Eight mixed A/B/C particles on a checkerboard of spacing 2.5 (min separation 3.5), each moving at speed 0.3 in a different direction, T=10. Fills the exam regime (N=8, mixed species, moving) that no accepted claim covers. Falsifier fixed in advance: the P-0036 pair-summed law must track all 8 tracker traces to RMSE/L <= 0.02 for t <= 4. Failure means pairwise additivity or the mixed-species law breaks at N=8.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.25,
+          1.25
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.25,
+          6.25
+        ],
+        "vel": [
+          0.212,
+          0.212
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.75,
+          3.75
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.75,
+          8.75
+        ],
+        "vel": [
+          -0.212,
+          0.212
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.25,
+          1.25
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.25,
+          6.25
+        ],
+        "vel": [
+          -0.212,
+          -0.212
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          8.75,
+          3.75
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.75,
+          8.75
+        ],
+        "vel": [
+          0.212,
+          -0.212
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  }
+}

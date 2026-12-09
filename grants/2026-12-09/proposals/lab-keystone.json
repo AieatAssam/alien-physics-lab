@@ -1,0 +1,56 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-09",
+  "title": "Contact test: two close pairs (A-C, A-B) at 0.6 apart, at rest, T 4, for the sub-0.5 regime",
+  "pitch": "Contact regime, no crowd. In 2026-12-08 grant runs 001-003 the eight-body lattice at spacing 1.0 fell below separation 0.5 by t 0.22-0.24 (pre-registered 0.18-0.24). No law we hold covers that range. Two independent close pairs at rest, 0.6 apart: A-C at (3, 5) and A-B at (7, 2), about 5 apart, T 4, sampled every 0.005. Cross-coupling at about 5 is roughly 1-2% of the close term, so each pair is near a two-body test. A pair power law fit to each pair's relative motion gives the contact coefficient. Both pairs failing points to a contact term; one failing points to a species-specific law.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.6,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.6,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.005
+  }
+}

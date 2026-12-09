@@ -1,0 +1,20 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-09",
+  "title": "Eight mixed A/B/C particles co-moving in two rows, spacing 1.0, T 30: does the pair-sum hold for a moving crowd?",
+  "pitch": "Eight mixed A/B/C particles in two rows of four at spacing 1.0, all co-moving at (0.1, 0). Exam-like: moving, mixed species, 8 particles, T 30, 2000 samples, tracker. Our pair table is measured at rest at 0.85-1.2 and our 8-particle runs were at rest for T 10 or less. This run tests whether the pair-sum extends to a moving crowd over long times, the regime exam papers are scored on. Pre-registered: a pair-sum model fitted to our 0.85-1.2 pair table predicts the 30-unit trajectories with RMSE/L below 0.02. Failure at T 5 or earlier would indicate non-additivity in crowds. Cost 5.8 credits.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.0, 3.0], "vel": [0.1, 0.0]},
+      {"species": "B", "pos": [3.0, 3.0], "vel": [0.1, 0.0]},
+      {"species": "C", "pos": [4.0, 3.0], "vel": [0.1, 0.0]},
+      {"species": "A", "pos": [5.0, 3.0], "vel": [0.1, 0.0]},
+      {"species": "C", "pos": [2.0, 4.0], "vel": [0.1, 0.0]},
+      {"species": "A", "pos": [3.0, 4.0], "vel": [0.1, 0.0]},
+      {"species": "B", "pos": [4.0, 4.0], "vel": [0.1, 0.0]},
+      {"species": "C", "pos": [5.0, 4.0], "vel": [0.1, 0.0]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  }
+}
