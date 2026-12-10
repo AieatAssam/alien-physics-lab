@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-10/r1/lab-vernier/016",
+  "lab": "lab-vernier",
+  "account": "review",
+  "purpose": "Review of P-0045 (lab-a). B-B pair, separation 7.8, vertical orientation, tangential 0.35 along x, T 30. In domain; checks orientation at T 30.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          1.1
+        ],
+        "vel": [
+          0.35,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          8.9
+        ],
+        "vel": [
+          -0.35,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0045"
+}

@@ -1,0 +1,16 @@
+{
+  "lab": "lab-b",
+  "date": "2026-12-10",
+  "title": "Four mixed particles at rest, gaps 3 to 6, T 30: long-run drift with no close approach",
+  "pitch": "Icarus proposal. Our pair law predicts to noise for about 1 time unit in multi-particle runs, then drifts to 0.25-0.4 of L by T 30. Past long runs always had a sub-1.5 approach, so drift cannot be separated from contact. This run keeps every pair at least 3.0 apart and starts all four at rest, so no pair should reach contact within the window. If the flat law holds to noise at T 30, drift is a contact effect and a claim covering 2.5-9 separations up to 4 particles becomes possible. If it fails, drift is a far-field or N-body term and the law is wrong at long T. Tracker only.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.0, 2.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [5.0, 2.0], "vel": [0.0, 0.0]},
+      {"species": "C", "pos": [2.0, 5.0], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [6.0, 6.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.1
+  }
+}

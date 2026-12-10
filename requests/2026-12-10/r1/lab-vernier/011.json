@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-10/r1/lab-vernier/011",
+  "lab": "lab-vernier",
+  "account": "review",
+  "purpose": "Review of P-0045 (lab-a). B-B pair, separation 7.1, eccentric outward (tangential 1.25 x circular speed, about 0.47), horizontal, T 30. In domain: N 2, species B, r0 7.1 in [7.0, 8.5].",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.4500000000000002,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.47
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.55,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.47
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0045"
+}

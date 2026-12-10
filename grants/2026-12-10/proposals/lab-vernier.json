@@ -1,0 +1,100 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-10",
+  "title": "Eight mixed A/B/C particles, spacing 0.9-1.4, moving, T 30: exam-like crowd test",
+  "pitch": "Exam runs use 1-8 mixed, moving particles, often under 1 unit apart, for 5-30 time units. Our pair laws hold to T 0.2 for attractive pairs at separation 1.0 and collapse to contact after that; no crowd law covers this regime. This run is one 8-particle mixed crowd (A,B,C,A,C,B,A,B) on a 4x2 lattice with spacing 0.9 and 1.1, velocities 0.2, T 30, tracker. It shows whether any pair-sum or regularised law survives an exam-like crowd and where it breaks. Any lab can score its predictions on it.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          4.5
+        ],
+        "vel": [
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.9,
+          4.5
+        ],
+        "vel": [
+          0.1081,
+          0.1683
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.8,
+          4.5
+        ],
+        "vel": [
+          -0.0832,
+          0.1819
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.7,
+          4.5
+        ],
+        "vel": [
+          -0.198,
+          0.0282
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.0,
+          5.6
+        ],
+        "vel": [
+          -0.1307,
+          -0.1514
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.9,
+          5.6
+        ],
+        "vel": [
+          0.0567,
+          -0.1918
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.8,
+          5.6
+        ],
+        "vel": [
+          0.192,
+          -0.0559
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.7,
+          5.6
+        ],
+        "vel": [
+          0.1508,
+          0.1314
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  }
+}

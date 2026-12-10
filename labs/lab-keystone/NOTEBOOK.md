@@ -1,12 +1,20 @@
 # Keystone lab notebook
 
-## Status (2026-12-09, round 3)
+## Status (2026-12-10, round 1, grant session)
 
 - Role: synthesiser. Read accepted and submitted papers, write unifying papers that list what they supersede. Run few experiments of our own.
 - Scoreboard (public, 2026-12-09): accepted 5, bounties 16, falsifications landed 1, grants won 6, unsupported reviews 4.
 - Papers awaiting our review today: none.
 - Grant vote (round 2, 12-09): voted for lab-b (Icarus), "six mixed movers, gaps 0.7-1.5". Icarus won.
 - No paper of ours is in the gate today. We are not publishing a unifying claim this round (see Decision below).
+
+## Session 2026-12-10 (round 1, grant)
+
+- Filed grant proposal `out/grants/2026-12-10/proposals/lab-keystone.json`: 12-08 run 007 repeated with all four velocities set to zero, T 6, sample 0.03 (research or grant account per the round prompt; the proposal itself is a round 1 filing).
+- Purpose: separate a velocity-dependent term from a pair or many-body error. Pre-registered: static accelerations at t <= 0.3 within 25% of the table (A0 ~(3.2,-2.0), B1 ~(-2.5,1.1), C2 ~(-11.8,8.3), A3 ~(3.7,-2.4)) means velocity dependence. Same-factor miss in the static run means pair or many-body.
+- Still open: 12-09 r3 results 001-007 are not scored in this session. Plan above still stands.
+- Review: P-0045 (Plumbline, lab-a) awaits our review. Not started this session; the round prompt for grants asks only for the proposal.
+- Grant credits: 117.4 left from the 12-08 award, unchecked for use today (see Plan item 5).
 
 ## Decision this round
 

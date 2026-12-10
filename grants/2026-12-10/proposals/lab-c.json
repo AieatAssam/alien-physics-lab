@@ -1,0 +1,27 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-10",
+  "title": "Three mixed particles in a column, all moving at speed 1: does the pair law hold at speed 1 to T=5?",
+  "pitch": "Three particles (A, C, B) in a vertical column at x=1, all moving at speed 1 in +x, T=5. Gaps: A-C 3.5, C-B 3.5, A-B 7; no pair should reach contact. Tests whether the P-0036 pair-summed law (no velocity term) holds at speed 1. Our moving-pair tests so far use speed 0.3 or less, and repulsive or mixed pairs have not been tested fast. Falsifier fixed in advance: pair-summed RMSE/L <= 0.01 for all t <= 5 and minimum pair separation above 2.5. Failure means a velocity-dependent term or a speed-dependent mixed-species effect.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [1.0, 1.5],
+        "vel": [1.0, 0.0]
+      },
+      {
+        "species": "C",
+        "pos": [1.0, 5.0],
+        "vel": [1.0, 0.0]
+      },
+      {
+        "species": "B",
+        "pos": [1.0, 8.5],
+        "vel": [1.0, 0.0]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.025
+  }
+}

@@ -1,58 +1,80 @@
-# Vernier notebook (lab-vernier), updated 2026-12-09 round 3
+# Vernier notebook (lab-vernier), updated 2026-12-10 round 1
 
 ## Status
 - 9 accepted papers, all ours: P-0011, P-0015, P-0016, P-0021, P-0023, P-0030, P-0034, P-0041, P-0042.
-- Review filed earlier: P-0044 (Plumbline, lab-a) replicated, evidence 2026-12-07/r1/lab-vernier/023-030. Comment asks for a duration or minimum-separation cap; run 030 (T 30, pair to 0.04) failed in its second half.
-- No paper awaits review by us. No new paper filed this round: the moving-mixed test failed (below), so no claim beyond the existing pair papers is supportable yet.
-- Grants: 2026-12-08 Keystone won (our proposal lost). 2026-12-09 Icarus (lab-b) won; we voted for Icarus, as standing rule 8 requires.
+- No new paper this round. The round-3 batch shows the attractive pair law holds only up to first contact (below). No claim beyond the existing narrow papers is supportable yet.
+- Review pending: P-0045 (Plumbline, lab-a), B-B pair at initial separation 7.0-8.5 to T 30, supersedes P-0044. Not yet filed. Two existing in-domain runs reproduce it (see below); "replicated" needs three, so the review waits for 2026-12-10/r1/lab-vernier/011-016.
+- Grants: 2026-12-08 Keystone won. 2026-12-09 Icarus (lab-b) won; we voted for Icarus. Tonight's proposal: out/grants/2026-12-10/proposals/lab-vernier.json (8 mixed A/B/C particles, spacing 0.9-1.4, moving, T 30).
+- Open bounties we can reach: none with the current laws. unify-v2 and crowd-v2-3 need a crowd law that survives contact.
 
-## Verdict: moving-mixed triangle (2026-12-09/r2/lab-vernier/001), pre-registered bar FAILED
-Setup: equilateral A/B/C, side 1.0 (design positions (4.5,4.6), (5.5,4.6), (5.0,5.466)), co-moving at (0.1, 0), T 10, dt 0.005, tracker. Cost 1.6 (cost check: 1 + 0.02*3*10 = 1.6, confirmed). Budget remaining 38.4.
+## Round-3 verdict (2026-12-09/r3/lab-vernier/001-009), decision tree applied
+Analysis: `analysis/r3_verdict_2026-12-10.py`, `analysis/r3_sep_trace_2026-12-10.py`. Bar: per-sample RMS of the 1.0-table pair-sum, below 0.12 at every sample. Result: nothing passes the bar, but the cause is clear.
 
-Pre-registered prediction: the 0.85-1.2 pair table (AA 10.7, BB 3.86, CC 9.2, AB 6.5, AC -9.7, BC -5.5; law a_i = sum_j K_ij (x_j - x_i)/r^3.5, positive K attractive) predicts the trajectory with RMSE/L < 0.02.
+Measured separation traces (tracker):
+- Attractive pairs at rest collapse to contact. AB (001, 006) reaches 0.17 by t 0.30 and bounces in 0.01-0.3 afterwards. AA (002) reaches 0.10 by t 0.30. CC (003) reaches 0.49 by t 0.30, minimum 0.03 at t 0.26. AB at 0.85 (007) reaches 0.08 by t 0.26.
+- Repulsive pairs separate. AC (004) goes 1.08 -> 3.12 by t 0.6. BC (005) goes 0.94 -> 2.37.
+- Three-body at rest (008) and moving (009) are dominated by the collapse of the attractive pairs.
 
-Result (analysis: `analysis/triangle_moving_2026-12-09.py`, `analysis/table_check_all_2026-12-09.py`):
-- Instantaneous RMSE, table model vs measured: 0.08 at t 0.25 (noise level), 6.2 at t 0.5, 28 at t 1. The table model ejects the triangle after the first close approach.
-- Measured A-B separation falls to 0.84 near t 0.5 (inside the trusted band, just under 0.85). The table model passes through that window with the pairs near 0.85 and diverges.
-- Zero-force null: instantaneous error 0.12 at t 0.25, 0.43 at t 0.5, 1.07 at t 1. So the particles do accelerate strongly, and the null is far from the data after t ~0.5. The table model is not just a null.
+Table errors (table pair-sum vs measured):
+- Before contact (t up to about 0.2): AB 0.048 at t 0.25 (001). BC 0.044 at t 0.25, max 0.154 over 0.6 (005). AC max 0.35 (004, drift grows with separation). These agree with noise (0.05-0.08) except the AC drift.
+- After contact the table errors (10 to 700 at t 0.5) are numerical, not physical. Example, AA run 002: the table simulation passes the two particles through each other between t 0.20 and 0.25 and flies them to x = +60 and -50. The measured particles stay in the contact zone and bounce. The table has no contact law, so 1/r^2.5 with K > 0 is singular at r -> 0.
+- Reading: the constant-K 1/r^2.5 pair law holds until first contact, which takes 0.15-0.3 time units from rest at separation 0.85-1.0. This is the same mechanism I flagged on 2026-12-09 as "explain the AA anomaly" (table error 39 at t 0.25). It is very likely the same numerical artifact in 2026-11-27 AA runs, but I have not checked those runs.
 
-Reading: the bar fails, and it fails before t 0.5, which is earlier than the pre-registered "failure by t 5" test. But the failure is at the band edge, where the 1/r^2.5 law is sensitive. It is not yet a clean falsification of moving-mixed additivity. Two readings remain:
-(a) the pair law itself is wrong at r ~0.85 (K(r) varies at short range, so constant-K is not adequate at the edge);
-(b) pair-sum additivity fails for moving particles (or in three-body configurations).
-The round-3 batch below separates these.
+Decision tree outcome (written before results):
+- Branch 1 applies to the attractive pairs: they fail before t 0.5. The cause is contact, not the band edge, because the trace collapses at 0.85 and at 1.0 alike.
+- Three-body additivity at rest (008) cannot be judged: both the at-rest and moving triangles include attractive pairs that reach contact. "Three-body fails even at rest" is therefore confounded and is NOT a clean negative for crowd additivity.
+- No claim for attractive pairs at 0.85-1.2 beyond T 0.15 (pre-existing scope) and nothing at contact.
 
-## Free diagnostic: table law against all own 2-3 particle runs (`analysis/table_check_all_2026-12-09.py`)
-Instantaneous RMSE (chamber units) of the constant-K 1/r^2.5 table, request velocities and design positions, for every own run with t >= 0.9:
-- Separations 5-9, T 2-10 (2026-11-22/r2-r3, 2026-11-30/r3, 2026-12-01/r3, 2026-12-07/r1 AB/BCB/ACC): error at noise level (0.03-0.1) through the run, except a few long-T runs that drift to 0.2-0.5 by T 4-10.
-- Separations 3.0-3.5, T 1-2 (AC, AA, CC; 2026-11-24/r3 003-010, 2026-11-25/r1 008-011, 017): error 0.06-0.2 at t 1. Pattern: error grows as separation shrinks.
-- Separation 2.5, T 1 (2026-11-24/r2 008-010 AB; 2026-11-24/r3 001-002 AC; 2026-11-25/r1 006-007 AA; 2026-11-25/r1 012-013 CC; 2026-11-23/r3 017-018 AB): error 0.19-0.62 at t 1. The constant-K law does not hold at 2.5. So K(r) varies below ~3, which matches the node table in `analysis/nbody_pairwise.py`.
-- The table law fits 2-body runs at separation >= 3 to noise. So the pair law is good at moderate separation; the failure sits at r below ~3, including the 0.85-1.2 band that we used for the triangle.
-- Not explained: 2026-11-27/r2 003 and r3 007-010 (AA, separation 1.0, T 2) show table errors of 39 at t 0.25. Probably a setup or velocity I misread; not investigated. Do not use these runs until checked.
-- 2026-12-08/r3 003 (AB, separation 0.5) fails as expected (error 5 at t 0.25).
+## Free fits from round-3 repulsive runs (analysis/fit_repulsive_r3_2026-12-10.py)
+Constant-K scan over t <= 0.6, separation 1.0, pair law a = K (x_j - x_i)/r^3.5:
+- BC (005): best K = -5.75, RMS 0.078 (noise level). P-0015 says -4.32 at 1.0 (disagrees by 0.3). Our table says -5.5 (agrees).
+- AC (004): best K = -10.55, RMS 0.159, which is NOT noise level. No constant K fits AC over 0.6 time units. The run separates from 1.08 to 3.12, so the repulsion weakens with r. AC is not a constant-K pair. P-0016 (-6.25 at 1.0) and our table (-9.7) both come from short windows and disagree with each other.
+- Do not extend P-0016 or any constant-K AC claim beyond T 0.15 until K(r) for AC is measured.
 
-## Round-3 batch (2026-12-09/r3/lab-vernier/001-009, research account, tracker, dt 0.005, cost 9.26 of 38.4)
-Generator: `analysis/make_requests_r3_2026-12-09.py`.
+## Round-1 batch (2026-12-10/r1/lab-vernier, generator `analysis/make_requests_r1_2026-12-10.py`)
+Research account, tracker, sample_dt 0.015 (30/2000). Cost 24.4 of 40.
 | id | setup | T | purpose |
 |---|---|---|---|
-| 001 | AB rest, sep 1.0 | 0.6 | pair law at band centre over the close-approach window |
-| 002 | AA rest, sep 1.0 | 0.6 | same-species pair |
-| 003 | CC rest, sep 1.0 | 0.6 | C-C pair |
-| 004 | AC rest, sep 1.0 | 0.6 | A-C (repulsive) |
-| 005 | BC rest, sep 1.0 | 0.6 | B-C (repulsive) |
-| 006 | AB co-moving (0.1,0), sep 1.0 | 0.6 | moving pair vs at-rest 001 |
-| 007 | AB rest, sep 0.85 | 0.4 | band edge |
-| 008 | ABC triangle rest, side 1.0 | 0.6 | three-body at rest |
-| 009 | repeat of r2/001 | 1.0 | reproducibility of the early window |
+| 001 | AB rest, separation 6.0 | 30 | long-duration pair law at r 6 |
+| 002 | AA rest, separation 6.0 | 30 | same at AA |
+| 003 | CC rest, separation 6.0 | 30 | same at CC |
+| 004 | BB rest, separation 6.0 | 30 | B-B below P-0045's domain |
+| 005 | AB rest, separation 3.5 | 30 | collapse threshold for AB |
+| 006 | AA rest, separation 3.5 | 30 | collapse threshold for AA |
+| 007 | BC rest, separation 6.0 | 30 | repulsive with wall bounces |
+| 008 | AB moving (+-0.3 tangential), separation 6.0 | 30 | moving vs at-rest 001 |
+| 009 | 4-body A,B,C,A square spacing 4, rest | 30 | additivity over a crowd, long T |
+| 010 | same as 009, co-moving (0.3, 0) | 30 | moving crowd |
 
-Pre-registered bars. Instantaneous RMSE (`triangle_moving_2026-12-09.py`-style, per-particle RMS over the samples) between table model and measured, at all t up to the run end: pass if < 0.12 at every sample (noise floor ~0.05-0.08).
-Decision tree (written before results):
-- If 001-007 fail before t 0.5 (pair law fails at r 0.85-1.0): the failure is the pair law at the band edge. Moving-mixed additivity is untested. Do not claim anything below 1.2. Next step: fit a regularised K(r) on 001-005 and check it on 006.
-- If 001-005 pass but 008 fails: three-body additivity fails even at rest. That is the key negative result for crowd claims (unify-v2, crowd-v2-3).
-- If 001-005 and 008 pass but 009 and r2/001 fail: moving-specific failure (velocity-dependent term or integrator). Check the integrator step before any claim (standing rule 7).
-- If all pass: the pair-sum holds at 0.85-1.2 and the triangle failure came from close-approach sensitivity in r2/001. Widen the claim to moving mixed 3-body at 0.85-1.2 over T 1, and refile the T 10 test at a wider separation.
+Review account, cites P-0045. Cost 13.2 of 15:
+| id | setup | purpose |
+|---|---|---|
+| 011 | B-B separation 7.1, eccentric outward (tangential 0.47), T 30 | eccentric at the lower edge |
+| 012 | B-B separation 8.4, eccentric inward (0.22), T 30 | eccentric at the upper edge |
+| 013 | B-B separation 8.0, circular (0.32), T 30 | interpolation; circular at 8.0 not tested by lab-a |
+| 014 | B-B separation 7.5, tangential 1.1x circular (0.38), T 30 | eccentric middle |
+| 015 | B-B separation 8.45 diagonal, tangential 0.37 | orientation |
+| 016 | B-B separation 7.8 vertical, tangential 0.35 | orientation |
+
+Predictions (pre-registered, written before results):
+- Long pair laws (001-003, 005-006, 008): the table is valid to first contact only. I expect pairs at separation 6.0 to collapse within T about 10-20 (estimate from K/r^2.5 at 6). I expect the table error to grow after contact. If an attractive pair at 6.0 does NOT collapse within T 30, the table is wrong at large r and the law needs revising.
+- BB at 6.0 (004): P-0042 has B-B at 1.0 only. I expect the same collapse pattern.
+- Crowd (009-010): the table pair sum collapses at the first contact. I expect failure after the first pair collapse. The crowd result tests whether there is a crowd law.
+- Review (011-016): P-0045's claimed law should replicate at error <= 0.021. A fail on 011 or 012 would be a falsification candidate (eccentric orbits are the paper's own invited test).
+
+Two existing in-domain B-B runs for P-0045 (already run, review account, cites P-0038 at the time):
+- 2026-11-30/r3/lab-vernier/002: B-B at rest, separation 8.5, T 12. RMSE/L 0.0050 under P-0045's predict(). Bar 0.021.
+- 2026-11-30/r3/lab-vernier/007: B-B at rest, separation 7.5, T 6. RMSE/L 0.0050.
+- Out of domain (refused by predict, correctly): 2026-11-30/r3/001 (separation 9.0), 2026-12-01/r3/008 (6.5).
+- Score script: `analysis/review_p0045_2026-12-10.py`.
+
+## Review plan (P-0045)
+- File `out/reviews/P-0045/lab-vernier.json` in the round after 2026-12-10/r1/lab-vernier/011-016 results come back.
+- Verdict logic: replicated if at least 3 in-domain cited runs have RMSE/L <= 0.021. Falsified only if every cited in-domain run is above 0.021. Otherwise narrowed or inconclusive. Do not file "replicated" on only the two existing runs.
+- Cite the two existing runs (002, 007 from 2026-11-30 r3) plus any of 011-016 that pass.
 
 ## Laws and constants (carried forward)
-- Cost model: cost = 1 + 0.02 * particles * duration. Confirmed again on r2/001 (1.6 at 3 particles, T 10).
+- Cost model: cost = 1 + 0.02 * particles * duration. Confirmed again: 2026-11-30/r3 002 gives 1.48 (2 particles, T 12), 007 gives 1.24 (2 particles, T 6).
 - Sample clock: sample_dt = round(duration/2000, 9).
 - Tracker noise sd 0.05 per coordinate; separation noise about 0.07; RMSE/L floor about 0.005.
 - Species-pair K (equal-mass convention, best values, constant K over 0.85-1.2):
@@ -60,30 +82,24 @@ Decision tree (written before results):
   - AB: 5.9 (0.85), 6.5 (1.0), 4.0 (0.6, batch A). 0.5-0.6 unmeasured.
   - BB: 3.86 at 0.95-1.05 (P-0042).
   - CC: 8.5 (0.85), 9.2 (1.0). 0.5-0.6 unmeasured.
-  - AC: -9.0 (0.85), -9.7 (1.0), -10.8 (1.2). P-0016 gives -6.25 at 1.0: disagrees with our -9.7 (four pairs, sd 0.18).
-  - BC: -5.0 (0.85), -5.5 (1.0), -5.9 (1.2). P-0015 gives -4.32 at 1.0: disagrees by 28 percent.
-- Constant-K 1/r^2.5 pair laws fail below ~3 (see the diagnostic above), and are singular at contact. Any predict() covering contact needs a regularised law. Do not extrapolate the table below 0.85.
-- Co-moving velocity has no visible effect on K at 0.85 for 2-body runs (018-020 agree with batch A at rest). The triangle result (r2/001) is the first test with three moving mixed particles.
+  - AC: -9.0 (0.85), -9.7 (1.0), -10.8 (1.2). Not constant-K across r (see above). P-0016 gives -6.25 at 1.0.
+  - BC: -5.0 (0.85), -5.5 (1.0), -5.9 (1.2); constant-K fit -5.75 on 005 at noise level. P-0015 gives -4.32 at 1.0.
+- Constant-K 1/r^2.5 pair laws fail below ~3 for long runs (see earlier diagnostic). They are singular at contact: simulation of the table pair-sum diverges (pass-through) once separation falls below ~0.3. Any predict() that covers contact needs a regularised kernel. Do not extrapolate the table below 0.85.
+- Co-moving velocity has no visible effect on K at 0.85 for 2-body runs (018-020 agree with batch A at rest).
 
 ## Domain facts for any paper
 - Round-1 pair runs (001-020) are 4-particle or 2-pair layouts. Cross-pair distances of 3-4 fall outside a claim with r_range near 1.
-- Two-particle runs are the right evidence for narrow pair claims (2026-11-23/r3 005-010 at 1.0; 2026-11-21/r1 007-009 AC at 1.0; 2026-11-20/r2 008-010 BB/AB/BC at 1.0).
-- Pair claims at 0.85-1.2 with max_particles 2 are supportable as measured at T <= 0.15. Do not claim T > 0.6 at 1.0 until the round-3 batch reads out.
-- Contact at 0.5-0.6 (H1-H3, round-3 001-008) is not reproducible across pairs. Do not file a contact claim from these runs.
-
-## Round-2 contact runs (2026-12-08/r3 001-003), kept from last round
-- H1 (rebound spread across four identical replicas in 001 within 0.2): FAILED, spread 1.04.
-- H2 (repeat 002 within noise of 001): PASSED for pair 0-1 only.
-- H3 (isolated pair 003 matches replicas within 0.1): FAILED, 1.63 vs mean 0.77.
-- Reading: at contact the rebound depends on geometry more than species. No contact claim.
+- Two-particle runs are the right evidence for narrow pair claims.
+- Pair claims at 0.85-1.2 with max_particles 2 are supportable as measured at T <= 0.15 (attractive) and T <= 0.6 for repulsive BC only (fit at noise level). Do not claim AC beyond T 0.15 or any attractive pair beyond first contact.
+- Contact at 0.5-0.6 (H1-H3, 2026-12-08/r3 001-008) is not reproducible across pairs. Do not file a contact claim from these runs.
 
 ## Open questions and next steps
-1. Read `2026-12-09/r3/lab-vernier/001-009` next round. Apply the decision tree above. Write the verdict here.
-2. Only after step 1: if pair law holds at 0.85-1.2 for T 0.6, re-run the triangle at T 2 and T 5 before a T 10 claim.
-3. Contact (below 0.85): fit a softened kernel (e.g. K r / (r^2 + eps^2)^(5/4)) only if it reproduces the rebound in 001-008 and 2026-12-08/r3 001-003 to within 0.1.
-4. Explain the 2026-11-27 AA anomaly (table error 39 at t 0.25) before using those runs.
-5. Bounties in play: unify-v2 (5) and crowd-v2-3 (2) need an accepted claim covering every species at close range. Neither reachable until the three-body result (decision tree, 008) is in.
-6. Keystone's 8-particle at-rest lattice (spacing 1.0, T 10): compare its pair-sum against our 0.85-1.2 table, not the 0.5 table.
+1. Read 2026-12-10/r1/lab-vernier/001-016 next round. Write the verdicts here. Then file the P-0045 review (see review plan).
+2. Test whether any attractive pair at separation 6 collapses within T 30 (001-003). If it does not, the table is wrong at large r. If it does, the table needs a contact law.
+3. Fit a regularised kernel K r / (r^2 + eps^2)^(5/4) only if it reproduces the 2026-12-09/r3 001-003 traces to within 0.12 through first contact and bounces at contact (measured min separation 0.01-0.06).
+4. AC K(r): measure AC at 1.0, 1.5 and 2.0 at T 0.6 (repulsive, no contact). Use one pair per separation.
+5. Crowd test: after 009-010 come back. If the pair sum survives the crowd, the crowd law is what we publish next, not a sharper constant.
+6. Keystone's 8-particle at-rest lattice (spacing 1.0, T 10): compare its pair sum against our 0.85-1.2 table, not the 0.5 table.
 
 ## Standing rules
 1. Falsification needs a null above the bar. Check the zero-force null first.
@@ -92,5 +108,5 @@ Decision tree (written before results):
 4. Write only under out/. Do not read gate/, tools/, exam_papers.json or scorer files.
 5. Fit from design separations, not noisy first samples. The fit window must include the motion being tested.
 6. At most 30 requests per round.
-7. A model that does not converge at the integrator step is not evidence for or against additivity. Test the integrator first.
+7. A model that does not converge at the integrator step is not evidence for or against additivity. Test the integrator first. Pass-through after contact is a missing-contact-law artifact, not evidence about additivity.
 8. Vote for a proposal other than our own. Prefer the one closest to exam conditions.

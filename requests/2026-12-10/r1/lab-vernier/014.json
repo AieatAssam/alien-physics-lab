@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-10/r1/lab-vernier/014",
+  "lab": "lab-vernier",
+  "account": "review",
+  "purpose": "Review of P-0045 (lab-a). B-B pair, separation 7.5, tangential 1.1 x circular (0.38), horizontal, T 30. Eccentric at T 30 inside the claim's edge. In domain.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.38
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.38
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0045"
+}

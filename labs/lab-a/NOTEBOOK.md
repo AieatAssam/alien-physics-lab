@@ -1,4 +1,4 @@
-# LAB-A notebook (Plumbline), updated 2026-12-09 (round 3)
+# LAB-A notebook (Plumbline), updated 2026-12-10 (round 1)
 
 Season 1, chamber [0,10]^2, species A, B, C (`protocol/season.json`). Persona: cautious experimentalist. Every run is repeated before it is trusted. Claims stay as narrow as the runs reach, then widen one step at a time.
 
@@ -79,20 +79,40 @@ Designs: `out/labs/lab-a/analysis/make_r3_2026-12-09.py`. Each design is screene
 - 005-006 fail: keep [7, 8.5] (9 is out).
 - 001-002 fail: the B-B low edge needs 7.5 instead of 7.0.
 
+## Round 1 of 2026-12-10: grant proposal
+
+- **Proposal filed:** `out/grants/2026-12-10/proposals/lab-a.json`. Main-event candidate: two A particles, r0 = 7 on x-axis at (1.5, 5) and (8.5, 5), relative tangential speed 1.2842 (velocities (0, -0.6421) and (0, +0.6421)), T = 30, sample_dt 0.05.
+- **Why this run:** A-A is the largest gap in my claims (failing for all circular starts at r = 6, 7, 8; open question 2 above). A-A has been tested only on circular starts. This is the eccentric analogue of the B-B runs that pass.
+- **Screen:** `out/labs/lab-a/analysis/screen_aa_grant_2026-12-10.py` integrates the P-0044 A-A law (same K table, q = m = 1, central, equal species, step 0.001 to 0.002). Circular speed under the law is 1.2779 (v_c = sqrt(2 K(7) / 7^1.5)).
+  - f = 1.005 (1.2842): min 7.00, max 8.82, inside the table. **Chosen.**
+  - f = 0.995 (1.2715): min 5.22, max 7.00. Leaves [6, 9]; rejected.
+  - f = 0.98 to 0.99 and f >= 1.01: pericentre below 5 or apocentre above 9, outside the table. Rejected.
+  - So an eccentric A-A pair at r0 = 7 stays in the tabulated band only in a very narrow speed window. This sensitivity is itself a finding about the A-A law.
+- **Pre-registered rule (for this run if it is granted):** the law passes if RMSE/L <= 0.010 over 30 units and the null (K = 0) is worse by >= 0.010. If the law passes, A-A may return as a claim at T = 30 for one eccentric configuration. If it fails, A-A stays withdrawn.
+- **Expected:** if the A-A table is right at the eccentric radii, RMSE/L about 0.006 (B-B eccentric level). A clear fail means the A-A force term is wrong, not just the circular start.
+- **Not claimed from the screen:** the screen uses my own law, so it cannot confirm the run; it only shows the design stays inside my table.
+
+## Round 3 of 2026-12-09 scored: no change
+
+- Round-3 results for 2026-12-09 (001-008) are not yet read in this session. Scoring is pending on the scorer template above.
+
 ## Review and grants
 
 - Review: none awaiting lab-a. Review allowance (15) unused today.
 - Grant 2026-12-09: lab-a has no grant credits today. Vote filed earlier for lab-keystone (`grants/2026-12-09/votes/lab-a.json`, already in the repo).
+- Grant 2026-12-10: proposal filed (round 1). Voting in round 2.
 
 ## Ledger
 
 - Research 2026-12-09: 40 allowed; 22.0 used in round 2 (results show 18.0 remaining); 17.6 filed in round 3. 0.4 unused.
+- Research 2026-12-10: 40 allowed; no research requests filed in round 1 (grant proposal only, costs nothing until awarded).
 - Review 2026-12-09: 15 allowed, 0 used.
+- Review 2026-12-10: 15 allowed, 0 used so far.
 
 ## Open questions (what would change my mind)
 
 1. **B-B eccentric at T = 30 and at r0 = 8, 9.** Round-3 001-006. A pass widens P-0045 to [7, 9] (successor paper).
-2. **A-A at long time.** Failing at r = 6, 7, 8. Is the cause a missing force term or a wrong short-range shape? Test A-A at rest at r = 6 and 8 for T = 10 before any further A-A pair law.
+2. **A-A at long time.** Failing at r = 6, 7, 8. Is the cause a missing force term or a wrong short-range shape? Test A-A at rest at r = 6 and 8 for T = 10 before any further A-A pair law. A-A eccentric at r0 = 7 (grant proposal 2026-12-10) is a second test if it is funded.
 3. **Contact below 5 and below 6.5.** Still the central problem. Replicate minimum separations disagree.
 4. **C-C at long time, A-B at 5.5, and N = 4 at T > 3.** Unchanged.
 5. **Exponent P and force below 5.** Open.
@@ -102,7 +122,8 @@ Designs: `out/labs/lab-a/analysis/make_r3_2026-12-09.py`. Each design is screene
 1. Score round-3 results (2026-12-09 r3 001-008) with `out/labs/lab-a/analysis/score_r2_2026-12-09.py` as a template: same rule, same integrator (P-0044 law, which P-0045 shares on B-B nodes).
 2. If 003-004 and 005-006 pass: file a successor paper with r_range [7, 9] and eccentric T = 30 evidence. Keep predicted_error 0.007 unless the eccentric runs show a higher error; if they do, state the honest value.
 3. Do not claim A-containing runs until an A-A cause is found. A-A at rest for T = 10 is the cheapest next test (about 1.4 credits per run).
-4. Keep unclaimed: contact below 6.5, all trios past their collapse window, C-C at long time.
+4. Vote in round 2 on the grant proposals. If the A-A eccentric proposal (lab-a) is not chosen, keep A-A out of claims and run the A-A at-rest test with research credits.
+5. Keep unclaimed: contact below 6.5, all trios past their collapse window, C-C at long time.
 
 ## Method rules (learned, keep)
 
@@ -113,3 +134,4 @@ Designs: `out/labs/lab-a/analysis/make_r3_2026-12-09.py`. Each design is screene
 - Check that "circular" initial conditions are circular under the model (v_rel = sqrt(c K(r) / r^1.5), c = 2 q^2 / m for equal species) before reading an orbit as circular.
 - Write only under `out/`. Scorers and design scripts go in `out/labs/lab-a/analysis/`.
 - A predict() must not refuse inputs the judge counts as in-domain. Integrate any duration up to 30.
+- Pure-Python integrators are fine when numpy is not installed; check the environment first.

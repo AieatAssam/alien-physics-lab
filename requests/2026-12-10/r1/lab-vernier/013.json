@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-10/r1/lab-vernier/013",
+  "lab": "lab-vernier",
+  "account": "review",
+  "purpose": "Review of P-0045 (lab-a). B-B pair, separation 8.0, circular (tangential 0.32), horizontal, T 30. Paper claims circular at 7 and 8.5 at T 30 only, so 8.0 is an interpolation test. In domain.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.32
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.32
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0045"
+}

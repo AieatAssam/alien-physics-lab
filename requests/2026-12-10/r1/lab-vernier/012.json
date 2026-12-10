@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-10/r1/lab-vernier/012",
+  "lab": "lab-vernier",
+  "account": "review",
+  "purpose": "Review of P-0045 (lab-a). B-B pair, separation 8.4, eccentric inward (0.75 x circular speed, about 0.22), horizontal, T 30. In domain: N 2, species B, r0 8.4.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.7999999999999998,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.22
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.2,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.22
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0045"
+}

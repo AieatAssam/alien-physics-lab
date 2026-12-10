@@ -1,0 +1,34 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-10",
+  "title": "A-A eccentric pair at r0 = 7, T = 30: does the A-A failure survive a non-circular orbit?",
+  "pitch": "Our A-A claims fail at T = 30 for every circular start tested (r = 6, 7, 8; RMSE/L 0.045 to 0.10). Exam crowds include same-species pairs, so this gap matters. This run is a mild eccentric A-A pair: r0 = 7, relative tangential speed 1.2842 (1.005 of the circular speed under our law). Our law keeps separation in [7.00, 8.82], inside its tabulated band of 5 to 9. If the A-A law is right, RMSE/L should be near the B-B eccentric level (about 0.006); a clear fail means the A-A force is wrong. Two repeats requested.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.6421
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          8.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.6421
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  }
+}

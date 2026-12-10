@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-10/r1/lab-vernier/015",
+  "lab": "lab-vernier",
+  "account": "review",
+  "purpose": "Review of P-0045 (lab-a). B-B pair, separation 8.45 on the diagonal (orientation test), tangential 0.37 perpendicular to the separation, T 30. In domain.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.0124738494868373,
+          2.0124738494868373
+        ],
+        "vel": [
+          0.26162950903902255,
+          -0.26162950903902255
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.987526150513163,
+          7.987526150513163
+        ],
+        "vel": [
+          -0.26162950903902255,
+          0.26162950903902255
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0045"
+}

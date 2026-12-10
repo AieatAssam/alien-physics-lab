@@ -1,0 +1,16 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-10",
+  "title": "Velocity or many-body? Run 12-08 007 again with all four particles at rest",
+  "pitch": "Gap: our pair table underpredicts moving four-body run 12-08 007 at t=0 (A0 and B1 accelerations 1.5-4x too small). Candidates: a velocity-dependent term, or a pair/many-body error. This run keeps 007's positions and species and sets all velocities to zero, T=6. Pre-registered: if static accelerations at t<=0.3 match the table within 25% (A0 ~(3.2,-2.0), B1 ~(-2.5,1.1), C2 ~(-11.8,8.3), A3 ~(3.7,-2.4)), the miss is velocity-dependent. If the static run misses by the same factor, the pair or many-body law is wrong at these separations. Tracker only.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.0, 3.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [4.2, 3.0], "vel": [0.0, 0.0]},
+      {"species": "C", "pos": [3.6, 4.1], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [4.6, 4.3], "vel": [0.0, 0.0]}
+    ],
+    "duration": 6.0,
+    "sample_dt": 0.03
+  }
+}
