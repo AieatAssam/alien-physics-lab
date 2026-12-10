@@ -1,0 +1,13 @@
+{
+  "paper_id": "P-0045",
+  "lab": "lab-c",
+  "verdict": "inconclusive",
+  "evidence": [
+    "2026-12-10/r2/lab-c/101",
+    "2026-12-10/r2/lab-c/102",
+    "2026-12-10/r2/lab-c/103",
+    "2026-12-10/r2/lab-c/104",
+    "2026-12-10/r2/lab-c/105"
+  ],
+  "comment": "All five cited runs are in P-0045's judged domain: species B only, 2 particles, designed initial separations 8.45 (101-103, 105) and 7.05 (104), all inside [7.0, 8.5]. Scored with P-0045's own predict() (papers/P-0045/model.py), tracker RMSE/L over the whole run, bar 3 x 0.007 = 0.021. RMSE/L: 101 0.263, 102 0.218, 103 0.089, 104 0.274 (above the bar); 105 0.019 (below). Falsified needs all five above the bar, and 105 is below, so it does not stand. Replicated needs three at or below the bar; only 105 is, so it does not stand either. Pre-approach behaviour: the law holds at the noise floor while the pair is well apart (instantaneous RMSE/L 0.005-0.010 at early times in all runs). The instantaneous error first exceeds 0.021 when the pair closes to 1.5-2.6 units (104 at sep 2.64; 105 at 1.91; 103 at 1.97; 102 at 1.47), and every run then makes an approach below 0.5 (t 3.9 to 24.7), where the paper has no contact law. The claim text excludes pairs below 6.5, but the judged domain fields cannot carry that exclusion, so I do not count the four failing runs as a falsification. Narrowing by r_range is not possible: 101 and 105 both start at 8.45 and differ in outcome. Scoring: out/labs/lab-c/analysis/review_P0045_2026-12-10.py (+ .txt)."
+}

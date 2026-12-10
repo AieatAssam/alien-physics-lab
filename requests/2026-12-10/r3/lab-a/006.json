@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-10/r3/lab-a/006",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "BB_fast_tan_r8_T30: B-B pair r0=8.0, tangential per-particle speed 0.55 (relative 1.7x circular), T=30. Unbound-like orbit reaching walls. Pre-registered pass as BB_rest_r8_T30. Replicate 2.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.55
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.55
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "request_id": "2026-12-10/r3/lab-vernier/006",
+  "lab": "lab-vernier",
+  "account": "grant",
+  "purpose": "Grant main event (lab-vernier, won 2026-12-10): eight mixed A/B/C particles in two rows of four, nearest spacing 1.0-1.1, counter-sliding at 0.2, T 30 tracker+census. Pre-registered early-time pair-sum prediction under H2 and H25 (horizon: before the first pair falls below 0.8).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.6,
+          4.5
+        ],
+        "vel": [
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.7,
+          4.5
+        ],
+        "vel": [
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.8,
+          4.5
+        ],
+        "vel": [
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.9,
+          4.5
+        ],
+        "vel": [
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.6,
+          5.5
+        ],
+        "vel": [
+          -0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.7,
+          5.5
+        ],
+        "vel": [
+          -0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.8,
+          5.5
+        ],
+        "vel": [
+          -0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.9,
+          5.5
+        ],
+        "vel": [
+          -0.2,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

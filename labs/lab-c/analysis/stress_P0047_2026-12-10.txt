@@ -1,0 +1,3 @@
+in-domain runs predicted without error: 120 time 19.3s
+min predicted pair sep over all runs: 2.354 | runs with min sep < 2.0: 0 | < 1.5: 0
+worst config r0 = 4.47 speeds [1.21, 1.23]

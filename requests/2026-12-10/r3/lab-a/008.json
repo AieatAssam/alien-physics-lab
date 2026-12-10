@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-10/r3/lab-a/008",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "BB_slow_tan_r8_T30: B-B pair r0=8.0, tangential per-particle speed 0.20 (relative 0.6x circular), T=30. Plunges toward near-contact; tests the claimed domain near 6 and below. Pre-registered pass as BB_rest_r8_T30. Replicate 2.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.2
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.2
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

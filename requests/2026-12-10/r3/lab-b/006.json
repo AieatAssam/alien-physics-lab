@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-10/r3/lab-b/006",
+  "lab": "lab-b",
+  "account": "review",
+  "purpose": "P-0046 review: B-B eccentric pair at r0=9.0 (upper edge of the P-0046 domain), tangential 1.1 x circular, T=15 (cost 1.6 of the 1.8 remaining review credits).",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.30073042082275364
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.30073042082275364
+        ]
+      }
+    ],
+    "duration": 15.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0046"
+}

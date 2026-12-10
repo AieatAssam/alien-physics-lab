@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-10/r3/lab-c/101",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0046 (lab-a, B-B pair, initial sep 7-9, T30). In domain: species B only, 2 particles, initial separation inside [7, 9]. Pre-registered: falsified if both 101 and 102 exceed 3 x 0.007 = 0.021 (judged on P-0046's own predict()). Tracker only. Radial outward start at speed 1.5 each, separation 8.9: the high-speed radial start that P-0046 lists as untested. Both reach the walls within t 0.4, reflect, and return.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.55,
+          5.0
+        ],
+        "vel": [
+          -1.5,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.45,
+          5.0
+        ],
+        "vel": [
+          1.5,
+          0.0
+        ]
+      }
+    ],
+    "duration": 24.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0046"
+}

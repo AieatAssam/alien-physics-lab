@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-10/r3/lab-b/004",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "B-B-B equilateral side 7.5, rigid-rotation speed with particle 0 at +5%: non-rigid three-body test, B only, no rigid symmetry. Pre-run lawlib minimum separation 7.1.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          9.330127018922195
+        ],
+        "vel": [
+          -0.5158314000000002,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.2499999999999991,
+          2.8349364905389045
+        ],
+        "vel": [
+          0.24563399999999982,
+          -0.42545056806637366
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.75,
+          2.8349364905389014
+        ],
+        "vel": [
+          0.24563400000000019,
+          0.42545056806637355
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

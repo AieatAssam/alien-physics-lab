@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-10/r3/lab-a/004",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "BB_ecc_hi_r7_T30: B-B pair r0=7.0, per-particle speed 0.50 (1.6x circular), T=30. Strongly eccentric, walls reached; tests P-0046 at high velocity. Pre-registered pass as BB_rest_r8_T30. Replicate 2.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.5,
+          5.0
+        ],
+        "vel": [
+          0.03,
+          0.5
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.5,
+          5.0
+        ],
+        "vel": [
+          -0.03,
+          -0.5
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

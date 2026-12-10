@@ -1,0 +1,59 @@
+{
+  "request_id": "2026-12-10/r3/lab-c/008",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Four moving particles A, B, C, C. Law predicts A-B contact (min 0.20) and C-C contact (0.06) by T10. Falsifier: RMSE/L <= 0.01 for t<=1, before the first predicted approach.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.5,
+          1.5
+        ],
+        "vel": [
+          0.8,
+          0.2
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.5,
+          1.5
+        ],
+        "vel": [
+          -0.6,
+          0.5
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          1.5,
+          8.5
+        ],
+        "vel": [
+          0.4,
+          -0.8
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.5,
+          8.5
+        ],
+        "vel": [
+          -0.5,
+          -0.5
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

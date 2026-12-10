@@ -1,0 +1,68 @@
+== 2026-12-09/r2/lab-c/003 [research] species=AC n=2 T=30.0 dt=0.015 samples=2001 cost=2.2 events=0
+   purpose: Long-duration repulsive mixed pair, moving: A and C at sep 4, tangential velocities 0.3 along y, T30 (exam duration). Tests wall handling and long-tim
+   A0-C1: init=4.046 min=3.927 at t=0.28; no contact (<0.5); end=6.74
+   P-0036 pair-summed law: RMSE/L all t=0.0060  t<=4 0.0052
+     t= 1.00 RMSE/L=0.0050
+     t= 1.99 RMSE/L=0.0060
+     t= 3.00 RMSE/L=0.0037
+     t= 4.00 RMSE/L=0.0064
+     t= 6.00 RMSE/L=0.0068
+     t= 8.00 RMSE/L=0.0105
+     t=10.00 RMSE/L=0.0031
+   predicted min pair sep (any pair, any time) = 4.000
+== 2026-12-09/r3/lab-c/001 [research] species=AC n=2 T=4.0 dt=0.01 samples=401 cost=1.16 events=0
+   purpose: Fast repulsive A-C head-on: A (3,5) at +1.5 x, C (7,5) at -1.5 x, sep 4, T4. Tests whether the P-0036 A-C pair law (repulsive) holds at speed 1.5, bey
+   A0-C1: init=4.008 min=1.884 at t=0.98; no contact (<0.5); end=3.19
+   P-0036 pair-summed law: RMSE/L all t=0.0078  t<=4 0.0078
+     t= 1.00 RMSE/L=0.0056
+     t= 2.00 RMSE/L=0.0052
+     t= 3.00 RMSE/L=0.0122
+     t= 4.00 RMSE/L=0.0111
+   predicted min pair sep (any pair, any time) = 2.018
+== 2026-12-10/r2/lab-c/002 [research] species=AC n=2 T=4.0 dt=0.01 samples=401 cost=1.16 events=0
+   purpose: Fast repulsive A-C, same staggered geometry as 001 (A (2,4) at +1.5 x, C (8,6) at -1.5 x), T4. Mixed-species control for 001. P-0036 predicts min sep 
+   A0-C1: init=6.329 min=2.888 at t=1.72; no contact (<0.5); end=7.78
+   P-0036 pair-summed law: RMSE/L all t=0.0051  t<=4 0.0051
+     t= 1.00 RMSE/L=0.0049
+     t= 2.00 RMSE/L=0.0055
+     t= 3.00 RMSE/L=0.0034
+     t= 4.00 RMSE/L=0.0029
+   predicted min pair sep (any pair, any time) = 3.025
+== 2026-12-10/r2/lab-c/006 [research] species=AC n=2 T=10.0 dt=0.01 samples=1001 cost=1.4 events=0
+   purpose: Fast repulsive A-C, staggered, extended to T10: as 002 with the duration raised to 10. Tests whether the speed-1.5 A-C law holds beyond T4 through wal
+   A0-C1: init=6.238 min=2.912 at t=1.69; no contact (<0.5); end=6.21
+   P-0036 pair-summed law: RMSE/L all t=0.0063  t<=4 0.0051
+     t= 1.00 RMSE/L=0.0050
+     t= 2.00 RMSE/L=0.0051
+     t= 3.00 RMSE/L=0.0081
+     t= 4.00 RMSE/L=0.0060
+     t= 6.00 RMSE/L=0.0066
+     t= 8.00 RMSE/L=0.0079
+     t=10.00 RMSE/L=0.0075
+   predicted min pair sep (any pair, any time) = 3.025
+== 2026-12-06/r2/lab-c/001 [research] species=AC n=2 T=10.0 dt=0.05 samples=201 cost=1.4 events=0
+   purpose: Round-2 research (lab-c): A-C co-moving pair, sep 3.5, speed 0.8 in y, T 10. Tracker only. Lab-c (Nullius), 2026-12-06.
+   A0-C1: init=3.508 min=3.421 at t=0.15; no contact (<0.5); end=4.87
+   P-0036 pair-summed law: RMSE/L all t=0.0055  t<=4 0.0052
+     t= 1.00 RMSE/L=0.0070
+     t= 2.00 RMSE/L=0.0049
+     t= 3.00 RMSE/L=0.0046
+     t= 4.00 RMSE/L=0.0010
+     t= 6.00 RMSE/L=0.0078
+     t= 8.00 RMSE/L=0.0055
+     t=10.00 RMSE/L=0.0048
+   predicted min pair sep (any pair, any time) = 3.500
+== 2026-12-05/r3/lab-c/002 [research] species=AC n=2 T=2.0 dt=0.01 samples=201 cost=1.08 events=0
+   purpose: Pre-registered moving-particle test (analysis/prereg_moving_2026-12-05.py): M2 A-C co-moving. Does the P-0036 at-rest pair law predict motion with ini
+   A0-C1: init=3.470 min=3.356 at t=0.13; no contact (<0.5); end=5.72
+   P-0036 pair-summed law: RMSE/L all t=0.0050  t<=4 0.0050
+     t= 1.00 RMSE/L=0.0082
+     t= 2.00 RMSE/L=0.0060
+   predicted min pair sep (any pair, any time) = 3.500
+== 2026-12-05/r3/lab-c/005 [research] species=AC n=2 T=2.0 dt=0.01 samples=201 cost=1.08 events=0
+   purpose: Pre-registered moving-particle test (analysis/prereg_moving_2026-12-05.py): M5 A-C receding. Does the P-0036 at-rest pair law predict motion with init
+   A0-C1: init=3.487 min=3.362 at t=0.01; no contact (<0.5); end=6.38
+   P-0036 pair-summed law: RMSE/L all t=0.0048  t<=4 0.0048
+     t= 1.00 RMSE/L=0.0048
+     t= 2.00 RMSE/L=0.0052
+   predicted min pair sep (any pair, any time) = 3.500

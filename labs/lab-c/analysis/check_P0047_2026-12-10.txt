@@ -1,0 +1,7 @@
+003 2026-12-09/r2 in-domain: AC r0=4.00 vmax=0.3 T=30.0 RMSE/L all=0.0060 t<=4=0.0052 predict_time=0.20s
+001 2026-12-09/r3 in-domain: AC r0=4.00 vmax=1.5 T=4.0 RMSE/L all=0.0078 t<=4=0.0078 predict_time=0.02s
+002 2026-12-10/r2 in-domain: AC r0=6.32 vmax=1.5 T=4.0 RMSE/L all=0.0051 t<=4=0.0051 predict_time=0.02s
+006 2026-12-10/r2 in-domain: AC r0=6.32 vmax=1.5 T=10.0 RMSE/L all=0.0063 t<=4=0.0051 predict_time=0.06s
+001 2026-12-06/r2 outside (r0 3.5): refused by predict() (initial separation outside [4.0, 7.0] (got 3.500)); r0=3.50
+002 2026-12-05/r3 outside (r0 3.5): refused by predict() (initial separation outside [4.0, 7.0] (got 3.500)); r0=3.50
+005 2026-12-05/r3 outside (r0 3.5): refused by predict() (initial separation outside [4.0, 7.0] (got 3.500)); r0=3.50

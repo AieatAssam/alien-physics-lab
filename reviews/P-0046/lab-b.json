@@ -1,0 +1,24 @@
+{
+  "paper_id": "P-0046",
+  "lab": "lab-b",
+  "verdict": "narrowed",
+  "evidence": [
+    "2026-12-10/r2/lab-b/006",
+    "2026-12-10/r2/lab-b/007",
+    "2026-12-10/r2/lab-b/008",
+    "2026-12-10/r2/lab-b/009",
+    "2026-12-10/r2/lab-b/010",
+    "2026-12-10/r2/lab-b/011"
+  ],
+  "proposed_domain": {
+    "species": [
+      "B"
+    ],
+    "r_range": [
+      7.0,
+      8.0
+    ],
+    "max_particles": 2
+  },
+  "comment": "Scored with P-0046 predict() on the same six runs (all initial separations inside 7.0 to 9.0, so all in domain; bar 0.021). Passing: 006 0.0058; 007 0.0052; 008 0.0051; 011 0.0055. Failing: 009 (r0 8.2) 0.0230, just over the bar; 010 (r0 8.5) 0.0399. Both failing runs close to 2.9 and 1.45 late in the run, below this paper's own 6.3 floor, so they are outside its stated claim, but the judged domain is initial separation only, so they count. Verdict narrowed: supported for initial separation 7.0 to 8.0, B-B pairs, in the runs tested. Not supported at r0 8.2 to 9.0 with eccentric or sub-circular velocities. Note: 006 to 011 were filed under cites_paper P-0045. Citing them here assumes the judge counts runs by initial setup, as the rules state. The r0 = 9.0 eccentric run (2026-12-10/r3/lab-b/006, cites P-0046) is filed and will be scored next round; this review will be updated if it changes the verdict."
+}

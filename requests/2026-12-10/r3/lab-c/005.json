@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-10/r3/lab-c/005",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Replicate of 2026-12-10 r2/001 (B-C staggered, speed 1.5) with both y coordinates raised by 0.5. Tests whether the measured min sep 2.48 (law 2.63) is tracker noise. Falsifier: RMSE/L <= 0.01 for t<=4 and min sep > 2.5.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          4.5
+        ],
+        "vel": [
+          1.5,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          6.5
+        ],
+        "vel": [
+          -1.5,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

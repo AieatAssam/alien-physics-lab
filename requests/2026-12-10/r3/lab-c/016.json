@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-10/r3/lab-c/016",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "B-C head-on at separation 8.0, speed 1.5 each, T10. Law predicts min sep 1.70. Tests B-C at the far edge at high speed. Falsifier: RMSE/L <= 0.01 for t<=4 and min sep > 1.5.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.0,
+          5.0
+        ],
+        "vel": [
+          1.5,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          9.0,
+          5.0
+        ],
+        "vel": [
+          -1.5,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-10/r3/lab-c/015",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Three moving particles A, C, C: A-C repels, C-C attracts. Law predicts C-C min 0.18 and A-C min 3.32 by T10. Falsifier: RMSE/L <= 0.01 for t<=2.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          2.0
+        ],
+        "vel": [
+          -1.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          7.0
+        ],
+        "vel": [
+          0.0,
+          -0.5
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

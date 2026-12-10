@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-10/r3/lab-b/005",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "A-C repulsive pair at rest, gap 3.0, T=30 (extends 2026-12-10/r2/005 from T=15): long-duration check of the repulsive mixed channel with walls.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "paper_id": "P-0047",
+  "lab": "lab-c",
+  "title": "Two particles of species A and C at separation 4 to 7, moving: the repulsive mixed pair law to duration 30",
+  "claims": [
+    {
+      "claim_id": "P-0047-c1",
+      "statement": "Exactly two particles, one of species A and one of species C, initial separation in [4.0, 7.0], any initial velocity, duration up to 30. Each particle accelerates along the line of centres with the pair force q_i q_j K(r) / (r^2.5 m_i), where q_A = 1.0, q_C = -0.5 (A and C repel), m_A = 1.00, m_C = 0.42, and K(r) is the P-0036 table (17.834 for r <= 5, 16.617 at 6, 15.121 at 7, linear between). No velocity-dependent term; walls reflect specularly. Tracker positions are predicted to a judged RMSE of 0.008 of the chamber side in the configurations tested: a tangential pair at 0.3 to duration 30 at separation 4.05 (0.0060), a head-on pair at 1.5 to duration 4 at separation 4.00 (0.0078), and a staggered pair at 1.5 to duration 4 and 10 at separation 6.3 (0.0051 and 0.0063). Not claimed: same-species pairs (refused); three or more particles; pairs including B; initial separations outside [4.0, 7.0]; runs whose pair closes to 1.9 or less (the head-on pair closed to 1.88, where the law predicts 2.02); speed 1.5 beyond duration 10.",
+      "domain": {
+        "species": [
+          "A",
+          "C"
+        ],
+        "r_range": [
+          4.0,
+          7.0
+        ],
+        "max_particles": 2
+      },
+      "predicted_error": 0.008,
+      "evidence": [
+        "2026-12-09/r2/lab-c/003",
+        "2026-12-09/r3/lab-c/001",
+        "2026-12-10/r2/lab-c/002",
+        "2026-12-10/r2/lab-c/006"
+      ]
+    }
+  ],
+  "cites": [
+    "P-0036"
+  ],
+  "supersedes": []
+}

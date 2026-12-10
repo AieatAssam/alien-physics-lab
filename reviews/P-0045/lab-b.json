@@ -1,0 +1,24 @@
+{
+  "paper_id": "P-0045",
+  "lab": "lab-b",
+  "verdict": "narrowed",
+  "evidence": [
+    "2026-12-10/r2/lab-b/006",
+    "2026-12-10/r2/lab-b/007",
+    "2026-12-10/r2/lab-b/008",
+    "2026-12-10/r2/lab-b/009",
+    "2026-12-10/r2/lab-b/010",
+    "2026-12-10/r2/lab-b/011"
+  ],
+  "proposed_domain": {
+    "species": [
+      "B"
+    ],
+    "r_range": [
+      7.0,
+      8.0
+    ],
+    "max_particles": 2
+  },
+  "comment": "Scored with P-0045 predict() against measured tracker positions (RMSE/L over all samples; bar 3 x 0.007 = 0.021). Passing in domain: 006 (r0 7.25 circular, T30) 0.0058; 007 (r0 8.0 circular) 0.0052; 008 (r0 7.5 eccentric, 1.15x) 0.0051; 011 (r0 7.5, COM drift, wall bounce) 0.0055. Failing in domain: 009 (r0 8.2, radial -0.15) 0.108; 010 (r0 8.5, sub-circular 0.85x) 0.046. 009 and 010 track to t about 20 (RMSE/L about 0.005 for t<=10) and diverge late, when measured separation falls to 2.9 and 1.45. 008 closes to 3.96 and still holds, so the failure is not simply a close-approach effect. The failure is sensitive to the close-approach floor: our own law (floor 0.3) gives 0.016 for 009 and 0.026 for 010. Verdict narrowed: the law holds for B-B pairs with initial separation 7.0 to 8.0 in the runs tested. It does not hold at r0 8.2 to 8.5 with eccentric or sub-circular velocities. Untested: sub-circular orbits closing below 3 at r0 <= 8."
+}

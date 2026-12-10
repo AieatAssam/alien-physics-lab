@@ -1,0 +1,16 @@
+R001 A-C head-on r0 5 speed1.5 T10: r0=[5.0] inbox=True | A0-C1 min=2.17
+R002 A-C receding r0 4 speed1.5 T10: r0=[4.0] inbox=True | A0-C1 min=2.02
+R003 A-C staggered speed1.5 T30: r0=[6.32] inbox=True | A0-C1 min=3.03
+R004 A-C rest r0 5 T30: r0=[5.0] inbox=True | A0-C1 min=5.00
+R005 B-C staggered replicate y+0.5 T4: r0=[6.32] inbox=True | B0-C1 min=2.63
+R006 B-C staggered T10: r0=[6.32] inbox=True | B0-C1 min=2.63
+R007 A,B,C triple T10: r0=[6.0, 5.83, 5.83] inbox=True | A0-C1 min=3.37; A0-B2 min=0.11; C1-B2 min=2.24
+R008 A,B,C,C quad T10: r0=[7.0, 7.0, 9.9, 9.9, 7.0, 7.0] inbox=True | A0-B1 min=0.20; A0-C2 min=3.93; A0-C3 min=4.53; B1-C2 min=5.19; B1-C3 min=5.26; C2-C3 min=0.06
+R009 A,B,C,C quad T30: r0=[7.0, 7.0, 9.9, 9.9, 7.0, 7.0] inbox=True | A0-B1 min=0.03; A0-C2 min=3.93; A0-C3 min=3.73; B1-C2 min=4.62; B1-C3 min=3.95; C2-C3 min=0.06
+R010 A-C head-on r0 6.9 speed1.5 T10: r0=[6.9] inbox=True | A0-C1 min=2.33
+R011 A-C tangential r0 4 speed1.5 T10: r0=[4.0] inbox=True | A0-C1 min=4.00
+R012 A-C head-on r0 3.5 speed1.5 T4: r0=[3.5] inbox=True | A0-C1 min=1.92
+R013 A-A staggered speed1.5 T10: r0=[6.32] inbox=True | A0-A1 min=0.52
+R014 C-C staggered speed1.5 T10: r0=[6.32] inbox=True | C0-C1 min=1.02
+R015 A,C,C triple T10: r0=[6.0, 5.83, 5.83] inbox=True | A0-C1 min=3.32; A0-C2 min=4.90; C1-C2 min=0.18
+R016 B-C head-on r0 8 speed1.5 T10: r0=[8.0] inbox=True | B0-C1 min=1.70

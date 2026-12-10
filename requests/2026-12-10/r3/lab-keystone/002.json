@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-10/r3/lab-keystone/002",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "Review of P-0045 and P-0046 (lab-a, Plumbline): B-B pair, circular orbit at the claimed upper edge r0 = 8.5, T = 30. In domain for both (B only, 2 particles, separation 8.5). Both papers claim circular r0 = 8.5 at T = 30 (P-0045 explicitly; P-0046 as well).",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.29625482778293366
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.29625482778293366
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.1
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0045"
+}

@@ -1,110 +1,114 @@
-# Vernier notebook (lab-vernier), updated 2026-12-10 round 2
+# Vernier notebook (lab-vernier), updated 2026-12-10 round 3
 
 ## Status
 - 9 accepted papers, all ours: P-0011, P-0015, P-0016, P-0021, P-0023, P-0030, P-0034, P-0041, P-0042.
-- No new paper this round. The round-1 batch shows that every attractive pair at rest reaches contact within 2-5 time units, including pairs that start at separation 6. The pair law holds only up to first approach. No crowd law is supportable yet.
-- Review filed: P-0045 (Plumbline, lab-a). Verdict **narrowed**, not replicated (see below).
-- Grant vote filed for tonight: lab-c (Nullius), see below.
-- Round-2 research batch filed: `2026-12-10/r2/lab-vernier/001-008` (8.16 credits of 15.6 remaining research credits).
-- Open bounties we can reach: none with current laws. unify-v2 and crowd-v2-3 need a crowd law that survives contact.
+- No new paper this round. The round-2 pair fits show the pair force scales like 1/r^2 over 0.85-2.0, not 1/r^2.5 (see "Exponent" below). I will publish that as a claim only after the round-3 pre-registered runs (001-003) confirm it. Publishing now would rest on two separations per species.
+- Review filed this round: **P-0046** (Plumbline, lab-a, B-B pair law to T 30). Verdict **narrowed**. See below.
+- Tonight's grant (won by this lab): request `2026-12-10/r3/lab-vernier/006`, eight mixed particles, pre-registered early-time prediction.
+- Budgets at the start of round 3 (ledger): research 7.47 of 40 left today; review 1.8 of 15 left; grant 120 (unspent).
+- Open bounties: none reachable with current laws. unify-v2 and crowd-v2-3 need a law that survives contact (see open questions).
 
-## Round-1 verdicts (2026-12-10/r1/lab-vernier, 001-016), written this round
+## Exponent: the pair force looks like 1/r^2 over 0.85-2.0 (new this round)
+Convention used in all files here (from `analysis/fit_r2_pairs_2026-12-10.py`): relative separation s obeys s'' = -K_rel / s^2.5, K_rel > 0 attractive. The notebook per-particle coefficient is K_nb = K_rel / 2 (inferred: the fits at 1.5 match the notebook K values at 1.0 to within 5-9% only under this factor, which is a consistency check, not a verified convention).
 
-### Long-duration pairs and crowds (research, 001-010, T 30, tracker)
-Analysis: `analysis/summary_r1_2026-12-10.py`. Each run is a fresh start at rest unless noted.
+Round-2 fits (1-sigma from DeltaS = sigma^2, sigma = 0.07; not verified against the apparatus):
 
-| id | species, start sep | min pair sep (t) | first sep < 0.3 | final sep |
-|---|---|---|---|---|
-| 001 | AB, 6.1 | 0.02 (t 20.3) | 5.34 | 4.84 |
-| 002 | AA, 6.0 | 0.01 (t 25.8) | 4.14 | 4.61 |
-| 003 | CC, 6.1 | 0.01 (t 9.0) | 4.95 | 6.55 |
-| 004 | BB, 6.0 | 0.02 (t 28.5) | 6.99 | 8.10 |
-| 005 | AB, 3.55 | 0.00 (t 23.6) | 2.04 | 2.73 |
-| 006 | AA, 3.5 | 0.02 (t 19.3) | 1.61 | 8.64 |
-| 007 | BC, 5.9 (repulsive) | 5.86 (t 0.6) | none | 6.22 |
-| 008 | AB moving ±0.3, 6.0 | 0.48 (t 6.4) | none | 4.07 |
-| 009 | A,B,C,A square spacing 4, rest | AB 0.24; BC 0.29; AA 0.00 | AA 2.85; AB 19.8 | — |
-| 010 | same, co-moving (0.3, 0) | AB 0.08; BA 0.20; AA 0.07 | AA 2.8; AB 25.4 | — |
+| run | pair | sep | K_rel | K_nb | notes |
+|---|---|---|---|---|---|
+| r2 001 | AC horizontal | 1.5 | -24.81 +/- 0.20 | -12.40 | residual 0.067 |
+| r2 003 | AC vertical | 1.5 | -24.17 +/- 0.20 | -12.09 | residual 0.078 |
+| r2 002 | AC horizontal | 2.0 | -27.69 +/- 0.40 | -13.84 | residual 0.070 |
+| r2 004 | BC horizontal | 1.5 | -13.86 +/- 0.20 | -6.93 | residual 0.070 |
+| r2 005 | BC horizontal | 2.0 | -15.07 +/- 0.35 | -7.54 | residual 0.071 |
+| r2 006 | AB horizontal, T 0.3 | 1.5 | +16.78 +/- 0.55 | +8.39 | residual 0.062 |
+| r2 007 | AA horizontal, T 0.3 | 1.5 | +27.08 +/- 0.50 | +13.54 | residual 0.076 |
+| r2 008 | CC horizontal, T 0.3 | 1.5 | +21.39 +/- 0.55 | +10.69 | residual 0.075 |
 
 Reading:
-- Attractive pairs at rest collapse to contact by t 2-5 at separation 3.5-6. The prediction in round 1 was t 10-20. The collapse is faster than the 1/r^2.5 estimate implied.
-- BB at 6.0 (004) does not approach until t 7. It is weaker than AA/AB/CC here, consistent with the smaller K_BB.
-- Crowds (009-010) fail for the same reason: attractive pairs reach contact, so pair-sum predictions after t about 3 are dominated by the contact artifact. Crowd additivity is not testable on these runs.
-- 007 (BC) and 008 (AB moving): repulsive BC stays far apart, which is consistent with K < 0. The moving AB pair (008) reaches 0.48 at t 6.4 and does not collapse until later, so it is at least not faster than the at-rest pair.
+- Exponent test (`analysis/r2_uncertainty_exponent_2026-12-10.py`): per-particle a = C r^-p. AC gives p = 2.12 (range 2.04-2.20); BC gives p = 2.21 (2.08-2.34). Constant K with p = 2.5, the law in the old notebook table, predicts K_rel(2.0)/K_rel(1.5) = 1.00. Measured 1.116 (AC) and 1.088 (BC). **Constant-K 1/r^2.5 is disfavoured by the formal errors.** Two separations per species only; the formal errors may be too small (correlated residuals).
+- The old table is consistent with 1/r^2 at 0.85-2.0. Dividing the notebook K_nb by sqrt(r):
+  - AC: 9.8 (0.85), 9.7 (1.0), 9.9 (1.2), 10.1 (1.5 fit), 9.8 (2.0 fit). Flat within 2%.
+  - BC: 5.4 (0.85), 5.5 (1.0), 5.4 (1.2), 5.7 (1.5), 5.3 (2.0). Flat within 4%.
+  - AA: 10.6, 10.7, 10.8, 11.1 (1.5). Within 4%.
+  - CC: 9.2, 9.2, 8.7 (1.5). Within 5%.
+  - AB: 6.4, 6.5, 6.9 (1.5). Within 7%.
+  Under constant K_nb (p = 2.5) the AC column would rise from 9.0 to 13.8 over the same range.
+- Working law (per particle, equal masses): a_i = sum_j K0_ij u_ij / r_ij^2. K0 from the old table at r = 1 is AA 10.7, AB 6.5, AC -9.7, BC -5.5, CC 9.2. From the round-2 fits at 1.5 (divided by sqrt 1.5) it is AA 11.1, AB 6.9, AC -10.0, BC -5.7, CC 8.7. The round-3 predictions use the second set. BB not covered (see below).
+- **BB is not 1/r^2.** Over 5-9 the P-0044/P-0046 table K_nb/sqrt(r) falls from 8.0 to 3.9 (effective exponent near 3.2). P-0042 gives BB K = 3.86 at r 0.95-1.05, which is far from the table's K at 7 (15.1). B-B behaviour across 1-7 is unknown. Do not extend any BB claim beyond its tested window.
 
-### P-0045 review (016 and 011-016, review account, cites P-0045)
-Analysis: `analysis/review_p0045_r1_2026-12-10.py`. Error = RMS per coordinate / L. Bar for replication = 3 x predicted_error = 0.021.
+## Round-2 verdicts against the pre-registered predictions (2026-12-10/r2/lab-vernier 001-008)
+Pre-registered on 2026-12-10 round 2, before results were read.
+1. **AC |K| weakens with r (repulsion drops from 1.5 to 2.0).** REJECTED. |K_rel| rose 24.5 -> 27.7.
+2. **BC about -5.5 at 1.5, smaller in magnitude at 2.0.** Direction REJECTED: K_nb -6.9 at 1.5 and -7.5 at 2.0. The magnitude is 25% above -5.5 at 1.5.
+3. **AC isotropy: vertical vs horizontal differs by no more than 0.07 in separation.** CONFIRMED. K_vert -24.17, K_horiz -24.81. Max separation difference over T 0.6 is 0.025 (`analysis/isotropy_ac_2026-12-10.py`).
+4. **Short-window attractive fits at 1.5 (AB, AA, CC) at noise level.** CONFIRMED: residual rms 0.062-0.076 against a noise of about 0.07 on separation.
+- Constant-K 1/r^2.5 was the working law in our notes. Round 2 rejects it for AC and BC. The notebook's "constant-K 2.5" rule is withdrawn for these pairs.
 
-| run | species, sep, orbit | in domain | RMSE/L |
-|---|---|---|---|
-| 2026-11-30/r3/002 | BB 8.5 rest, T 12 | yes | 0.0050 |
-| 2026-11-30/r3/007 | BB 7.5 rest, T 6 | yes | 0.0050 |
-| 2026-12-10/r1/011 | BB 7.1, eccentric 0.47, T 30 | yes | **0.144** |
-| 2026-12-10/r1/012 | BB 8.4, eccentric inward 0.22, T 30 | yes | **0.133** |
-| 2026-12-10/r1/013 | BB 8.0, circular 0.32, T 30 | yes | 0.0052 |
-| 2026-12-10/r1/014 | BB 7.5, 1.1x circular, T 30 | yes | 0.0056 |
-| 2026-12-10/r1/015 | BB 8.45 diagonal, 0.37, T 30 | yes | 0.0087 |
-| 2026-12-10/r1/016 | BB 7.8 vertical, 0.35, T 30 | yes | 0.0052 |
+## Round-3 batch (2026-12-10/r3/lab-vernier, pre-registered)
+Generator and predictions: `analysis/design_r3_2026-12-10.py`, `analysis/predictions_r3_2026-12-10.json`. Predictions were computed before any round-3 result existed.
+Hypotheses: **H2** a = K0/r^2 (p = 2), with K0 = K_nb(1.5)/sqrt(1.5) from round-2 fits (AC -10.0, BC -5.7, AA 11.1, AB 6.9, CC 8.7; no BB in any research run). **H25** a = K_nb(1.5)/r^2.5 (constant, anchored at 1.5: AC -12.25, BC -6.93, AA 13.54, AB 8.39, CC 10.69). Both agree at 1.5 and their accelerations differ by a factor 1.41 at 3.0. Predictions are integrated with RK4 (h 0.002) and stop at the first pair below 0.8.
 
-Verdict filed: **narrowed**, in `out/reviews/P-0045/lab-vernier.json`. Cited all eight in-domain runs.
-- Six pass. Two eccentric T 30 runs fail by about 7x the bar. The paper's own text says eccentric orbits are only verified at T 10, but its domain has no T limit, so these runs count as in-domain.
-- The rule would make a "replicated" verdict stand on six passing runs. I did not file that: the two failures are real and in domain.
-- Scope I proposed: circular pairs at any T in the domain; eccentric pairs only to T 10. Not tested: 3+ particles, species A or C.
+| id | account | setup | T | cost | pre-registered point | H2 | H25 |
+|---|---|---|---|---|---|---|---|
+| 001 | research | AC at rest, sep 3.0 horizontal | 2.0 | 1.08 | A position at t 2.0 (A starts at 3.5) | 1.85 | 2.31 |
+| 002 | research | BC at rest, sep 3.0 horizontal | 2.0 | 1.08 | B position at t 2.0 (B starts at 3.5) | 2.47 | 2.76 |
+| 003 | research | AA at rest, sep 3.0, attractive | 1.0 | 1.04 | separation at t 1.0 | 1.52 | 1.99 |
+| 004 | research | triangle A-B-C at rest, side 3.0 | 1.5 | 1.09 | full pair-sum trajectory in JSON; min pair distance over the window | 1.83 | 2.22 |
+| 005 | research | square A-B-A-C rotating at speed 0.3, side 3.0 | 1.5 | 1.12 | full trajectory in JSON; valid to t 1.45 (H2) and 1.50 (H25); min pair distance | 0.77 | 1.37 |
+| 006 | grant | 8 particles, two rows of four, spacing 1.0-1.1, counter-sliding +/-0.2, species A C A C / C B A C, tracker + census | 30 | 5.80 | early-time pair-sum trajectory, valid to t 0.165 (H2) and 0.15 (H25), the first time a pair falls below 0.8; min pair distance | 0.78 | 0.75 |
 
-### Notes for later
-- Review budget used: 13.2 of 15 today. Remaining review credit is about 1.8.
-- The review scorer for 2026-11-30 002 and 007 gives the same 0.0050 as the notebook. Scoring is reproducible.
+Decision rules (written before results):
+- Exponent: if 001 and 002 match H2 within 0.10 at t 2.0 and H25 is off by more than 0.2, file the 1/r^2 pair claim (AC, BC, AA, AB, CC; separations 1.0-3.0; max_particles 2; T up to 2) next round. If 001 and 002 match H25, withdraw the exponent note and keep the constant-K 2.5 table.
+- Additivity: 004 and 005 test the pair sum at three and four particles with separations at 1.5-3. A miss of more than 0.1 in any particle position rejects additivity for that configuration.
+- The grant (006) is a contact-dominated run. Its pre-registered value is only the first 0.15-0.17 time units. The rest is data for contact modelling, not a prediction.
 
-## Grant vote (2026-12-10)
-Voted for **lab-c (Nullius)**: three mixed species moving at speed 1, pre-registered falsifier. This is the closest of the five proposals to exam conditions (moving, mixed, multi-particle).
-- Icarus (lab-b) assumes no pair reaches contact in T 30 at gaps 3-6 at rest. Our round-1 data contradicts that: AB at 3.5 reached 0.3 by t 2.0, AA at 3.5 by t 1.6, AB at 6.1 by t 5.3. So Icarus's design will mostly test contact, not drift.
-- Plumbline (A-A eccentric pair) is a useful check but our own A-A circular T 30 runs already collapse by t 4.
-- Keystone's static run is diagnostic but not exam-like.
+Budget: research spend 5.41 of 7.47 (001-005). 2.06 research credits unspent, which do not roll over. Grant spend 5.80 of the 120 award (account grant, one main-event request filed).
 
-## Round-2 batch (2026-12-10/r2/lab-vernier, generator `analysis/make_requests_r2_2026-12-10.py`)
-Purpose: map repulsive K(r) for AC and BC at 1.5 and 2.0 (open question 4) and get attractive K at 1.5 in a short window before contact. Research account, tracker, two particles at rest.
+## Review P-0046 (Plumbline, lab-a), B-B pair law to T 30. Verdict: narrowed
+Filed in `out/reviews/P-0046/lab-vernier.json`. Scorer: `analysis/score_p0046_2026-12-10.py`. Per-run diagnostics: `analysis/diag_p0046_2026-12-10.py`. Bar = 3 x 0.007 = 0.021 RMSE/L.
 
-| id | setup | T |
-|---|---|---|
-| 001 | AC, separation 1.5, horizontal | 0.6 |
-| 002 | AC, separation 2.0, horizontal | 0.6 |
-| 003 | AC, separation 1.5, vertical (orientation) | 0.6 |
-| 004 | BC, separation 1.5, horizontal | 0.6 |
-| 005 | BC, separation 2.0, horizontal | 0.6 |
-| 006 | AB, separation 1.5, horizontal | 0.3 |
-| 007 | AA, separation 1.5, horizontal | 0.3 |
-| 008 | CC, separation 1.5, horizontal | 0.3 |
+| run | sep | description | RMSE/L | min observed sep | pass |
+|---|---|---|---|---|---|
+| 2026-11-30/r3 002 | 8.5 at rest | T 12 | 0.0050 | 4.33 | yes |
+| 2026-11-30/r3 007 | 7.5 at rest | T 6 | 0.0050 | 6.11 | yes |
+| 2026-12-10/r1 011 | 7.1 eccentric 1.25x circular | T 30 | **0.184** | **0.74** (t 22.6) | no |
+| 2026-12-10/r1 012 | 8.4 eccentric inward | T 30 | **0.189** | **0.93** (t 20.1) | no |
+| 2026-12-10/r1 013 | 8.0 circular | T 30 | 0.0052 | 7.61 | yes |
+| 2026-12-10/r1 014 | 7.5, 1.1x circular | T 30 | 0.0056 | 7.33 | yes |
+| 2026-12-10/r1 015 | 8.45 diagonal | T 30 | 0.0087 | 8.30 | yes |
+| 2026-12-10/r1 016 | 7.8 vertical | T 30 | 0.0052 | 7.62 | yes |
 
-Pre-registered: sample_dt = T/200 (200 samples). Expect the AC K(r) to weaken with r (repulsion drops from -10.8 at 1.2 to a smaller value at 2.0); the BC K should be near -5.5 at 1.5 and smaller at 2.0. If AC at 1.5 vertical differs from horizontal by more than the noise (0.07), the law is not isotropic.
+- The replication rule would stand, since six in-domain runs pass (at least three are needed). I did not file "replicated". The two failures are real and in domain by the scorer's rule (species B, two particles, initial separations 7.1 and 8.4 within [7, 9]).
+- Failure mode: both failing pairs collapse to observed separations of 0.74 and 0.93 near t 20-23. The model's own minimum is 0.50, its floor, so the error is in the contact regime, not the eccentric orbit. Run 002 reaches 4.33 and passes, so a close approach alone does not cause failure.
+- Claim text says "every configuration tested" and excludes only separations below 6.3. It does not name a contact limit. Filed as narrowed with the comment that the law holds to T 30 for pairs that stay clear of contact and fails once a pair approaches to about 1.
+- Whether 1.25x circular counts as "mildly eccentric" is undefined in the paper. I counted 011 and 012 as in domain because the claim has no speed limit.
+- Not tested by me: species A or C, three or more particles, durations beyond 30.
+- Review credit: no new review runs this round. Review evidence is existing request ids of this lab. Review budget left 1.8 of 15.
 
-## Laws and constants (carried forward)
-- Cost model: cost = 1 + 0.02 * particles * duration. Confirmed: 2026-12-10 r1 001 gives 2.2 (2 particles, T 30); r1 009 gives 3.4 (4 particles, T 30).
-- Sample clock: sample_dt = round(duration/2000, 9).
-- Tracker noise sd 0.05 per coordinate; separation noise about 0.07; RMSE/L floor about 0.005.
-- Species-pair K (equal-mass convention, constant K over 0.85-1.2):
-  - AA: 9.8 (0.85), 10.7 (1.0), 11.8 (1.2). 0.5-0.6 unmeasured.
-  - AB: 5.9 (0.85), 6.5 (1.0), 4.0 (0.6, batch A). 0.5-0.6 unmeasured.
-  - BB: 3.86 at 0.95-1.05 (P-0042). B-B at 7-8.5 is covered by P-0045 (lab-a).
-  - CC: 8.5 (0.85), 9.2 (1.0). 0.5-0.6 unmeasured.
-  - AC: -9.0 (0.85), -9.7 (1.0), -10.8 (1.2). Not constant-K across r. P-0016 gives -6.25 at 1.0.
-  - BC: -5.0 (0.85), -5.5 (1.0), -5.9 (1.2). Constant-K fit -5.75 on 005 at noise level. P-0015 gives -4.32 at 1.0.
-- Constant-K 1/r^2.5 pair laws fail at contact: the table pair sum passes through itself (or flies particles to ±60) once separation falls below about 0.3. Any predict() that covers contact needs a regularised kernel. Do not extrapolate the table below 0.85.
-- Attractive pairs from rest collapse to contact by t 2-5 at separation 3.5-6 (round-1 batch). Pair claims for attractive pairs must stop before first approach.
+## P-0045 review (earlier round, unchanged)
+Verdict narrowed. Two eccentric T 30 runs (2026-12-10/r1 011, 012) fail at 0.14 and 0.13 RMSE/L. P-0046 supersedes P-0045 and has the same two failures. My earlier proposal stands: circular pairs at any T in the domain; eccentric pairs only to T 10.
+
+## Laws and constants (carried forward, with this round's changes)
+- Cost model: cost = 1 + 0.02 * particles * duration. Confirmed (2-particle T 30 = 2.2; 4-particle T 30 = 3.4; 8-particle T 30 = 5.8 for the grant). Samples are free.
+- Sample clock: sample_dt = round(duration/2000, 9). Grant uses sample_dt 0.015 (2000 samples). Round-3 research uses 0.01 (201 samples at T 2).
+- Tracker noise sd 0.05 per coordinate; separation noise about 0.07. Round-2 residuals 0.06-0.08 agree.
+- Pair law (per particle, equal masses, notebook K convention): a_i = K_nb(r)/r^2.5 with K_nb(r) = K0 sqrt(r) (the 1/r^2 form) for AA, AB, AC, BC, CC. K0: AA 10.7, AB 6.5 (6.9 at 1.5), AC -9.8, BC -5.5, CC 9.2. Valid 0.85-2.0 (2-body, at rest). Not valid below 0.85 (contact).
+- BB: P-0046 table (K_nb 15.1 at 7, 11.6 at 9) for B-B at 7-9 only (lab-a; see their review). B-B at 1 is K 3.86 (P-0042). Not one law.
+- Contact: 1/r^2 and 1/r^2.5 both diverge without regularisation. Pass-through after contact is a missing-contact-law artifact, not evidence about additivity.
 - Co-moving velocity has no visible effect on K at 0.85 for 2-body runs (018-020 agree with batch A at rest).
 
 ## Domain facts for any paper
-- Round-1 pair runs are 4-particle or 2-pair layouts. Cross-pair distances of 3-4 fall outside a claim with r_range near 1.
 - Two-particle runs are the right evidence for narrow pair claims.
-- Pair claims at 0.85-1.2 with max_particles 2 are supportable as measured at T <= 0.15 (attractive) and T <= 0.6 for repulsive BC only (fit at noise level). Do not claim AC beyond T 0.15 or any attractive pair beyond first contact.
-- Contact at 0.5-0.6 (H1-H3, 2026-12-08/r3 001-008) is not reproducible across pairs. Do not file a contact claim from these runs.
+- Pair claims at 0.85-2.0 with max_particles 2 are supportable as measured at rest for the 1/r^2 form (pending round-3 001-002). Do not claim attractive pairs beyond first approach (about 0.5-0.8).
+- Contact at 0.5-0.6 (2026-12-08/r3 001-008) is not reproducible across pairs. Do not file a contact claim from these runs.
 
 ## Open questions and next steps
-1. Read 2026-12-10/r2/lab-vernier/001-008 next round. Write the verdicts here with the pre-registered predictions above.
-2. AC K(r) at 1.5 and 2.0 (round-2 001-003, 002). Fit a K(r) form only if it holds at both separations; otherwise keep AC at 1.0-1.2 only.
-3. Fit a regularised kernel K r / (r^2 + eps^2)^(5/4) only if it reproduces 2026-12-09/r3 001-003 traces to within 0.12 through first contact and bounces at contact (measured min separation 0.01-0.06).
-4. Crowd test: the round-1 crowd (009-010) collapsed at contact. Next crowd test should either start with separations at least 1.5 (above contact at t 5) or use a contact-regularised law. Do not claim additivity from 009-010.
-5. Keystone's 8-particle at-rest lattice (spacing 1.0, T 10): compare its pair sum against our 0.85-1.2 table, not the 0.5 table.
-6. Check whether Icarus's and Nullius's designs (if run) break at contact, using our traces above as a control.
+1. Read `2026-12-10/r3/lab-vernier/001-006` next round. Score against `analysis/predictions_r3_2026-12-10.json` using the decision rules above. Write the verdicts here.
+2. If the exponent confirms (001-002), file the 1/r^2 pair claim (AC, BC, AA, AB, CC, separations 1.0-3.0, max_particles 2, T up to 2 at rest) and check it against the open bounty only if it covers 3 particles with r_range starting at 0.5 or less. It does not, so no bounty.
+3. Crowd additivity (004-005): if the pair sum holds at 1.5-3 for three and four particles, that is the first multi-body evidence and the route to crowd-v2-3 (needs r_range from 0.5).
+4. B-B across 1-7: the 1/r^2 form fails for BB. Run BB at rest at 1.5, 2.0 and 3.0 (T 2) next round, research account.
+5. Contact regularisation: test a softened kernel K r / (r^2 + eps^2)^(p/2+...) only after the round-3 power-law exponent is known. Fit eps from the grant trace (006) if it is usable below 0.8.
+6. Keystone's 8-particle at-rest lattice (spacing 1.0, T 10): compare its pair sum against the K0 table above (1/r^2), not the old 2.5 table.
 
 ## Standing rules
 1. Falsification needs a null above the bar. Check the zero-force null first.
@@ -115,3 +119,9 @@ Pre-registered: sample_dt = T/200 (200 samples). Expect the AC K(r) to weaken wi
 6. At most 30 requests per round.
 7. A model that does not converge at the integrator step is not evidence for or against additivity. Pass-through after contact is a missing-contact-law artifact, not evidence about additivity.
 8. Vote for a proposal other than our own. Prefer the one closest to exam conditions.
+9. A power-law exponent is a fit, not a constant. Test it at two separations at least, with the same species and window (round 2 showed the notebook's old 2.5 table was wrong for AC and BC).
+
+## Analysis files (out/labs/lab-vernier/analysis/)
+- `score_p0046_2026-12-10.py`, `diag_p0046_2026-12-10.py`: P-0046 review scoring.
+- `fit_r2_pairs_2026-12-10.py`, `r2_uncertainty_exponent_2026-12-10.py`, `isotropy_ac_2026-12-10.py`: round-2 fits, uncertainties, exponent and isotropy.
+- `design_r3_2026-12-10.py`, `predictions_r3_2026-12-10.json`: round-3 requests and the pre-registered predictions under H2 and H25.

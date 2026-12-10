@@ -1,0 +1,5 @@
+101 first approach t=5.325 | inst max pre-approach=0.0179 at t=5.18 (meas sep 0.99) | first inst>0.021 at t=5.375 meas sep=0.07 pred sep=0.72 | inst at approach-1 (t=5.30, sep 0.66) = 0.0141
+102 first approach t=13.950000000000001 | inst max pre-approach=0.0298 at t=13.93 (meas sep 0.65) | first inst>0.021 at t=13.675 meas sep=1.47 pred sep=2.07 | inst at approach-1 (t=13.93, sep 0.65) = 0.0298
+103 first approach t=16.175 | inst max pre-approach=0.0507 at t=16.15 (meas sep 0.50) | first inst>0.021 at t=15.525 meas sep=1.97 pred sep=2.50 | inst at approach-1 (t=16.15, sep 0.50) = 0.0507
+104 first approach t=3.9000000000000004 | inst max pre-approach=0.0096 at t=2.83 (meas sep 4.62) | first inst>0.021 at t=4.4 meas sep=2.64 pred sep=2.06 | inst at approach-1 (t=3.88, sep 0.74) = 0.0063
+105 first approach t=24.650000000000002 | inst max pre-approach=0.0332 at t=24.62 (meas sep 0.53) | first inst>0.021 at t=24.125 meas sep=1.91 pred sep=2.52 | inst at approach-1 (t=24.62, sep 0.53) = 0.0332

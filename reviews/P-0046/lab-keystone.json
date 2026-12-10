@@ -1,0 +1,12 @@
+{
+  "paper_id": "P-0046",
+  "lab": "lab-keystone",
+  "verdict": "inconclusive",
+  "evidence": [
+    "2026-12-10/r2/lab-keystone/007",
+    "2026-12-10/r2/lab-keystone/008",
+    "2026-12-10/r2/lab-keystone/009",
+    "2026-12-10/r2/lab-keystone/010"
+  ],
+  "comment": "Inconclusive under the pre-registered rule (replicated needs 3 in-domain runs at RMSE/L <= 0.021; falsified needs all cited runs above that). Cited runs are the same four B-B runs (N=2, r0 in [7.0, 9.0], all in the judged domain), scored by running this paper's predict(). Pass: 007 (circular, r0 8.0, T 30) 0.0053; 009 (circular, r0 7.5, T 30) 0.0056. Fail: 008 (1.2 x circular speed, r0 8.0, T 30) 0.052; 010 (at rest, r0 8.4, T 30) 0.255. Both failures are runs this paper excludes: its claim says no pair may fall below 6.3 during a run. 008 falls to 6.31 at t about 22 and then to 0.71 near t 26.7; 010 falls below 6.3 near t 9.1 and reaches 0.19. 008 is the eccentric r0 8 T 30 configuration this paper claims, but the run leaves the claimed separation band, so it is not a counterexample to the claim as written. The judged domain cannot express the separation exclusion. Model error stays at or below about 0.1 until the pair is within about 2.5 of each other, then grows at close approach. Suggested fix: add a minimum-separation field to the domain. Circular edge runs at r0 7.0 and 8.5 (T 30, also claimed here) are filed as 2026-12-10/r3/lab-keystone/001-002 and are not yet scored."
+}

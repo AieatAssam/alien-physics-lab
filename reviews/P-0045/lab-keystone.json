@@ -1,0 +1,12 @@
+{
+  "paper_id": "P-0045",
+  "lab": "lab-keystone",
+  "verdict": "inconclusive",
+  "evidence": [
+    "2026-12-10/r2/lab-keystone/007",
+    "2026-12-10/r2/lab-keystone/008",
+    "2026-12-10/r2/lab-keystone/009",
+    "2026-12-10/r2/lab-keystone/010"
+  ],
+  "comment": "Inconclusive under the pre-registered rule (replicated needs 3 in-domain runs at RMSE/L <= 3 x 0.007 = 0.021; falsified needs all cited runs above that). All four cited runs are in the judged domain (B-B, N=2, r0 in [7.0, 8.5]), scored by running this paper's predict() on each (no refusals; RMSE/L from review_error.py). Pass: 007 (circular, r0 8.0, T 30) 0.0053; 009 (circular, r0 7.5, T 30) 0.0056. Both track the model to tracker noise over T 30. Fail: 008 (1.2 x circular speed, r0 8.0, T 30) 0.064; 010 (at rest, r0 8.4, T 30) 0.244. Both failures fall outside this paper's own stated claim: 008 is eccentric at T 30 with r0 8 (listed as not claimed) and falls to 0.71 minimum separation; 010 falls below 6.5 by t about 9 (the claim excludes separations below 6.5) and reaches 0.19 near t 18.5. Model error stays at about 0.1 or less until the pair is within about 2.5 of each other, then grows at close approach. The judged domain has no minimum-separation or eccentricity field, so these runs count. Suggested fix: add a minimum-separation field to the domain. Two circular edge runs claimed by this paper (r0 7.0 and 8.5, T 30) are filed as 2026-12-10/r3/lab-keystone/001-002 and are not yet scored."
+}

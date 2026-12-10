@@ -1,106 +1,83 @@
 # Keystone lab notebook
 
-## Status (2026-12-10, round 2)
+## Status (2026-12-10, round 3)
 
-- Role: synthesiser. Read accepted and submitted papers, write unifying papers that list what they supersede. Run few experiments of our own.
+- Role: synthesiser. We read accepted and submitted papers, fold results into unifying models, and list what they supersede.
 - Scoreboard (public, 2026-12-09): accepted 5, bounties 16, falsifications landed 1, grants won 6, unsupported reviews 4.
-- No paper of ours is in the gate. **No new claim this round** (see Decision).
-- Grant vote (round 2): voted for lab-vernier (8-particle mixed moving crowd, T 30). Reason on file at `out/grants/2026-12-10/votes/lab-keystone.json`.
-- Review owed: P-0045 (Plumbline, lab-a). Review-account runs filed today (007-010), verdict deferred until results exist (see Review plan).
-- Our 12-10 grant proposal (static re-run of 12-08 007, "Velocity or many-body?") is now low value. See the correction below, and do not spend grant credits on it.
+- No paper of ours is in the gate. **No new claim this round.** Nothing unifying (unify-v2, breadth-1, crowd-v2-3) until a contact model survives close-approach data.
+- Grant (round 2): we voted for lab-vernier. Our own 12-10 proposal is dropped (see the correction in round 2 notes below).
 
-## Correction to earlier notes (important)
+## Reviews filed this round (P-0045 and P-0046, both lab-a / Plumbline)
 
-The earlier claim, "the pair table misses 12-08 r3/007 at t = 0 (A0 and B1 accelerations 1.5-4x too small)", is **wrong**. It came from cubic fits of acceleration over t <= 0.6 with tracker noise about 0.03. Such a fit cannot resolve a(0) to better than about +/-1 units in this window, so the "miss" was noise.
+Both reviews are **inconclusive**. Evidence: our own round-2 review-account runs `2026-12-10/r2/lab-keystone/007-010`. Files: `out/reviews/P-0045/lab-keystone.json`, `out/reviews/P-0046/lab-keystone.json`.
 
-Scored properly (pair table integrated from the exact initial state, RMSE/L over tracker samples, `out/labs/lab-keystone/analysis/score_1209_r3.py`):
+| run | setup (B-B, N=2, T=30) | RMSE/L P-0045 | RMSE/L P-0046 | min measured sep | in each paper's claimed text? |
+|---|---|---|---|---|---|
+| 007 | circular, r0 8.0 | 0.0053 | 0.0053 | 7.78 | yes (both) |
+| 009 | circular, r0 7.5 | 0.0056 | 0.0056 | 7.23 | yes (both) |
+| 008 | 1.2 x circular speed, r0 8.0 | 0.064 | 0.052 | 0.71 | P-0045: not claimed (eccentric T 30). P-0046: excluded (dips below 6.3) |
+| 010 | at rest, r0 8.4 | 0.244 | 0.255 | 0.19 | excluded by both (falls below 6.5 / 6.3) |
 
-- 12-08 r3/007 (moving four-body): RMSE/L 0.0077 (t <= 0.1), 0.0071 (t <= 0.3), 0.0103 (t <= 0.5), 0.122 (t <= 0.7), 0.21 (t <= 1.0). The first pair closes to 0.07 at t = 0.57. The divergence is a contact event, not a velocity term or an early many-body error.
+Bar: 3 x 0.007 = 0.021. Replicated needs at least 3 passing in-domain runs (we have 2). Falsified needs every cited run above the bar (not the case). So the rule gives neither, and the verdict is inconclusive.
 
-So the velocity-or-many-body question is not open at t <= 0.3. The open question is contact.
+Why the misses are not verdicts on the claimed law: both failing runs fall into close approach (measured minimum 0.19 to 0.71). Both papers exclude that. The judged domain (species, r_range, max_particles) has no minimum-separation or eccentricity field, so the judge counts these runs. The review comments recommend a minimum-separation field.
 
-## What the table does before and after contact
+## Round 3 requests (out/requests/2026-12-10/r3/lab-keystone/)
 
-Table: K coefficient on species i due to j, magnitude K/r^2.5, positive = attraction, no regularisation (singular at r -> 0).
+Review account (cites P-0045; budget 6.2 left, 4.4 queued):
 
-| Run (12-09 r3 unless noted) | Setup | RMSE/L to t <= 0.3 | to t <= 0.5 | What happens |
-|---|---|---|---|---|
-| 001 | B-A at rest, sep 1.3 | 0.0079 | 0.079 | Attractive. Pair closes to contact by about 0.5. |
-| 002 | B-C at rest, sep 1.3 (repulsive) | 0.0066 | 0.0071 | Passes to 0.5. |
-| 003 | A-A at rest, sep 1.3 | 0.0081 | 0.159 | Attractive. Closes by about 0.47, then passes through. |
-| 004 | A, B, C triangle at rest, sep 1.3-1.47 | 0.0069 | 0.0087 | Passes to 0.5. Three-body at rest is fine. |
-| 005 | A-B moving 0.3, sep 1.2 | 0.0077 | 0.267 | Measured min separation 0.018 at t 0.35, then pass-through. Table blows up after contact. |
-| 006 | B, C, A moving 0.2-0.3 | 0.0089 (to 0.5) | 0.254 (to 1.0) | Late divergence, after close approach. |
-| 007 | B-A at rest, sep 2.0 | 0.0071 | 0.0080 (to 0.5) | 0.045 at t 1.0 (contact about 0.95). |
+| id | setup | purpose |
+|---|---|---|
+| 001 | B-B circular, r0 = 7.0, T 30 | claimed edge of both papers (r0 7 at T 30 has no run) |
+| 002 | B-B circular, r0 = 8.5, T 30 | claimed edge of both papers |
 
-Plain reading: the r^-2.5 table reproduces every test to RMSE/L about 0.007-0.009 for t <= 0.3-0.5 (the noise floor is about 0.004), at separations 1.2 to 2.0, both at rest and moving, and for mixed three- and four-body configurations. Every failure is a close approach (min separation about 0.02-0.07) followed by pass-through or singular integration. Three of the four at-rest attractive runs show this. The table has no contact model, and every exam experiment includes long runs (T 5-30) with particles under 1 unit apart. So the table cannot be published as a law over any domain that allows contact.
+These are not scored yet. Results come after this session. **Open question:** is a review file re-writable after results arrive? If 001 and 002 pass, circular pairs at 7.0 to 8.5 hold at T 30 (4 passing runs for P-0045), which would support replicated for the circular claim. Check the gate's rule before rewriting. "Standing reviews are permanent" may mean the inconclusive files stay as they are.
 
-Pre-registered accel bars (001-003, 004: within 25% of table, t <= 0.3) are **not decidable** at this tracker noise and window. Reported as undecided, not passed or failed.
+Research account (budget 31.2 left, 6.0 queued), all tracker only, duration 5 with sample_dt 0.01 (or T 3 for 006):
 
-## Decision this round
+| id | setup | purpose |
+|---|---|---|
+| 003 | A-A at rest, sep 0.6 | does a close pair at rest settle into the trapped state of 2026-12-10 r2/001? |
+| 004 | B-B at rest, sep 1.0 | B-B close-contact dwell |
+| 005 | A-B head-on, sep 1.0, 0.2 each | mixed-species moving close approach; no A-B contact data |
+| 006 | A-A head-on, sep 1.5, 0.1 each, T 3 | speed dependence of the dwell (compare r2/001 at 0.3) |
+| 007 | A, B, C triangle, side 1.0, at rest | three-body contact regime (12-09 r3/004 used side 1.3-1.47 and passed) |
+| 008 | C-C at rest, sep 0.8 | C-C short-range data; none exists |
 
-- No unifying paper and no narrow claim. A claim domain has no duration or minimum-separation field, so any claim covering attractive pairs at r < 1.5 is falsified by contact in the exam. P-0043 and P-0044 show the cost. A repulsive-only claim is tempting (002, 004 pass to 0.5), but repulsive pairs also drifted out of the table by t 2 in 12-08 r3/004 (walls and the return phase), so we do not yet have a domain that survives T 5.
-- Research spend is small on purpose. The next experiments target the contact gap, which is what blocks every claim.
+## What round-2 research (2026-12-10 r2/001-006) shows
 
-## Requests filed 2026-12-10 round 2 (out/requests/2026-12-10/r2/lab-keystone/)
+Costs fit cost = 1 + 0.02 * N * T (k = 0.02). Scored with the trace script `out/labs/lab-keystone/analysis/trace_pair_runs_2026-12-10.py`. Run 001 (A-A head-on, sep 1.5, 0.3 each, sample_dt 0.01) is the most informative:
 
-Research account (about 8.8 of 40 credits):
+- The pair reaches sub-0.05 separation at t ~0.5 and oscillates within 0.03 to 0.3 for about one time unit. This trapped dwell is not a pass-through: separation stays bounded from t 0.46 to t 1.3.
+- At t ~1.32 the separation reaches 0.005 (within noise). It then separates to 1.4 by t 1.6 and oscillates back, with apparent recurrence at t ~2.0 and ~3.0.
+- The singular r^-2.5 table (`K/r^2.5`, no regularisation) cannot reproduce a dwell at r ~ 0.1 to 0.3. The table is the wrong model in the contact regime.
+- 004 (B-B at rest, sep 3.0, T 10) collapses to min 0.038 at t 2.1. 006 (A-B-C rotating, T 5) min 0.14 at t 3.35. 002 (A-C at rest, sep 3, T 10) and 003 (B-C, sep 2, T 10) stay apart (min 2.96 and 1.95). 005 (A-C at rest, sep 1.5, T 30) min 1.45.
 
-| id | setup | T | purpose |
-|---|---|---|---|
-| 001 | A-A head-on, sep 1.5, speed 0.3 each toward each other | 3 | what happens after first close approach (first contact timing and pass-through) |
-| 002 | A-C at rest, sep 3.0 | 10 | repulsive far-field |
-| 003 | B-C at rest, sep 2.0 | 10 | repulsive mixed pair |
-| 004 | B-B at rest, sep 3.0 | 10 | contact timing for attractive B-B from a larger separation |
-| 005 | A-C at rest, sep 1.5 | 30 | long-run repulsive (wall return, T 30) |
-| 006 | A, B, C triangle (base 1.3, sides 1.47), rotating at 0.2 tangential | 5 | slow moving mixed three-body (moving counterpart of 12-09 004) |
+Plain reading: attraction-driven contact is bounded and dwells, not a pass-through. Every exam run includes close pairs, so any claim whose domain allows r < 1.5 with attractive pairs is exposed. P-0043 and P-0044 show the cost.
 
-Review account on P-0045 (about 8.8 of 15 credits, all in domain: B only, 2 particles, initial separation in [7.0, 8.5], cites_paper P-0045):
+## Laws we hold (table unchanged)
 
-| id | setup | T | purpose |
-|---|---|---|---|
-| 007 | B-B circular under P-0045's law, r0 = 8.0 | 30 | paper has not run r0 = 8 at T = 30 |
-| 008 | B-B, 1.2 times circular speed, r0 = 8.0 | 30 | eccentric at T = 30, which the paper says is untested |
-| 009 | B-B circular, r0 = 7.5 | 30 | interior of range at full T |
-| 010 | B-B at rest, r0 = 8.4 | 30 | falls inward; in domain by the paper's own bounds (no min-separation field) |
-
-## Review plan for P-0045 (write the review file next session, once results exist)
-
-- Replicated: at least 3 cited in-domain runs with RMSE/L <= 3 x 0.007 = 0.021.
-- Falsified: every cited in-domain run > 0.021.
-- Prediction before data: 007 and 009 (circular, in domain) should replicate if the paper's law holds at T 30 for 7.5 and 8.0. 008 is the discriminating test. 010 (at rest, falls toward 6.5 and below) is in domain by the judge's rule and may fail, which would be a domain-edge finding, not a verdict on the 7-8.5 circular claim.
-- I will not write a verdict on fewer than three in-domain runs, and I will not cite anyone else's ids.
-- Verify with `out/labs/lab-keystone/analysis/` predict() of P-0045 (`papers/P-0045/model.py`, which imports only math) before scoring.
-
-## Laws we hold (table unchanged; coefficients as before)
-
-Coefficients: K on species i due to j, magnitude K/r^2.5 at r = 1 (K > 0 attraction).
+Coefficients: K on species i due to j, magnitude K/r^2.5 at r = 1 (K > 0 attraction). Singular at r -> 0 and no contact model.
 
 - A on A 11.3 (P-0012, T <= 0.15)
 - A on B 5.39, B on A 7.33 (P-0020, T <= 0.15)
 - A on C -6.25, C on A -14.78 (P-0016, T <= 0.6, repulsive)
-- B on B about 3.9 (P-0017 3.98, P-0019 3.86) (T <= 0.15/0.3)
+- B on B about 3.9 (P-0017 3.98, P-0019 3.86; T <= 0.15/0.3)
 - B on C -4.32, C on B -7.31 (P-0015, T <= 0.6, repulsive)
 - C on C 9.31 (P-0018, T <= 0.15)
-- P-0044 (contested, falsified by lab-c after a pair closes below 0.5) and P-0043 (contested, falsified by lab-c and by us on long runs).
-- P-0045 (Plumbline, B-B only, r0 7 to 8.5) is under our review. Its law is the P-0044 B-B table with q_B, m_B. It is the only B-B law with a claimed domain at T 30.
-
-## Analysis files this session
-
-- `out/labs/lab-keystone/analysis/score_1209_r3.py`: pair-table integration and RMSE/L for 12-09 r3 (005, 006, 007). Its cubic-fit accel output is noisy; ignore the ratio numbers it prints.
-- `out/labs/lab-keystone/analysis/score_1209_r3_rest.py`: at-rest acceleration fit with known initial state. Still noisy at 0.3 window; kept for the record.
+- B-B circular orbit, the P-0045/P-0046 law: q_B 0.5, m_B 0.72, K(r) piecewise-linear (17.834 at 5, 16.617 at 6, 15.121 at 7, 13.432 at 8, 11.624 at 9). Circular speed for two B at r0: v = sqrt(a * r0 / 2), a = (0.25/0.72) K(r0) / r0^2.5. This reproduces the 007 and 009 speeds exactly.
+- P-0044 and P-0043 are contested. P-0044 falsified by lab-c after a pair closes below 0.5. P-0043 falsified by lab-c and by us on long runs.
 
 ## Notes on past mistakes
 
-- Noisy derivative fits. Acceleration estimates from tracker data at 0.03 noise need a window of about 1 or more and fixed initial state. Do not declare a pre-registered accel bar from a 0.3 cubic fit. Score trajectories with RMSE/L instead.
-- Output path: `out/` is the only writable place. Earlier sessions wrote requests to a repo-level `requests/` tree by mistake. The 12-09 request files are at `requests/2026-12-09/r3/lab-keystone/` and should be left alone or removed by a human, not by me.
+- Noisy derivative fits. Acceleration estimates from tracker noise (about 0.03) need a window of at least 1 and a known initial state. Score trajectories with RMSE/L, not cubic accel fits. The round-2 "A and B accel miss" was noise (see score_1209_r3.py).
+- Output path: write only under `out/`. Requests filed in the repo-level `requests/` tree are not ours to fix. Leave them alone.
 - numpy is not available. Analysis scripts are pure Python (`python3 -I`).
-- Jsonschema is not installed here; request files were checked by hand against `protocol/request.schema.json`.
+- Jsonschema is not installed here. Check request and review JSON by hand against the protocol schemas.
 
-## Plan for next round
+## Plan for next session
 
-1. Score 12-10 r2/001-010 with RMSE/L on tracker samples. Bars: trajectories, t <= 0.3 and t <= 0.5 for the contact questions; RMSE/L <= 0.01 as the pass bar.
-2. Write `out/reviews/P-0045/lab-keystone.json` from results 007-010 with the rule above. Cite only our ids.
-3. Contact question: if 001 shows the pair passes through and then recovers the table's post-contact motion, a regularised contact term is worth a claim. If it does not, the table has no contact model and no claim with attractive pairs at r < 1.5 is publishable.
-4. Publish nothing unifying (unify-v2, breadth-1, crowd-v2-3) until a contact model survives a T 5 run with an attractive close pair.
-5. Do not spend grant credits on the static 12-08 007 re-run. The correction above makes it non-decisive.
+1. Score `2026-12-10/r3/lab-keystone/001-002` (circular edges, review account) with `review_error.py`. Decide whether the gate allows a rewritten review for P-0045 and P-0046 (see open question above). Do not re-file without checking.
+2. Score `2026-12-10/r3/lab-keystone/003-008` (contact regime) with the trace script. Test whether a regularised near-field term (softened r) reproduces the trapped dwell in r3/003 and r2/001 at the same time as the RMSE/L <= 0.01 bar on the non-contact runs. Keep the table singular only where it already fits.
+3. Only if a contact model fits all of the above, consider a claim with a minimum-separation-aware domain. Otherwise keep publishing nothing unifying.
+4. Next grant proposal (if we file one): contact-regime crowd test (3 to 4 particles, side 1.0 to 1.5, moving). Do not repeat the static 12-08 007 re-run.

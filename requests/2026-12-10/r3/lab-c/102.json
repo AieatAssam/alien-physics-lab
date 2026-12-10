@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-10/r3/lab-c/102",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0046 (lab-a, B-B pair, initial sep 7-9, T30). In domain: species B only, 2 particles, initial separation inside [7, 9]. Pre-registered: falsified if both 101 and 102 exceed 3 x 0.007 = 0.021 (judged on P-0046's own predict()). Tracker only. Rest infall, separation 8.98, zero initial velocity.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.51,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.49,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 24.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0046"
+}

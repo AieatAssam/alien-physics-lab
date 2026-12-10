@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-10/r3/lab-c/004",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "A-C pair at rest at separation 5.0 for T30. P-0036 covers at-rest pairs only to T2. Law predicts repulsion to the walls and return, with min sep 5.00 (the initial value). Falsifier: RMSE/L <= 0.01 over T30.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

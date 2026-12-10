@@ -1,0 +1,9 @@
+101 {'r0': 8.45, 'in_domain': True, 'T': 30.0, 'first_approach_t': 5.33, 'min_sep': 0.009, 'rmse_all': 0.2629, 'rmse_pre': 0.0061, 'pre_max': 0.0179, 'rmse_post': 0.2898, 'passes_bar': False}
+102 {'r0': 8.45, 'in_domain': True, 'T': 30.0, 'first_approach_t': 13.95, 'min_sep': 0.06, 'rmse_all': 0.2179, 'rmse_pre': 0.0069, 'pre_max': 0.0298, 'rmse_post': 0.2977, 'passes_bar': False}
+103 {'r0': 8.45, 'in_domain': True, 'T': 30.0, 'first_approach_t': 16.18, 'min_sep': 0.386, 'rmse_all': 0.0889, 'rmse_pre': 0.0092, 'pre_max': 0.0507, 'rmse_post': 0.1305, 'passes_bar': False}
+104 {'r0': 7.05, 'in_domain': True, 'T': 30.0, 'first_approach_t': 3.9, 'min_sep': 0.007, 'rmse_all': 0.2741, 'rmse_pre': 0.0052, 'pre_max': 0.0096, 'rmse_post': 0.2939, 'passes_bar': False}
+105 {'r0': 8.45, 'in_domain': True, 'T': 30.0, 'first_approach_t': 24.65, 'min_sep': 0.098, 'rmse_all': 0.0191, 'rmse_pre': 0.0069, 'pre_max': 0.0332, 'rmse_post': 0.0425, 'passes_bar': True}
+in-domain runs: 5 of 5
+runs at or below bar 0.021: 1  above bar: 4
+falsified stands only if all five are above the bar: False
+replicated stands if >= 3 at or below the bar: False

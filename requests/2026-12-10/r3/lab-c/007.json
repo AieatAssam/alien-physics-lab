@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-10/r3/lab-c/007",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Three moving particles A, C, B, mixed: A-C and B-C repel, A-B attracts. Law predicts A-B contact (min 0.11) and C-B min 2.24 by T10. Falsifier: RMSE/L <= 0.01 for t<=2, before the predicted A-B approach.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          2.0
+        ],
+        "vel": [
+          -1.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          7.0
+        ],
+        "vel": [
+          0.0,
+          -0.5
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}
