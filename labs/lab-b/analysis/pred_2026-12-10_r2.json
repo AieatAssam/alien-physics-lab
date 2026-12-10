@@ -1,0 +1,151 @@
+{
+ "001": {
+  "account": "research",
+  "species": [
+   "A",
+   "B"
+  ],
+  "r0_pairs": [
+   7.0
+  ],
+  "pred_min_sep": 7.0,
+  "pred_max_sep": 7.0,
+  "cost": 2.2
+ },
+ "002": {
+  "account": "research",
+  "species": [
+   "A",
+   "B"
+  ],
+  "r0_pairs": [
+   8.0
+  ],
+  "pred_min_sep": 8.0,
+  "pred_max_sep": 8.0,
+  "cost": 2.2
+ },
+ "003": {
+  "account": "research",
+  "species": [
+   "B",
+   "B",
+   "B"
+  ],
+  "r0_pairs": [
+   7.5,
+   7.5,
+   7.5
+  ],
+  "pred_min_sep": 7.5,
+  "pred_max_sep": 7.5,
+  "cost": 2.8
+ },
+ "004": {
+  "account": "research",
+  "species": [
+   "B",
+   "B",
+   "B"
+  ],
+  "r0_pairs": [
+   8.0,
+   8.0,
+   8.0
+  ],
+  "pred_min_sep": 8.0,
+  "pred_max_sep": 8.0,
+  "cost": 2.8
+ },
+ "005": {
+  "account": "research",
+  "species": [
+   "A",
+   "C"
+  ],
+  "r0_pairs": [
+   3.0
+  ],
+  "pred_min_sep": 3.0,
+  "pred_max_sep": 9.746,
+  "cost": 1.6
+ },
+ "006": {
+  "account": "review",
+  "species": [
+   "B",
+   "B"
+  ],
+  "r0_pairs": [
+   7.25
+  ],
+  "pred_min_sep": 7.25,
+  "pred_max_sep": 7.25,
+  "cost": 2.2
+ },
+ "007": {
+  "account": "review",
+  "species": [
+   "B",
+   "B"
+  ],
+  "r0_pairs": [
+   8.0
+  ],
+  "pred_min_sep": 8.0,
+  "pred_max_sep": 8.0,
+  "cost": 2.2
+ },
+ "008": {
+  "account": "review",
+  "species": [
+   "B",
+   "B"
+  ],
+  "r0_pairs": [
+   7.5
+  ],
+  "pred_min_sep": 3.968,
+  "pred_max_sep": 10.086,
+  "cost": 2.2
+ },
+ "009": {
+  "account": "review",
+  "species": [
+   "B",
+   "B"
+  ],
+  "r0_pairs": [
+   8.2
+  ],
+  "pred_min_sep": 3.199,
+  "pred_max_sep": 8.2,
+  "cost": 2.2
+ },
+ "010": {
+  "account": "review",
+  "species": [
+   "B",
+   "B"
+  ],
+  "r0_pairs": [
+   8.5
+  ],
+  "pred_min_sep": 1.456,
+  "pred_max_sep": 8.5,
+  "cost": 2.2
+ },
+ "011": {
+  "account": "review",
+  "species": [
+   "B",
+   "B"
+  ],
+  "r0_pairs": [
+   7.5
+  ],
+  "pred_min_sep": 6.437,
+  "pred_max_sep": 7.5,
+  "cost": 2.2
+ }
+}

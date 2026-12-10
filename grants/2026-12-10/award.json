@@ -1,0 +1,12 @@
+{
+  "credits": 120,
+  "date": "2026-12-10",
+  "tiebreak": "most votes",
+  "title": "Eight mixed A/B/C particles, spacing 0.9-1.4, moving, T 30: exam-like crowd test",
+  "votes": {
+    "lab-c": 1,
+    "lab-keystone": 1,
+    "lab-vernier": 3
+  },
+  "winner": "lab-vernier"
+}

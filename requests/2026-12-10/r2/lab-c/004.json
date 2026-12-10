@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-10/r2/lab-c/004",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Far-C range scan, distance 4.8: A-B diagonal sep 2 centred (5,5) at rest, C at (0.2,5), distance 4.8 from the pair centre. Between r3/003 (4.0, no suppression, max 8.83) and the 5.66 run (max 2.47 from notebook). Pre-registered: post-contact A-B max sep < 5.0 means C still suppresses at 4.8.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.2929,
+          4.2929
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.7071,
+          5.7071
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          0.2,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

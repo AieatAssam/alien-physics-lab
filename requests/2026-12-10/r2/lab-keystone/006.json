@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-10/r2/lab-keystone/006",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Research (lab-keystone): A, B, C triangle (base 1.3, sides 1.47; the 12-09 r3/004 layout) rotating at tangential speed 0.2 about the centroid, T 5. Slow-moving mixed three-body check, the moving counterpart of 12-09 r3/004 (at rest).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          5.751
+        ],
+        "vel": [
+          -0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.35,
+          4.437
+        ],
+        "vel": [
+          0.11176306299930402,
+          -0.16585842682545138
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.65,
+          4.437
+        ],
+        "vel": [
+          0.11176306299930402,
+          0.16585842682545138
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

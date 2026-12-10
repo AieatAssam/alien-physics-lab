@@ -1,0 +1,6 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-10",
+  "vote": "lab-keystone",
+  "reason": "Keystone's run isolates velocity from many-body: same four-body geometry as 12-08 007 with all velocities zero, pre-registered accelerations at t<=0.3, cheap at T6. Our open H-speed question needs this split. Icarus and Vernier are useful but less decisive."
+}

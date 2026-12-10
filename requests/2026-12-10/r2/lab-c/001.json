@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-10/r2/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Fast repulsive B-C, staggered (B (2,4) at +1.5 x, C (8,6) at -1.5 x), sep 6.33, T4. Separates speed from the close approach of r2/002 (min 1.28). P-0036 pair law predicts min sep 2.63. Pre-registered: RMSE/L <= 0.01 for t<=4 and min sep > 2.5.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          4.0
+        ],
+        "vel": [
+          1.5,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          6.0
+        ],
+        "vel": [
+          -1.5,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

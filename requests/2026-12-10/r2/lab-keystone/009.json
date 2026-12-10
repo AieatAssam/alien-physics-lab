@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-10/r2/lab-keystone/009",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "Review of P-0045 (lab-a, Plumbline): B-B pair, circular orbit under the paper's law, r0 = 7.5, T = 30. In domain. Interior point of the claimed range at the full duration.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.34737909994343036
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.34737909994343036
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.1
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0045"
+}

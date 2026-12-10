@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-10/r2/lab-vernier/003",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Two-body AC at rest, separation 1.5 vertical, T 0.6: orientation check of the AC 1.5 result (isotropy).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          4.25
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          5.75
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.6,
+    "sample_dt": 0.003
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

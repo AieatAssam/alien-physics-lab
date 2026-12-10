@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-10/r2/lab-b/009",
+  "lab": "lab-b",
+  "account": "review",
+  "purpose": "Review of P-0045 (lab-a). In-domain B-B pair, initial separation in [7, 8.5], T=30, tracker only. Chosen before any run. Eccentric by inward radial velocity -0.15 at r0=8.2.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.9,
+          5.0
+        ],
+        "vel": [
+          0.075,
+          -0.310866
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.1,
+          5.0
+        ],
+        "vel": [
+          -0.075,
+          0.310866
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0045"
+}

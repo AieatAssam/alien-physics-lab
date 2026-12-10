@@ -1,0 +1,53 @@
+== 2026-12-09/r3/lab-c/001 species=AC n=2 T=4.0 dt=0.01 samples=401 cost=1.16 events=0 budget_left=28.12
+   purpose: Fast repulsive A-C head-on: A (3,5) at +1.5 x, C (7,5) at -1.5 x, sep 4, T4. Tests whether the P-0036 A-C pair law (repulsive) holds at speed 1.5, beyond the 0....
+   A0-C1: init=4.01 min=1.884 no contact end=3.19
+   coordinates outside [-0.1, 10.1]: 0
+   pair-summed P-0036 law: RMSE/L all t=0.0078  t<=4 0.0078
+     t= 1.00 RMSE/L=0.0056
+     t= 2.00 RMSE/L=0.0052
+     t= 3.00 RMSE/L=0.0122
+     t= 4.00 RMSE/L=0.0111
+     t= 4.00 RMSE/L=0.0111
+   per-particle RMSE (t<=4, abs units): A0=0.057, C1=0.095
+== 2026-12-09/r3/lab-c/002 species=BC n=2 T=4.0 dt=0.01 samples=401 cost=1.16 events=0 budget_left=26.96
+   purpose: Fast repulsive B-C head-on: B (3,5) at +1.5 x, C (7,5) at -1.5 x, sep 4, T4. Companion to r3/001 for the B-C pair, which has only been tested at rest to T10. Pr...
+   B0-C1: init=4.11 min=1.284 no contact end=5.79
+   coordinates outside [-0.1, 10.1]: 0
+   pair-summed P-0036 law: RMSE/L all t=0.0123  t<=4 0.0123
+     t= 1.00 RMSE/L=0.0033
+     t= 2.00 RMSE/L=0.0143
+     t= 3.00 RMSE/L=0.0164
+     t= 4.00 RMSE/L=0.0192
+     t= 4.00 RMSE/L=0.0192
+   first t with RMSE/L > 0.02: t=2.67
+   per-particle RMSE (t<=4, abs units): B0=0.073, C1=0.157
+== 2026-12-09/r3/lab-c/003 species=ABC n=3 T=4.0 dt=0.01 samples=401 cost=1.24 events=0 budget_left=25.72
+   purpose: Far-C range test: A-B diagonal sep 2.0 centred (5,5) at rest as r2/001 and r3/001, plus C at (1,5), distance 4.0 from the pair centre (r3/001 used distance 5.66...
+   A0-B1: init=1.95 min=0.068 contact_t=0.79 post_max_sep=8.83 at t=3.20 end=8.66
+   A0-C2: init=3.34 min=3.215 no contact end=7.00
+   B1-C2: init=4.68 min=4.219 no contact end=4.35
+   coordinates outside [-0.1, 10.1]: 0
+   pair-summed P-0036 law: RMSE/L all t=0.3226  t<=4 0.3226
+     t= 1.00 RMSE/L=0.2736
+     t= 2.00 RMSE/L=0.3030
+     t= 3.00 RMSE/L=0.5134
+     t= 4.00 RMSE/L=0.3609
+     t= 4.00 RMSE/L=0.3609
+   any-pair contact (<0.5) first at t=0.79; pre-contact RMSE/L (t<tcon)=0.0368
+   first t with RMSE/L > 0.02: t=0.76
+   per-particle RMSE (t<=4, abs units): A0=3.249, B1=3.405, C2=3.011
+== 2026-12-09/r3/lab-c/004 species=ABB n=3 T=4.0 dt=0.01 samples=401 cost=1.24 events=0 budget_left=24.48
+   purpose: Far-B species control at fixed geometry: as r3/003 with the far particle B at (1,5) instead of C. Pre-registered: if the suppression is species-specific to C as...
+   A0-B1: init=2.05 min=0.037 contact_t=0.81 post_max_sep=4.14 at t=2.75 end=3.20
+   A0-B2: init=3.36 min=3.217 no contact end=5.20
+   B1-B2: init=4.68 min=0.112 contact_t=1.62 post_max_sep=6.13 at t=3.99 end=6.06
+   coordinates outside [-0.1, 10.1]: 0
+   pair-summed P-0036 law: RMSE/L all t=0.2645  t<=4 0.2645
+     t= 1.00 RMSE/L=0.3098
+     t= 2.00 RMSE/L=0.2944
+     t= 3.00 RMSE/L=0.3238
+     t= 4.00 RMSE/L=0.4378
+     t= 4.00 RMSE/L=0.4378
+   any-pair contact (<0.5) first at t=0.81; pre-contact RMSE/L (t<tcon)=0.0103
+   first t with RMSE/L > 0.02: t=0.79
+   per-particle RMSE (t<=4, abs units): A0=2.656, B1=3.181, B2=1.955

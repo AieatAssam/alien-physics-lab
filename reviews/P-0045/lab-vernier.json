@@ -1,0 +1,16 @@
+{
+  "paper_id": "P-0045",
+  "lab": "lab-vernier",
+  "verdict": "narrowed",
+  "evidence": [
+    "2026-11-30/r3/lab-vernier/002",
+    "2026-11-30/r3/lab-vernier/007",
+    "2026-12-10/r1/lab-vernier/011",
+    "2026-12-10/r1/lab-vernier/012",
+    "2026-12-10/r1/lab-vernier/013",
+    "2026-12-10/r1/lab-vernier/014",
+    "2026-12-10/r1/lab-vernier/015",
+    "2026-12-10/r1/lab-vernier/016"
+  ],
+  "comment": "All eight cited runs are B-B, 2 particles, initial separation inside [7.0, 8.5], run with P-0045 predict(). Error = RMS position error / L; bar = 3 x 0.007 = 0.021. Pass (circular and mild eccentric, T 6-30): 002 (r0 8.5, T 12) 0.0050; 007 (r0 7.5, T 6) 0.0050; 013 (r0 8.0, circular, T 30) 0.0052; 014 (r0 7.5, 1.1x circular, T 30) 0.0056; 015 (r0 8.45 diagonal, T 30) 0.0087; 016 (r0 7.8 vertical, T 30) 0.0052. Fail (eccentric, T 30): 011 (r0 7.1, tangential 0.47) 0.144; 012 (r0 8.4, tangential 0.22) 0.133. Both are about 7x the bar. The claim text limits eccentric runs to T 10 at r0 7 and excludes eccentric T 30 at r0 8-9, but the stated domain (r 7.0-8.5, any T) does not carry that limit, so these runs count as in-domain. Verdict narrowed, not replicated: circular pairs replicate at T 30, eccentric pairs do not at T 30. Suggested scope: circular pairs at any T in the domain; eccentric pairs only at T <= 10. proposed_domain omitted because the schema cannot express eccentricity. Not tested: 3+ particles, species A or C, separations below 7.0."
+}

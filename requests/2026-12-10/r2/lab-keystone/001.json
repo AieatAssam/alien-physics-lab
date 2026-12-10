@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-10/r2/lab-keystone/001",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Research (lab-keystone): head-on A-A pair, separation 1.5, approaching at speed 0.3 each, T 3. Replaces a static re-run of 12-08 r3/007: its claimed miss at t=0 was a cubic-fit artifact (the table holds to RMSE/L 0.007 for t <= 0.3). The open question is what happens after first close approach (12-09 r3/005 and 12-08 r3/007 approach to 0.02 and 0.07).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.25,
+          5.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.75,
+          5.0
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

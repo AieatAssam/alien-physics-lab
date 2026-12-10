@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-10/r2/lab-keystone/008",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "Review of P-0045 (lab-a, Plumbline): B-B pair, mildly eccentric (speed 1.2 times circular), r0 = 8.0, T = 30. In domain. The paper says eccentric orbits at T = 30 are untested and invites this test.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.38523244372914217
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.38523244372914217
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.1
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0045"
+}

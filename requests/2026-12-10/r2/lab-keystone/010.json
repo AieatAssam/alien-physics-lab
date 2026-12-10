@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-10/r2/lab-keystone/010",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "Review of P-0045 (lab-a, Plumbline): B-B pair at rest, initial separation 8.4 (inside [7.0, 8.5]), T = 30. The pair falls inward; the claim has no minimum-separation field, so this tests the edge the paper says it does not claim below 6.5.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.8,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.2,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.1
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0045"
+}

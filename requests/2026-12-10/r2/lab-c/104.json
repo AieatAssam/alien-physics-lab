@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-10/r2/lab-c/104",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0045 (lab-a, B-B pair, sep 7-8.5). In domain: species B only, 2 particles, initial sep in [7, 8.5]. Pre-registered: falsified if error > 3 x 0.007 = 0.021. Tracker only. Fast outward start, speed 1.5 each, sep 7.05. Model predicts the pair turns back and reaches sep < 0.05 at t 10.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.475,
+          5.0
+        ],
+        "vel": [
+          -1.5,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.525,
+          5.0
+        ],
+        "vel": [
+          1.5,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.025
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0045"
+}

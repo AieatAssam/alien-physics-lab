@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-10/r2/lab-b/004",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Three B particles on a rigid equilateral rotating triangle, side 8.0, T=30. Second side length for the three-body test. Tracker only.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          9.618802
+        ],
+        "vel": [
+          -0.454001,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.0,
+          2.690599
+        ],
+        "vel": [
+          0.227,
+          -0.393176
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.0,
+          2.690599
+        ],
+        "vel": [
+          0.227,
+          0.393176
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

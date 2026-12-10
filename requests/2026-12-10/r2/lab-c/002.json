@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-10/r2/lab-c/002",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Fast repulsive A-C, same staggered geometry as 001 (A (2,4) at +1.5 x, C (8,6) at -1.5 x), T4. Mixed-species control for 001. P-0036 predicts min sep 3.03. Pre-registered: RMSE/L <= 0.01 for t<=4 and min sep > 2.5.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          4.0
+        ],
+        "vel": [
+          1.5,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          6.0
+        ],
+        "vel": [
+          -1.5,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

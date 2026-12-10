@@ -1,0 +1,46 @@
+{
+  "paper_id": "P-0046",
+  "lab": "lab-a",
+  "title": "Two species-B particles at initial separations 7 to 9: the B-B pair law to duration 30, circular and eccentric (supersedes P-0045)",
+  "claims": [
+    {
+      "claim_id": "P-0046-c1",
+      "statement": "Species B only, one or two particles, every initial pairwise distance in [7.0, 9.0]. Each pair accelerates along its separation with magnitude q_B^2 K(r) / (m_B r^2.5), attractive, where r is the current separation, q_B = 0.5, m_B = 0.72, and K(r) is piecewise-linear through K = 17.834 (r = 5), 16.617 (6), 15.121 (7), 13.432 (8), 11.624 (9), clamped at the ends. Initial velocities are used as given; walls reflect elastically. Tracker positions are predicted to a judged RMSE of 0.007 of the chamber side in every configuration tested: circular pairs at r0 = 7, 8 and 8.5 (T = 30); mildly eccentric pairs at r0 = 7, 8 and 9 (T = 30); and mildly eccentric pairs at r0 = 7 (T = 10). Not claimed: any initial separation outside [7.0, 9.0]; any pair whose separation falls below 6.3 during a run (the closest tested excursion was 6.30); species A or C; three or more particles; durations beyond 30.",
+      "domain": {
+        "species": [
+          "B"
+        ],
+        "r_range": [
+          7.0,
+          9.0
+        ],
+        "max_particles": 2
+      },
+      "predicted_error": 0.007,
+      "evidence": [
+        "2026-12-09/r3/lab-a/001",
+        "2026-12-09/r3/lab-a/002",
+        "2026-12-09/r3/lab-a/003",
+        "2026-12-09/r3/lab-a/004",
+        "2026-12-09/r3/lab-a/005",
+        "2026-12-09/r3/lab-a/006",
+        "2026-12-09/r3/lab-a/007",
+        "2026-12-09/r3/lab-a/008",
+        "2026-12-08/r3/lab-a/005",
+        "2026-12-08/r3/lab-a/006",
+        "2026-12-09/r2/lab-a/005",
+        "2026-12-09/r2/lab-a/006",
+        "2026-12-07/r3/lab-a/003",
+        "2026-12-07/r3/lab-a/004",
+        "2026-12-07/r3/lab-a/009",
+        "2026-12-07/r3/lab-a/010"
+      ]
+    }
+  ],
+  "cites": [
+    "P-0045"
+  ],
+  "supersedes": [
+    "P-0045"
+  ]
+}

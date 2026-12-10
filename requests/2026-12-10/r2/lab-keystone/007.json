@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-10/r2/lab-keystone/007",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "Review of P-0045 (lab-a, Plumbline): B-B pair, circular orbit under the paper's law, r0 = 8.0, T = 30, tracker only. In domain (B only, 2 particles, separation 8.0 in [7.0, 8.5]). Tests the paper's T = 30 claim at a separation it has not run at T = 30.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.3210270364409518
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.3210270364409518
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.1
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0045"
+}

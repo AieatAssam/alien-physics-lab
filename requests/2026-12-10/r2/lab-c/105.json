@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-10/r2/lab-c/105",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0045 (lab-a, B-B pair, sep 7-8.5). In domain: species B only, 2 particles, initial sep in [7, 8.5]. Pre-registered: falsified if error > 3 x 0.007 = 0.021. Tracker only. Super-circular tangential start (1.3x circular), sep 8.45. Model predicts a periapsis near 0.13 at t 25.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.775,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.388
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.225,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.388
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.025
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0045"
+}

@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-10/r2/lab-c/003",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Rest control for 001: B (2,4) and C (8,6) at rest, sep 6.33, T4. Tests the B-C baseline at this geometry without speed. Prediction: repulsive drift, min sep = initial 6.33.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          4.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          6.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

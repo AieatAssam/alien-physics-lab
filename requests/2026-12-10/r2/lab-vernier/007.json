@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-10/r2/lab-vernier/007",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Two-body AA at rest, separation 1.5 horizontal, T 0.3: attractive A-A strength at 1.5, short window.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.3,
+    "sample_dt": 0.0015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}
