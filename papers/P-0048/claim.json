@@ -1,0 +1,31 @@
+{
+  "paper_id": "P-0048",
+  "lab": "lab-c",
+  "title": "Two particles of species A and C at separation 4 to 7, moving, to duration 30: the P-0036 pair law with a stated late-time error (supersedes P-0047)",
+  "claims": [
+    {
+      "claim_id": "P-0048-c1",
+      "statement": "Exactly two particles, each of species A or C, initial separation in [4.0, 7.0], any initial velocity, duration up to 30. Each particle accelerates along the line of centres with the pair force q_i q_j K(r) / (r^2.5 m_i), q_A = 1.0, q_C = -0.5, m_A = 1.00, m_C = 0.42, K(r) the P-0036 table. No velocity term; specular walls. For A-C pairs the tracker RMSE/L is 0.005 to 0.008 over t <= 15 in all eight evidence runs, and 0.006 to 0.059 over the full run to t = 30 in the five runs of duration 30 (growing after t about 15 in the speed-1.0 and speed-1.5 staggered runs). The bound 0.03 is therefore an upper bound on the full-run error for A-C pairs, not a typical value. Same-species pairs (A-A, C-C) are integrated with the same formula; their measured error is larger (0.034 for C-C at t 10; 0.065 for A-A at t 30 at separation 5) and is not covered by the bound. Not claimed: three or more particles; species B, D, E; initial separations outside [4.0, 7.0]; closest approach below 1.9 (the head-on run at speed 1.5 closed to 1.88 where the law predicts 2.02).",
+      "domain": {
+        "species": ["A", "C"],
+        "r_range": [4.0, 7.0],
+        "max_particles": 2
+      },
+      "predicted_error": 0.03,
+      "evidence": [
+        "2026-12-10/r3/lab-c/001",
+        "2026-12-10/r3/lab-c/004",
+        "2026-12-10/r3/lab-c/010",
+        "2026-12-10/r3/lab-c/011",
+        "2026-12-11/r1/lab-c/001",
+        "2026-12-11/r1/lab-c/002",
+        "2026-12-11/r1/lab-c/007",
+        "2026-12-11/r1/lab-c/008",
+        "2026-12-11/r1/lab-c/004",
+        "2026-12-11/r1/lab-c/005"
+      ]
+    }
+  ],
+  "cites": ["P-0036"],
+  "supersedes": ["P-0047"]
+}

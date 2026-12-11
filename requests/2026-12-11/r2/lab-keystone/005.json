@@ -1,0 +1,39 @@
+{
+  "request_id": "2026-12-11/r2/lab-keystone/005",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "P-0047 review. Upper edge r=6.95 with A at rest and C moving at 1.5 perpendicular to the line of centres, T30. Tests the force on a particle that starts at rest.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.45,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -1.5
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ],
+  "cites_paper": "P-0047"
+}

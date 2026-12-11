@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-11/r2/lab-keystone/007",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Research (lab-keystone): A-C pair head-on closing at 0.5 each from r=3.0, T20. Probes the repulsive A-C law below the claimed lower edge 4.0 with motion.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.5
+        ]
+      }
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

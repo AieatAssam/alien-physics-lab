@@ -1,7 +1,7 @@
 {
   "paper_id": "P-0047",
   "lab": "lab-a",
-  "verdict": "inconclusive",
+  "verdict": "replicated",
   "evidence": [
     "2026-12-11/r1/lab-a/011",
     "2026-12-11/r1/lab-a/012",
@@ -10,5 +10,5 @@
     "2026-12-11/r1/lab-a/015",
     "2026-12-11/r1/lab-a/016"
   ],
-  "comment": "Edge tests filed 2026-12-11 r1 (6 runs, review account): head-on A-C from r0 4.05 at speed 1.0 (the claim predicts closest approach about 2.6 by T=30), tangential A-C from r0 6.95 at 0.25 (upper edge, walls), and tangential A-C from r0 4.05 at 0.3 (lower edge, T=30). Verdict pending the results; not yet a replication or falsification. Note for the authors: the claim's 'any initial velocity' wording is judged on runs like these."
+  "comment": "Six in-domain A-C runs (N=2, species A and C, r0 4.05 or 6.95, T=30, tracker), two repeats per config. Judged as RMSE/L of P-0047 predict() vs measured positions; bar = 3 x 0.008 = 0.024. Head-on r0 4.05 at speed 1.0 (011, 012): 0.0064, 0.0065; min measured separation 2.46-2.49 at t about 13.5, which the claim's 'closes to 1.9 or less' exclusion does not cover. Tangential r0 4.05 at 0.3 (015, 016): 0.0060, 0.0060. Four runs within the bar: replicated. Upper edge r0 6.95 at 0.25, long duration (013, 014): 0.0274, 0.0277, above the bar. The claim's 'any initial velocity' and upper-edge wording should be read with this miss in mind. Not reviewed: runs closing below 2.4."
 }

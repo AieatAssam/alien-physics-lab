@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-11/r2/lab-vernier/001",
+  "lab": "lab-vernier",
+  "account": "review",
+  "cites_paper": "P-0047",
+  "purpose": "Review of P-0047 (moving, long run, in domain): Edge sep 4.0, parting motion at 0.3, walls in play, T30: lower edge, long run with reflections.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.0,
+          7.0
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

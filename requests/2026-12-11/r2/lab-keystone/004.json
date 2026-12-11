@@ -1,0 +1,39 @@
+{
+  "request_id": "2026-12-11/r2/lab-keystone/004",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "P-0047 review. Mid-range r=5.0 with A starting 0.3 from the left wall and moving into it; specular wall returns over T30 with both particles moving.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          0.3,
+          7.0
+        ],
+        "vel": [
+          -1.0,
+          0.6
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.3,
+          7.0
+        ],
+        "vel": [
+          1.0,
+          -0.4
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ],
+  "cites_paper": "P-0047"
+}

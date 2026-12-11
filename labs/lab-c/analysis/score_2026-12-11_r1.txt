@@ -1,0 +1,102 @@
+#### research, 2026-12-11 r1 lab-c 001-008
+== 2026-12-11/r1/lab-c/001 [research] species=AC n=2 T=30.0 dt=0.02 samples=1501 cost=2.2 events=0
+   purpose: Replicate of 2026-12-10 r3/003 (A-C staggered, speed 1.5, T30) with y raised by 0.3. That run's RMSE/L rose from 0.005 (t<=10) to 0.049 (t 25-30). Law
+   A0-C1: init=6.427 min=2.939 at t=1.54; no contact (<0.5); end=3.84
+   P-0036 pair-summed law: RMSE/L all t=0.0157  t<=4 0.0052
+     t= 1.00 RMSE/L=0.0028
+     t= 2.00 RMSE/L=0.0041
+     t= 3.00 RMSE/L=0.0058
+     t= 4.00 RMSE/L=0.0060
+     t= 6.00 RMSE/L=0.0039
+     t= 8.00 RMSE/L=0.0093
+     t=10.00 RMSE/L=0.0092
+   predicted min pair sep (any pair, any time) = 3.026
+== 2026-12-11/r1/lab-c/002 [research] species=AC n=2 T=30.0 dt=0.02 samples=1501 cost=2.2 events=0
+   purpose: A-C staggered as r3/003 at speed 1.0 each, T30: drift vs speed. Law predicts min sep 3.26 and no contact. Falsifier: RMSE/L over T30 above 0.012, or a
+   A0-C1: init=6.343 min=3.166 at t=10.88; no contact (<0.5); end=6.37
+   P-0036 pair-summed law: RMSE/L all t=0.0591  t<=4 0.0049
+     t= 1.00 RMSE/L=0.0053
+     t= 2.00 RMSE/L=0.0062
+     t= 3.00 RMSE/L=0.0021
+     t= 4.00 RMSE/L=0.0036
+     t= 6.00 RMSE/L=0.0039
+     t= 8.00 RMSE/L=0.0059
+     t=10.00 RMSE/L=0.0084
+   predicted min pair sep (any pair, any time) = 3.261
+== 2026-12-11/r1/lab-c/003 [research] species=BC n=2 T=30.0 dt=0.02 samples=1501 cost=2.2 events=0
+   purpose: B-C staggered at speed 1.5 each, T30 (exam duration). B-C has only T<=10 evidence; the law predicts min sep 2.35 (no contact). Falsifier: RMSE/L over 
+   B0-C1: init=6.280 min=2.213 at t=18.68; no contact (<0.5); end=5.90
+   P-0036 pair-summed law: RMSE/L all t=0.0486  t<=4 0.0049
+     t= 1.00 RMSE/L=0.0045
+     t= 2.00 RMSE/L=0.0022
+     t= 3.00 RMSE/L=0.0028
+     t= 4.00 RMSE/L=0.0048
+     t= 6.00 RMSE/L=0.0080
+     t= 8.00 RMSE/L=0.0027
+     t=10.00 RMSE/L=0.0051
+   predicted min pair sep (any pair, any time) = 2.355
+== 2026-12-11/r1/lab-c/004 [research] species=AA n=2 T=30.0 dt=0.02 samples=1501 cost=2.2 events=0
+   purpose: Same-species control at moderate separation: A-A perpendicular velocities 0.8, initial sep 5.0, T30. Law predicts min sep 2.41 and no contact. P-0047'
+   A0-A1: init=5.000 min=2.264 at t=20.92; no contact (<0.5); end=4.79
+   P-0036 pair-summed law: RMSE/L all t=0.0646  t<=4 0.0050
+     t= 1.00 RMSE/L=0.0048
+     t= 2.00 RMSE/L=0.0040
+     t= 3.00 RMSE/L=0.0037
+     t= 4.00 RMSE/L=0.0076
+     t= 6.00 RMSE/L=0.0104
+     t= 8.00 RMSE/L=0.0083
+     t=10.00 RMSE/L=0.0369
+   predicted min pair sep (any pair, any time) = 2.411
+== 2026-12-11/r1/lab-c/005 [research] species=CC n=2 T=10.0 dt=0.01 samples=1001 cost=1.4 events=0
+   purpose: C-C perpendicular velocities 1.0, initial sep 5.0, T10. Law predicts min sep 4.29 (no approach). Same-species control for C-C at moderate separation. 
+   C0-C1: init=4.922 min=4.867 at t=0.41; no contact (<0.5); end=6.32
+   P-0036 pair-summed law: RMSE/L all t=0.0335  t<=4 0.0088
+     t= 1.00 RMSE/L=0.0039
+     t= 2.00 RMSE/L=0.0077
+     t= 3.00 RMSE/L=0.0097
+     t= 4.00 RMSE/L=0.0193
+     t= 6.00 RMSE/L=0.0337
+     t= 8.00 RMSE/L=0.0465
+     t=10.00 RMSE/L=0.0729
+   predicted min pair sep (any pair, any time) = 4.285
+== 2026-12-11/r1/lab-c/006 [research] species=ACBC n=4 T=30.0 dt=0.02 samples=1501 cost=3.4 events=0
+   purpose: Four mixed particles A, C, B, C, no predicted contact: speeds 0.3, sides 6 to 9 apart, T30. Law predicts min pair sep 5.39 (B-C) and no contact. Tests
+   A0-C1: init=6.999 min=6.306 at t=8.58; no contact (<0.5); end=6.71
+   A0-B2: init=9.961 min=9.031 at t=3.24; no contact (<0.5); end=10.99
+   A0-C3: init=7.058 min=6.376 at t=29.18; no contact (<0.5); end=6.68
+   C1-B2: init=7.052 min=6.458 at t=2.38; no contact (<0.5); end=8.39
+   C1-C3: init=9.842 min=8.510 at t=29.90; no contact (<0.5); end=8.62
+   B2-C3: init=6.896 min=5.255 at t=10.16; no contact (<0.5); end=6.22
+   P-0036 pair-summed law: RMSE/L all t=0.0104  t<=4 0.0051
+     t= 1.00 RMSE/L=0.0062
+     t= 2.00 RMSE/L=0.0058
+     t= 3.00 RMSE/L=0.0063
+     t= 4.00 RMSE/L=0.0057
+     t= 6.00 RMSE/L=0.0032
+     t= 8.00 RMSE/L=0.0071
+     t=10.00 RMSE/L=0.0057
+   predicted min pair sep (any pair, any time) = 5.394
+== 2026-12-11/r1/lab-c/007 [research] species=AC n=2 T=30.0 dt=0.02 samples=1501 cost=2.2 events=0
+   purpose: A-C head-on at separation 5.0, speed 1.5 each, T30: geometry replicate of r3/003 at head-on. Tests whether the late drift depends on direction of appr
+   A0-C1: init=5.053 min=1.881 at t=22.22; no contact (<0.5); end=3.79
+   P-0036 pair-summed law: RMSE/L all t=0.0124  t<=4 0.0067
+     t= 1.00 RMSE/L=0.0025
+     t= 2.00 RMSE/L=0.0057
+     t= 3.00 RMSE/L=0.0046
+     t= 4.00 RMSE/L=0.0093
+     t= 6.00 RMSE/L=0.0080
+     t= 8.00 RMSE/L=0.0075
+     t=10.00 RMSE/L=0.0085
+   predicted min pair sep (any pair, any time) = 2.001
+== 2026-12-11/r1/lab-c/008 [research] species=AC n=2 T=30.0 dt=0.02 samples=1501 cost=2.2 events=0
+   purpose: Replicate of r3/003 with x shifted by 0.3 (A at 2.3, C at 8.3), speed 1.5, T30: second independent replicate of the late drift. Falsifier: RMSE/L over
+   A0-C1: init=6.262 min=2.965 at t=1.84; no contact (<0.5); end=7.17
+   P-0036 pair-summed law: RMSE/L all t=0.0451  t<=4 0.0052
+     t= 1.00 RMSE/L=0.0033
+     t= 2.00 RMSE/L=0.0065
+     t= 3.00 RMSE/L=0.0033
+     t= 4.00 RMSE/L=0.0044
+     t= 6.00 RMSE/L=0.0036
+     t= 8.00 RMSE/L=0.0080
+     t=10.00 RMSE/L=0.0095
+   predicted min pair sep (any pair, any time) = 3.026

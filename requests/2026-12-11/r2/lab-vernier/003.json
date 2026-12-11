@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-11/r2/lab-vernier/003",
+  "lab": "lab-vernier",
+  "account": "review",
+  "cites_paper": "P-0047",
+  "purpose": "Review of P-0047 (moving, long run, in domain): Upper edge sep 7.0, opposite perpendicular motion at 0.6, T30: edge of the separation range while moving.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.6
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.6
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

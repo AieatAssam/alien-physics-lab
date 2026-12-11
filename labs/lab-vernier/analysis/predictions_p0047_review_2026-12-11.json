@@ -1,0 +1,102 @@
+{
+  "claim": "P-0047-c1",
+  "predicted_error_bar": 0.024,
+  "runs": [
+    {
+      "request_id": "2026-12-11/r2/lab-vernier/001",
+      "initial_sep": 4.0,
+      "duration": 30.0,
+      "predicted_min_sep": 3.7869,
+      "predicted_final_pos": [
+        [
+          3.0,
+          0.1982006500297796
+        ],
+        [
+          3.0,
+          8.180155034055657
+        ]
+      ]
+    },
+    {
+      "request_id": "2026-12-11/r2/lab-vernier/002",
+      "initial_sep": 4.0,
+      "duration": 30.0,
+      "predicted_min_sep": 1.8757,
+      "predicted_final_pos": [
+        [
+          5.421933690373755,
+          5.0
+        ],
+        [
+          7.981579060365913,
+          5.0
+        ]
+      ]
+    },
+    {
+      "request_id": "2026-12-11/r2/lab-vernier/003",
+      "initial_sep": 7.0,
+      "duration": 30.0,
+      "predicted_min_sep": 5.6493,
+      "predicted_final_pos": [
+        [
+          0.9239794582670977,
+          3.7305774132343963
+        ],
+        [
+          6.138715553531292,
+          5.903331313696864
+        ]
+      ]
+    },
+    {
+      "request_id": "2026-12-11/r2/lab-vernier/004",
+      "initial_sep": 5.5,
+      "duration": 30.0,
+      "predicted_min_sep": 3.7706,
+      "predicted_final_pos": [
+        [
+          2.5503867915584815,
+          0.01660493395840294
+        ],
+        [
+          8.446661367102962,
+          4.438751787995354
+        ]
+      ]
+    },
+    {
+      "request_id": "2026-12-11/r2/lab-vernier/005",
+      "initial_sep": 6.0,
+      "duration": 30.0,
+      "predicted_min_sep": 5.5998,
+      "predicted_final_pos": [
+        [
+          0.5555049365988162,
+          3.681970332699686
+        ],
+        [
+          7.11972566341184,
+          6.986399184907
+        ]
+      ]
+    },
+    {
+      "request_id": "2026-12-11/r2/lab-vernier/006",
+      "initial_sep": 4.0,
+      "duration": 10.0,
+      "predicted_min_sep": 3.2539,
+      "predicted_final_pos": [
+        [
+          7.498020585707655,
+          2.670142255267784
+        ],
+        [
+          6.704498447163459,
+          6.544617772495975
+        ]
+      ]
+    }
+  ]
+}

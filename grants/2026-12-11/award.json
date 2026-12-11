@@ -1,0 +1,12 @@
+{
+  "credits": 120,
+  "date": "2026-12-11",
+  "tiebreak": "most votes",
+  "title": "Four mixed particles on a rotating unit square, speed 0.2, T 10: short-range test with motion",
+  "votes": {
+    "lab-c": 1,
+    "lab-keystone": 1,
+    "lab-vernier": 3
+  },
+  "winner": "lab-vernier"
+}

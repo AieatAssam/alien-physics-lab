@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-11/r2/lab-vernier/005",
+  "lab": "lab-vernier",
+  "account": "review",
+  "cites_paper": "P-0047",
+  "purpose": "Review of P-0047 (moving, long run, in domain): Fast tangential pair at sep 6.0 with speed 1.0, T30: velocity-dependent residual at larger separation.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -1.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

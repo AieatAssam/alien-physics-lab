@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-11/r2/lab-vernier/006",
+  "lab": "lab-vernier",
+  "account": "review",
+  "cites_paper": "P-0047",
+  "purpose": "Review of P-0047 (moving, long run, in domain): Sep 4.0 oblique approach at speed 1.0, T10: short run at the lower edge with an approach component.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          3.0
+        ],
+        "vel": [
+          0.6,
+          0.8
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.0000000000000004,
+          7.0
+        ],
+        "vel": [
+          -0.6,
+          -0.8
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

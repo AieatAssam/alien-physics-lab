@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-11/r2/lab-c/002",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "B-C staggered at speed 0.6 each, same geometry as r2/001, T30: tests whether the B-C late error at speed 1.5 (r1/003, RMSE/L 0.049) is speed dependent. Needed before any B-C claim at slow speed. Pair law predicts closest approach 4.25 at t 3.1. Prediction: full-run RMSE/L at or below 0.012. Falsifier: above 0.012.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          4.3
+        ],
+        "vel": [
+          0.6,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          6.3
+        ],
+        "vel": [
+          -0.6,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

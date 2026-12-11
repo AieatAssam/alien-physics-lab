@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-11/r2/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "A-C staggered at speed 0.6 each (A at 2.0,4.3 toward C at 8.0,6.3), T30: speed dependence of the late drift seen at 1.0 (r1/002) and 1.5 (r1/001, 003, 008). Pair law predicts closest approach 4.85 at t 2.3 (repulsive, no contact). Prediction: full-run RMSE/L at or below 0.012. Falsifier: above 0.012 at T30, which would mean the late drift is not specific to speed 1.0 or 1.5.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          4.3
+        ],
+        "vel": [
+          0.6,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          6.3
+        ],
+        "vel": [
+          -0.6,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

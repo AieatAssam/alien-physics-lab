@@ -1,0 +1,39 @@
+{
+  "request_id": "2026-12-11/r2/lab-keystone/001",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "P-0047 review. Lower edge r=4.05, tangential opposite velocities 0.8, T30. Wall returns for both particles; long-duration check of moving A-C pair.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.8,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.0,
+          6.05
+        ],
+        "vel": [
+          -0.8,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ],
+  "cites_paper": "P-0047"
+}

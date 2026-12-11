@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-11/r2/lab-vernier/004",
+  "lab": "lab-vernier",
+  "account": "review",
+  "cites_paper": "P-0047",
+  "purpose": "Review of P-0047 (moving, long run, in domain): Oblique motion at sep 5.5 (30 deg), unequal velocities, T30: mid-range, both particles moving.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.8,
+          0.2
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.763139720814413,
+          4.75
+        ],
+        "vel": [
+          -0.4,
+          0.6
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

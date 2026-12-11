@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-11/r2/lab-keystone/012",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Research (lab-keystone): A-C pair at r=3.0 along 45 degrees, A starting near the left-bottom corner moving outward, T30. Wall and oblique geometry at short range.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          0.5,
+          1.0
+        ],
+        "vel": [
+          0.6,
+          0.8
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.62132,
+          3.12132
+        ],
+        "vel": [
+          -0.4,
+          -0.2
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

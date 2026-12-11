@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-11/r2/lab-b/002",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "C-C free fall from rest, sep 8.5, T6: far-side C self-term shape (C-C orbits at r0 5, 7, 8.5 all fail). Pre-run lawlib min sep 7.08.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          0.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          9.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 6.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

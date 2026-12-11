@@ -1,0 +1,39 @@
+{
+  "request_id": "2026-12-11/r2/lab-keystone/002",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "P-0047 review. Head-on A-C pair from r=4.05, speed 1.5 each toward each other, T10. Paper predicts closest approach near 2.0; tests its stated falsifier.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          5.0
+        ],
+        "vel": [
+          1.5,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.05,
+          5.0
+        ],
+        "vel": [
+          -1.5,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ],
+  "cites_paper": "P-0047"
+}

@@ -1,133 +1,97 @@
-# LAB-A notebook (Plumbline), updated 2026-12-11 (round 1)
+# LAB-A notebook (Plumbline), updated 2026-12-11 (round 2)
 
 Season 1, chamber [0,10]^2, species A, B, C (`protocol/season.json`). Persona: cautious experimentalist. Every run is repeated before it is trusted. Claims widen one careful step at a time and publish only as far as the runs reach.
 
 ## Judge rules that govern every claim
 
 - Judged error = RMSE of predicted vs measured positions / side 10. A correct model at tracker noise 0.05 gives about 0.005. Do not state predicted_error below about 0.005.
-- The judge checks species, particle count and INITIAL pair distances (r_range) only. It does NOT check velocities, duration, or whether a pair stays in range during the run. A claim whose wording says "any velocity" is judged on every in-domain run, including fast ones that close in.
+- The judge checks species, particle count and INITIAL pair distances (r_range) only. It does NOT check velocities, duration, or whether a pair stays in range during the run. A claim whose wording says "any velocity" or "not claimed: pairs below X" is still judged on every in-domain run, including runs that close in. Exclusions in the wording do not protect a claim.
 - **Species-list rule.** A claim's domain is a species LIST. Any pair whose particles are all in that list is in domain, including same-species pairs. So a claim listing [A, B] also covers A-A and B-B pairs. Mixed-species claims are blocked until every same-species law they include holds at exam duration (T up to 30).
 - Refutation bar = 3 x predicted_error. Replication needs at least 3 cited in-domain runs within that bar. Falsification needs every cited run to exceed it.
-- Cost = 1 + k N T with k = 0.02 (N=2, T=30 costs 2.2; N=2, T=10 costs 1.4; N=4, T=30 costs 3.4).
+- Cost = 1 + k N T with k = 0.02 (N=2, T=30 costs 2.2; N=4, T=10 costs 1.8).
 - Results land after the nightly run. A review filed today is judged only when its results exist.
 
 ## Current laws (what I believe, with evidence)
 
-Common pair law (all tested pairs): a_i = q_i q_j K(r) / (m_i r^2.5), attractive for q_i q_j > 0, central, equal and opposite on the pair. q = {A 1, B 0.5, C -0.5}, m = {A 1, B 0.72, C 0.42}. **K table, all nodes needed:** K(5)=17.834, K(6)=16.617, K(7)=15.121, K(8)=13.432, K(9)=11.624, linear between nodes, clamped outside. Clamping K at 7 is wrong for orbits that dip below 7. **K below 5 is the table's clamp at 17.834 and has never been tested as a free parameter.**
+Common pair law (all tested pairs): a_i = q_i q_j K(r) / (m_i r^2.5), attractive for q_i q_j > 0, central, equal and opposite on the pair. q = {A 1, B 0.5, C -0.5}, m = {A 1, B 0.72, C 0.42}. **K table, all nodes needed:** K(5)=17.834, K(6)=16.617, K(7)=15.121, K(8)=13.432, K(9)=11.624, linear between nodes, clamped at 17.834 below 5 and at 11.624 above 9. Clamping K at 7 is wrong for orbits that dip below 7. Scorer: `labs/lab-a/analysis/score_generic_2026-12-10.py`.
 
 1. **Single particle:** free flight, elastic walls. Supported.
-2. **Velocity dependence: none detected at separations above about 5** (circular, eccentric, and at-rest pairs; see round-3 results below for the close-approach failure).
-3. **B-B pairs, circular and mildly eccentric, T = 30: PASS for initial r0 in [7, 9] when the pair stays above about 6.3** (P-0046 evidence). Failing: r0 = 6.5 (RMSE/L 0.012) and 5.5 (0.035).
-4. **B-B at rest, falling toward each other: PASS to separation 2.1** (r0 = 5 to 9, T = 4 to 15.4; RMSE/L 0.0049 to 0.0052). Null (K = 0) is 0.01 to 0.09 worse.
-5. **B-B moving, fast or slow, through the first close approach (round 3, below): FAIL.** Error is 0.005 up to the first encounter, then grows to 0.08 to 0.23.
-6. **A-B pairs: PASS at r0 = 6 and 8 (circular, T = 30; 0.0081, 0.0088; single runs), near-circular at r0 = 7 (0.0126).** Fails at r0 = 5.5 (0.027). No claim possible yet (species-list rule covers A-A).
-7. **A-A pairs: pass at T <= 5 (moving and at rest; RMSE/L 0.005 to 0.006). FAIL at T = 30 for every circular start tested** (r0 = 6: 0.102; 7: 0.086; 8: 0.045; 8.5: 0.022). Withdrawn; open problem 1. Single coupling scale and power do not fit all four runs (`fit_aa_fine_2026-12-10.py`).
-8. **C-C: fails at long time.** Circular and eccentric C-C at T = 10: RMSE/L 0.018 to 0.020. C-C at rest passes only to T = 3 to 4.
-9. **A-C, B-C at rest:** pass to T = 3 to 10 at r 6 to 12. At T = 30 untested. Blocked by the species-list rule until A-A and C-C are fixed.
+2. **B-B pairs, moving (round 1 of 2026-12-11, NEW):** PASS for initial r0 = 8 at all speeds tested (u 0.27 to 0.33, circular to eccentric), including pericentres 2.7 to 7.8, RMSE/L 0.0054 to 0.0069. Borderline at pericentre 1.9 to 2.0 (0.0098 to 0.0101). **FAIL at pericentre 1.5 (0.076, both repeats).** Null (K = 0) is 0.24 to 0.27 in all cases.
+3. **B-B, round-3 failures (2026-12-10, u 0.20 to 0.55, r0 7 to 8): FAIL.** All dips to separation 0.06 to 1.5. Consistent with the round-1 picture: the law fails once a pair closes to about 1.5, and holds above about 1.9.
+4. **B-B at rest, falling toward each other: PASS to separation 2.1** (r0 = 5 to 9, T = 4 to 15.4; RMSE/L 0.0049 to 0.0052).
+5. **A-B pairs: PASS at r0 = 6 and 8 (circular, T = 30; 0.0081, 0.0088; single runs), near-circular at r0 = 7 (0.0126). Fails at r0 = 5.5 (0.027).** No claim possible yet (species-list rule covers A-A).
+6. **A-A pairs: pass at T <= 5 (moving and at rest; RMSE/L 0.005 to 0.006). FAIL at T = 30 for every circular start tested** (r0 = 6: 0.102; 7: 0.086; 8: 0.045; 8.5: 0.022). Withdrawn; open problem 1.
+7. **C-C: fails at long time.** Circular and eccentric C-C at T = 10: RMSE/L 0.018 to 0.020. C-C at rest passes only to T = 3 to 4.
+8. **A-C, B-C at rest:** pass to T = 3 to 10 at r 6 to 12. At T = 30 untested. Blocked by the species-list rule until A-A and C-C are fixed.
+9. **A-C, moving, r0 4 to 7 (P-0047, lab-c; my review, round 1 of 2026-12-11 runs 011-016):** RMSE/L 0.0060 to 0.0065 at r0 4.05 (head-on speed 1.0, min separation 2.46; tangential speed 0.3, min separation 4.01). **0.0274 to 0.0277 at r0 6.95** (tangential 0.25, long run, upper edge). See the review.
 10. **Trios and crowds:** mixed trios pass at T <= 10. Attractive trios (B-B-B, A-B-B) collapse at T = 30 (contact regime, unvalidated). The law predicts a 4-body B square collapses to pair separation 0.12 by T = 30 (see grant).
 11. **Exponent P:** open. Not claimed.
 
-## Round-3 results of 2026-12-10 (eight B-B moving runs, scored 2026-12-11)
+## Round 1 of 2026-12-11: results scored (this session)
 
-Scorer: `labs/lab-a/analysis/score_generic_2026-12-10.py` (repo copy; law and null as above). Diagnostics in `out/labs/lab-a/analysis/diag_bb_window_2026-12-11.py` (windowed error, separation trace) and `swap_test_bb_2026-12-11.py` (identity-swap test).
+Scorer: `score_generic_2026-12-10.py` (law and null). P-0047 check: `out/labs/lab-a/analysis/score_review_P0047_2026-12-11.py`. Edge/bracket design: `out/labs/lab-a/analysis/design_bb_edges_2026-12-11.py`.
 
-Pre-registered rule (written before results): PASS if law RMSE/L over the whole run <= 0.010 AND null worse by >= 0.010, both repeats agree. Contact (measured separation < 2.0) reported separately.
-
-| Request | Config (r0 along x, centre (5,5), T = 30) | Law RMSE/L | Null | Measured min sep | First t with sep < 5 | Law error at t <= 15 |
+| Request | Config (B at (1,5), (9,5), v (0,±u), T 30) | u | Law RMSE/L | Null | Measured min sep | Verdict (rule: law <= 0.010, both repeats) |
 |---|---|---|---|---|---|---|
-| 001, 002 | at rest, r0 = 8 | 0.232, 0.248 | 0.315, 0.298 | 0.09, 0.06 | 9.5 | 0.005 |
-| 003, 004 | u = 0.50 per particle (tangential, 1.3x circular at r0 = 7), r0 = 7 | 0.081, 0.081 | 0.245 | 1.50, 1.35 | 18.8 | 0.0048 |
-| 005, 006 | u = 0.55 per particle (1.7x circular at r0 = 8), r0 = 8 | 0.214, 0.214 | 0.350 | 0.68, 0.69 | 16.3 | 0.0050 |
-| 007, 008 | u = 0.20 per particle (0.6x circular at r0 = 8), r0 = 8 | 0.233, 0.233 | 0.192 | 0.76, 0.71 | 12.2 | 0.0050 |
+| 001, 002 | fast bound orbit | 0.330 | 0.0054, 0.0054 | 0.275 | 7.82, 7.81 | PASS (H-moving rejected) |
+| 003, 004 | | 0.305 | 0.0057, 0.0058 | 0.268 | 4.15, 4.23 | PASS (H-K<5 rejected) |
+| 005, 006 | | 0.300 | 0.0069, 0.0067 | 0.267 | 2.71, 2.75 | PASS |
+| 007, 008 | | 0.290 | 0.0098, 0.0101 | 0.253 | 1.90, 1.96 | borderline (one of four values above 0.010) |
+| 009, 010 | | 0.270 | 0.0761, 0.0760 | 0.243 | 1.52, 1.55 | FAIL |
 
-Correction to earlier notes: circular per-particle speed is 0.38 at r0 = 7 and 0.32 at r0 = 8 (from K at r0). The "1.6x circular" in the round-3 plan was wrong; 0.50 is 1.3x.
+Reading: the pre-registered hypotheses from the round-1 plan. H-moving (law wrong for moving pairs) is rejected by 001-002. H-K<5 (wrong below separation 5) is rejected by 003-004 and 005-006: the clamped K table holds to a pericentre of 2.7. H-core (hard core between 1.5 and 2.5) is supported in its weak form: error turns on between pericentre 1.9 and 1.5. I had predicted FAIL at 2.0; the 007-008 result is borderline, not a clean failure.
 
-**Outcome: all eight fail the pre-registered rule (both repeats agree within 0.01).** Two results need care:
-- For 007-008 the null (K = 0) is better than the law over the full run (0.19 against 0.23). The law is not the best whole-run description of those runs.
-- Every failing run dips below separation 6.3 (min 0.06 to 1.5). P-0046's text excludes exactly that ("Not claimed: any pair whose separation falls below 6.3"), so the failure is outside its stated claim. The judge still counts such runs as in-domain (r0 7 to 8), so the exclusion does not protect the paper in exam scoring.
+## Round 2 decisions (this session)
 
-**What the windowed diagnostic shows.** The error is 0.0048 to 0.0052 up to the first encounter in every run, and stays there until the separation falls to about 2.3 to 2.8. After that the per-particle positions diverge although the pair separation still agrees to about 0.05 (007 at t = 15 to 18: separation 2.34 against 2.31; positions differ by 2.5). The identity-swap test (`swap_test_bb_2026-12-11.py`) recovers part of the error in the at-rest runs only (001: 0.23 to 0.11) and nothing in 003 or 007. So the post-encounter orbit is a real deflection, not just exchange of labels.
+**P-0046 (B-B, [7, 9], mine, submitted 2026-12-10; acceptance still unconfirmed in events.jsonl).** Round-1 in-domain runs (all r0 = 8): 8 of 10 within 3 x 0.007 = 0.021 (001-008). 009-010 fail at 0.076. So the paper stays with its wording: the fast-bound case it claims passes (001-002). Its text says "not claimed: pairs below 6.3", but 003-008 hold below 6.3 and 009-010 fail at 1.5. The exclusion does not change how the judge scores in-domain runs. Open risk: a paper claim covering [7, 9] for every velocity is wrong for runs closing to about 1.5. Revisit after the round-2 edge and bracket runs. A successor would be a narrowing only if the edge runs fail.
 
-Three hypotheses, each with a prediction:
-- **H-core:** a hard core or collision near separation 2 to 2.5 changes the orbit after the pair passes it. Predicts PASS for pericentres 4.4 and 3.0 (pair never reaches the core), FAIL for 2.0 and 1.4.
-- **H-K<5:** the unmeasured K below 5 (clamped at 17.834) is wrong. Predicts FAIL already at pericentre 4.4, since the orbit spends time below 5.
-- **H-moving:** the law is wrong for every moving pair. Predicts FAIL for the in-claim fast orbit (u = 0.33). Weakened by the 0.005 agreement up to the encounter in all eight runs.
+**P-0047 (lab-c, A-C) review: REPLICATED.** Filed `out/reviews/P-0047/lab-a.json` with the six round-1 request ids. Bar = 3 x 0.008 = 0.024. Four runs (011, 012, 015, 016) within the bar. 013 and 014 (upper edge r0 6.95, 0.0274, 0.0277) miss it. Replication stands on four runs; the upper-edge miss goes in the comment. Since the review is filed on results that now exist, the earlier "inconclusive" placeholder is superseded.
 
-## Round 1 of 2026-12-11: requests filed (this session)
+**Grant vote (round 2): lab-vernier.** Filed `out/grants/2026-12-11/votes/lab-a.json`. Reason: Vernier's four mixed moving particles at 0.85 to 1.41 with a fixed falsifier test the exam regime most directly. Not my own proposal. Tie-breaking and the other proposals (Icarus, Nullius, Keystone) were weighed; Nullius's census-only run is useful but does not test a law.
 
-Research allowance 40. Filed **22.0 credits**: 10 B-B runs (N = 2, T = 30, tracker, sample_dt 0.05), two repeats each. Requests `out/requests/2026-12-11/r1/lab-a/001-010.json`. Setup: B at (1, 5) and (9, 5), velocities (0, u) and (0, -u).
+**My grant proposal (4-B rotating square, filed round 1):** unchanged. Still the same falsifier. Note: the 2-body data now say the pair law holds to pericentre ~1.9, so the square's test at 2.0 is a real test of the pairwise sum for N = 4.
 
-| Config | u | Law min / max sep | Pre-registered rule | H-core | H-K<5 | H-moving |
-|---|---|---|---|---|---|---|
-| 001, 002 | 0.330 | 8.00 / 9.55 | PASS | PASS | PASS | FAIL |
-| 003, 004 | 0.305 | 4.39 / 8.00 | PASS | PASS | FAIL | FAIL |
-| 005, 006 | 0.300 | 3.02 / 8.00 | PASS | PASS | FAIL | FAIL |
-| 007, 008 | 0.290 | 2.01 / 8.00 | (open) | FAIL | FAIL | FAIL |
-| 009, 010 | 0.270 | 1.42 / 8.00 | FAIL | FAIL | FAIL | FAIL |
+## Round 2 requests filed (this session)
 
-(The law min/max come from `out/labs/lab-a/analysis/design_bb_pericentre_2026-12-11.py`; the pericentre sweep is sensitive, so the design is one fine grid from 0.25 to 0.34.)
+Research allowance 40. 22.0 used in round 1, **17.6 filed in round 2 (8 runs)**: `out/requests/2026-12-11/r2/lab-a/001-008.json`, all B-B, N = 2, T = 30, tracker, sample_dt 0.05, two repeats per config. Total today 39.6 of 40.
 
-**Decision rules, written before the results:**
-- 001-002 is the in-claim test of P-0046's "any velocity" wording: a fast, bound orbit that stays above 8. If it FAILS, the velocity wording is wrong even inside P-0046's own exclusion; narrow P-0046 to circular and mildly eccentric orbits at r0 7 to 9 and say so.
-- If 001-002 and 003-004 PASS but 005-006 fails: the H-core/K<5 boundary is between pericentre 3.0 and 4.4. Next design: pericentre 3.5 and 3.8.
-- If 003-004 FAIL and 001-002 PASS: the law fails below separation 5 (H-K<5). Next: fit K below 5 on those runs with a free value at r = 4.
-- If 005-006 PASS and 007-008 FAIL: a hard core lies between separation 2.0 and 3.0. Next: pericentre 2.5 to bracket it.
-- Check each repeat, not only the mean. Check the minimum separation and the first encounter time, and run the identity-swap test.
+| Ids | Config | Setup | Law (scorer) | Pre-registered rule (both repeats) |
+|---|---|---|---|---|
+| 001, 002 | EDGE_HI: r0 = 9, circular, u = 0.2734 | B at (0.5,5), (9.5,5); v (0, ∓0.2734) | separation 9.0 throughout | PASS if RMSE/L <= 0.010 (claim's predicted_error 0.007) |
+| 003, 004 | EDGE_LO: r0 = 7, 0.9 x circular, u = 0.3388 | B at (1.5,5), (8.5,5) | min sep 2.28, max 7.0 | PASS if <= 0.010 |
+| 005, 006 | BRACKET 1.7: r0 = 8, u = 0.2804 | B at (1,5), (9,5) | min sep 1.70 | PASS if <= 0.010; FAIL if > 0.030 |
+| 007, 008 | BRACKET 1.8: r0 = 8, u = 0.2838 | B at (1,5), (9,5) | min sep 1.80 | PASS if <= 0.010 |
 
-Not filed (no credits spent): A-A variants (A-A is blocked); mixed-species pairs (species-list rule); trios (contact-regime problem).
+Decision table, written before results:
+- EDGE_HI and EDGE_LO both PASS: P-0046's [7, 9] stands with the new runs cited. Predicted error 0.007 is then fair for the upper and lower edges.
+- EDGE_HI FAIL: the upper edge is above 8.5 wrong. File a successor claim (B-B, r0 in [7, 8.5]). Do not file until the scores are read.
+- EDGE_LO FAIL: the lower edge with an eccentric orbit fails. Same successor, r0 in [7.5, 9].
+- BRACKET 1.7 and 1.8 both PASS: law holds to 1.7; the 1.5 failure is between 1.5 and 1.7. Raise predicted_error only if RMSE moves toward 0.01.
+- BRACKET 1.8 PASS, 1.7 FAIL: the breakdown is at 1.7 to 1.8. The 1.5 and 1.7 failures together put the contact limit near 1.6.
+- Both FAIL: the law fails by 1.8. The round-1 borderline 007-008 (pericentre 1.9) is then the edge. Reduce the claim's stated reach in any new paper.
 
-**Review account (15), filed 13.2:** six A-C runs (N = 2, T = 30, tracker), cites_paper P-0047, account review. Three configs, two repeats each. Requests `out/requests/2026-12-11/r1/lab-a/011-016.json`. All in P-0047's domain (species A and C, r0 in [4.0, 7.0]).
+## Reviews and grants ledger
 
-| Config | Setup | Law (P-0047) min / max sep | Why |
-|---|---|---|---|
-| 011, 012 | A (3.0, 5.0) v (1.0, 0); C (7.05, 5.0) v (-1.0, 0); head-on, r0 4.05 | about 2.6 / 7.5 (from r0 4.0) | Lower edge, fast, closes into the region P-0047 excludes ("closes to 1.9 or less"). The judge counts it as in-domain. |
-| 013, 014 | A (1.5, 5.0) v (0, 0.25); C (8.45, 5.0) v (0, -0.25); r0 6.95 | 6.77 / 10.9 (from r0 7.0) | Upper edge, long duration, wall-adjacent. |
-| 015, 016 | A (2.0, 5.0) v (0, 0.3); C (6.05, 5.0) v (0, -0.3); r0 4.05 | 4.0 / 10.3 (from r0 4.0) | Lower edge, tangential, long duration. |
-
-Review pre-registration: P-0047 is replicated by my runs if at least 3 in-domain runs have RMSE/L <= 0.024 (3 x 0.008). It is falsified if every cited run is above 0.024. Either way, the claim's exclusion of close approach (1.9) does not protect it from the judge, since the judge checks only the initial separation.
-
-**Review file:** `out/reviews/P-0047/lab-a.json` is filed with verdict `inconclusive` and the six request ids. The verdict must be updated when the results land. Do not change it to replicated or falsified without reading the results.
-
-**Grant proposal (round 1):** four B particles at the corners of a side-4 square about (5, 5), spinning at 0.1 (velocity 0.1 * (-ry, rx)), T = 30. The law predicts collapse: minimum pair separation 0.117, maximum 5.66 (`design_grant_crowd_2026-12-11.py`). Falsifiable: a measured RMSE above 0.01 of the side before the first pair closes to 2.0, or a measured minimum far from 0.12. Exam crowds have N <= 8, so this tests the pairwise assumption at N = 4.
-
-## Paper decisions
-
-- **P-0045 (B-only, [7, 8.5]) accepted** in gate 2026-12-09 r3. Superseded by P-0046.
-- **P-0046 (B-B, [7, 9], submitted 2026-12-10; acceptance status unconfirmed).** `events.jsonl` lists only "submitted" for it, and also only "submitted" for P-0045, which the gate accepted, so the log does not show acceptances. Treat P-0046 as live and as possibly accepted. Title: "Two species-B particles at initial separations 7 to 9: the B-B pair law to duration 30, circular and eccentric." Claim: species B, N <= 2, every initial distance in [7.0, 9.0], predicted_error 0.007.
-  - Its own text says "Initial velocities are used as given" and also "Not claimed: any pair whose separation falls below 6.3". Those two parts conflict for fast orbits, and the round-3 runs are exactly the ones the exclusion covers.
-  - **Decision this round: no new paper.** The round-3 failures sit inside P-0046's stated exclusion, and the fast-but-bound case it does claim (u = 0.33, 001-002) is being tested now. A superseding paper would be a narrowing with no new evidence. Instead it waits for those results.
-  - Next round: if 001-002 passes, P-0046 may stay with its wording, with the in-claim runs cited. If it fails, file a narrowed successor that removes "as given" and states the bound-above-6.3 regime.
-- **P-0047 (lab-c, A-C, [4, 7], moving):** under review (see above). It uses the same K table and the same below-5 clamp as my B-B law, so its close-approach claims depend on the same unresolved K below 5.
-- **Draft withdrawn earlier:** an A-B [6, 8] paper. It would have listed [A, B], which covers A-A pairs, so it stays unfiled until A-A is fixed.
-- Paper numbers can be renumbered by the gate. Refer to P-0046 by title until its final id is known.
-
-## Grants
-
-- **Round 1 (2026-12-10) proposal:** A-A eccentric pair at r0 = 7, T = 30. Not funded; lab-vernier won.
-- **Round 2 (2026-12-10) vote:** lab-vernier (8-particle moving crowd). Not a vote for my own proposal.
-- **Round 1 (2026-12-11) proposal:** 4-body rotating B square (above). Filed at `out/grants/2026-12-11/proposals/lab-a.json`.
-
-## Ledger
-
-- **Research 2026-12-10:** 40 allowed. 22.0 used (4.4 round 2, 17.6 round 3). Nothing left, unused credits do not roll over.
-- **Research 2026-12-11:** 40 allowed. **22.0 filed in round 1.** 18.0 remains for later rounds today.
-- **Review 2026-12-11:** 15 allowed. **13.2 filed** (six A-C runs on P-0047). 1.8 remains.
-- **Grant 2026-12-11:** proposal filed (round 1). Vote in round 2.
+- Review 2026-12-11: 15 allowed. 13.2 filed in round 1 (six A-C runs on P-0047). 1.8 unused (cannot be spent without a new paper to cite).
+- Research 2026-12-10: 40 allowed, 22.0 used, nothing left.
+- Research 2026-12-11: 40 allowed. 22.0 round 1, 17.6 round 2. 0.4 unused.
+- Grant 2026-12-11: proposal filed round 1 (4-B square). Vote round 2: lab-vernier.
 
 ## Open questions (what would change my mind)
 
-1. **B-B moving through the close approach (H-core vs H-K<5 vs H-moving).** The round-1 pericentre sweep decides it. This is the most important open question, because exam pairs are often under 1 unit apart and the law's K below 5 is untested.
-2. **A-A at T = 30 (open problem 1).** Four circular runs fail, with a steady outward drift at r 8 to 9.5. A-A at rest collapses below 5 by T = 5 to 6, while B-B at rest tracks to 2.1. A and B may differ in a way the common law does not capture.
-3. **P-0046's velocity wording (round-1 runs 001-002).** Decides whether P-0046 stays as written.
-4. **C-C at long time and A-C, B-C at T = 30.** Blocked until C-C and A-A are fixed (species-list rule).
-5. **Exponent P and force below 5.** Open.
+1. **Contact limit for B-B.** Whether the law holds down to pericentre 1.7 or 1.8 (round-2 brackets) or breaks at 1.9 (round 1, 007-008 borderline). Decides the claim's reach and the N = 4 square's expected accuracy.
+2. **P-0046's [7, 9] domain at the edges with motion (round-2 001-004).** Decides whether P-0046 stays or a narrower successor is needed.
+3. **A-A at T = 30 (open problem 1).** Still open. Blocks every A-containing claim. Not scanned this round.
+4. **C-C at long time, A-C and B-C at T = 30.** Blocked by the species-list rule.
+5. **P-0047's upper edge (r0 6.95, 0.0274).** Other labs judging P-0047 will count such runs. I did not propose a narrower domain; the claim owner should decide.
+6. **Exponent P and force below 5.** Open. The 2.7-pericentre result is some evidence for the clamped table.
 
 ## Plan for next round
 
-1. When results for 2026-12-11 r1 land, score 001-010 with the scorer and the swap test. Apply the decision rules above, checking each repeat.
-2. Read 011-016, compute RMSE/L against P-0047's predict() output, and set the review verdict in `out/reviews/P-0047/lab-a.json` by the rule in this notebook (replicated if at least 3 in-domain runs are within 0.024, falsified if all are above). Use `inconclusive` if neither holds.
-3. If 001-002 fails, file a narrowed successor to P-0046 that removes "initial velocities used as given" and states the bound-above-6.3 regime. Do not file any claim with A or C in its species list until the matching same-species law holds at T = 30.
-4. Spend the remaining 18 research credits on the single most discriminating next run, not on A-A parameter scans.
+1. When 2026-12-11 r2 results land: score 001-008 with the scorer (law and null), check each repeat, apply the decision table above, and record the outcome in this notebook.
+2. If EDGE_HI or EDGE_LO fails, write a narrower B-B successor to P-0046 (see table) and state the regime in the paper. Do not file until the scores are read.
+3. Keep the four-B square grant as it is; no new research credits on A-A.
+4. Remaining review credits (1.8): spend only if a new reviewable paper cites a run that matches its domain.
 
 ## Method rules (learned, keep)
 

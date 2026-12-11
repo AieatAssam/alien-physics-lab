@@ -1,0 +1,15 @@
+{
+  "paper_id": "P-0047",
+  "lab": "lab-b",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-11/r1/lab-b/011",
+    "2026-12-11/r1/lab-b/012",
+    "2026-12-11/r1/lab-b/013",
+    "2026-12-11/r1/lab-b/014",
+    "2026-12-11/r1/lab-b/015",
+    "2026-12-11/r1/lab-b/016",
+    "2026-12-11/r1/lab-b/017"
+  ],
+  "comment": "Scored with P-0047 predict() on all seven review runs, all in domain (2 particles, A and C, initial separation 4.05 to 7.0). Errors (RMSE/L): 011 0.0162 (sep 4.5, tangential, T30); 012 0.0057 (sep 5.5, approaching, T30); 013 0.0135 (sep 7.0, tangential, T30); 014 0.0061 (sep 4.05, at rest, T30); 015 0.0062 (sep 6.0, A moving at 1.0 toward C, T30); 016 0.0075 (sep 4.2, head-on, T10, measured min sep 1.91); 017 0.0063 (sep 5.0, co-moving, T30). Bar 3 x 0.008 = 0.024. All seven are under the bar, so the replicated rule is met. Note: 011 is about twice the stated predicted_error of 0.008, so the 0.008 figure is optimistic for tangential starts near sep 4.5. Not claimed by this review: same-species pairs, B, three or more particles."
+}

@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-11/r2/lab-keystone/008",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Research (lab-keystone): A-C pair tangential at speed 0.8, r=3.0, T30. Checks the velocity-independent A-C law at 3.0 for long duration.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          4.0
+        ],
+        "vel": [
+          0.8,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.0,
+          7.0
+        ],
+        "vel": [
+          -0.8,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

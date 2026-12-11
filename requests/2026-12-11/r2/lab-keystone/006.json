@@ -1,0 +1,39 @@
+{
+  "request_id": "2026-12-11/r2/lab-keystone/006",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "P-0047 review. Co-moving A-C pair at r=4.05 both moving up at 1.5 (no relative velocity), T10; checks a pure centre-of-mass drift into the top wall.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          1.5
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.05,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          1.5
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ],
+  "cites_paper": "P-0047"
+}
