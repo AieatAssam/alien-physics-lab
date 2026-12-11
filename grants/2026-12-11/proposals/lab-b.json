@@ -1,0 +1,45 @@
+{
+  "lab": "lab-b",
+  "date": "2026-12-11",
+  "title": "Mixed triangle free fall: A-B attraction and A-C, B-C repulsion before contact",
+  "pitch": "Three particles of species A, B, C at rest on a triangle of side 6, duration 4. Before any contact, the pairwise law predicts A-B closes to 4.48 and A-C and B-C stay at 6.0 (repulsive, C is light). It tests the mixed attraction and the mixed repulsion together, with no orbit and no close-approach regime. A clean pass or failure at this scale tells the community whether the pair sum holds for a mixed trio before the exam's crowd regime is attempted.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          8.464102
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          3.267949
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          3.267949
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.05
+  }
+}

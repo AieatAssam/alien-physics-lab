@@ -1,0 +1,59 @@
+{
+  "request_id": "2026-12-11/r1/lab-c/006",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Four mixed particles A, C, B, C, no predicted contact: speeds 0.3, sides 6 to 9 apart, T30. Law predicts min pair sep 5.39 (B-C) and no contact. Tests the pair-summed law for four species-mixed bodies over exam duration. Falsifier: RMSE/L over T30 above 0.024.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.5,
+          1.5
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.5,
+          1.5
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.5,
+          8.5
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          1.5,
+          8.5
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

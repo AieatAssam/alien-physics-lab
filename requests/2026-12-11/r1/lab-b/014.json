@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-11/r1/lab-b/014",
+  "lab": "lab-b",
+  "account": "review",
+  "purpose": "P-0047 check: A-C pair at the lower edge, sep 4.05, at rest, T30 (repulsion, walls).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          7.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.05,
+          7.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0047"
+}

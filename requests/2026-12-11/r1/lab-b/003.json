@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-11/r1/lab-b/003",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "C-C circular pair r0=5, T30: C self-term at a second radius (r3/002 at r0=7 drifted 0.154).",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          2.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.6890127194099579
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.6890127194099579
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

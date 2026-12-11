@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-11/r1/lab-b/011",
+  "lab": "lab-b",
+  "account": "review",
+  "purpose": "P-0047 check: A-C pair, sep 4.5, tangential opposite velocities 0.6, T30 (moving, long duration).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.75,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.6
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.25,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          -0.6
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0047"
+}

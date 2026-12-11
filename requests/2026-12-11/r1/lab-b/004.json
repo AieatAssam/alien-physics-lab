@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-11/r1/lab-b/004",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "C-C circular pair r0=8.5, T30: C self-term far side; tests whether the r0=7 failure is radial.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          0.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.3878886209461143
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          9.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.3878886209461143
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

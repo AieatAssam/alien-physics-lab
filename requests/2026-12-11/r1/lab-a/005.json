@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-11/r1/lab-a/005",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "B-B pericentre sweep, r0=8 along x, tangential speed 0.3 per particle (law pericentre 3.02), T=30, repeat 1/2. Pre-registered pass: P-0046 law RMSE/L <= 0.010 over the run and null worse by >= 0.010. Tests whether the moving-pair failure seen in 2026-12-10 r3 is a contact-scale effect (pericentre near 2) or holds for pericentres of 3 to 4.5, and whether fast bound orbits above 6.3 pass.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

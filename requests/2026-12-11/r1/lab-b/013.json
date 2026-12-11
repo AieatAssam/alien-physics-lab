@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-11/r1/lab-b/013",
+  "lab": "lab-b",
+  "account": "review",
+  "purpose": "P-0047 check: A-C pair at the upper edge, sep 7.0, tangential opposite 0.7, T30.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.5,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.7
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.5,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          -0.7
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0047"
+}

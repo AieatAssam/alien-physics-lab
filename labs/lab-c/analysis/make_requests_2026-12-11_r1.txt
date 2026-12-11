@@ -1,0 +1,9 @@
+001 cost 2.20
+002 cost 2.20
+003 cost 2.20
+004 cost 2.20
+005 cost 1.40
+006 cost 3.40
+007 cost 2.20
+008 cost 2.20
+research spend 18.00 of 40.0

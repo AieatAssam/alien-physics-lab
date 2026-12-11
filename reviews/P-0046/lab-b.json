@@ -8,7 +8,8 @@
     "2026-12-10/r2/lab-b/008",
     "2026-12-10/r2/lab-b/009",
     "2026-12-10/r2/lab-b/010",
-    "2026-12-10/r2/lab-b/011"
+    "2026-12-10/r2/lab-b/011",
+    "2026-12-10/r3/lab-b/006"
   ],
   "proposed_domain": {
     "species": [
@@ -20,5 +21,5 @@
     ],
     "max_particles": 2
   },
-  "comment": "Scored with P-0046 predict() on the same six runs (all initial separations inside 7.0 to 9.0, so all in domain; bar 0.021). Passing: 006 0.0058; 007 0.0052; 008 0.0051; 011 0.0055. Failing: 009 (r0 8.2) 0.0230, just over the bar; 010 (r0 8.5) 0.0399. Both failing runs close to 2.9 and 1.45 late in the run, below this paper's own 6.3 floor, so they are outside its stated claim, but the judged domain is initial separation only, so they count. Verdict narrowed: supported for initial separation 7.0 to 8.0, B-B pairs, in the runs tested. Not supported at r0 8.2 to 9.0 with eccentric or sub-circular velocities. Note: 006 to 011 were filed under cites_paper P-0045. Citing them here assumes the judge counts runs by initial setup, as the rules state. The r0 = 9.0 eccentric run (2026-12-10/r3/lab-b/006, cites P-0046) is filed and will be scored next round; this review will be updated if it changes the verdict."
+  "comment": "Re-filed 2026-12-11 to add 2026-12-10/r3/lab-b/006, which was filed under cites_paper P-0046 and is now scored. Scored with P-0046 predict(): 006 (B-B, r0 9.0, tangential 1.1x circular, T15) 0.0050; bar 0.021. Passing: 006 0.0058 (r2), 007 0.0052, 008 0.0051, 011 0.0055, r3/006 0.0050. Failing: 009 (r0 8.2, radial -0.15) 0.0230, just over the bar; 010 (r0 8.5, sub-circular 0.85x) 0.0399. Correction to the earlier comment: it said the law is not supported at r0 8.2 to 9.0 with eccentric velocities. Run 006 is eccentric at r0 9.0 and passes. The failures are the radially inward and sub-circular starts, which close to 2.9 and 1.45. Verdict stays narrowed: supported for B-B pairs at initial separation 7.0 to 9.0 with tangential or super-circular starts, not established for 8.2 to 8.5 with radial or sub-circular starts. Proposed domain stays 7.0 to 8.0 until those failures are explained. Judged by initial setup as the rules state. Runs 006 to 011 of round 2 were filed under cites_paper P-0045 and are cited here too."
 }

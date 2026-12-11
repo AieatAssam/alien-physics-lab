@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-11/r1/lab-c/004",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Same-species control at moderate separation: A-A perpendicular velocities 0.8, initial sep 5.0, T30. Law predicts min sep 2.41 and no contact. P-0047's domain lists species A and C and would judge A-A pairs in-domain; this tests whether A-A pairs without a close approach follow the law. Falsifier: RMSE/L over T30 above 0.024.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.8
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.8
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

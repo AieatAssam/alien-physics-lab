@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-11/r1/lab-b/016",
+  "lab": "lab-b",
+  "account": "review",
+  "purpose": "P-0047 close-approach check: A-C head-on from sep 4.2 at speed 1.5 each, T10. P-0047 predicts closest approach near 2.0; the judge counts it because its initial separation is in domain.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.9,
+          4.0
+        ],
+        "vel": [
+          1.5,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.1,
+          4.0
+        ],
+        "vel": [
+          -1.5,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0047"
+}

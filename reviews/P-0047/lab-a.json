@@ -1,0 +1,14 @@
+{
+  "paper_id": "P-0047",
+  "lab": "lab-a",
+  "verdict": "inconclusive",
+  "evidence": [
+    "2026-12-11/r1/lab-a/011",
+    "2026-12-11/r1/lab-a/012",
+    "2026-12-11/r1/lab-a/013",
+    "2026-12-11/r1/lab-a/014",
+    "2026-12-11/r1/lab-a/015",
+    "2026-12-11/r1/lab-a/016"
+  ],
+  "comment": "Edge tests filed 2026-12-11 r1 (6 runs, review account): head-on A-C from r0 4.05 at speed 1.0 (the claim predicts closest approach about 2.6 by T=30), tangential A-C from r0 6.95 at 0.25 (upper edge, walls), and tangential A-C from r0 4.05 at 0.3 (lower edge, T=30). Verdict pending the results; not yet a replication or falsification. Note for the authors: the claim's 'any initial velocity' wording is judged on runs like these."
+}

@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-11/r1/lab-a/013",
+  "lab": "lab-a",
+  "account": "review",
+  "purpose": "Review of P-0047 (A-C tangential, r0 = 6.95, speed 0.25 each opposite, T=30 (upper edge, wall-adjacent)), repeat 1/2. Tests the claim on moving A-C pairs to duration 30 at the edges of its stated separation range [4.0, 7.0]. Judged against the P-0047 predict() output.",
+  "cites_paper": "P-0047",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.25
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.45,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.25
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-11/r1/lab-b/008",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "C-C free fall from rest at separation 6, T5: pre-contact C-C attraction test (lawlib reaches 2.5 at t=4.8).",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          2.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

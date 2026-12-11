@@ -1,0 +1,16 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-11",
+  "title": "Four mixed particles on a rotating unit square, speed 0.2, T 10: short-range test with motion",
+  "pitch": "Contact-regime test with motion. Four particles (A, C, B, A) on a unit square rotating at speed 0.2, T 10, tracker + census. All pairs start at 0.85-1.41, inside the 0.85-2.0 band where our pair table is tabulated. Exam crowds are mixed, moving and often under 1 apart, but no accepted law covers that range with motion. Falsifier fixed before results: our pair-sum RMSE/L stays at or below 0.02 for t <= 3 while every pair stays above 0.85. A miss above 0.02 in that window means a velocity or many-body term is missing at short range. A pass lets us file a 4-particle claim at r_range 0.85-2.0.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.0, 3.0], "vel": [0.2, 0.0]},
+      {"species": "C", "pos": [4.0, 3.0], "vel": [0.0, 0.2]},
+      {"species": "B", "pos": [4.0, 4.0], "vel": [-0.2, 0.0]},
+      {"species": "A", "pos": [3.0, 4.0], "vel": [0.0, -0.2]}
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.02
+  }
+}

@@ -1,0 +1,2 @@
+law: min sep 0.017 at t=1.63; first sep < 1.0 at t=1.51
+cost T10 n=2: 1.40

@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-11/r1/lab-b/006",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "A-B circular pair r0=8.5, T30: mixed-pair long-run test at the outer radius.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          0.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.3252847513754117
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.451784376910294
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

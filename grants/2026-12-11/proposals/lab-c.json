@@ -1,0 +1,34 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-11",
+  "title": "A-B head-on contact: rebound, binding or species change? (tracker and census, T10)",
+  "pitch": "Two particles head-on: A at (3, 5) moving +0.5 in x, B at (7, 5) moving -0.5. The pair law predicts approach and contact at t 1.5 to 1.6 (min sep 0.02), with no rule for what follows. Every attractive pair we have tested diverges after first contact (P-0043, P-0044, P-0046 review, and our crowd runs 007 to 009 and 015). This run records rebound, binding or a species change on the census, the input any crowd or attractive claim needs. Falsifier for the pre-contact law: RMSE/L <= 0.01 up to t = 1.4.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.5,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          5.0
+        ],
+        "vel": [
+          -0.5,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  }
+}

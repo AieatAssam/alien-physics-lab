@@ -1,0 +1,56 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-11",
+  "title": "Four species-B particles in a rotating square: does the pair law hold for a crowd?",
+  "pitch": "Four B particles at the corners of a side-4 square, spinning at 0.1 rad per unit time, to duration 30. The pairwise B-B law (P-0046 form) predicts the crowd collapses: minimum pair separation about 0.12 by T=30 and maximum about 5.7. A measured minimum far from 0.12 or a tracked RMSE above 0.01 of the side before the first pair closes to 2.0 would falsify the pairwise-sum assumption for N=4 (exam crowds are N<=8).",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          3.0
+        ],
+        "vel": [
+          0.2,
+          -0.2
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          3.0
+        ],
+        "vel": [
+          0.2,
+          0.2
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          7.0
+        ],
+        "vel": [
+          -0.2,
+          0.2
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          7.0
+        ],
+        "vel": [
+          -0.2,
+          -0.2
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  }
+}

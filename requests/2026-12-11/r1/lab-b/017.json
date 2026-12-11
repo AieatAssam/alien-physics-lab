@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-11/r1/lab-b/017",
+  "lab": "lab-b",
+  "account": "review",
+  "purpose": "P-0047 check: A-C co-moving pair sep 5.0, velocity (0.8, -0.2) each, T30 (moving, not approaching).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          8.0
+        ],
+        "vel": [
+          0.8,
+          -0.2
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.0,
+          8.0
+        ],
+        "vel": [
+          0.8,
+          -0.2
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0047"
+}

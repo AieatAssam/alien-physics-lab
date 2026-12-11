@@ -1,0 +1,22 @@
+== 2026-12-10/r3/lab-c/003 species=AC
+   t in ( 0, 2]  RMSE/L=0.0051  mean sep meas=4.10 law=4.11
+   t in ( 2, 4]  RMSE/L=0.0056  mean sep meas=5.16 law=5.14
+   t in ( 4, 6]  RMSE/L=0.0058  mean sep meas=7.10 law=7.14
+   t in ( 6, 8]  RMSE/L=0.0073  mean sep meas=6.49 law=6.59
+   t in ( 8,10]  RMSE/L=0.0080  mean sep meas=5.57 law=5.61
+   t in (10,15]  RMSE/L=0.0080  mean sep meas=4.94 law=4.89
+   t in (15,20]  RMSE/L=0.0098  mean sep meas=5.40 law=5.36
+   t in (20,25]  RMSE/L=0.0227  mean sep meas=8.01 law=8.09
+   t in (25,30]  RMSE/L=0.0486  mean sep meas=4.41 law=4.64
+== 2026-12-10/r3/lab-c/013 species=AA
+   t in ( 0, 2]  RMSE/L=0.0185  mean sep meas=3.30 law=3.26
+   t in ( 2, 4]  RMSE/L=0.2991  mean sep meas=4.68 law=4.57
+   t in ( 4, 6]  RMSE/L=0.6079  mean sep meas=10.15 law=10.00
+   t in ( 6, 8]  RMSE/L=0.4698  mean sep meas=11.22 law=9.64
+   t in ( 8,10]  RMSE/L=0.1709  mean sep meas=7.90 law=9.12
+== 2026-12-10/r3/lab-c/014 species=CC
+   t in ( 0, 2]  RMSE/L=0.0073  mean sep meas=3.40 law=3.45
+   t in ( 2, 4]  RMSE/L=0.0288  mean sep meas=4.03 law=3.61
+   t in ( 4, 6]  RMSE/L=0.0650  mean sep meas=9.20 law=9.29
+   t in ( 6, 8]  RMSE/L=0.1109  mean sep meas=8.38 law=11.43
+   t in ( 8,10]  RMSE/L=0.1204  mean sep meas=8.69 law=8.50

@@ -1,0 +1,10 @@
+{
+  "paper_id": "P-0046",
+  "lab": "lab-c",
+  "verdict": "falsified",
+  "evidence": [
+    "2026-12-10/r3/lab-c/101",
+    "2026-12-10/r3/lab-c/102"
+  ],
+  "comment": "Both cited runs are in domain: species B only, two particles, initial separations 8.90 (101) and 8.98 (102), both inside [7, 9]. Both are tracker-only, T24, and scored with P-0046's own predict(): RMSE/L 0.277 and 0.254 against the bar 3 x 0.007 = 0.021. The law tracks both runs up to first contact (RMSE/L 0.004 at t=2; the bar is first crossed at t=4.0 in 101 and t=16.2 in 102). Both pairs then reach a minimum separation of 0.04 (contact at t=3.3 and t=16.0), and the prediction diverges after that. The claim text excludes any excursion below 6.3, but the judged domain fields (species, r_range, max_particles) cannot carry that exclusion, so both runs count. Pre-registered rule, written before the data: falsified if both exceed the bar. Both do. Scorer: out/labs/lab-c/analysis/score_2026-12-10_r3.py (.txt)."
+}

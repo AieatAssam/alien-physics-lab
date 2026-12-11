@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-11/r1/lab-b/010",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Mixed three-particle free fall: A, B, C triangle of side 6 at rest, T4. Pre-contact test of the full pairwise sum (lawlib: A-B closes to 4.48, A-C and B-C stay at 6.0).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          8.464101615137755
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          3.2679491924311224
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          3.2679491924311224
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

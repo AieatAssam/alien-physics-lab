@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-11/r1/lab-c/008",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Replicate of r3/003 with x shifted by 0.3 (A at 2.3, C at 8.3), speed 1.5, T30: second independent replicate of the late drift. Falsifier: RMSE/L over T30 above 0.024.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.3,
+          4.0
+        ],
+        "vel": [
+          1.5,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.3,
+          6.0
+        ],
+        "vel": [
+          -1.5,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

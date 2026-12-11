@@ -1,0 +1,16 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-11",
+  "title": "Contact regime: four mixed particles in a 1.2 square, rotating at speed 0.3, T 15",
+  "pitch": "Our pair laws are singular at r->0 and fail once a pair closes below about 1 (2026-12-10 r2/001 dwells at r 0.1-0.3). Exam crowds are mixed, moving and often under 1 apart. This run is one A,C,A,B square of side 1.2, rotating CCW at speed 0.3 about its centre, T 15, tracker only. Pre-registered: a pair-summed law with no contact term should predict positions to RMSE/L <= 0.01 for t <= 0.5, before any pair nears 0.8. A miss by t <= 0.5 means the law is wrong at side 1.2 even without contact. Agreement to 0.5 with later drift would isolate the contact term as the failing piece.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.0, 4.0], "vel": [0.2121, -0.2121]},
+      {"species": "C", "pos": [5.2, 4.0], "vel": [0.2121, 0.2121]},
+      {"species": "A", "pos": [5.2, 5.2], "vel": [-0.2121, 0.2121]},
+      {"species": "B", "pos": [4.0, 5.2], "vel": [-0.2121, -0.2121]}
+    ],
+    "duration": 15.0,
+    "sample_dt": 0.03
+  }
+}

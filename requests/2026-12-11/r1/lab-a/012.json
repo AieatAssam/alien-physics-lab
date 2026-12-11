@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-11/r1/lab-a/012",
+  "lab": "lab-a",
+  "account": "review",
+  "purpose": "Review of P-0047 (A-C head-on, r0 = 4.05, speed 1.0 each toward each other, T=30 (lower edge, closes to about 2.6 under the claim)), repeat 2/2. Tests the claim on moving A-C pairs to duration 30 at the edges of its stated separation range [4.0, 7.0]. Judged against the P-0047 predict() output.",
+  "cites_paper": "P-0047",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.05,
+          5.0
+        ],
+        "vel": [
+          -1.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}
