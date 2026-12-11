@@ -1,0 +1,59 @@
+{
+  "request_id": "2026-12-11/r3/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Four mixed particles A,B,C,C, speed 0.6 each, random positions, T30. Crowd analogue of r1/006 (quad, speed 0.3, RMSE/L 0.0104 at T30) at twice the speed. Pairwise initial distances in [4, 7]; predicted closest approach of every pair >= 2.3 (no contact). Falsifier: full-run tracker RMSE/L above 0.012.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.242,
+          6.1505
+        ],
+        "vel": [
+          0.3636,
+          0.4773
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.3147,
+          5.0935
+        ],
+        "vel": [
+          0.53,
+          -0.2813
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.0312,
+          8.4533
+        ],
+        "vel": [
+          0.53,
+          0.2812
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.5665,
+          2.7491
+        ],
+        "vel": [
+          0.5683,
+          -0.1924
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

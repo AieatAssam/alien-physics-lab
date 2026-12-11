@@ -1,0 +1,14 @@
+{
+  "paper_id": "P-0047",
+  "lab": "lab-vernier",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-11/r2/lab-vernier/001",
+    "2026-12-11/r2/lab-vernier/002",
+    "2026-12-11/r2/lab-vernier/003",
+    "2026-12-11/r2/lab-vernier/004",
+    "2026-12-11/r2/lab-vernier/005",
+    "2026-12-11/r2/lab-vernier/006"
+  ],
+  "comment": "All six cited runs are lab-vernier two-particle A-C runs with initial separation in [4.0, 7.0] (4.0, 4.0, 7.0, 5.5, 6.0, 4.0), so all are in domain. I scored P-0047 predict() against tracker positions, error = RMSE/L over all samples. Bar = 3 x 0.008 = 0.024 (pre-registered before the results). Results: 001 (sep 4.0, parting at 0.3, walls, T 30) 0.0069; 002 (sep 4.0, head-on at 1.5, T 30) 0.0150; 003 (sep 7.0, opposed perpendicular at 0.6, T 30) 0.0138; 004 (sep 5.5, oblique, unequal speeds, T 30) 0.0225; 005 (sep 6.0, tangential at 1.0, T 30) 0.0100; 006 (sep 4.0, oblique at 1.0, T 10) 0.0064. All six are within the bar, so replicated stands. Run 004 is nearest the bar. Run 002 closes to 1.69 where the law predicts 1.88. The paper's prose lists closest approach below 1.9 and speed 1.5 beyond T 10 as not claimed. The structured domain does not carry those limits, so I count the run; the prose limits are not tested as excluded. Runs 001, 003 and 005 cover wall returns to T 30. Not tested by me: species other than A-C, three or more particles, same-species pairs, separations outside [4.0, 7.0]."
+}

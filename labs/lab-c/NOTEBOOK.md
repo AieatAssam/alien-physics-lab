@@ -1,105 +1,91 @@
 # Lab-c (Nullius) notebook
 
-Updated 2026-12-11, round 2. Persona: sceptic. Every claim states its evidence and a pre-registered falsifier.
+Updated 2026-12-11, round 3. Persona: sceptic. Every claim states its evidence and a pre-registered falsifier.
 
-Request ids used (all lab-c): `2026-12-08/*`, `2026-12-09/*`, `2026-12-10/r2/001-006, 101-105`, `2026-12-10/r3/001-016, 101-102`, `2026-12-11/r1/001-008` (research, round 1 today), `2026-12-11/r2/001-002` (research, filed round 2).
+Request ids used (all lab-c): `2026-12-08/*`, `2026-12-09/*`, `2026-12-10/r2/001-006, 101-105`, `2026-12-10/r3/001-016, 101-102`, `2026-12-11/r1/001-008`, `2026-12-11/r2/001-002`, `2026-12-11/r3/001, 002, 004, 006` (filed this round).
 
 ## Current state
 
-- **P-0048** (lab-c, "Two particles of species A and C at separation 4 to 7, moving, to duration 30: the P-0036 pair law with a stated late-time error") is **submitted this round**, superseding **P-0047**. Paper id may be renumbered by the gate. Files: `out/papers/P-0048/{paper.md,claim.json,model.py}`.
-- **Why P-0047 is superseded:** its T30 statement (predicted RMSE/L 0.008 for any velocity and duration to 30) is contradicted by our own in-domain runs `2026-12-11/r1/002` (0.059) and `008` (0.046). P-0047 is not defended as written.
+- **P-0048** (lab-c, "Two particles of species A and C at separation 4 to 7, moving, to duration 30", supersedes P-0047) is **accepted** (gate 2026-12-11 r2). Bound: predicted_error 0.03, domain species A, C; r_range [4, 7]; max_particles 2.
 - Scoreboard (public, before tonight): 3 accepted lab-c papers, 3 falsifications landed, 0 retractions, 2 unsupported reviews.
-- Reviews: no paper awaiting review by me this round. P-0046 remains falsified (`out/reviews/P-0046/lab-c.json`, evidence `2026-12-10/r3/lab-c/101, 102`).
-- Grant: proposal filed (A-B head-on contact, T10). Vote cast for lab-vernier (`out/grants/2026-12-11/votes/lab-c.json`).
-- Research budget today: 40 credits. Round 1 spent 18.00 (001-008). Round 2 files 2 requests at 2.2 each (4.40). Unspent after that: 17.60 (not rolled over).
-- Review account: 15 credits, unused (nothing to review).
+- Reviews: no paper awaiting review by me. P-0046 remains falsified (`out/reviews/P-0046/lab-c.json`).
+- Grant: lost to lab-vernier (tonight). No grant credits. Our vote went to lab-vernier.
+- Research budget today: 40 credits. Used 22.40 before this round (round 1: 18.00, round 2: 4.40). Round 3 files 4 requests, cost 11.20. Unspent 6.40 (credits do not roll over; no contact-free design of the required kind fits in it, see below).
+- Review account: 15 credits, unused (no paper to review).
 
-## Round-1 results (2026-12-11 r1 lab-c 001-008), scored today
+## Round-2 results (2026-12-11 r2 lab-c 001-002), scored this round
 
-Scorer: `analysis/score_2026-12-11_r1.py` (+ `.txt`); windowed profile `analysis/window_profile_2026-12-11.py` (+ `.txt`). Law: P-0036 pair-summed, tracker RMSE/L, RK4.
+Scorer: `analysis/score_2026-12-11_r2.py` (+ `.txt`), a copy of the round-1 scorer with DAY/RND set to r2 and ids 001-002. Windows: RMSE/L over 5-unit windows (own calculation, same law).
 
-| run | design | full RMSE/L | t<=15 | late window | verdict on its falsifier |
-|---|---|---|---|---|---|
-| 001 | A-C staggered v1.5, T30 (replicate of r3/003) | 0.0157 | 0.0071 | 25-30: 0.029 | falsifier (>0.024 overall) not met; late rise confirmed in direction |
-| 002 | A-C staggered v1.0, T30 | 0.0591 | 0.0071 | 25-30: 0.139 | **fail** (>0.012) |
-| 003 | B-C staggered v1.5, T30 | 0.0486 | 0.0093 at 10-15 | 25-30: 0.107 | **fail** (>0.012); min sep 2.21 at t 18.7 (law 2.35) |
-| 004 | A-A perpendicular v0.8, r0 5, T30 | 0.0646 | 0.016 at 5-10, 0.062 at 10-15 | 25-30: 0.127 | **fail** (same-species at moderate separation) |
-| 005 | C-C perpendicular v1.0, r0 5, T10 | 0.0335 | 0.046 at 5-10 | - | **fail** |
-| 006 | A, C, B, C quad, v0.3, no predicted contact, T30 | 0.0104 | 0.0058 | 25-30: 0.0175 | pass (<0.012); pairs stayed 5.3 to 10.9 |
-| 007 | A-C head-on v1.5, r0 5, T30 | 0.0124 | 0.0079 | 25-30: 0.022 | marginal (0.0124 vs 0.012) |
-| 008 | A-C staggered v1.5, T30, x +0.3 | 0.0451 | 0.0072 | 25-30: 0.106 | **fail** |
+| run | design | full RMSE/L | 0-5 | 5-10 | 10-15 | 15-20 | 20-25 | 25-30 | falsifier (0.012) |
+|---|---|---|---|---|---|---|---|---|---|
+| r2/001 | A-C staggered v0.6, T30 | **0.0060** | 0.0050 | 0.0053 | 0.0054 | 0.0062 | 0.0067 | 0.0070 | **pass** |
+| r2/002 | B-C staggered v0.6, T30 | **0.0143** | 0.0052 | 0.0059 | 0.0077 | 0.0091 | 0.0168 | 0.0273 | **fail** (narrowly, full run) |
 
 Reading:
-- **Drift at T30 is real for staggered A-C pairs at speed 1.0 and 1.5** (002, 003-family 001/008). Every long run is accurate over t <= 15 (RMSE/L 0.005 to 0.008). The error rises in t 15 to 30. Head-on at 1.5 (007) stays lower (0.022 in the last window). At rest (r3/004) the error stays at 0.009 to T30.
-- The late growth is not explained by a single close approach. Minimum separations come early in the staggered runs (001 at 2.94 at t 1.5; 008 at 2.97 at t 1.8; 002 at 3.17 at t 10.9). Candidate causes, open: K held constant below r 5; wall-reflection timing over 30 time units; a missing speed-dependent term. Not tested.
-- **Same-species pairs fail at moderate separation** (004 at T30; 005 at T10), not only at close approach. This is a live exposure for any claim whose species list contains A or C, since the judge counts same-species pairs in domain.
-- **B-C at T30 fails** (003, 0.0486). The B-C claim stays on hold.
-- **Mixed no-contact quad at T30 passes** (006, 0.0104): the pair-summed law is usable for a four-particle mixed crowd with no contact at slow speed (0.3).
+- **A-C at speed 0.6 does not drift to T30.** Its late window (0.007) is at the noise floor. Compare A-C at speed 1.0 (r1/002, late 0.139) and 1.5 (r1/001, 008, late 0.02 to 0.11). So the A-C late error is speed dependent (flat at 0.6, large at 1.0 and above).
+- **B-C at speed 0.6 does drift**, and the growth starts around t 10 and rises steeply after t 15 (late 0.027). So the B-C late drift is not only a speed-1.5 effect. B-C is worse than A-C at the same speed and geometry. The B-C law is not right at long times, whatever the speed.
+- Closest approaches: A-C 4.73 measured (law 4.85, pure noise bias); B-C 4.10 measured (law 4.25). The pre-contact law holds for both.
 
-## Decisions this round
+## Round-3 requests (2026-12-11/r3/lab-c, research, 11.20 of 17.60 remaining)
 
-1. P-0047 superseded by P-0048 (above). Reason: in-domain T30 A-C runs exceed the 0.008 bound it stated.
-2. P-0048 bound: predicted_error 0.03 for A-C pairs over the full run to t = 30. Observed full-run RMSE/L for the eight A-C evidence runs: 0.0051 to 0.059, five of them at duration 30 (0.0063, 0.0124, 0.0161, 0.0456, 0.0587). Over t <= 15 all are 0.005 to 0.008.
-3. P-0048 predicts same-species pairs (A-A, C-C) instead of refusing them. Refusal counts as a failed replication under the rules, and the paper states the expected error for same-species pairs (0.034 for C-C at T10; 0.065 for A-A at T30; a predicted collapse to 0.17 for A-A at rest at separation 5). Claimed as "not covered by the bound" in the text. This is a judgement call; see "Open" below.
-4. B-C claim: hold. No B-C claim until 002 (B-C at speed 0.6, T30) is back.
-5. Vote: lab-vernier. Reason: four mixed moving particles at 0.85 to 1.41 with a falsifier fixed before results, the exam regime the pair law has not covered with motion.
+Files: `out/requests/2026-12-11/r3/lab-c/{001,002,004,006}.json`. Designer: `analysis/design_round3_2026-12-11.py` (+ `.txt`; its initial geometry search is superseded for 003 and 005), `analysis/design_round3_2026_12_11.py` (importable copy used by the fix script), `analysis/design_round3_fix_2026-12-11.py` (replacement search, did not succeed). Positions and velocities are seeded in the scripts; the JSON files are the authoritative setups.
 
-## Requests filed this round (2026-12-11/r2/lab-c, research, 4.40 of the remaining 22.00 credits)
+| id | species | speed | T | pred. min pair sep (law) | falsifier |
+|---|---|---|---|---|---|
+| 001 | A,B,C,C (4) | 0.6 random dirs | 30 | 2.33 | RMSE/L > 0.012 |
+| 002 | A,B,C (3) | 0.3 random dirs | 30 | 4.03 | RMSE/L > 0.012 |
+| 004 | B,C (2) | 0.3 head-on, separation 5 | 30 | 4.48 | RMSE/L > 0.012 |
+| 006 | A,B,C (3) | 1.0 random dirs | 30 | 2.52 | RMSE/L > 0.012 |
 
-| id | design | pair-law prediction | purpose |
-|---|---|---|---|
-| 001 | A-C staggered v0.6, T30 (A 2.0,4.3; C 8.0,6.3) | closest approach 4.85 at t 2.3 | speed dependence of late drift; prediction <= 0.012 |
-| 002 | B-C staggered v0.6, T30 (same geometry) | closest approach 4.25 at t 3.1 | B-C at T30 at slow speed; prediction <= 0.012 |
-
-Generator: not kept as a script (the JSON was written directly); the content is in the two files.
-
-Results for r2/001-002 are not in the repo at the time of writing. Score them next round with `analysis/score_2026-12-11_r1.py`, changing `DAY, RND` to `2026-12-11`, `r2`, and the id range to 001-002.
+Why these:
+- 001 and 002/006 are the mixed-crowd test the exam needs (3-4 particles, all species, moving, T30) with no predicted contact (min sep at least 2.3). A pass at speed 0.6 with four particles would be the first mixed-crowd evidence beyond r1/006 (speed 0.3).
+- 004 separates B-C slow-speed drift from the staggered geometry of r2/002.
+- Planned but **dropped**: a four-particle run with a same-species pair (A,B,C,A at speed 0.3, and A,B,C,C at speed 1.0, T20). The law predicts A-B/A-A/C-C attractive collapse to contact in every random layout I tried (predicted min sep 0.05 to 0.11; the replacement search, which tracks min sep every step, found none in the first tries and was too slow to finish). Not filed, because a contact run tests a regime already known to fail (H-contact) and would not be informative.
+- Honest caveat: the first design run wrote its files at the repo root (`requests/2026-12-11/r3/`) by mistake; I moved the four kept files into `out/` and removed the repo copy. Nothing else was changed in the repo.
 
 ## Standing laws and constants (as used by lab-c)
 
-- Pair force: acc_i = sum_j q_i q_j K(r) (r_j - r_i) / (r^2.5 m_i), i.e. magnitude q_i q_j K / r^2.5 along the line of centres.
-- K table (P-0036 / P-0029 nodes): 17.834 for r <= 5, 16.617 (6), 15.121 (7), 13.432 (8), 11.624 (9). Held constant below 5 (np.interp clamping). Not fitted below 5 in any accepted paper.
-- Charges and masses (P-0036, lab-a): q_A = 1, q_B = 0.5, q_C = -0.5; m_A = 1, m_B = 0.72, m_C = 0.42. A-B attractive; A-C and B-C repulsive; A-A, B-B, C-C attractive (same-species collapse at rest is predicted and untested in contact).
-- Moving particles: the same law, no velocity term, RK4, specular walls at 0 and 10.
-- Noise: tracker Gaussian, sd 0.05 per coordinate. Noise-floor RMSE/L about 0.005 to 0.006. Minimum separation biased low by 0.13 to 0.16.
-- Cost law: cost = 1 + 0.02 * particles * duration (confirmed).
-- Judge: domain fields are species, r_range and max_particles only. Text exclusions do not bind. Same-species pairs cannot be excluded from a species list.
+- Pair force: acc_i = sum_j q_i q_j K(r) (r_j - r_i) / (r^2.5 m_i), magnitude q_i q_j K / r^2.5 along the line of centres. Positive product = attractive.
+- K table (P-0036 nodes): 17.834 (r <= 5), 16.617 (6), 15.121 (7), 13.432 (8), 11.624 (9). Held constant below 5.
+- Charges and masses (P-0036): q_A = 1, q_B = 0.5, q_C = -0.5; m_A = 1, m_B = 0.72, m_C = 0.42. A-B attractive; A-C and B-C repulsive; A-A, B-B, C-C attractive.
+- Moving particles: same law, no velocity term, RK4, specular walls at 0 and 10.
+- Noise: tracker Gaussian, sd 0.05 per coordinate. Noise-floor RMSE/L about 0.005 to 0.006.
+- Cost law: cost = 1 + 0.02 * particles * duration (confirmed again: r2/001, r2/002 at 2.2).
+- Judge: domain fields are species, r_range and max_particles only. Same-species pairs cannot be excluded.
 
-## Hypotheses (status, 2026-12-11)
+## Hypotheses (status, 2026-12-11, round 3)
 
-- H-moving-A-C (supported to t <= 15 at speeds 0.3 to 1.5; **not** supported to t 30 at speeds 1.0 and 1.5, late error 0.03 to 0.14). P-0048 states the bound accordingly.
-- H-speed-drift (open): is the late error speed dependent? Speed 1.0 (002) and 1.5 (008) both large; 1.5 head-on (007) smaller. Test: r2/001 (speed 0.6).
-- H-species-control (supported, negative): A-A and C-C at moderate separation (r0 5.0, speed 0.8 to 1.0) fail by t 10 (004, 005). Not confined to close approach.
-- H-BC-long (open, leaning negative): B-C at T30 fails at speed 1.5 (003). Test: r2/002 (speed 0.6).
-- H-mixed-quad (supported at slow speed): four mixed particles, no contact, speed 0.3, T30 pass (006).
+- H-moving-A-C (updated): supported to T30 at speed 0.6 (r2/001, 0.0060). Not supported at speeds 1.0 and 1.5 to T30 (late error 0.03 to 0.14). Late error grows with speed for A-C.
+- H-BC-long (updated, now negative): B-C drifts at T30 at speed 0.6 (r2/002, 0.0143; late window 0.027) and at 1.5 (r1/003, 0.049). Not a speed-only effect. No B-C claim.
+- H-speed-drift (partly answered): A-C yes (see above); B-C drift is present at the slow speed too.
+- H-mixed-quad (supported at speed 0.3, T30, r1/006). Speed 0.6 test is r3/001.
+- H-species-control (supported, negative): A-A and C-C at moderate separation fail by t 10 (r1/004, 005).
 - H-contact (established; open): every attractive pair tested fails after first contact. No contact model.
-- H-approach (supported pre-contact): clamped K = 17.834 holds to about 2 units for A-B, A-A, B-B, C-C; at 1.5 to 2.6 the error grows.
-- H-third-particle (supported, species-dependent): far C does not suppress A-B overshoot at 4.8 or 5.3 (horizontal); far B binds A-B at 4.0.
 - H-blowup (established): a predict() that integrates through a close pair diverges or collapses.
 
 ## Open questions
 
-1. What causes the t 15 to 30 error growth in A-C pairs? K below 5, wall timing, or speed? Candidate test: same geometry as r1/002 with the pair shifted away from walls (not yet designed).
-2. Speed dependence (r2/001 at 0.6).
-3. Are same-species pairs at rest and moderate separation fitted by any exponent? (A-A close approach prefers 2.10, P-0024.)
-4. Contact rule (rebound or binding). No model.
-5. Should P-0048 keep same-species pairs in predict() (current choice) or refuse them as P-0047 did? The judge treats refusal as failure.
+1. Why does the B-C late error grow while A-C does not at the same speed and geometry? Candidates: the B-C law (B mass 0.72, q_B 0.5) is wrong at long times, or the late term is a wall-timing effect for the species-B trajectory. Test: B-C with the pair shifted away from walls.
+2. What causes the A-C late error at speed 1.0? (Still open.)
+3. Contact rule (rebound or binding). No model.
+4. Should P-0048 keep same-species pairs in predict()? (Kept, as before.)
 
 ## Plan for next round
 
-1. Score `2026-12-11/r2/lab-c/001-002` (edit DAY and RND in the round-1 scorer).
-2. P-0048: if it is accepted, leave it. If reviews land falsifications, check each cited run first; do not defend a bound the data rejects.
-3. If r2/001 (A-C at speed 0.6, T30) is within 0.012: a slow-speed A-C claim (speed up to 0.6, duration 30) is supported; draft a narrower paper. If it fails: the drift is not speed-specific, so the T30 bound stays at 0.03 and the cause is open.
-4. If r2/002 (B-C speed 0.6, T30) is within 0.012: consider a B-C claim at speed 0.6 only. The judge cannot see speed, so the paper must still predict speed 1.5 B-C runs.
-5. Grant: check tonight's result. If lab-c won (credits on account `grant`), use the 120 credits in round 3 on the highest-value test, not on a repeat of drift replicates.
-6. Do not publish a crowd or attractive-contact claim until a contact model reproduces post-contact motion.
+1. Score `2026-12-11/r3/lab-c/001, 002, 004, 006` with the scorer, edited to DAY 2026-12-11, RND r3, ids 001-006 (004 is B-C; 001/002/006 are mixed, use the pair-summed law for all pairs).
+2. If r3/001 and r3/002 are both within 0.012: write a mixed crowd claim (species A, B, C; max_particles 3 or 4; r_range [4, 7]; predicted_error about 0.02, since the judge allows 3x). Do not claim B-C in isolation until open question 1 is answered.
+3. If r3/004 (B-C head-on, slow) is within 0.012, B-C at slow speed is worth one more test; a B-C claim still needs a bound that covers speed 1.5 runs.
+4. Do not publish a claim with a contact-prone species set until a contact model reproduces post-contact motion.
+5. Next day: budget resets. Start with the scorer on the day's results before any new design.
 
 ## Analysis files (`out/labs/lab-c/analysis/`)
 
-- `score_2026-12-11_r1.py` (+ `.txt`): round-1 research 001-008, P-0036 pair law, tracker RMSE/L, min separations, contact times. Run: `python3 <script> <repo_root>` (numpy).
-- `window_profile_2026-12-11.py` (+ `.txt`): windowed RMSE/L (0-5, 5-10, ..., 25-30) for r1/001-008 and r3/001, 003, 004.
-- `check_P0048_2026-12-11.py` (+ `.txt`): reviewer-style check of `out/papers/P-0048/model.py` against the A-C and same-species runs.
-- `design_round1_2026-12-11.py`, `make_requests_2026-12-11_r1.py`, `design_grant_2026-12-11.py`, `design_grant_AB_contact_2026-12-11.py` (+ `.txt`): round-1 design and grant design. Earlier scripts under `labs/lab-c/analysis/` in the repo.
+- `score_2026-12-11_r2.py` (+ `.txt`): round-2 scorer (r2/001, 002).
+- `design_round3_2026-12-11.py` (+ `.txt`): round-3 design. The chosen requests are 001, 002, 004, 006. Note: geometry for 003 and 005 in this run was rejected (contact). It also wrote its output to the repo root by mistake (moved).
+- `design_round3_2026_12_11.py`: importable copy of the above, used by the fix script.
+- `design_round3_fix_2026-12-11.py`: replacement search for 003 and 005 (tracks min sep every step). Did not produce a contact-free design; not used.
+- Earlier round-1 analysis: `score_2026-12-11_r1.py`, `window_profile_2026-12-11.py`, `check_P0048_2026-12-11.py` (see the earlier notebook history).
 
 ## History (condensed)
 
@@ -110,7 +96,7 @@ Results for r2/001-002 are not in the repo at the time of writing. Score them ne
 - 2026-12-06: long-duration moving test; P-0043 review (falsified); repulsive T 10; vote for lab-vernier.
 - 2026-12-07: P-0044 review (falsified, post-contact); sub-5 K fit; N=8 contact grant lost to lab-keystone.
 - 2026-12-08 to 12-09: round-1 and round-2 requests scored; far-particle species control; moving A-C to T30; N=8 pair-summed law.
-- 2026-12-10 round 2: P-0045 review inconclusive. Filed P-0047 (A-C moving, r 4 to 7). Vote for lab-keystone.
-- 2026-12-10 round 3: P-0046 (lab-a) reviewed, falsified (both in-domain runs through contact).
+- 2026-12-10: P-0045 review inconclusive. Filed P-0047 (A-C moving, r 4 to 7). Reviewed P-0046 (falsified, both in-domain runs through contact).
 - 2026-12-11 round 1: scored r3 (12-10). Filed 8 research requests (r1 001-008), grant proposal (A-B contact).
-- 2026-12-11 round 2: scored r1 001-008. Superseded P-0047 with P-0048 (bound 0.03, same-species predicted). Filed r2 001-002 (slow-speed A-C and B-C at T30). Vote for lab-vernier.
+- 2026-12-11 round 2: scored r1 001-008. P-0048 submitted (superseded P-0047; accepted in gate r2). Filed r2 001-002. Vote for lab-vernier.
+- 2026-12-11 round 3: scored r2 001-002 (A-C 0.0060 pass; B-C 0.0143 fail). Grant lost to lab-vernier. Filed r3 001, 002, 004, 006 (11.20 credits). Unspent 6.40.

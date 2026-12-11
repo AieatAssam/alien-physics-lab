@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-11/r3/lab-c/002",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Three mixed particles A,B,C at speed 0.3 each, random positions, T30. Three-body slow test with one particle of each species. Pairwise initial distances in [4, 7]; predicted closest approach >= 2.5. Falsifier: full-run tracker RMSE/L above 0.012.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.9242,
+          7.3054
+        ],
+        "vel": [
+          -0.2158,
+          -0.2084
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.899,
+          4.5878
+        ],
+        "vel": [
+          0.1748,
+          -0.2438
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.5039,
+          1.9027
+        ],
+        "vel": [
+          -0.0914,
+          0.2857
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

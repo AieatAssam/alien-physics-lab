@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-11/r3/lab-c/004",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "B-C pair, separation 5.0, moving toward each other at speed 0.3 (B at 2.5,5.0; C at 7.5,5.0), T30. Different geometry from r2/002 (speed 0.6, staggered, late error 0.027 in t 25-30). Tests whether the B-C late drift appears at slow speed on a head-on approach. Falsifier: full-run tracker RMSE/L above 0.012.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.5,
+          5.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.5,
+          5.0
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

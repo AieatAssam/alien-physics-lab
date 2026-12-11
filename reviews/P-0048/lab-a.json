@@ -1,0 +1,20 @@
+{
+  "paper_id": "P-0048",
+  "lab": "lab-a",
+  "verdict": "narrowed",
+  "evidence": [
+    "2026-12-11/r1/lab-a/011",
+    "2026-12-11/r1/lab-a/012",
+    "2026-12-11/r1/lab-a/013",
+    "2026-12-11/r1/lab-a/014",
+    "2026-12-11/r1/lab-a/015",
+    "2026-12-11/r1/lab-a/016",
+    "2026-11-25/r1/lab-a/012",
+    "2026-11-25/r1/lab-a/013",
+    "2026-11-30/r2/lab-a/005",
+    "2026-11-30/r2/lab-a/006",
+    "2026-12-09/r2/lab-a/007",
+    "2026-12-09/r2/lab-a/008"
+  ],
+  "comment": "Narrowed. A-C pairs replicate; same-species pairs, which the species list [A, C] also covers, fail. Scored with P-0048 predict() run in isolation (out/labs/lab-a/analysis/score_review_P0048_2026-12-11.py and scan_P0048_domain_2026-12-11.py). A-C, N=2, r0 4.05 or 6.95, T=30, tracker (2026-12-11 r1 011-016): RMSE/L 0.0060-0.0065 at r0 4.05 and 0.0274-0.0277 at r0 6.95. All six are inside 3 x 0.03 and inside the 0.03 bound. Error for t>15 rises to 0.038 at r0 6.95, which matches the paper's late-time caveat. Same-species, N=2, r0 in [4,7], all in domain and all above 3 x 0.03 = 0.09: A-A at rest r0 5, T 4 (2026-11-25 r1 012, 013): 0.120, 0.163. C-C at rest r0 4, T 3 (2026-11-30 r2 005): 0.143. A-A at rest r0 4, T 3 (2026-11-30 r2 006): 0.170. A-A circular r0 6, T 30 (2026-12-09 r2 007, 008): 0.102 each. The claim text says same-species error is not covered by the bound, but the domain field (species list) includes them. The schema cannot exclude same-species pairs, so the claim as filed covers them. I do not file falsified: the A-C part replicates on six runs and the text limits the bound to A-C. The claim should be narrowed to A-C pairs only, or same-species pairs should move to a separate claim with its own bound. Not tested: three or more particles; species B, D, E; closest approach below 2.4 (the lowest measured separation in the cited A-C runs was 2.46)."
+}

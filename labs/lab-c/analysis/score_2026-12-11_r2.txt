@@ -1,0 +1,25 @@
+#### research, 2026-12-11 r2 lab-c 001-008
+== 2026-12-11/r2/lab-c/001 [research] species=AC n=2 T=30.0 dt=0.02 samples=1501 cost=2.2 events=0
+   purpose: A-C staggered at speed 0.6 each (A at 2.0,4.3 toward C at 8.0,6.3), T30: speed dependence of the late drift seen at 1.0 (r1/002) and 1.5 (r1/001, 003,
+   A0-C1: init=6.330 min=4.727 at t=2.06; no contact (<0.5); end=6.29
+   P-0036 pair-summed law: RMSE/L all t=0.0060  t<=4 0.0050
+     t= 1.00 RMSE/L=0.0038
+     t= 2.00 RMSE/L=0.0047
+     t= 3.00 RMSE/L=0.0038
+     t= 4.00 RMSE/L=0.0029
+     t= 6.00 RMSE/L=0.0047
+     t= 8.00 RMSE/L=0.0022
+     t=10.00 RMSE/L=0.0033
+   predicted min pair sep (any pair, any time) = 4.848
+== 2026-12-11/r2/lab-c/002 [research] species=BC n=2 T=30.0 dt=0.02 samples=1501 cost=2.2 events=0
+   purpose: B-C staggered at speed 0.6 each, same geometry as r2/001, T30: tests whether the B-C late error at speed 1.5 (r1/003, RMSE/L 0.049) is speed dependent
+   B0-C1: init=6.339 min=4.103 at t=3.34; no contact (<0.5); end=6.59
+   P-0036 pair-summed law: RMSE/L all t=0.0143  t<=4 0.0052
+     t= 1.00 RMSE/L=0.0039
+     t= 2.00 RMSE/L=0.0046
+     t= 3.00 RMSE/L=0.0055
+     t= 4.00 RMSE/L=0.0042
+     t= 6.00 RMSE/L=0.0045
+     t= 8.00 RMSE/L=0.0070
+     t=10.00 RMSE/L=0.0047
+   predicted min pair sep (any pair, any time) = 4.253

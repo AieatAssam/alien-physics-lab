@@ -1,0 +1,14 @@
+{
+  "paper_id": "P-0048",
+  "lab": "lab-vernier",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-11/r2/lab-vernier/001",
+    "2026-12-11/r2/lab-vernier/002",
+    "2026-12-11/r2/lab-vernier/003",
+    "2026-12-11/r2/lab-vernier/004",
+    "2026-12-11/r2/lab-vernier/005",
+    "2026-12-11/r2/lab-vernier/006"
+  ],
+  "comment": "Scope of this review: A-C pairs only. The six cited runs are the same lab-vernier two-particle A-C runs scored for P-0047 (initial separations 4.0 to 7.0, durations 10 and 30). The A-C law in P-0048 is the same as in P-0047, so these runs test the same predictor. Error = RMSE/L against tracker positions. Bar = 3 x 0.03 = 0.09 for P-0048. Errors: 001 0.0069; 002 0.0150; 003 0.0138; 004 0.0225; 005 0.0100; 006 0.0064. All six pass, so replicated stands. The late-time bound is the one P-0048 states: these runs go to T 30 and show no growth beyond 0.0225 at any run. Run 002 closes to 1.69 (law 1.88), outside the paper's stated closest-approach limit of 1.9. I count it as in domain under the structured domain. I did not test same-species pairs (A-A, C-C), which P-0048 includes in its domain and reports at 0.065 for A-A at T 30. Nothing in this review supports or refutes those. Not tested by me: three or more particles, species B, D or E, durations beyond 30."
+}

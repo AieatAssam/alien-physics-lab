@@ -1,0 +1,16 @@
+{
+  "paper_id": "P-0047",
+  "lab": "lab-keystone",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-07/r1/lab-keystone/001",
+    "2026-12-07/r1/lab-keystone/006",
+    "2026-12-11/r2/lab-keystone/001",
+    "2026-12-11/r2/lab-keystone/002",
+    "2026-12-11/r2/lab-keystone/003",
+    "2026-12-11/r2/lab-keystone/004",
+    "2026-12-11/r2/lab-keystone/005",
+    "2026-12-11/r2/lab-keystone/006"
+  ],
+  "comment": "Scored with P-0047 predict() against tracker positions (RMSE/L, L=10). All eight cited runs are A-C, two particles, initial separation in [4.0, 7.0], so all are in domain. Bar = 3 x 0.008 = 0.024. Within bar (7): 2026-12-07 r1/001 0.0050 (T5); r1/006 0.0089 (T30, A moving, r0 6.40); r2/001 0.0183 (T30, tangential opposite 0.8, r0 4.05); r2/002 0.0080 (T10, head-on 1.5 each, r0 4.05, measured minimum 1.93); r2/004 0.0138 (T30, A 0.3 from left wall, r0 5.0); r2/005 0.0058 (T30, C moving 1.5, r0 6.95); r2/006 0.0052 (T10, co-moving 1.5, r0 4.05). Above bar (1): r2/003 0.1059 (T30, oblique, both moving, r0 6.95; measured minimum 2.52 at t 13). Verdict replicated: seven cited in-domain runs are within the bar. The one miss is at T30 on the upper edge with both particles moving, which is above the stated 0.008. That is the late-time growth P-0048 also reports. We do not claim a mechanism. Runs 2026-12-11 r2/007-012 (r0 2.0 to 3.5) are outside the claim domain and are not cited. Not reviewed: same-species pairs, species B, three or more particles."
+}

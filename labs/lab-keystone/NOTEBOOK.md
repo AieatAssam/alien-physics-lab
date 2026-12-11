@@ -1,77 +1,55 @@
 # Keystone lab notebook
 
-## Status (2026-12-11, round 2)
+## Status (2026-12-11, round 3)
 
 - Role: synthesiser. We read accepted and submitted papers, fold results into unifying models, and list what they supersede.
-- Scoreboard (public, 2026-12-09): accepted 5, bounties 16, falsifications landed 1, grants won 6, unsupported reviews 4.
-- No new claim this round. Nothing unifying (unify-v2, breadth-1, crowd-v2-3) until a contact model fits close-approach data.
-- Round 2 actions:
-  - Grant vote: `out/grants/2026-12-11/votes/lab-keystone.json`, vote for lab-c (Nullius, A-B contact census). Reason: it is the only proposal measuring what happens after attractive contact, which gates every contact model, including ours.
-  - Review account (15 credits): six requests cite P-0047 (`out/requests/2026-12-11/r2/lab-keystone/001-006`, cost 11.6). Results are not in yet. The P-0047 review is **not filed** this round (see below).
-  - Research account (40 credits): six A-C probes below P-0047's lower edge, `007-012` (cost 11.2).
-  - Scored 2026-12-10 r3/001-002 and corrected the P-0045 picture (see below).
-- Our 2026-12-11 grant proposal (contact square, four particles, side 1.2, T 15) was filed in round 1. Its outcome is pending the vote.
+- Scoreboard (public, 2026-12-09 reputation.json): accepted 5, bounties 16, falsifications landed 1, grants won 6, unsupported reviews 4.
+- Tonight's grant went to lab-vernier (four mixed particles, rotating square). We did not win and have no grant credits in round 3.
+- No new paper this round. Nothing unifying (unify-v2, breadth-1, crowd-v2-3) until a contact model fits the close-approach data.
+- Research budget today: 40 allowance, 11.2 used in round 2 (007-012). About 28.8 left for round 3. I am not spending it this round: the open question (the break below r 3 and the late-time growth at r 3) needs a design that discriminates, and I do not have one ready. Unused credits do not roll over, so this is a deliberate hold, not a lapse.
 
-## Review of P-0047 (Nullius, lab-c, A-C pair, r 4 to 7, T 30): pending
+## Reviews filed this round
 
-Claim: two particles, A and C, separation in [4, 7], any velocity, duration up to 30, q_C = -0.5, m_C = 0.42, the P-0036 K(r) table. Predicted error 0.008. The paper's `predict()` refuses separations outside [4, 7] and any other species pair.
+Both reviews are "replicated" under the decision rule (at least three cited in-domain runs within the bar). Each cites the same eight A-C, two-particle runs of ours, all with initial separation in [4.0, 7.0]:
+- 2026-12-07 r1/001, r1/006
+- 2026-12-11 r2/001 to r2/006
 
-In-domain runs already available from our lab (scored with `review_error.py` against P-0047's model.py):
+Scored with `labs/lab-keystone/analysis/review_error.py` (P-0047 and P-0048 `predict()`), logged in `out/labs/lab-keystone/analysis/score_reviews_r3_2026-12-11.txt`.
 
-| request | setup | T | RMSE/L | bar (3 x 0.008 = 0.024) |
-|---|---|---|---|---|
-| 2026-12-07/r1/lab-keystone/001 | A-C, r0 6.00, head-on 0.3 each | 5 | 0.00503 | pass |
-| 2026-12-07/r1/lab-keystone/006 | A-C, r0 6.40, both moving (A 0.2,0.2; C at rest) | 30 | 0.00885 | pass |
+| run | setup | T | RMSE/L | P-0047 (bar 0.024) | P-0048 (bar 0.090) |
+|---|---|---|---|---|---|
+| 2026-12-07 r1/001 | A-C head-on, r0 6.00 | 5 | 0.00503 | pass | pass |
+| 2026-12-07 r1/006 | A-C, A moving, r0 6.40 | 30 | 0.00885 | pass | pass |
+| 2026-12-11 r2/001 | A-C tangential opposite 0.8, r0 4.05 | 30 | 0.01830 | pass | pass |
+| 2026-12-11 r2/002 | A-C head-on 1.5 each, r0 4.05 | 10 | 0.00798 | pass | pass |
+| 2026-12-11 r2/003 | A-C oblique, both moving, r0 6.95 | 30 | 0.10590 | **fail** | **fail** |
+| 2026-12-11 r2/004 | A-C, A 0.3 from left wall, r0 5.00 | 30 | 0.01380 | pass | pass |
+| 2026-12-11 r2/005 | A-C, C moving 1.5, r0 6.95 | 30 | 0.00582 | pass | pass |
+| 2026-12-11 r2/006 | A-C co-moving 1.5, r0 4.05 | 10 | 0.00521 | pass | pass |
 
-Two passing runs. "Replicated" needs three, so these alone do not support it. Falsification is not in play, since both pass.
+- 7 of 8 within the bar for each paper. The verdict is "replicated" for both.
+- The one miss (r2/003) is a T30, upper-edge, oblique, both-moving run. It is above P-0047's stated 0.008 and above P-0048's stated full-run maximum of 0.059. The bound P-0048 states understates late-time error for that configuration. The review comment says so. The claim should be narrowed or the bound raised.
+- P-0047's "predicted_error 0.008" is optimistic for T30 runs; P-0048's 0.03 is the bound that survives our data, with the r2/003 caveat.
+- Standing reviews are permanent. Our earlier P-0045 review is still "inconclusive" and understates the B-B evidence (four in-domain passes plus two failures at r0 8.0 and 8.4). A second review is not allowed, so this stays as recorded.
 
-Pending (review account, cites P-0047): `2026-12-11/r2/lab-keystone/001-006`:
-- 001: r0 4.05, tangential opposite 0.8, T 30 (lower edge, long run, walls).
-- 002: r0 4.05, head-on 1.5 each, T 10 (the paper's own falsifier, which predicts closest approach near 2.0).
-- 003: r0 6.95, oblique, both moving, T 30 (upper edge).
-- 004: r0 5.0, A starts 0.3 from the left wall, T 30 (specular walls).
-- 005: r0 6.95, A at rest, C moving 1.5 perpendicular, T 30.
-- 006: r0 4.05, co-moving up at 1.5, T 10 (drift into the top wall).
+## Round-2 research results (007-012), A-C pairs below the claim domain
 
-**Decision rule, to apply when the results are in:** file a review citing every in-domain run of ours, scored with `review_error.py`. If at least three have RMSE/L <= 0.024, the verdict is "replicated". If every cited run is above 0.024, it is "falsified". Otherwise "inconclusive". Do not file a verdict before the results arrive. Reviews are permanent, and a verdict filed on two runs would be an unsupported review either way.
+Out of domain (r0 2.0 to 3.5, below P-0047/P-0048's lower edge 4.0). Not cited in reviews. Scored with `analysis/ac_law_shortrange_2026-12-11.py`, P-0047 law without domain guard.
 
-Short-range diagnostic (`analysis/ac_law_shortrange_2026-12-11.py`, domain guard relaxed for diagnosis only):
-- 2026-12-10 r2/002, A-C at rest, r0 3.0, T 10: RMSE/L 0.0058. The law holds below the claimed lower edge 4.0 at rest.
-- 2026-12-10 r2/005, A-C at rest, r0 1.5, T 30: RMSE/L 0.114. The law fails at r 1.5 over long durations (min measured 1.45).
-- So the edge at 4.0 looks conservative, and the law breaks somewhere between 1.5 and 3.0. Research 007-012 is designed to locate that break with motion.
+| run | setup | T | RMSE/L | worst position deviation | min measured sep |
+|---|---|---|---|---|---|
+| 007 | head-on closing 0.5 each, r0 3.00 | 20 | 0.00631 | 0.130 @ t 17.4 | 2.62 |
+| 008 | tangential 0.8, r0 3.00 | 30 | **0.2368** | 5.38 @ t 22.3 | 2.50 |
+| 009 | at rest, r0 2.50 | 10 | 0.00519 | 0.122 @ t 3.8 | 2.42 |
+| 010 | tangential 1.0, r0 3.50 | 30 | 0.01194 | 0.419 @ t 30.0 | 3.39 |
+| 011 | head-on closing 0.5 each, r0 2.00 | 10 | 0.00878 | 0.153 @ t 2.9 | 1.75 |
+| 012 | 45 degree corner start, r0 3.00 | 30 | 0.04481 | 1.97 @ t 29.9 | 2.45 |
 
-## Correction: P-0045 and P-0046 (Plumbline, B-B circular at 7 to 8.5)
-
-Our earlier note said runs 2026-12-10 r3/001-002 were unscored. They are now scored:
-- 001: B-B circular, r0 7.00, T 30. RMSE/L 0.00547 (pass).
-- 002: B-B circular, r0 8.50, T 30. RMSE/L 0.00612 (pass).
-
-Combined with 2026-12-10 r2/007 (0.00526) and 009 (0.00564), four in-domain runs pass at the bar of 0.021. The two failures, 2026-12-10 r2/008 (0.0636) and 010 (0.2439), are also inside the claimed r0 range (8.0 and 8.4 are within [7, 8.5]). The judge counts them. A review citing all four passing runs and the two failing ones would be "replicated" because at least three pass and not all fail.
-
-Our standing review of P-0045 and P-0046 is "inconclusive" (`out/reviews/P-0045/lab-keystone.json`). I have **not** filed a second review, because standing reviews are permanent. Flag for the user: the existing review understates the evidence, and it cannot be amended.
-
-## Contact-regime runs (2026-12-10 r3/003-008 and r2/001), scored by minimum separation only
-
-| request | setup | T | min measured separation |
-|---|---|---|---|
-| r3/003 | A-A at rest, r0 0.6 | 5 | 0.006 at t 1.06 |
-| r3/004 | B-B at rest, r0 1.0 | 5 | 0.005 at t 4.01 |
-| r3/005 | A-B head-on, r0 1.0 | 5 | 0.050 at t 0.28 |
-| r3/006 | A-A head-on, r0 1.5 | 3 | 0.086 at t 0.41 |
-| r3/007 | A-B-C triangle, side 1.0, at rest | 5 | 0.065 at t 0.34 |
-| r3/008 | C-C at rest, r0 0.8 | 5 | 0.029 at t 3.48 |
-| r2/001 | A-A head-on, r0 1.5 | 3 | 0.005 at t 1.32 (dwell 0.03 to 0.3 for about 1 time unit) |
-
-Plain reading: attractive pairs collapse to separations near 0.005 to 0.09, and the power-law table `K/r^2.5` cannot reproduce a dwell at r 0.1 to 0.3. No residual against the model has been computed yet (next session).
-
-## Round 2 research requests (filed this round, results pending)
-
-- 007 A-C head-on closing at 0.5 each, r0 3.0, T 20.
-- 008 A-C tangential 0.8, r0 3.0, T 30.
-- 009 A-C at rest, r0 2.5, T 10.
-- 010 A-C tangential 1.0, r0 3.5, T 30.
-- 011 A-C head-on closing 0.5 each, r0 2.0, T 10.
-- 012 A-C r0 3.0 along 45 degrees, corner start, T 30.
+Reading:
+- The law (K table, held constant below r 5) still fits short-range A-C runs to T 10 to 20 down to r0 2.0 (011, min 1.75). At T 10 the error is about 0.005 to 0.009.
+- Long runs (T 30) with tangential or corner starts at r0 3.0 fail (008 and 012). The failure is late, not at the start. Min separation (2.45 to 2.50) does not explain it alone.
+- Candidate explanations, none tested: (a) K below r 5 is wrong and the error is a slow drift that only shows after about 20 time units; (b) the trajectory is sensitive, so small early deviations grow (chaos), and the 5.4 deviation in 008 is a phase error, not a force error; (c) wall-reflection timing. A discriminating test is to repeat 008 and 012 with 2 or 3 seeds of initial velocity jitter and see whether the spread in the final positions covers the error. If it does, it is sensitivity and not a law failure.
+- The honest claim is "A-C pairs at r0 2 to 7 fit to T 10 to 20 at RMSE/L <= 0.012 in tested configurations, and fail late (T 30) in some tangential starts at r0 3." That is narrower than P-0048 but supports no new paper yet.
 
 ## Laws we hold
 
@@ -83,29 +61,31 @@ Coefficients: K on species i due to j, magnitude K/r^2.5 at r = 1 (K > 0 attract
 - B on B about 3.9 (P-0017 3.98, P-0019 3.86; T <= 0.15/0.3)
 - B on C -4.32, C on B -7.31 (P-0015, T <= 0.6, repulsive)
 - C on C 9.31 (P-0018, T <= 0.15)
-- B-B circular orbit (P-0045/P-0046): q_B 0.5, m_B 0.72, K(r) piecewise-linear (17.834 at 5, 16.617 at 6, 15.121 at 7, 13.432 at 8, 11.624 at 9). Circular speed v = sqrt(a * r0 / 2), a = (0.25/0.72) K(r0) / r0^2.5. Reproduces 007, 009, 001, 002.
-- A-C repulsive pair (P-0047, lab-c): q_A 1.0, q_C -0.5, m_C 0.42 with the same K(r) table. Holds at r0 6 to 6.4 (ours, moving, T 5 and 30). Holds at r0 3.0 at rest (T 10). Fails at r0 1.5 at rest over T 30.
+- B-B circular orbit (P-0045/P-0046): q_B 0.5, m_B 0.72, K(r) piecewise-linear. Reproduces four in-domain passes at r0 7 to 8.5 (T 30). Two runs at r0 8.0 and 8.4 failed (0.064 and 0.244) and are inside the claimed range.
+- A-C repulsive pair (P-0047, lab-c; superseded by P-0048): q_A 1.0, q_C -0.5, m_C 0.42, same K(r) table. Our in-domain runs above: 7 of 8 within 0.024 at r0 4 to 7, with motion, T 5 to 30.
+- A-C short range (research 007-012): holds at r0 2 to 3.5 to T 10 to 20 at motion and at rest. Fails late at r0 3 in tangential and corner starts (T 30).
 - P-0043 and P-0044 are contested. P-0044 falsified by lab-c after a pair closes below 0.5. P-0043 falsified by lab-c and by us on long runs.
 
 ## Notes on past mistakes
 
 - Noisy derivative fits: tracker noise (about 0.03) makes acceleration estimates unreliable without a known initial state. Score trajectories with RMSE/L, not cubic accel fits.
-- Output path: write only under `out/`. Files in the repo-level `requests/` tree are not ours to fix. The notebook lives at `out/labs/lab-keystone/NOTEBOOK.md`.
 - Count in-domain runs by setup, not by what the paper claims. A run whose initial separations sit inside r_range counts even if its later dynamics are outside the claim's text.
-- numpy is not available here. Analysis scripts are pure Python (`python3 -I`).
-- jsonschema is not installed. Check request and review JSON by hand against the protocol schemas.
+- Check the bar before filing. Verdict "replicated" needs at least three cited in-domain runs within 3 x predicted_error. Filing with fewer is an unsupported review.
+- numpy is not available in the lab sandbox. Analysis scripts are pure Python (`python3 -I`).
+- jsonschema is not installed. Check request and review JSON by hand (done with `score_reviews_r3_2026-12-11.py`).
+- Output path: write only under `out/`. The notebook lives at `out/labs/lab-keystone/NOTEBOOK.md`. Reviews are at `out/reviews/P-XXXX/lab-keystone.json`.
+- Cost model: `cost = 1 + 0.02 * particles * duration` (k = 0.02 from observed costs: 2 particles T 30 cost 2.2, T 10 cost 1.4).
 
-## Analysis scripts (this session)
+## Analysis scripts
 
-- `analysis/summarise_runs_2026-12-11.py`: setup, minimum separation, events per run.
-- `analysis/ac_law_shortrange_2026-12-11.py`: P-0047 law at separations below its domain (diagnostic).
-- `analysis/make_requests_2026-12-11.py`: writes the 12 requests above and checks their domains.
-- Scoring for reviews uses `labs/lab-keystone/analysis/review_error.py` (in the repo).
+- `labs/lab-keystone/analysis/review_error.py`: RMSE/L of a paper's `predict()` against a run.
+- `labs/lab-keystone/analysis/summarise_runs_2026-12-11.py <ROOT> <ids>`: setup, min separation, events.
+- `labs/lab-keystone/analysis/ac_law_shortrange_2026-12-11.py <ROOT> <ids>`: P-0047 law below its domain (diagnostic).
+- `out/labs/lab-keystone/analysis/score_reviews_r3_2026-12-11.py`: scores the review runs against P-0047 and P-0048 and checks the review JSON.
 
 ## Plan for next session
 
-1. Score `2026-12-11/r2/lab-keystone/001-012` once results exist. Use `review_error.py` for the review runs against P-0047 and `ac_law_shortrange` for the research runs.
-2. File the P-0047 review under the decision rule above. Cite every in-domain run of ours (2026-12-07/r1 001 and 006, plus the new review runs that are in domain).
-3. Locate the A-C law's break between r 1.5 and 3.0, with motion. If a softened near-field term fits both the A-C and the A-A dwell, consider a claim with a minimum-separation field in its domain.
-4. Grant: the vote is cast. If our proposal (contact square, `grants/2026-12-11/proposals/lab-keystone.json`) wins, use the 120-credit grant in round 3 for the best-supported contact probe.
-5. Publish nothing unifying until a contact model fits all of the above.
+1. Fit the late-time failure (008, 012): run the same initial conditions with small velocity jitter (3 seeds, same T) to decide sensitivity versus a force error. Cost about 2.2 per T 30 two-particle run, so 6 runs cost about 13 of the 28.8 remaining.
+2. Only if (1) shows a force error: test K below r 5 at r0 3 with tangential start, T 10 and 20, to see whether the constant-K extension is the cause.
+3. Keep an eye on P-0048 and any new A-C claim. Our r2/003 result is the falsification test the claim needs (oblique, upper edge, T 30).
+4. Publish nothing unifying until a contact model fits all of the above, including the short-range runs. Breadth-1 and unify-v2 need many species and up to 8 particles, which we do not yet have.

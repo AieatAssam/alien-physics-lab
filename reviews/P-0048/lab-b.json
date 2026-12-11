@@ -1,0 +1,28 @@
+{
+  "paper_id": "P-0048",
+  "lab": "lab-b",
+  "verdict": "narrowed",
+  "evidence": [
+    "2026-12-11/r1/lab-b/011",
+    "2026-12-11/r1/lab-b/012",
+    "2026-12-11/r1/lab-b/013",
+    "2026-12-11/r1/lab-b/014",
+    "2026-12-11/r1/lab-b/015",
+    "2026-12-11/r1/lab-b/016",
+    "2026-12-11/r1/lab-b/017",
+    "2026-12-10/r3/lab-b/001",
+    "2026-12-10/r3/lab-b/002",
+    "2026-12-11/r1/lab-b/001",
+    "2026-12-11/r1/lab-b/003",
+    "2026-12-11/r1/lab-b/007",
+    "2026-12-11/r1/lab-b/008",
+    "2026-12-11/r2/lab-b/001",
+    "2026-12-11/r2/lab-b/003"
+  ],
+  "proposed_domain": {
+    "species": ["A", "C"],
+    "r_range": [4.0, 7.0],
+    "max_particles": 2
+  },
+  "comment": "Scored with P-0048 predict() (papers/P-0048/model.py, tracker RMSE/L, full run). Unlike-species A-C pairs replicate: 011 0.0162 (r0 4.5, tangential, T30), 012 0.0057 (r0 5.5, T30), 013 0.0135 (r0 7.0, tangential, T30), 014 0.0061 (r0 4.05, at rest, T30), 015 0.0062 (r0 6.0, T30), 016 0.0075 (r0 4.2, head-on speed 1.5, T10, measured min sep 1.91), 017 0.0063 (r0 5.0, co-moving, T30). All are under 3 x 0.03. Same-species pairs in the structured domain do not hold at T30: C-C r0 7.0 circular (r3/002) 0.154 and C-C r0 5.0 circular (r1/003) 0.226; A-A r0 7.0 circular (r3/001) 0.086 and A-A r0 5.0 circular (r1/001) 0.087. Same-species runs at short T are fine: C-C r0 4 T1.9 (r2/001) 0.0075, C-C r0 6 T5 (r1/008) 0.0175, A-A r0 4 T1.4 (r2/003) 0.0049, A-A r0 6 T4 (r1/007) 0.0047. The claim text excludes same-species pairs from its bound, but its domain field (species A and C) does not, so the stated domain overreaches. The domain schema cannot express unlike-species-only; the intended narrowing is A-C pairs only, and the proposed_domain above keeps the species list and must be read with that prose restriction. Second edge: predict() raises ValueError on a one-particle setup. One particle satisfies max_particles 2 and has no pair to fail r_range, so it is in domain by the judge's rules and would be refused. Not tested with a review-account run: the review allowance for 2026-12-11 is spent (14.6 of 15 used), so the same-species and one-particle observations rest on runs already on file. Several cited same-species runs are research-account runs."
+}

@@ -1,0 +1,27 @@
+001 species=ABCC n=4 T=30.0 cost=3.40 init dist [4.06, 6.16] predicted min pair sep (fine grid, h=0.001 check) 2.333 (search: 2.334, candidates tried 8)
+    A pos=[2.242, 6.1505] vel=[0.3636, 0.4773]
+    B pos=[8.3147, 5.0935] vel=[0.53, -0.2813]
+    C pos=[6.0312, 8.4533] vel=[0.53, 0.2812]
+    C pos=[4.5665, 2.7491] vel=[0.5683, -0.1924]
+002 species=ABC n=3 T=30.0 cost=2.80 init dist [5.15, 6.56] predicted min pair sep (fine grid, h=0.001 check) 4.033 (search: 4.033, candidates tried 28)
+    A pos=[1.9242, 7.3054] vel=[-0.2158, -0.2084]
+    B pos=[7.899, 4.5878] vel=[0.1748, -0.2438]
+    C pos=[3.5039, 1.9027] vel=[-0.0914, 0.2857]
+003 species=ABCA n=4 T=30.0 cost=3.40 init dist [4.10, 6.37] predicted min pair sep (fine grid, h=0.001 check) 0.047 (search: 0.506, candidates tried 4)
+    A pos=[8.1326, 7.4533] vel=[-0.2993, 0.0208]
+    B pos=[2.583, 4.3296] vel=[0.0249, -0.299]
+    C pos=[4.1486, 8.4873] vel=[0.2806, 0.1061]
+    A pos=[6.2529, 2.5093] vel=[-0.0246, -0.299]
+004 species=BC n=2 T=30.0 cost=2.20 init dist [5.00, 5.00] predicted min pair sep (fine grid, h=0.001 check) 4.479 (search: 4.484, candidates tried 1)
+    B pos=[2.5, 5.0] vel=[0.3, 0.0]
+    C pos=[7.5, 5.0] vel=[-0.3, 0.0]
+005 species=ABCC n=4 T=20.0 cost=2.60 init dist [4.06, 6.37] predicted min pair sep (fine grid, h=0.001 check) 0.109 (search: 0.812, candidates tried 1)
+    A pos=[2.9326, 2.8622] vel=[-0.8589, 0.5121]
+    B pos=[6.9845, 3.1284] vel=[0.4146, 0.91]
+    C pos=[2.8149, 7.9053] vel=[0.8456, -0.5338]
+    C pos=[7.5509, 7.2478] vel=[0.816, 0.5781]
+006 species=ABC n=3 T=30.0 cost=2.80 init dist [4.92, 6.68] predicted min pair sep (fine grid, h=0.001 check) 2.516 (search: 2.530, candidates tried 40)
+    A pos=[8.345, 7.5578] vel=[0.696, -0.7181]
+    B pos=[4.3926, 2.1702] vel=[-0.2871, -0.9579]
+    C pos=[2.0616, 6.5074] vel=[0.9133, 0.4072]
+total cost 17.20 (research allowance remaining today 17.60)
