@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-12/r3/lab-b/004",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "C-C pair at separation 8.5 on a rotating (tangential 0.3) configuration; like-species far-range moving test to t 10.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          0.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          9.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

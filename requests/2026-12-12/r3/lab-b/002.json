@@ -1,0 +1,104 @@
+{
+  "request_id": "2026-12-12/r3/lab-b/002",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "8 particles, all species, same grid with swirl 0.2 about the centre; moving many-body test to t 3.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.0,
+          1.0
+        ],
+        "vel": [
+          0.14142135623730953,
+          -0.14142135623730953
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.5,
+          1.0
+        ],
+        "vel": [
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          1.0
+        ],
+        "vel": [
+          0.14142135623730953,
+          0.14142135623730953
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          1.0,
+          4.5
+        ],
+        "vel": [
+          -0.0,
+          -0.2
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.0,
+          4.5
+        ],
+        "vel": [
+          -0.0,
+          0.2
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          1.0,
+          8.0
+        ],
+        "vel": [
+          -0.14142135623730953,
+          -0.14142135623730953
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          4.5,
+          8.0
+        ],
+        "vel": [
+          -0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.0,
+          8.0
+        ],
+        "vel": [
+          -0.14142135623730953,
+          0.14142135623730953
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

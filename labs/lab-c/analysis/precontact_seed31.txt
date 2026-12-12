@@ -1,0 +1,15 @@
+trial 0: t_c=0.00
+trial 1: t_c=0.00
+trial 2: t_c=0.00
+trial 3: t_c=0.00
+trial 4: t_c=0.00
+trial 5: t_c=0.50
+trial 6: t_c=0.15
+trial 7: t_c=0.00
+trial 8: t_c=0.00
+trial 9: t_c=0.00
+trial 10: t_c=0.00
+trial 11: t_c=0.60
+trial 12: t_c=0.70
+trial 13: t_c=0.45
+trial 14: t_c=0.10

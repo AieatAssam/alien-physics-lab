@@ -1,0 +1,104 @@
+{
+  "request_id": "2026-12-12/r3/lab-c/003",
+  "lab": "lab-c",
+  "account": "grant",
+  "purpose": "Eight-particle crowd, all species (A,B,C,A,B,C,A,B), 3x3 grid minus centre at spacing 3, tangential speed 0.3, T30 (the proposal layout). The pair-summed P-0036 law predicts the first pair under 2.0 at t 0.8, so this is a contact-regime run. Pre-registered: RMSE/L for t <= 0.7 at noise (<= 0.012). After first contact the law has no contact model; census and tracker record what contact does in a crowd. Falsifier: full-run RMSE/L above 0.012.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.2121,
+          -0.2121
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          5.0
+        ],
+        "vel": [
+          -0.0,
+          -0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.0,
+          8.0
+        ],
+        "vel": [
+          -0.2121,
+          -0.2121
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          2.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          8.0
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          2.0
+        ],
+        "vel": [
+          0.2121,
+          0.2121
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          8.0,
+          5.0
+        ],
+        "vel": [
+          -0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.0,
+          8.0
+        ],
+        "vel": [
+          -0.2121,
+          0.2121
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

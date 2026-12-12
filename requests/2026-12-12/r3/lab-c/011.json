@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-12/r3/lab-c/011",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Isolated pair from the r1/003 layout (A,B,C, speed 0.3, T30, error 0.2245 for the triple). Same positions and velocities as in r1/003, third particle removed. A-C pair alone (r0 3.40, below the P-0048 domain of 4-7). Repulsive pair. Tests the pair law just outside the claimed domain, and whether A-C is part of the triple failure. Falsifier: full-run RMSE/L above 0.012.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          8.2799,
+          6.8294
+        ],
+        "vel": [
+          0.2889,
+          0.0808
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.2426,
+          5.298
+        ],
+        "vel": [
+          -0.039,
+          -0.2975
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

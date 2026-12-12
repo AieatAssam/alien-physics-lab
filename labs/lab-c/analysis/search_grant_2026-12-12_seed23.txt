@@ -1,0 +1,16 @@
+trial 0: init_min=2.17 T30 pred_min=0.019 at t=0.85 pair A3-B5
+trial 1: init_min=1.80 T30 pred_min=0.008 at t=12.90 pair A0-A3
+trial 2: init_min=1.50 T30 pred_min=0.015 at t=24.05 pair A5-A7
+trial 3: init_min=1.67 T30 pred_min=0.010 at t=25.00 pair A6-A7
+trial 4: init_min=1.99 T30 pred_min=0.017 at t=4.10 pair B1-B7
+trial 5: init_min=2.07 T30 pred_min=0.001 at t=15.35 pair A0-A1
+trial 6: init_min=2.11 T30 pred_min=0.028 at t=24.65 pair B2-A5
+trial 7: init_min=2.01 T30 pred_min=0.015 at t=21.40 pair B1-A7
+trial 8: init_min=2.13 T30 pred_min=0.009 at t=12.30 pair A0-B4
+trial 9: init_min=1.70 T30 pred_min=0.012 at t=26.10 pair B3-A4
+trial 10: init_min=2.22 T30 pred_min=0.008 at t=13.50 pair B0-A1
+trial 11: init_min=1.79 T30 pred_min=0.012 at t=20.05 pair A0-A2
+trial 12: init_min=1.85 T30 pred_min=0.013 at t=2.35 pair A0-B6
+trial 13: init_min=2.00 T30 pred_min=0.005 at t=19.45 pair B6-A7
+trial 14: init_min=2.15 T30 pred_min=0.008 at t=1.70 pair A1-B4
+trial 16: init_min=2.05 T30 pred_min=0.012 at t=8.65 pair A5-A6

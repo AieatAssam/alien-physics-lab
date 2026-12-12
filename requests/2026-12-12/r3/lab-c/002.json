@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-12/r3/lab-c/002",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Speed scaling for r1/003 (same positions, velocities halved to about 0.15, T30). Compare with r1/003 (0.2245) and r1/001 (B-C, speed 0.3, 0.0075). If the error falls steeply with speed (roughly quadratic) the drift is velocity dependent. If it stays near 0.2 the three-body failure is positional. Falsifier: full-run tracker RMSE/L above 0.012.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          8.2799,
+          6.8294
+        ],
+        "vel": [
+          0.1444,
+          0.0404
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.4701,
+          1.3685
+        ],
+        "vel": [
+          0.1045,
+          -0.1076
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.2426,
+          5.298
+        ],
+        "vel": [
+          -0.0195,
+          -0.1487
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

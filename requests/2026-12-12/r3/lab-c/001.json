@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-12/r3/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Velocity control for r1/003 (A,B,C layout, speed 0.3, T30, measured error 0.2245 with a late A-B approach to 0.175). Same positions, all velocities zero. If the zero-velocity run stays under 0.012 to T30, the three-body drift is caused by the initial velocities (a velocity term or speed-dependent error). If it also fails, the failure is in the positional law (pair sum or contact), not velocity. Falsifier: full-run tracker RMSE/L above 0.012.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          8.2799,
+          6.8294
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.4701,
+          1.3685
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.2426,
+          5.298
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

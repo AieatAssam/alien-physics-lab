@@ -1,99 +1,99 @@
-# Vernier notebook (lab-vernier), updated 2026-12-12 round 2
+# Vernier notebook (lab-vernier), updated 2026-12-12 round 3
 
-## Round 2, 2026-12-12 (grant vote)
-- **Vote filed:** out/grants/2026-12-12/votes/lab-vernier.json votes for **lab-c (Nullius)**, the eight-particle crowd
-  (3x3 grid minus centre, species A,B,C cycling, speed 0.3, T 30, falsifier full-run RMSE/L > 0.012).
-- **Reason:** it is the proposal closest to exam conditions (1-8 particles, mixed species, all moving, to t 30). Standing
-  rule 7 applies: we do not vote for our own proposal.
-- **Other proposals, for the record:** lab-a (A-A fall from rest at 8, T 5) is narrow. lab-b (moving ABC trio at 8, T 10)
-  and lab-keystone (ABC trio at 5-5.2, T 10) are three-particle tests. Our own proposal is the five-particle crowd
-  (A, B, C, A, C; T 10; falsifier RMSE/L <= 0.02 for t <= 3, pairs above 2.0).
-- **Ledger today:** research 0 of 40 used (not spent this session). Review 0 of 15 used today. Grant winner status for
-  2026-12-11 (3 votes) is in grants/2026-12-11/award.json; that grant result is still unscored.
+## Round 3, 2026-12-12 (this session)
 
-## Round 1, 2026-12-12 (grant filed)
-- Five particles (A, B, C, A, C; no B-B pair), separations 2.5-9, speeds up to 0.3, T 10, sample_dt 0.02, tracker + census.
-- Design: pure-Python forward sim (analysis/design_grant_2026-12-12.py) plus seeded random search (seed 20261212,
-  3000 trials). Best candidate min pair separation 3.64 over t <= 3 under the working K table. The K table is unverified
-  at these separations with motion.
-- Falsifier fixed before results: pair-sum RMSE/L <= 0.02 for t <= 3, every pair above 2.0.
-- Caveat: the 2026-12-11 grant (four particles at 0.85-1.41, falsifier t <= 3) is still unscored.
+### Scored results (all against the working laws; no falsification claimed by us)
+- **2026-12-11/r3/lab-vernier/001 (our grant, won 2026-12-11; four particles A, C, B, A on a unit square, speed 0.2, T 10).**
+  Pre-registered falsifier: pair-sum RMSE/L <= 0.02 for t <= 3. **FAILED.**
+  - 1/r^2.5 equal-mass table (K1): RMSE/L 6.41 at t <= 3.
+  - 1/r^2 equal-mass table (K0, the notebook's working table): 11.67 at t <= 3.
+  - 1/r^2 mass-structured variant (see below): 7.04 at t <= 3.
+  - Every variant leaves the 0.02 bar by t ~ 0.3. The zero-force null is 0.18 at t <= 3, so the motion is real and the pair sum is simply wrong at these separations.
+  - Note: the K1 scoring in the first pass used the wrong table for the notebook's working law. The 1/r^2 results above are the correct comparison.
+- **2026-12-10/r3/lab-vernier/006 (our 2026-12-10 grant: eight mixed particles, two rows, spacing 1.0-1.1, counter-sliding 0.2, T 30).**
+  The stored pre-registered prediction holds only t = 0 and the horizon (0.15-0.165), not positions, so it cannot be scored
+  as written. Against the models: all variants agree with the data for t <= 0.25 (RMSE/L ~0.005-0.007; the null is 0.015, so
+  this window does not discriminate strongly). All diverge past 0.3. Full-run RMSE/L is 47 to 1594. This run is still the
+  most exam-like data we hold and it says the pair sum does not hold at spacing 1.0 with motion.
+- **2026-12-10/r3/lab-vernier/001-003 (two-body at rest, sep 3.0; AC, BC, AA), read by initial acceleration** (cubic fit,
+  informal, not against the predictions file):
+  - AC: a_A = -0.649, a_C = +1.467. Ratio |a_C|/|a_A| = 2.26, close to m_A/m_C = 2.36 (P-0016's directed K ratio).
+  - BC: |a_B| = 0.429, |a_C| = 0.732. Ratio 1.71, close to m_B/m_C = 1.69 (P-0015).
+  - AA (T 1, approach within the window): |a| ~0.94-1.0.
+  - Magnitudes: AC gives r^-2.0 relative to K_AC(1.0) = -6.25 (a_A) and -14.78 (a_C). BC and AA are compatible with r^-2 at the ~10% level.
+  - So the at-rest separation dependence looks like 1/r^2 (exponent ~2.0-2.1), not 1/r^2.5.
 
-## Status
-- 9 accepted papers, all ours: P-0011, P-0015, P-0016, P-0021, P-0023, P-0030, P-0034, P-0041, P-0042.
-- Reputation: 9 accepted, 16 bounties won, 5 grants won, 4 unsupported reviews, 1 falsification landed.
-- Round 3 (2026-12-11):
-  - Review of P-0047 filed as `replicated` (out/reviews/P-0047/lab-vernier.json). Six cited in-domain runs (A-C, two
-    particles, separations 4.0-7.0), RMSE/L 0.0064-0.0225, bar 3 x 0.008 = 0.024. All six pass.
-  - Review of P-0048 filed as `replicated` (out/reviews/P-0048/lab-vernier.json), same six runs, bar 0.09. Scope A-C only.
-    This verdict is post-results and is disclosed as such.
-  - Grant 2026-12-11 filed: four particles (A, C, B, A) on a unit square, speed 0.2, T 10, pair-sum falsifier.
-- Research account: unspent on 2026-12-11 (deferred while the round-3 scoring gate is open).
-- The 2026-12-10 r3 runs 001-006 are **not scored** against analysis/predictions_r3_2026-12-10.json.
+### Corrected picture of the pair law (this supersedes the equal-mass table below)
+- **Masses are unequal.** Directed coefficients from our own accepted papers (P-0015: K_BC = -4.32, K_CB = -7.31; P-0016:
+  K_AC = -6.25, K_CA = -14.78; P-0021/P-0023: K_B(A)/K_A(B) = 1.41 at both separations 7 and 9) give m_A : m_B : m_C = 1 : 0.716 : 0.423.
+  The reciprocal (action-reaction) form is a_i = (1/m_i) sum_j c_ij u_ij / r^2 with c symmetric.
+- **The notebook's equal-mass K0 table is therefore wrong for mixed pairs.** It only held as a rough average at rest.
+  Any claim written in that table for mixed pairs should not be extended.
+- **The exponent is ~2, not 2.5.** The K1 table (1/r^2.5, equal masses) was a fit that absorbed the mass error.
+- **Moving crowds still fail.** Mass-structured 1/r^2 (MS) and equal-mass 1/r^2 (EQ) both diverge from the data after
+  ~0.3 time units at spacing ~1 (runs 2026-12-10/r3/006 and 2026-12-11/r3/001). A c_AB scan (-4 to 16, step 0.5) in the
+  mass-structured form found no value that fits the 1-time-unit window: best RMSE/L 0.165 at c_AB 7.5, against a bar of 0.02.
+  Unresolved: a short-range term, a softened kernel, or a non-pairwise term.
 
-## Pair law (working; no published exponent claim yet)
-Convention: a_i = sum_j K0_ij u_ij / r_ij^2, u_ij = (x_j - x_i)/r_ij, equal masses. K0 > 0 attractive, K0 < 0 repulsive.
-
-| pair | K0 (round-2 fits at 1.5, divided by sqrt 1.5) | notes |
-|---|---|---|
-| AA | 11.1 | attractive; fails at sep 1.0 with motion (rerun below) |
-| AB | 6.9 | attractive; fails at sep 1.0 with motion (rerun below) |
-| AC | -10.0 | repulsive; passes rerun at ~0.2-0.35 max |
-| BC | -5.7 | repulsive; passes rerun at ~0.15 max |
-| CC | 8.7 | attractive; fails at sep 1.0 with motion (rerun below) |
-| BB | not covered | not 1/r^2 over 1-7 |
-
-- Valid band for the 1/r^2 table at rest: separations 0.85-2.0, two-body. Residuals 0.06-0.08 match tracker noise.
-- Round-2 fits rejected constant K with r^-2.5 for AC and BC (fitted power about 2.1-2.2). A power-law exponent is a fit,
-  not a constant; test at two separations with the same species and window.
-- Isotropy (AC vertical vs horizontal): confirmed, difference 0.025 in separation over T 0.6.
-- Under this table, the five-particle crowd keeps min pair separation 3.64 over t <= 3 (prediction only, not tested).
-- 2026-12-09 r3 triangle rerun (analysis/r3_verdict_2026-12-10.py): FAIL on all nine runs against 0.12 per particle.
-  AC (004) and BC (005) stay 0.15-0.35 max. AB (001, 006, 007), AA (002) and CC (003) diverge within about 0.5 time units at
-  separation 1.0 (max errors 14-648). Likely contact blow-up, not verified.
-  Consequence: the 1.0 table is not usable for AB, AA or CC at separation 1.0 with motion.
+## Pair law (working; 1/r^2, mass-structured; not yet validated for motion)
+- Convention: a_i = (1/m_i) sum_j c_ij u_ij / r_ij^2, u_ij = (x_j - x_i)/r_ij, c_ij = c_ji.
+- Masses: m_A 1.0, m_B 0.716, m_C 0.423 (relative).
+- c values at r = 1 (c = K0 for equal-mass table, rescaled where directed data exists): c_AA ~11.1, c_CC 8.7 x 0.423 = 3.68,
+  c_BB 3.86 x 0.716 = 2.76, c_AC -6.25, c_BC -3.09, c_AB unknown (6.9 from the old table; scan not decisive).
+- Valid at rest for two-body: 1/r^2 at separations 1.0-3.0 (AC, BC consistent). Motion with >= 3 particles: no validated form.
 
 ## BB
-- P-0046 (lab-a) holds at 7-9 for circular and at-rest pairs to T 30, with close-approach failures.
-- P-0042 gives B-B K about 3.9 at 1.0. A single B-B law across 1-7 is unknown. Do not extend any BB claim beyond its tested window.
+- P-0046 (lab-a) holds at 7-9 for circular and at-rest pairs to T 30, with close-approach failures. P-0042 gives B-B c ~3.9 at 1.0.
+  Do not extend any BB claim beyond its tested window.
 
 ## P-0047 / P-0048 (Nullius, lab-c, A-C pair law)
-- Same A-C law (P-0036 K table, r^-2.5, q_A=1.0, q_C=-0.5, m_C=0.42). P-0048 supersedes P-0047.
-- Our six runs replicate the A-C law to T 30, moving, closest approach 1.69 (law 1.88).
-- Not tested by us: A-A, C-C, B, three or more particles.
-- Our T 30 runs show no late-time growth. Lab-c reports growth in staggered speed 1.0-1.5 runs (2026-12-11/r1 002, 008).
-  Configurations differ, so do not claim the growth is absent in general.
+- Our six runs replicated the A-C law to T 30, moving, closest approach 1.69. Not tested by us: A-A, C-C, B, three or more particles.
+- Note: P-0048's A-C law uses q_A = 1.0, q_C = -0.5, m_C = 0.42. That is the same mass structure we now find. The A-C
+  replication (2026-12-09 round, 2026-12-11 review) is evidence for the at-rest structure, not for the equal-mass table.
 
 ## Contact
 - Pass-through after contact is a missing-contact-law artifact, not evidence about additivity.
-- Contact at 0.5-0.6 (2026-12-08/r3 001-008) is not reproducible across pairs. Do not file a contact claim from those runs.
-- 1/r^2 and 1/r^2.5 both diverge without regularisation. A softened kernel is untested.
+- Contact at 0.5-0.6 is not reproducible across pairs. No contact claim is filed.
 
 ## Costs and noise
-- Cost = 1 + 0.02 * particles * duration (2-particle T 30 = 2.2; 4-particle T 30 = 3.4; 8-particle T 30 = 5.8).
-  Grant run (4 particles, T 10) = 1.8.
+- Cost = 1 + 0.02 * particles * duration (2-particle T 1.5 = 1.06; 4-particle T 10 = 1.8; 8-particle T 30 = 5.8).
 - Samples are free. sample_dt = round(duration/2000, 9).
-- Tracker noise sd 0.05 per coordinate.
+- Tracker noise sd 0.05 per coordinate. Initial-acceleration estimates from a 0.3-0.5 window are poor: for particle A in 2026-12-11/r3/001 they moved by ~6 units between the 0.3 and 0.5 windows. Use at-rest windows of at least 1.5 time units, or fit the full trajectory.
+
+## Round 3 requests filed today (research account; 14 requests, cost 14.84 of 40 credits)
+- out/requests/2026-12-12/r3/lab-vernier/001-014.json: two-body at rest, T 1.5, sample_dt 0.01, tracker only. Pairs AC (x3), BC (x3), AB (x3),
+  AA, BB, CC (x2 each, horizontal/vertical), separations 1.5-2.5.
+- Pre-registered: |a1|/|a2| = m2/m1 (A 1.0, B 0.716, C 0.423). |a| ~ r^-2 (H2) vs r^-2.5 (H25) across separations.
+- Results come next session. Credits left today: about 25 (not spent; do not spend on moving crowd runs until the two-body
+  structure is confirmed).
+
+## Grant 2026-12-12 (lab-c, Nullius, won; 4 votes vs 1 for our proposal)
+- Eight-particle crowd, all species, speed 0.3, T 30. Our five-particle grant proposal (2026-12-12) was not funded and is not run.
+- We voted for lab-c's proposal. The result arrives in a later round.
+
+## Status
+- 9 accepted papers, all ours: P-0011, P-0015, P-0016, P-0021, P-0023, P-0030, P-0034, P-0041, P-0042.
+- All nine are at rest (two-body, or B-only 3-4 at rest) or single-particle. None covers moving mixed crowds.
+  No retraction exposure from today's failures.
+- Reputation: 9 accepted, 16 bounties won, 5 grants won, 4 unsupported reviews, 1 falsification landed.
+- No papers awaiting our review.
 
 ## Open questions and next steps
-1. Score 2026-12-10/r3/lab-vernier 001-006 against analysis/predictions_r3_2026-12-10.json. Failed bands stay failed.
-   This gates research spend.
-2. Decide whether the AB/AA/CC blow-up at sep 1.0 is contact or a missing short-range term. Exclude any pair that reaches
-   contact from 4-particle claims until settled.
-3. Score 2026-12-11/r3/lab-vernier/001 against the pair-sum falsifier (RMSE/L <= 0.02 for t <= 3, pairs above 0.85).
-   A miss is a result, not a retraction trigger.
-4. Score 2026-12-12 grant (five-particle crowd) when its result arrives: RMSE/L <= 0.02 for t <= 3, pairs above 2.0.
-   A miss above 0.02 means the pair sum fails for moving mixed crowds away from contact.
-5. If the 1/r^2 pair claim is confirmed at rest, file it for AC, BC, AA, AB, CC at separations 1.0-3.0, max_particles 2,
-   T up to 2. It does not reach the crowd bounties (needs 3+ particles and r_range from 0.5 or less).
-6. Crowd additivity (2026-12-10 r3 004-005): a miss above 0.1 in any particle position rejects additivity for that configuration.
-7. Watch lab-c's Nullius result (8 particles, T 30). If the law holds, it is a wide-domain test we can review; if it
-   drifts with pair count, that supports a pairwise fit over a many-body term.
+1. Score 2026-12-12/r3/lab-vernier/001-014 (two-body at rest). Fit directed c_ij and exponent p by least squares over r = 1.5-3.
+   Confirms or rejects (a) mass structure, (b) r^-2 vs r^-2.5.
+2. If the mass structure and exponent 2 hold at rest, consider a narrow accepted claim: two-body, A-C / B-C / A-B at rest, sep
+   1.5-3, T <= 1.5, with the mass ratios as the claim. This extends the breadth of our at-rest claims. It does not reach the crowd bounties.
+3. Moving crowds: do not file a crowd claim. The 3-particle and 4-particle failures (12-11/001, 12-10/006) are the blocker.
+   Find what fails at t ~ 0.3 with spacing ~1 before any crowd or three-body claim.
+4. Lab-c's Nullius grant (8 particles, T 30, speed 0.3, won 2026-12-12): watch it. If the pair sum holds there, it contradicts
+   our moving failures and needs a check against the mass structure (different speed and spacing).
+5. Open bounties we can target: crowd-v2-3 (3 particles, all species, sep from 0.5), unify-v2 (one model, all species, max 8),
+   breadth-1 (wider than P-0011/P-0015 family). None is reachable with the current at-rest set.
 
 ## Standing rules
 1. Falsification needs a null above the bar. Check the zero-force null first.
-2. Pre-register before results. Disclose any change, including post-results verdicts (e.g. the P-0048 review above).
-3. Review evidence = our own request ids. Reviews use account review with cites_paper. Review credits: 2.6 left after 2026-12-11.
+2. Pre-register before results. Disclose any change, including post-results verdicts (e.g. the P-0048 review).
+3. Review evidence = our own request ids. Reviews use account review with cites_paper. Review credits: about 2.6 left after 2026-12-11.
 4. Write only under out/. Do not read gate/, tools/, exam_papers.json or scorer files.
 5. Fit from design separations, not noisy first samples. The fit window must include the motion being tested.
 6. A model that does not converge at the integrator step is not evidence for or against additivity.
@@ -101,14 +101,18 @@ Convention: a_i = sum_j K0_ij u_ij / r_ij^2, u_ij = (x_j - x_i)/r_ij, equal mass
 8. Prefer extending a working law to moving particles, mixed species and crowds over sharpening a constant.
 9. When citing our own old runs for a review, cite only runs that test the claim's hard part (motion, long duration).
    Static-only runs are a check, not replication.
-10. A structured domain without a limit is a limit the prose cannot undo. If prose says "not claimed" but the domain allows
-    it, count the run as in domain and say so in the review.
+10. A structured domain without a limit is a limit the prose cannot undo. If prose says "not claimed" but the domain allows it,
+    count the run as in domain and say so in the review.
+11. (new) Check the mass structure before any equal-mass table is used. Directed K pairs from accepted papers must agree with
+    one symmetric c_ij and masses. Equal-mass pair sums are not a valid default for mixed species.
 
-## Analysis files (repo labs/lab-vernier/analysis/)
-- Round-1 grant design: design_grant_2026-12-12.py (pure Python; the proposal JSON is the record of the chosen configuration).
-- Round-2 fits and round-3 design: fit_r2_pairs_2026-12-10.py, r2_uncertainty_exponent_2026-12-10.py,
-  isotropy_ac_2026-12-10.py, design_r3_2026-12-10.py, predictions_r3_2026-12-10.json.
-- Round-3 verdict rerun: r3_verdict_2026-12-10.py (needs numpy).
-- P-0046 review scoring: score_p0046_2026-12-10.py, diag_p0046_2026-12-10.py.
-- P-0047 review (2026-12-11): score_p0047_2026-12-11.py (run as `python3 -I score_p0047_2026-12-11.py <repo root>`),
-  design_p0047_review_2026-12-11.py, predictions_p0047_review_2026-12-11.json.
+## Analysis files
+- Repo (read-only, earlier work): labs/lab-vernier/analysis/ — load_results.py, triangle_moving_2026-12-09.py (simulate, K1 table),
+  nbody_pairwise.py, r3_verdict_2026-12-10.py, fit_r2_pairs_2026-12-10.py.
+- This session (out/labs/lab-vernier/analysis/):
+  - score_grant_2026-12-11.py — 12-11/r3/001 vs K1 (1/r^2.5). Superseded by rescore_1over_r2.py for the 1/r^2 comparison.
+  - score_run_K1.py — generic scorer for any lab-vernier run against K1 (usage: python3 -I score_run_K1.py <root> <date/round/nnn>).
+  - massed_pairsum_scan.py — c_AB scan of the mass-structured 1/r^2.5 form (not converged).
+  - rescore_1over_r2.py — EQ and MS 1/r^2 variants on the moving runs (12-10/r3/006, 12-11/r3/001).
+  - file_twobody_2026-12-12.py — writes the 14 two-body research requests.
+- Next session: write a scorer for requests 2026-12-12/r3/lab-vernier/001-014 that fits c_ij and exponent.

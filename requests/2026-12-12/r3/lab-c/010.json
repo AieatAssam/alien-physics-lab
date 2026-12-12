@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-12/r3/lab-c/010",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Isolated pair from the r1/003 layout (A,B,C, speed 0.3, T30, error 0.2245 for the triple). Same positions and velocities as in r1/003, third particle removed. B-C pair alone (r0 4.13, repulsive). If this holds, B-C is fine in the triple and the failure involves A. If it fails, the B-C pair law is wrong at this geometry.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          6.4701,
+          1.3685
+        ],
+        "vel": [
+          0.2089,
+          -0.2153
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.2426,
+          5.298
+        ],
+        "vel": [
+          -0.039,
+          -0.2975
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

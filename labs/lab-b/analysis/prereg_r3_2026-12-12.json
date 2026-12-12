@@ -1,0 +1,38 @@
+[
+ {
+  "id": "001",
+  "n": 8,
+  "T": 1.5,
+  "cost": 1.24,
+  "pred_min_sep": 0.051,
+  "first_below_2.5": 1.0,
+  "first_below_1.0": 1.45
+ },
+ {
+  "id": "002",
+  "n": 8,
+  "T": 3.0,
+  "cost": 1.48,
+  "pred_min_sep": 0.062,
+  "first_below_2.5": 1.0,
+  "first_below_1.0": 1.4
+ },
+ {
+  "id": "003",
+  "n": 4,
+  "T": 5.0,
+  "cost": 1.4,
+  "pred_min_sep": 0.376,
+  "first_below_2.5": 3.75,
+  "first_below_1.0": 4.15
+ },
+ {
+  "id": "004",
+  "n": 2,
+  "T": 10.0,
+  "cost": 1.4,
+  "pred_min_sep": 6.842,
+  "first_below_2.5": null,
+  "first_below_1.0": null
+ }
+]

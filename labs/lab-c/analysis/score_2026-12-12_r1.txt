@@ -1,0 +1,12 @@
+== 2026-12-12/r1/lab-c/001 species=BC T=30.0 cost=2.2
+   B0-C1: init=6.306 min=5.295 at t=26.64; no contact (<0.5); end=6.74
+   full RMSE/L=0.0075  (falsifier 0.012)
+   windows 0-5:0.0050 5-10:0.0053 10-15:0.0061 15-20:0.0061 20-25:0.0075 25-30:0.0125
+   predicted min pair sep = 5.491
+== 2026-12-12/r1/lab-c/003 species=ABC T=30.0 cost=2.8
+   A0-B1: init=5.770 min=0.175 at t=29.40; contact t=29.40, post-contact max sep 2.45 at t=30.00; end=2.45
+   A0-C2: init=3.427 min=3.361 at t=0.12; no contact (<0.5); end=7.35
+   B1-C2: init=4.084 min=2.473 at t=10.14; no contact (<0.5); end=5.08
+   full RMSE/L=0.2245  (falsifier 0.012)
+   windows 0-5:0.0054 5-10:0.0070 10-15:0.0255 15-20:0.0634 20-25:0.2540 25-30:0.4831
+   predicted min pair sep = 2.638

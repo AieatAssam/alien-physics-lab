@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-12/r3/lab-c/007",
+  "lab": "lab-c",
+  "account": "grant",
+  "purpose": "A-B head-on contact (the 2026-12-11 proposal, filed here): A at (3,5) moving +0.5 in x, B at (7,5) moving -0.5. Pair law predicts approach and contact at t 1.5 to 1.6. Pre-registered falsifier for the pre-contact law: RMSE/L <= 0.01 up to t = 1.4. Post-contact: census records any species change or decay; tracker records rebound or binding.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.5,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          5.0
+        ],
+        "vel": [
+          -0.5,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

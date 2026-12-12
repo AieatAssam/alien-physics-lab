@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-12/r3/lab-c/008",
+  "lab": "lab-c",
+  "account": "grant",
+  "purpose": "C-C head-on contact: C at (3,5) moving +0.5 in x, C at (7,5) moving -0.5. Same-species attractive pair (q_C^2 > 0 under the P-0036 law) at the geometry of 007, to compare the contact rule across species pairs. Pre-registered falsifier for the pre-contact law: RMSE/L <= 0.01 up to the predicted contact time. Census on.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.5,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.0,
+          5.0
+        ],
+        "vel": [
+          -0.5,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

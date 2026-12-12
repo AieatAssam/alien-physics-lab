@@ -1,0 +1,4 @@
+grid3_zero: init_min=3.00 first<2.0 at t=0.82  first<1.0 at t=1.06
+grid3_tangential: init_min=3.00 first<2.0 at t=0.86  first<1.0 at t=1.1
+grid25_zero: init_min=2.50 first<2.0 at t=0.48  first<1.0 at t=0.76
+grid25_tangential: init_min=2.50 first<2.0 at t=0.5  first<1.0 at t=0.78

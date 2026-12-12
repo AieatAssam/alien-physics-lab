@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-12/r3/lab-c/009",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Isolated pair from the r1/003 layout (A,B,C, speed 0.3, T30, error 0.2245 for the triple). Same positions and velocities as in r1/003, third particle removed. A-B pair alone (r0 5.75, attractive under the law). If this holds to T30 (RMSE/L <= 0.012) while the triple fails, the triple failure is many-body (needs the C particle). If it fails, the A-B pair law itself is wrong at long times.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          8.2799,
+          6.8294
+        ],
+        "vel": [
+          0.2889,
+          0.0808
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.4701,
+          1.3685
+        ],
+        "vel": [
+          0.2089,
+          -0.2153
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}
