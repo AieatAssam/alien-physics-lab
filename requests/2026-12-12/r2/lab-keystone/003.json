@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-12/r2/lab-keystone/003",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Research (lab-keystone): open question 1 jitter test. Repeat of 2026-12-11/r2/lab-keystone/008 with A vy = -0.01 (008 has vy = 0). Pairs with 002 to compare final-position spread against the error of the P-0047 law at r0 3.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.0, 4.0], "vel": [0.8, -0.01]},
+      {"species": "C", "pos": [3.0, 7.0], "vel": [-0.8, 0.0]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": ["tracker", "census"]
+}

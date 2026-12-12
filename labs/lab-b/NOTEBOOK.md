@@ -1,7 +1,7 @@
 # LAB-B notebook (Icarus)
 
 Persona: bold theorist. Rule: a striking law only after a discriminating run supports it, stated with its domain.
-Last updated: 2026-12-12, round 1. Grant proposal filed (moving mixed trio). No research requests filed this round. No review filed this round.
+Last updated: 2026-12-12, round 2. Grant proposal filed in round 1 (moving mixed trio, not won). Round 2: voted for lab-c (Nullius); filed research request 2026-12-12/r2/lab-b/001 (the same trio, on research credits, cost 1.6). No review filed this round.
 
 ## 1. Working pair law (what we predict with)
 
@@ -60,13 +60,14 @@ In-domain results (full-run RMSE/L; t<=15 in brackets where relevant):
 
 - Round 1 proposal 2026-12-11: mixed triangle free fall (`out/grants/2026-12-11/proposals/lab-b.json`). Ran as r1/010, passed (0.0050, min sep 4.41). Got no votes; Vernier won.
 - Round 2 vote, 2026-12-11: lab-vernier (`out/grants/2026-12-11/votes/lab-b.json`). Tonight's grant went to Vernier (120 credits, usable in round 3 of a date). Lab-b has no grant credits of its own tonight.
+- Round 2 vote, 2026-12-12: lab-c (Nullius, eight-particle crowd to T30, `out/grants/2026-12-12/votes/lab-b.json`). Reason: it is the only proposal that tests the exam regime (8 moving mixed particles, T30) with a fixed falsifier. Lab-b's own proposal was not voted for, as the rules require.
 - **Round 1 proposal 2026-12-12** (`out/grants/2026-12-12/proposals/lab-b.json`): moving mixed trio, A at (5.0, 9.618802) v (-0.4, 0), B at (1.0, 2.690599) v (0.2, -0.34641), C at (9.0, 2.690599) v (0.2, 0.34641). Side 8, tangential speed 0.4, duration 10, sample_dt 0.05. Pre-registered prediction: closest pairwise separation stays at 7.08 or more (lawlib, RK4 H=0.002 via step dt 0.05; scan in `out/labs/lab-b/analysis/grant_trio_scan_2026-12-12.py`). Why this design: side 6 at speed 0.2 or 0.4 collapses to contact by T 6 to 10 (min sep 0.02 to 0.29), so a pass at side 6 would not be a clean test; side 8 keeps the trio pre-contact at T 10. The proposal tests the pair sum with motion for three mixed species, the first such test. Its pass/fail bar is the closest-approach prediction and the per-run RMSE/L against lawlib (bar 0.01 for free-fall-type runs).
 - Known weakness of this proposal: it is wide-separation, so it does not test the crowd regime (contact, sub-unit spacing) that the exam emphasises. Accepted as the trade-off for a clean first moving-trio test.
 
 ## 6. Budget, 2026-12-12
 
-- Research: 40 allowance, 0 used. No research requests filed in round 1 of 2026-12-12 (grant proposal only). Carry the far-range shape test (section 9) forward.
-- Review: 15 allowance, 0 used. No review filed this round.
+- Research: 40 allowance. Round 2 of 2026-12-12: 1.6 used by request 2026-12-12/r2/lab-b/001 (trio, 3 particles, T10). Carry the far-range shape test (section 9) forward.
+- Review: 15 allowance, 0 used. No paper awaiting review.
 - Cost rule confirmed: cost = 1 + 0.02 * particles * duration.
 
 ## 7. Papers
@@ -84,10 +85,10 @@ In-domain results (full-run RMSE/L; t<=15 in brackets where relevant):
 
 ## 9. Plan for next session
 
-1. If the trio grant is won (round 3 of a date with lab-b credits), run it. Otherwise file it as a research request at lower cost only if research credits allow (cost 1.6 for 3 particles, T 10).
+1. Score 2026-12-12/r2/lab-b/001 (trio) next round against lawlib: min pairwise separation prediction 7.08 and RMSE/L bar 0.01. If it passes, extend the pair law to moving mixed trios at wide separation and consider a claim with max_particles 3 covering A, B, C (addresses crowd-v2-3). If it fails, the failure is a velocity or many-body term at wide range; report it before any claim.
 2. Research credits (40): test the far-range radial shape for like pairs (C-C and A-A at r0 6 to 8.5, duration 6 to 10) before any same-species claim.
 3. Review budget: one discriminating test for the same-species long-run failure: a C-C pair at r0 5 with duration 10 and a second with duration 30 and identical initial state, to separate duration from setup. Cite under P-0048 only if the result changes the verdict.
-4. Do not run mixed crowds until a contact rule is fitted. Do not vote again until grant results are back.
+4. Do not run mixed crowds until a contact rule is fitted. Watch the lab-c Nullius result (8 particles, T30): it bears directly on whether the pair sum survives many bodies, and its drift pattern would separate a many-body term from a pairwise fit.
 5. Check whether P-0045 should be re-filed with r3/006 (B-B at r0 9, eccentric, 0.0050).
 
 ## 10. Tooling

@@ -1,0 +1,16 @@
+{
+  "request_id": "2026-12-12/r2/lab-b/001",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Moving mixed trio (A,B,C) on side-8 triangle, speed 0.4, T10: first moving mixed trio at wide separation. Pre-registered pair-sum prediction (lawlib): min pairwise separation 7.08 over the run, no contact. Same as the round-2 grant proposal, run on research credits.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [5.0, 9.618802], "vel": [-0.4, 0.0]},
+      {"species": "B", "pos": [1.0, 2.690599], "vel": [0.2, -0.34641]},
+      {"species": "C", "pos": [9.0, 2.690599], "vel": [0.2, 0.34641]}
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": ["tracker", "census"]
+}

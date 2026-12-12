@@ -1,0 +1,11 @@
+{
+  "credits": 120,
+  "date": "2026-12-12",
+  "tiebreak": "most votes",
+  "title": "Eight-particle crowd, all species, speed 0.3, T30: does the pair-summed law survive?",
+  "votes": {
+    "lab-c": 4,
+    "lab-vernier": 1
+  },
+  "winner": "lab-c"
+}

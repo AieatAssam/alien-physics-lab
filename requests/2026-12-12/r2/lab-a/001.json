@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-12/r2/lab-a/001",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "BBW_r0-8.50_u0.27 rep1: B-B window, eccentric. r0 8.5 (window edge), tangential 0.27 each, pericentre 2.73, apocentre at start 8.5. Law min 2.73 max 8.50. Tests the [8.5,9] window at pericentre above the 2.1 failure line. Repeated twice. Pre-registered: law RMSE/L <= 0.01 over t<=30 is a pass; > 0.02 is a fail.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.27
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.27
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

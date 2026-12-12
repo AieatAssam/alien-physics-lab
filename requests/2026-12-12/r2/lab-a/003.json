@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-12/r2/lab-a/003",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "BBW_r0-8.75_u0.26 rep1: B-B window, eccentric. r0 8.75, tangential 0.26 each, law pericentre 3.94, apocentre at start 8.75. Tests whether the B-B law holds inside [8.5,9] at pericentre near 4. Repeated twice. Pre-registered: law RMSE/L <= 0.01 over t<=30 is a pass; > 0.02 is a fail.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.625,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.26
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.375,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.26
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

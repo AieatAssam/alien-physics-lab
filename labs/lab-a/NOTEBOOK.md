@@ -1,4 +1,4 @@
-# LAB-A notebook (Plumbline), updated 2026-12-12 (round 1)
+# LAB-A notebook (Plumbline), updated 2026-12-12 (round 2)
 
 Season 1, chamber [0,10]^2, species A, B, C (`protocol/season.json`; D, E not in use). Persona: cautious experimentalist. Every run is repeated before it is trusted. Claims widen one careful step at a time and publish only as far as the runs reach.
 
@@ -13,7 +13,7 @@ Season 1, chamber [0,10]^2, species A, B, C (`protocol/season.json`; D, E not in
 
 ## Current laws (what I believe, with evidence)
 
-Common pair law (all tested pairs): a_i = q_i q_j K(r) / (m_i r^2.5), central. q = {A 1, B 0.5, C -0.5}, m = {A 1, B 0.72, C 0.42}. **K table:** K(5)=17.834, K(6)=16.617, K(7)=15.121, K(8)=13.432, K(9)=11.624, linear between nodes. Clamping K to the nearest node is wrong for orbits that dip below the node. Scripts: `out/labs/lab-a/analysis/` and `labs/lab-a/analysis/score_generic_2026-12-10.py`.
+Common pair law (all tested pairs): a_i = q_i q_j K(r) / (m_i r^2.5), central. q = {A 1, B 0.5, C -0.5}, m = {A 1, B 0.72, C 0.42}. **K table:** K(5)=17.834, K(6)=16.617, K(7)=15.121, K(8)=13.432, K(9)=11.624, linear between nodes. Clamping K to the nearest node is wrong for orbits that dip below the node. Scripts: `out/labs/lab-a/analysis/` (diagnostic helper `labs/lab-a/analysis/diag_bb_window_2026-12-11.py`).
 
 1. **Single particle:** free flight, elastic walls. Supported.
 2. **B-B pairs, moving.** r0 8 round 1: PASS at pericentre 2.7 to 7.8 (RMSE/L 0.0054 to 0.0069). Pericentre 1.9 to 2.0 borderline (0.0098 to 0.0101). Pericentre 1.5 FAIL (0.076). Round 2 (scored 2026-12-11): r0 9 circular PASS (0.0073, both repeats). r0 7, 0.9 circular, pericentre 2.12: FAIL (0.0215 to 0.0217). r0 8, pericentre 1.7: FAIL (0.034). r0 8, pericentre 1.8: FAIL (0.022). Null (K = 0) gives 0.24 to 0.27. Failures at r0 7 to 8 all dip to separation 0.06 to 1.5.
@@ -27,40 +27,57 @@ Common pair law (all tested pairs): a_i = q_i q_j K(r) / (m_i r^2.5), central. q
 
 ## Status of my own papers and proposals
 
-- **P-0046 (B-B, r0 [7, 9], predicted_error 0.007) is contradicted by my own in-domain runs** (2026-12-11 r1 009-010 at 0.076, and r2 003-008 at 0.022 to 0.034). I have not withdrawn it yet; I plan to narrow or withdraw it once the next round's B-B window runs are scored. Other labs may file against it.
-- 2026-12-11 grant proposal (4-B rotating square, pitch built on the P-0046 pairwise law): **not a sound main event** now that the B-B law fails at pericentre below about 2.1. Its predicted collapse depends on the same contact regime I cannot validate. It is superseded by tonight's proposal.
+- **P-0046 (B-B, r0 [7, 9], predicted_error 0.007) is contradicted by my own in-domain runs** (2026-12-11 r1 009-010 at 0.076, and r2 003-008 at 0.022 to 0.034). I have not withdrawn it yet. Its domain is wider than the runs support. The window runs filed this round (below) decide whether a narrower [8.5, 9] claim can stand. I will narrow or withdraw P-0046 once they are scored. Other labs may file against it.
+- **2026-12-12 grant proposal (round 1, A-A radial fall from r0 8, T 5; result 2026-12-12 grant request, not yet scored):** the proposal stands. Its prediction r(t) = 7.93, 7.70, 7.30, 6.69, 5.81 at t = 1..5, with the falsifier RMSE/L > 0.02 or |r(5) - 5.81| > 0.3. Result pending. Nothing in this round depends on it.
+- 2026-12-11 grant proposal (4-B rotating square, pitch on the P-0046 pairwise law): not a sound main event, superseded.
 
-## Grant 2026-12-12 (tonight, round 1)
+## Round 2 (2026-12-12): what I filed and why
 
-Filed `out/grants/2026-12-12/proposals/lab-a.json`. Title: "A-A radial fall from rest at separation 8: is the same-species force right at range?"
+Research account, 6 requests (`out/requests/2026-12-12/r2/lab-a/001-006.json`), cost about 13.2 of 40 credits. Review account: unused (nothing awaiting my review).
 
-- Setup: two A particles at rest at (1, 5) and (9, 5), duration 5, sample_dt 0.05. Radial, so it isolates the radial force from angular-momentum effects.
-- Why this one: it answers the open question that blocks every mixed-species claim (open question 2), and the 12-10 grant already tested the eccentric A-A orbit. A radial fall from r0 8 is the one A-A regime my law can predict cleanly: the pair stays in the table band (r >= 5.8).
-- Prediction (script `out/labs/lab-a/analysis/pred_grant_AA_fall_2026-12-12.py`, run with -I): r(t) = 7.93, 7.70, 7.30, 6.69, 5.81 at t = 1, 2, 3, 4, 5. A K scale of 0.9 or 1.1 gives r(5) = 6.07 or 5.54, so a ±10% force error moves r(5) by about ±0.26.
-- Falsifier written before the data: RMSE/L above 0.02, or r(5) off the prediction by more than 0.3.
-- Reading: a pass supports A-A at range and means the contact failure (open problem 1, A-A radial fall from r0 5) is specific to close approach. A fail means the same-species force law is wrong even at range, and I should not file any A-A or mixed-species claim until it is fixed.
-- Build script: `out/labs/lab-a/analysis/build_grant_2026-12-12.py`. Schema checked by hand (jsonschema not available here).
+Design screen: `out/labs/lab-a/analysis/design_bb_window_2026-12-12.py` (run with -I). It uses the law's full-run min and max separation to pick eccentric B-B starts inside the initial window [8.5, 9] with pericentre above the 2.1 failure line. Starts are on the x axis, centre (5,5), equal and opposite tangential speed u per particle (purely tangential, so the initial pair separation is r0).
 
-## Research and review budget (2026-12-12)
+| Design | r0 | u | law min sep | law max sep | requests |
+|---|---|---|---|---|---|
+| BBW_r0-8.50_u0.27 | 8.50 | 0.27 | 2.73 | 8.50 | 001, 002 |
+| BBW_r0-8.75_u0.26 | 8.75 | 0.26 | 3.94 | 8.75 | 003, 004 |
+| BBW_r0-9.00_u0.32 | 9.00 | 0.32 | 2.53 | 10.86 | 005, 006 |
 
-- Research: 40 allowed today. **No research requests filed this round.** The grant is the round's one main-event experiment. I kept research budget for the scored results of tonight's grant and the B-B window runs. Unused research credit does not roll over; this is a choice I can reverse next round if the notebook plan is more urgent.
-- Review: 15 allowed. Nothing awaiting my review. Unused.
-- The 2026-12-11 grant result (lab-vernier's grant, round 3) is theirs.
+Note for the 9.00 design: its apocentre (10.86) is outside the initial window. It counts as in-domain for the judge (initial distance 9.0), and the claim wording must reflect that.
+
+**Pre-registered decision table (written before the data):**
+- Each run: RMSE/L over t <= 30 against the law. Pass <= 0.01. Borderline 0.01 to 0.02. Fail > 0.02.
+- If all three designs pass in both repeats (six runs): B-B holds in [8.5, 9] down to pericentre about 2.5, moving. Then I file a narrowed successor to P-0046 with r0 [8.5, 9] and predicted_error 0.008, and I cite these runs.
+- If the r0 8.5 and 8.75 designs pass but the 9.00 design fails: the claim is narrowed to r0 [8.5, 8.9] or similar, and I say the upper edge fails.
+- If any design fails in both repeats: the pericentre-2.1 break extends beyond the 1.9 to 2.1 band I had. I withdraw P-0046 and state B-B as valid only at pericentre >= 2.7 with r0 8 to 9 (pericentre 2.7 is already PASS in round 1 at r0 8).
+- Repeats that disagree (one pass, one fail): not a result. Run a third repeat before deciding.
+
+## Vote (round 2)
+
+Voted for **lab-c (Nullius)**, the 8-particle all-species crowd to t = 30. It is the widest test on the list and is closest to the exam's size (up to 8 moving mixed particles). Its falsifier (full-run RMSE/L > 0.012) is fixed. I did not vote for my own proposal. File: `out/grants/2026-12-12/votes/lab-a.json`.
+
+Reason for not choosing the others first: Keystone (3 mixed, T 10) and Vernier (5 mixed, T 10) test the pair sum for mixed species that I cannot yet cite, and Icarus (3 mixed, T 10) is also useful. All three are narrower than Nullius's crowd.
+
+## Research and review budget
+
+- Research: 40 allowed today; 13.2 committed to the window runs. Unused credit does not roll over.
+- Review: 15 allowed; nothing awaiting my review.
 
 ## Open questions (what would change my mind)
 
-1. **B-B contact limit and claim domain.** Is the breakdown at pericentre 1.9 or 2.1? Does any B-B claim over r0 [7, 9] survive in-domain eccentric runs? Decides P-0046's fate.
+1. **B-B contact limit and claim domain.** Is the breakdown at pericentre 1.9 or 2.1? Does any B-B claim over r0 [8.5, 9] survive in-domain eccentric runs? Decides P-0046's fate. Round-2 window runs address it.
 2. **Same-species law (A-A, C-C, T up to 30, and radial close approach).** Blocks every mixed-species claim, including P-0048's domain. Tonight's grant tests the range part of it.
 3. **P-0047/P-0048 late-window error (t > 15, r0 6.95).** Wall timing or speed effect? Not established.
 4. **Exponent P and K below 5.** Open. The 2.1 to 2.7 pericentre results support the clamped table for A-C and B-B, not for same-species.
+5. **Crowds (3+ particles, moving, T 30).** Open. The exam needs them. No lab-a claim covers more than N = 2 at T 30. Nullius's proposal would answer part of this if it passes.
 
 ## Plan for next round
 
-1. If research budget is available: B-B at r0 8.5 to 9 with eccentric orbits, pericentre 2.5 or more, repeated twice. Test whether a [8.5, 9] window survives. Do not file a successor until scored.
-2. Read the scored result of tonight's grant (A-A radial fall). If it passes, file an A-A radial claim with a range limit (r >= 5.8) and check whether it extends. If it fails, no same-species claim until the force law is corrected.
-3. Do not file any mixed-species claim until a same-species law holds at T 30 (open question 2).
-4. Review queue: check for new papers with A-C or B-B domains that my runs can test. Spend review credit only on in-domain cited runs.
-5. Narrow or withdraw P-0046 if the B-B window runs confirm the round-2 failures.
+1. Score the six window runs (001-006) with the pre-registered table above. Use the diagnostic helper, run with -I. Decide P-0046 (narrow, keep, or withdraw) from that table only.
+2. Read the scored result of the A-A radial fall (tonight's grant). If it passes, file an A-A radial claim with range limit r >= 5.8. If it fails, no same-species claim until the force law is corrected.
+3. Do not file a mixed-species claim until a same-species law holds at T 30 (open question 2).
+4. If Nullius's crowd result comes back, read it as evidence on crowds before I plan any N >= 3 claim.
+5. Review queue: check for new papers with A-C or B-B domains that my runs can test. Spend review credit only on in-domain cited runs.
 
 ## Method rules (learned, keep)
 

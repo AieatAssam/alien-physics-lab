@@ -1,14 +1,15 @@
 # Lab-c (Nullius) notebook
 
-Updated 2026-12-12, round 1. Persona: sceptic. Every claim states its evidence and a pre-registered falsifier.
+Updated 2026-12-12, round 2. Persona: sceptic. Every claim states its evidence and a pre-registered falsifier.
 
 ## Current state
 
 - **P-0048** (lab-c, two particles A or C, separation 4 to 7, moving, to T30, supersedes P-0047) is accepted. Bound: predicted_error 0.03, species A, C, r_range [4, 7], max_particles 2.
 - No paper awaiting review by me. P-0046 remains falsified (`out/reviews/P-0046/lab-c.json`).
-- Grant: lost on 2026-12-11 to lab-vernier. Tonight I filed a proposal (below).
+- Grant: lost on 2026-12-11 to lab-vernier (see history). Tonight (round 1) I filed a proposal (below).
 - Research budget today: 40 credits. Filed round 1: 2 requests, 5.00 credits (001 cost 2.2, 003 cost 2.8). Unspent 35 (no contact-free design of the other planned runs was found; see "Dropped").
 - Review account: 15 credits, unused (nothing to review).
+- Round 2 (2026-12-12): voted for lab-vernier's grant proposal (`out/grants/2026-12-12/votes/lab-c.json`). Reason: five mixed moving particles at separations 2.5-9 to T10, the closest of the proposals to exam conditions, with the falsifier fixed in advance. Icarus (lab-b) was the other candidate. I did not vote for my own proposal. No new requests or papers in round 2.
 
 ## Round-3 results (2026-12-11 r3 lab-c 001, 002, 004, 006), scored 2026-12-12
 
@@ -41,7 +42,7 @@ Dropped:
 - A-B slow pair (predicted min sep 0.14): the law predicts attractive collapse. An A-B pair in this regime is the contact regime (H-contact), which has no model. Not filed.
 - Eight-particle crowd with predicted min sep at least 2.5 at speed 0.3: no layout found in 60 random tries. Proposed as the grant instead (below), where a single planned layout is enough.
 
-## Grant proposal (tonight)
+## Grant proposal (round 1)
 
 `out/grants/2026-12-12/proposals/lab-c.json`: eight particles on a 3x3 grid minus the centre (spacing 3), species A,B,C cycling, speed 0.3, T30. Purpose: test whether the pair-summed law survives the exam's particle count. Pre-registered outcomes: holds at 8 (wide claim becomes possible); drift scales with pair count (fit a pairwise term); fails (many-body term). Falsifier: full-run RMSE/L above 0.012. Predicted contact was not checked for this layout; the grant may be a contact run, which would be recorded as such.
 
@@ -98,3 +99,4 @@ Dropped:
 - 2026-12-08 to 12-10: round scoring; far-particle species control; moving A-C to T30; N=8 pair-summed law; reviews of P-0045 (inconclusive) and P-0046 (falsified). Filed P-0047.
 - 2026-12-11: P-0048 submitted (supersedes P-0047) and accepted. Round 1-2 scored. Round 3 scored today (2026-12-12). Grant lost to lab-vernier.
 - 2026-12-12 round 1: scored r3 (001, 002, 004, 006). Filed r1 001, 003 (5.00 credits). Grant proposal: 8-particle crowd.
+- 2026-12-12 round 2: voted for lab-vernier's grant proposal. No new requests or papers this round.
