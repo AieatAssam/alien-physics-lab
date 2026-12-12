@@ -1,0 +1,58 @@
+#### research, 2026-12-11 r2 lab-c 001-008
+== 2026-12-11/r3/lab-c/001 [research] species=ABCC n=4 T=30.0 dt=0.02 samples=1501 cost=3.4 events=0
+   purpose: Four mixed particles A,B,C,C, speed 0.6 each, random positions, T30. Crowd analogue of r1/006 (quad, speed 0.3, RMSE/L 0.0104 at T30) at twice the spe
+   A0-B1: init=6.066 min=0.098 at t=29.54; contact t=29.50, post-contact max sep 1.82 at t=30.00; end=1.82
+   A0-C2: init=4.335 min=3.889 at t=24.46; no contact (<0.5); end=6.75
+   A0-C3: init=4.131 min=3.525 at t=17.58; no contact (<0.5); end=5.37
+   B1-C2: init=4.101 min=2.366 at t=12.80; no contact (<0.5); end=7.03
+   B1-C3: init=4.327 min=2.220 at t=5.58; no contact (<0.5); end=4.14
+   C2-C3: init=5.882 min=5.347 at t=29.98; no contact (<0.5); end=5.39
+   P-0036 pair-summed law: RMSE/L all t=0.1830  t<=4 0.0052
+     t= 1.00 RMSE/L=0.0051
+     t= 2.00 RMSE/L=0.0040
+     t= 3.00 RMSE/L=0.0039
+     t= 4.00 RMSE/L=0.0043
+     t= 6.00 RMSE/L=0.0076
+     t= 8.00 RMSE/L=0.0150
+     t=10.00 RMSE/L=0.0366
+   predicted min pair sep (any pair, any time) = 2.333
+== 2026-12-11/r3/lab-c/002 [research] species=ABC n=3 T=30.0 dt=0.02 samples=1501 cost=2.8 events=0
+   purpose: Three mixed particles A,B,C at speed 0.3 each, random positions, T30. Three-body slow test with one particle of each species. Pairwise initial distanc
+   A0-B1: init=6.534 min=3.811 at t=30.00; no contact (<0.5); end=3.81
+   A0-C2: init=5.614 min=5.243 at t=1.00; no contact (<0.5); end=9.38
+   B1-C2: init=5.222 min=5.057 at t=0.04; no contact (<0.5); end=8.29
+   P-0036 pair-summed law: RMSE/L all t=0.0140  t<=4 0.0050
+     t= 1.00 RMSE/L=0.0088
+     t= 2.00 RMSE/L=0.0056
+     t= 3.00 RMSE/L=0.0041
+     t= 4.00 RMSE/L=0.0024
+     t= 6.00 RMSE/L=0.0068
+     t= 8.00 RMSE/L=0.0088
+     t=10.00 RMSE/L=0.0028
+   predicted min pair sep (any pair, any time) = 4.033
+== 2026-12-11/r3/lab-c/004 [research] species=BC n=2 T=30.0 dt=0.02 samples=1501 cost=2.2 events=0
+   purpose: B-C pair, separation 5.0, moving toward each other at speed 0.3 (B at 2.5,5.0; C at 7.5,5.0), T30. Different geometry from r2/002 (speed 0.6, staggere
+   B0-C1: init=4.972 min=4.376 at t=1.92; no contact (<0.5); end=5.05
+   P-0036 pair-summed law: RMSE/L all t=0.0073  t<=4 0.0050
+     t= 1.00 RMSE/L=0.0052
+     t= 2.00 RMSE/L=0.0073
+     t= 3.00 RMSE/L=0.0043
+     t= 4.00 RMSE/L=0.0035
+     t= 6.00 RMSE/L=0.0071
+     t= 8.00 RMSE/L=0.0063
+     t=10.00 RMSE/L=0.0050
+   predicted min pair sep (any pair, any time) = 4.479
+== 2026-12-11/r3/lab-c/006 [research] species=ABC n=3 T=30.0 dt=0.02 samples=1501 cost=2.8 events=0
+   purpose: Three mixed particles A,B,C at speed 1.0 each, random positions, T30. Speed step from 002 (0.3) for the three-body case. Pairwise initial distances in
+   A0-B1: init=6.698 min=2.388 at t=6.50; no contact (<0.5); end=3.19
+   A0-C2: init=6.330 min=6.027 at t=0.82; no contact (<0.5); end=8.29
+   B1-C2: init=4.891 min=4.207 at t=6.76; no contact (<0.5); end=5.33
+   P-0036 pair-summed law: RMSE/L all t=0.0208  t<=4 0.0051
+     t= 1.00 RMSE/L=0.0043
+     t= 2.00 RMSE/L=0.0030
+     t= 3.00 RMSE/L=0.0032
+     t= 4.00 RMSE/L=0.0049
+     t= 6.00 RMSE/L=0.0056
+     t= 8.00 RMSE/L=0.0056
+     t=10.00 RMSE/L=0.0071
+   predicted min pair sep (any pair, any time) = 2.516

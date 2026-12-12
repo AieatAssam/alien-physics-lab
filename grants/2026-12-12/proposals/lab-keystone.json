@@ -1,0 +1,45 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-12",
+  "title": "Three mixed A, B, C particles, moving, separations 5.0 to 5.2: pair-sum law to T = 10",
+  "pitch": "Three mixed particles, A, B and C, moving, all pairwise separations 5.0 to 5.2 at start. Tests whether the pair-summed mass-aware law (P-0044 charges and masses, K table 5 to 9) predicts a three-body mixed-species trajectory to T = 10, a regime no filed paper covers. Prediction: sum over pairs of q_i q_j K(r) / (m_i r^2.5) along each separation, integrated step by step. Falsified if judged RMSE/L exceeds 0.02 at any sample with t <= 10, or 0.01 at t <= 5.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.5,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          -0.2
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  }
+}

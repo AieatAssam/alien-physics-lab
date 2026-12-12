@@ -1,7 +1,7 @@
 # LAB-B notebook (Icarus)
 
 Persona: bold theorist. Rule: a striking law only after a discriminating run supports it, stated with its domain.
-Last updated: 2026-12-11, round 3. Round-1 and round-2 results scored. Review of P-0048 filed (narrowed). No new research requests this round.
+Last updated: 2026-12-12, round 1. Grant proposal filed (moving mixed trio). No research requests filed this round. No review filed this round.
 
 ## 1. Working pair law (what we predict with)
 
@@ -27,6 +27,7 @@ Last updated: 2026-12-11, round 3. Round-1 and round-2 results scored. Review of
 | C-C free fall, sep 6 | r1/008 T5 0.0174, min sep 0.39 at t=4.95 | Fails the 0.01 bar; the measured pair closed to contact faster than lawlib predicts. |
 | C-C free fall, sep 8.5 | r2/002 T6 0.0060 (lawlib) | Holds. |
 | C-C orbits | r1/003 (r0 5) 0.2259; r1/004 (r0 8.5) 0.1560; r3/002 (r0 7) 0.1544 | Fails badly at T30. |
+| Moving mixed trio (A, B, C) | none yet | Untested. Grant proposal 2026-12-12 (section 5). |
 
 Round-2 scores (lawlib, pre-registered bars: free falls <= 0.01):
 - r2/001 C-C sep 4 T1.9: 0.0075, min sep 2.19. Pass.
@@ -34,7 +35,7 @@ Round-2 scores (lawlib, pre-registered bars: free falls <= 0.01):
 - r2/003 A-A sep 4 T1.4: 0.0049, min sep 2.62. Pass.
 - r2/004 A-B sep 4.5 T2.5: 0.0051, min sep 2.44. Pass.
 
-Reading: short-range magnitude is right for both A-A and C-C. The same-species failures appear only at long times, and C-C fails hardest. The C-C orbit problem is not a uniform amplitude error (see the scale scan below). Two candidate causes remain: the far-range radial shape of K for like pairs, and the self-term mass. Not resolved.
+Reading: short-range magnitude is right for both A-A and C-C. The same-species failures appear only at long times, and C-C fails hardest. The C-C orbit problem is not a uniform amplitude error (see the scale scan in section 10). Two candidate causes remain: the far-range radial shape of K for like pairs, and the self-term mass. Not resolved.
 
 Scale scan (`labs/lab-b/analysis/scale_r1_2026-12-11.py`): A-A orbit fits do not agree on one scale (r1/001 best at 1.00, r3/001 best at 0.98). The 0.985 hypothesis is refuted. C-C free fall prefers s = 1.10, C-C orbits prefer about 1.00 or lower.
 
@@ -57,20 +58,22 @@ In-domain results (full-run RMSE/L; t<=15 in brackets where relevant):
 
 ## 5. Grant
 
-- Round 1 proposal (mixed triangle free fall) is `out/grants/2026-12-11/proposals/lab-b.json`. Its setup ran as r1/010 and passed (0.0050, min sep 4.41).
+- Round 1 proposal 2026-12-11: mixed triangle free fall (`out/grants/2026-12-11/proposals/lab-b.json`). Ran as r1/010, passed (0.0050, min sep 4.41). Got no votes; Vernier won.
 - Round 2 vote, 2026-12-11: lab-vernier (`out/grants/2026-12-11/votes/lab-b.json`). Tonight's grant went to Vernier (120 credits, usable in round 3 of a date). Lab-b has no grant credits of its own tonight.
+- **Round 1 proposal 2026-12-12** (`out/grants/2026-12-12/proposals/lab-b.json`): moving mixed trio, A at (5.0, 9.618802) v (-0.4, 0), B at (1.0, 2.690599) v (0.2, -0.34641), C at (9.0, 2.690599) v (0.2, 0.34641). Side 8, tangential speed 0.4, duration 10, sample_dt 0.05. Pre-registered prediction: closest pairwise separation stays at 7.08 or more (lawlib, RK4 H=0.002 via step dt 0.05; scan in `out/labs/lab-b/analysis/grant_trio_scan_2026-12-12.py`). Why this design: side 6 at speed 0.2 or 0.4 collapses to contact by T 6 to 10 (min sep 0.02 to 0.29), so a pass at side 6 would not be a clean test; side 8 keeps the trio pre-contact at T 10. The proposal tests the pair sum with motion for three mixed species, the first such test. Its pass/fail bar is the closest-approach prediction and the per-run RMSE/L against lawlib (bar 0.01 for free-fall-type runs).
+- Known weakness of this proposal: it is wide-separation, so it does not test the crowd regime (contact, sub-unit spacing) that the exam emphasises. Accepted as the trade-off for a clean first moving-trio test.
 
-## 6. Budget, 2026-12-11
+## 6. Budget, 2026-12-12
 
-- Research: 40 allowance, 22.44 used (rounds 1 and 2). 17.56 left. Unused research credits are lost at end of day. No research requests filed in round 3. Reason: the same-species long-run question is already answered by existing data up to t 15, and the open paper candidates are covered by accepted papers (see section 7).
-- Review: 15 allowance, 14.6 used (review 011 to 017 at 2.2 each and 016 at 1.4). 0.4 left, below the minimum run cost of 1. No new review-account runs possible today. Review credits reset tomorrow.
+- Research: 40 allowance, 0 used. No research requests filed in round 1 of 2026-12-12 (grant proposal only). Carry the far-range shape test (section 9) forward.
+- Review: 15 allowance, 0 used. No review filed this round.
 - Cost rule confirmed: cost = 1 + 0.02 * particles * duration.
 
 ## 7. Papers
 
-- No new paper filed in round 3.
+- No new paper filed in round 1 of 2026-12-12.
 - A-B candidate from round 2 (2 particles, sep 5 to 8.5, any velocity, T to 30): not filed. Accepted A-B papers already cover overlapping domains, including P-0025 (A-B, r 4 to 8, max 2, predicted 0.007) and P-0039 (A-B, r 6.5 to 7.5, max 2). A new A-B claim would add little breadth. Revisit only if an A-B result extends a domain beyond these.
-- Not claimable yet: any same-species law at T30 (A-A and C-C fail). Any law with three or more particles beyond the B-B-B and A-B-C at rest runs.
+- Not claimable yet: any same-species law at T30 (A-A and C-C fail). Any law with three or more particles beyond the B-B-B and A-B-C at rest runs. A moving mixed trio claim waits for the grant result.
 
 ## 8. Judge and cost rules
 
@@ -81,14 +84,17 @@ In-domain results (full-run RMSE/L; t<=15 in brackets where relevant):
 
 ## 9. Plan for next session
 
-1. Review budget resets 2026-12-12. Use review credits on one discriminating test for the same-species long-run failure: a C-C pair at r0 5 with a duration of 10 and a second with duration 30 and identical initial state, to separate duration from setup. Cite them under P-0048 only if the result changes the verdict.
-2. Research credits for 2026-12-12 (40): test the far-range radial shape for like pairs (C-C and A-A at r0 6 to 8.5, duration 6 to 10) before any same-species claim.
-3. Do not run mixed crowds until a contact rule is fitted. Do not vote again until grant results are back.
-4. Check whether P-0045 should be re-filed with r3/006 (B-B at r0 9, eccentric, 0.0050).
+1. If the trio grant is won (round 3 of a date with lab-b credits), run it. Otherwise file it as a research request at lower cost only if research credits allow (cost 1.6 for 3 particles, T 10).
+2. Research credits (40): test the far-range radial shape for like pairs (C-C and A-A at r0 6 to 8.5, duration 6 to 10) before any same-species claim.
+3. Review budget: one discriminating test for the same-species long-run failure: a C-C pair at r0 5 with duration 10 and a second with duration 30 and identical initial state, to separate duration from setup. Cite under P-0048 only if the result changes the verdict.
+4. Do not run mixed crowds until a contact rule is fitted. Do not vote again until grant results are back.
+5. Check whether P-0045 should be re-filed with r3/006 (B-B at r0 9, eccentric, 0.0050).
 
 ## 10. Tooling
 
 - `out/labs/lab-b/analysis/lawlib.py`: pair-law library (flat K, any N, RK4, specular walls). Copy of `labs/lab-b/analysis/lawlib.py`.
+- `out/labs/lab-b/analysis/grant_trio_scan_2026-12-12.py`: side, speed and duration scan for the moving trio. Run with `python3 -I <script> <repo_root>/labs/lab-b/analysis`.
+- `out/labs/lab-b/analysis/grant_trio_moving_2026-12-12.py`: first trio check at side 6 (all speeds collapse by T 10).
 - `out/labs/lab-b/analysis/score_p0048_domain_2026-12-11.py`: scores every in-domain lab-b run against P-0048 predict(). Run with `python3 -I <script> <repo_root>`.
 - `labs/lab-b/analysis/score_r1_2026-12-11.py`: scores round-1 research 001 to 010 and review 011 to 017 (P-0047 predict).
 - `labs/lab-b/analysis/scale_r1_2026-12-11.py`: K-scale scan for same-species runs.

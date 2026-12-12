@@ -1,0 +1,17 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-12",
+  "title": "Five mixed particles moving, separations 2.5-9, T 10: pair sum for AA, AB, CC with motion",
+  "pitch": "Five particles (A, B, C, A, C; no B-B pair, which is uncovered) at separations 2.5-9, speeds up to 0.3, T 10, tracker + census. The working pair table predicts minimum pair separation 3.6 over t<=3, so no contact is expected. This tests the pair sum with motion for AA, AB and CC at 3-5 separations, where we have no moving data for those pairs. Falsifier fixed before results: pair-sum RMSE/L <= 0.02 for t <= 3, with every pair above 2.0. A miss above 0.02 means the pair sum fails for moving mixed crowds away from contact.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [1.88, 7.7], "vel": [-0.107, 0.274]},
+      {"species": "B", "pos": [7.99, 8.82], "vel": [0.229, 0.111]},
+      {"species": "C", "pos": [6.49, 5.51], "vel": [-0.079, 0.067]},
+      {"species": "A", "pos": [6.42, 1.56], "vel": [-0.27, 0.02]},
+      {"species": "C", "pos": [2.69, 2.73], "vel": [0.069, -0.012]}
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.02
+  }
+}

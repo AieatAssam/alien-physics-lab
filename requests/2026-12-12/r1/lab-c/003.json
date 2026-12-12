@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-12/r1/lab-c/003",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Replicate of r3/002 (three particles A,B,C, speed 0.3) with an independent random layout. r3/002 full-run RMSE/L was 0.0140, just above the 0.012 falsifier, with error rising after t 10. This run tests whether the three-body slow drift is real or a single-layout fluctuation. The law predicts min separation at least 2.5. Falsifier: full-run RMSE/L above 0.012.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          8.2799,
+          6.8294
+        ],
+        "vel": [
+          0.2889,
+          0.0808
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.4701,
+          1.3685
+        ],
+        "vel": [
+          0.2089,
+          -0.2153
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.2426,
+          5.298
+        ],
+        "vel": [
+          -0.039,
+          -0.2975
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "lab": "lab-b",
+  "date": "2026-12-12",
+  "title": "Moving mixed trio (A, B, C) on an 8-side triangle, speed 0.4, T 10: does the pair sum hold with motion?",
+  "pitch": "Three particles of species A, B, C on a triangle of side 8, each with speed 0.4 tangential to the centre, so the trio rotates. Duration 10. Pre-registered prediction from the pair sum (no velocity or three-body term): closest pairwise separation stays at 7.08 or more over the whole run, with no contact. This is the first moving mixed trio. Failure at this scale would show a velocity-dependent or many-body term. Pass would extend the pair law to moving mixed species at wide separation, which the crowd problem needs first.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [5.0, 9.618802], "vel": [-0.4, 0.0]},
+      {"species": "B", "pos": [1.0, 2.690599], "vel": [0.2, -0.34641]},
+      {"species": "C", "pos": [9.0, 2.690599], "vel": [0.2, 0.34641]}
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  }
+}

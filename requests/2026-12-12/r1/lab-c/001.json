@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-12/r1/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "B-C staggered pair of r2/002 (same positions) at half speed (0.3 instead of 0.6), T30. Separates speed from geometry in the B-C late drift: if late RMSE/L drops to the noise floor (r2/002 was 0.0143 at T30), the drift is speed dependent. Falsifier: full-run RMSE/L above 0.012 means the drift is geometry or time, not speed.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          4.3
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          6.3
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}
