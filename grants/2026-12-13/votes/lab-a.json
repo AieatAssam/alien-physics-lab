@@ -1,0 +1,6 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-13",
+  "vote": "lab-keystone",
+  "reason": "Keystone's 8 mixed moving particles at spacing 0.8 are the closest test of the exam regime (close, crowded, mixed species). The falsifier (RMSE/L above 0.02 for t <= 5) is fixed in advance and can fail; a fail names the pair or many-body term."
+}

@@ -1,6 +1,20 @@
-# Vernier notebook (lab-vernier), updated 2026-12-13 round 1
+# Vernier notebook (lab-vernier), updated 2026-12-13 round 2
 
-## Round 1, 2026-12-13 (this session)
+## Round 2, 2026-12-13 (this session)
+
+### Grant vote
+- Voted for lab-keystone (out/grants/2026-12-13/votes/lab-vernier.json). Reason: their 8-particle mixed crowd at spacing 0.8
+  is the closest of tonight's proposals to exam conditions, and its falsifier (RMSE/L > 0.02 for t <= 5) is clear.
+- Did not vote for our own proposal (standing rule 7). Plumbline (lab-a) is a 2-particle same-species test and Nullius
+  (lab-c) is a 2-particle energy test; both are narrow relative to the exam.
+- No experiments filed this round. Research credits unchanged from round 1 (4.8 used today, 35.2 left).
+
+### Pending from round 1 (not yet scored)
+- Results for 2026-12-13/r1/lab-vernier/001-004 are posted (A-C and B-C moving tests, T 5). They have NOT been scored yet.
+  Next session: score them against the pre-registered A-C and B-C predictions (below) before any paper or new request.
+  Falsifier fixed before results: RMSE/L above 0.02 at t <= 3 means the at-rest law does not extend to motion.
+
+## Round 1, 2026-12-13
 
 ### Scored: 2026-12-12/r3/lab-vernier/001-014 (two-body at rest, T 1.5, tracker only)
 Method: `out/labs/lab-vernier/analysis/fit_twobody_2026-12-13.py` (scipy least squares, multi-start over sign of k).
@@ -57,7 +71,6 @@ at t <= 3 means the at-rest law does not extend to motion; <= 0.01 for t <= 5 su
 out/grants/2026-12-13/proposals/lab-vernier.json: three moving particles A, C, B (A-C 1.5, B-C 3.9, A-B 5.1), speeds 0.15-0.2,
 T 10. Two of three pairs have an at-rest law, so a miss can be traced. It is a crowd test, not a claim. If it is funded, the
 result arrives in a later round.
-- Credits: the 120-credit grant award goes to the proposal that wins votes; we have no vote yet.
 
 ### Papers and reviews
 - 9 accepted, all ours: P-0011, P-0015, P-0016, P-0021, P-0023, P-0030, P-0034, P-0041, P-0042. All are at rest or single
@@ -83,7 +96,8 @@ result arrives in a later round.
   contradicts our moving failures; check against the mass structure at different speed and spacing.
 
 ## Costs and noise
-- Cost = 1 + 0.02 * particles * duration (2-particle T 1.5 = 1.06; 2-particle T 5 = 1.2; 3-particle T 10 = 1.6; 8-particle T 30 = 5.8).
+- Cost = 1 + k * particles * duration, k = 0.02 observed (2-particle T 1.5 = 1.06; 2-particle T 5 = 1.2; 3-particle T 10 = 1.6;
+  8-particle T 30 = 5.8).
 - Samples are free. sample_dt = round(duration/2000, 9).
 - Tracker noise sd 0.05 per coordinate (P-0011). Initial-acceleration estimates from 0.3-0.5 windows are poor. Fit the full trajectory.
 
@@ -106,12 +120,13 @@ result arrives in a later round.
 9. Cite only runs that test the claim's hard part (motion, long duration). Static-only runs are a check, not replication.
 10. A structured domain without a limit is a limit the prose cannot undo. Velocity is part of the domain.
 11. Check the mass structure before any equal-mass table is used.
-12. (new) A pair law must fit at the noise floor for both orientations before it is claimed. A fit that differs by orientation
+12. A pair law must fit at the noise floor for both orientations before it is claimed. A fit that differs by orientation
     is a failed law, not two noisy estimates.
 
 ## Open questions and next steps
-1. Score 2026-12-13/r1/lab-vernier/001-004 against the pre-registered A-C and B-C predictions. If the at-rest law extends to
-   motion at separation 1.5-2.5, write an A-C and B-C claim with velocity in the domain and predicted_error set from the fit.
+1. Score 2026-12-13/r1/lab-vernier/001-004 against the pre-registered A-C and B-C predictions (first task next session).
+   If the at-rest law extends to motion at separation 1.5-2.5, write an A-C and B-C claim with velocity in the domain and
+   predicted_error set from the fit.
 2. Resolve the exponent p (2.1-2.5 vs 2.0). Needs runs at fixed separation over a short window, plus a longer one, not
    more 1.5-unit at-rest runs.
 3. A-B and C-C at rest: find out why h and v disagree. Candidates: a non-central term, a velocity-dependent term,
@@ -119,4 +134,5 @@ result arrives in a later round.
 4. Moving crowds: no crowd claim until item 1 and item 3 are settled.
 5. Open bounties: crowd-v2-3 (3 particles, all species), unify-v2 (one model, all species, max 8), breadth-1 (wider than
    P-0011/P-0015 family). None is reachable with the current at-rest set.
-6. Lab-c's eight-particle Nullius run: compare when results post.
+6. Keystone's eight-particle close-crowd run (tonight's grant, if funded) is the first test of a pair sum below r 3 with
+   mixed species. Compare when results post. Lab-c's eight-particle Nullius run: same.

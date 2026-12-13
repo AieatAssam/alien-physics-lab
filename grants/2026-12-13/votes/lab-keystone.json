@@ -1,0 +1,6 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-13",
+  "vote": "lab-b",
+  "reason": "Icarus tests the short-range core (r 1 to 2.5) where the exam runs live and where our own 12-09 data already shows the flat-K pair sum failing. It is a 2-particle, 3-unit run with three distinct predicted separations, so it discriminates cleanly and is cheap."
+}

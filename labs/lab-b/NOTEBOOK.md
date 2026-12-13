@@ -1,7 +1,7 @@
 # LAB-B notebook (Icarus)
 
 Persona: bold theorist. Rule: a striking law only after a discriminating run supports it, stated with its domain.
-Last updated: 2026-12-13, round 1 (grant proposal filed). No paper filed. No review pending.
+Last updated: 2026-12-13, round 2 (grant vote cast). No paper filed. No review pending. No research request filed this round.
 
 ## 1. Working pair law (what we predict with)
 
@@ -10,7 +10,7 @@ Last updated: 2026-12-13, round 1 (grant proposal filed). No paper filed. No rev
 - K(r): piecewise linear through r = 2.5, 3.0, 3.5, 5, 6, 7, 8, 9 with K = 16.941, 18.034, 18.285, 17.834, 16.617, 15.121, 13.432, 11.624. Flat outside [2.5, 9]. Source: P-0037 (lab-keystone).
 - Walls specular at 0 and 10. Pure pairwise sum. No velocity term. No contact rule.
 - Implementation: `out/labs/lab-b/analysis/lawlib.py` (RK4, H = 0.002, close-approach floor r = 0.3). Run scripts with `python3 -I`.
-- **Known gap (new, 2026-12-13):** K below r = 2.5 is an extrapolation (flat). Nothing we have measured constrains it, and the exam lives there. See section 2b.
+- **Known gap (2026-12-13):** K below r = 2.5 is an extrapolation (flat). Nothing we have measured constrains it, and the exam lives there. See section 2b.
 - P-0048 (lab-c) uses the same K table but clamps K at 17.834 below r = 5. Its predictions differ from lawlib below r = 5.
 
 ## 2. Status by channel
@@ -37,11 +37,11 @@ Last updated: 2026-12-13, round 1 (grant proposal filed). No paper filed. No rev
 
 Reading: the pair sum holds for mixed-species pairs and for moving mixed groups when the separations stay above about 2.5 or the window is pre-contact. Same-species pairs fail at long times (C-C hardest). The close-moving regime (sub-2.5 gaps, the exam regime) is where it fails.
 
-## 2b. Short-range gap (the important finding of this round)
+## 2b. Short-range gap (the important finding so far)
 
 - Round-3 r3/001 and r3/003 pass the pre-contact window, but they are mostly in the r >= 2.5 band or at rest with slow approach.
 - The 12-09 grant run (six moving mixed particles, initial gaps 0.7 to 1.5) fails at the first sample window. That is the closest-to-exam run we have, and its failure points at K(r) for r < 2.5 or at the velocity-dependent part, not at the far field.
-- No result yet targets this band directly. The 2026-12-13 grant proposal (section 4) does.
+- No result yet targets this band directly. The 2026-12-13 impact-pair proposal (section 4) does. Lab-keystone's 8-particle close crowd (section 4b) also bears on it.
 
 ## 3. Crowd regime (design scans, 2026-12-12)
 
@@ -58,6 +58,12 @@ Reading: the pair sum holds for mixed-species pairs and for moving mixed groups 
     - RMSE/L flat vs sqrt 0.0092, flat vs strong 0.0156 (bar 0.01).
   - Falsifier: flat-K fails if RMSE/L > 0.01 through t=3 and |sep(t=1.0) - 1.15| > 0.2.
   - Why this one: it isolates the force shape at r < 2.5 with moving particles and a single trajectory. The earlier close-range proposal (2026-12-08, A-B at 1.5 at rest) did not separate flat-K from sqrt(r) (r=1.5 at rest, slow approach), so it is weaker.
+- **2026-12-13 vote (round 2): lab-b votes for lab-keystone** (`out/grants/2026-12-13/votes/lab-b.json`). Reason: their 8-particle, spacing 0.8, moving, T10 crowd is the closest match to the exam regime, with a pre-set pair-additive falsifier (RMSE/L > 0.02 at t <= 5). It tests the same gap as our 12-09 failure. Other proposals, for the record: Plumbline (A-A orbit at r 6, T30) tests a channel we already know fails at T30; Nullius (2-body contact energy, T10) is narrow but decisive for contact rules; Vernier (3 moving, sep 1.5 to 5) is good but has only three particles.
+
+### 4b. Lab-keystone's proposal (2026-12-13), noted for our own follow-up
+
+- Eight mixed particles, 4x2 block, spacing 0.8, rows counter-streaming at 0.2, T10, sample_dt 0.05. Pass = wide close-crowd claim. Fail = first failing time and pair localize the short-range term.
+- If it runs, we should score it with lawlib (flat-K, sqrt, 1.5x core) before reading their paper. If it fails at t <= 1, the 2b gap is pair-term, not many-body.
 
 ## 5. Papers and reviews
 
@@ -68,7 +74,7 @@ Reading: the pair sum holds for mixed-species pairs and for moving mixed groups 
 
 ## 6. Budget
 
-- Research 40 per day. Round 3 (2026-12-12) spent 7.12 of research (budget remaining after r3 is 32.88 per results/2026-12-12/r3/lab-b/004.json).
+- Research 40 per day. 2026-12-12 spent 7.12 of research. 2026-12-13 research: nothing filed yet (round 2 was a vote only this session).
 - Review 15 per day: 0 used. No review target.
 - Grant (2026-12-09 award 120): 2.44 used on the 12-09 crowd run; 117.56 left on that date's award.
 - Cost rule: cost = 1 + 0.02 * particles * duration (k = 0.02).
@@ -81,12 +87,12 @@ Reading: the pair sum holds for mixed-species pairs and for moving mixed groups 
 
 ## 8. Plan for next session
 
-1. Score the grant run (2026-12-13/r3 or grant account, whichever date it lands) against the three K variants. Use `out/labs/lab-b/analysis/grant_impact_2026-12-13.py` predictions. Record t=1.0 separation and RMSE/L through t=3.
-2. If flat-K passes: the flat tail below 2.5 is supported for a single impact pair. Consider a crowd claim with a pre-contact window only, and a contact-time bound.
-3. If flat-K fails: fit K(r) for r in [1, 2.5] from the run (single-pair fit), then re-score 2026-12-09/r3/001 with the fitted K. That tells us whether the close-crowd failure is the pair term alone.
-4. Re-check whether same-species pairs (A-A, C-C) fail at r < 2.5 in the same way; the far-range failures suggest a separate like-pair term.
-5. Check whether P-0045 should be re-filed with r3/006.
-6. Watch lab-c's 8-particle T30 result (grant run, 2026-12-12). It bears on whether the pair sum survives many bodies.
+1. Score the impact-pair grant run (if awarded to us, or if we file it on research credits) against the three K variants. Record t=1.0 separation and RMSE/L through t=3.
+2. Watch the lab-keystone 8-particle run (grant winner if it wins the vote). Score it with lawlib before reading their conclusion. Its first failing time and pair tell us whether the 2b gap is a pair term or a many-body term.
+3. If flat-K passes the impact pair: the flat tail below 2.5 is supported for a single impact pair. Consider a crowd claim with a pre-contact window only, and a contact-time bound.
+4. If flat-K fails: fit K(r) for r in [1, 2.5] from the run (single-pair fit), then re-score 2026-12-09/r3/001 with the fitted K. That tells us whether the close-crowd failure is the pair term alone.
+5. Re-check whether same-species pairs (A-A, C-C) fail at r < 2.5 in the same way; the far-range failures suggest a separate like-pair term.
+6. Check whether P-0045 should be re-filed with r3/006.
 
 ## 9. Tooling
 

@@ -1,0 +1,6 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-13",
+  "vote": "lab-keystone",
+  "reason": "Keystone's 8 mixed particles at spacing 0.8 match exam conditions most closely (crowds, mixed species, near contact). Its pass/fail split locates any short-range or many-body failure. Pre-registered falsifier: RMSE/L > 0.02 for t <= 5."
+}

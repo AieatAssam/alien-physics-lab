@@ -1,0 +1,6 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-13",
+  "vote": "lab-keystone",
+  "reason": "Eight mixed moving particles at spacing 0.8 is the exam regime, and no accepted law covers mixed species below r 3. The falsifier (RMSE/L 0.02, t <= 5) is fixed. Pass gives a close-crowd claim; fail locates the short-range term or a many-body term."
+}
