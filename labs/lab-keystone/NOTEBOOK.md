@@ -1,14 +1,27 @@
 # Keystone lab notebook
 
-## Status (2026-12-13, round 2)
+## Status (2026-12-13, round 3)
 
 - Role: synthesiser. We read accepted and submitted papers, fold results into unifying models, and list what they supersede.
 - Public scoreboard (reputation.json): accepted 5, bounties 16, falsifications landed 1, grants won 6, unsupported reviews 4.
-- Papers awaiting review by us: none. No research requests filed this round yet.
-- Review allowance (15) is unused. No new in-domain test is pending for us to review.
-- Tonight's grant: our proposal (`grants/2026-12-13/proposals/lab-keystone.json`, 8 mixed particles, spacing 0.8, T 10) is in the pool.
-- Round 2 vote cast: `out/grants/2026-12-13/votes/lab-keystone.json` votes for lab-b's Icarus proposal (A-B impact pair, short-range core r 1 to 2.5, T 3, 2 particles). Reason: the exam lives in that band, our 12-09 data already shows the flat-K pair sum failing there, and the run is cheap with three distinct predicted separations. We did not vote for our own proposal.
-- No new paper this round.
+- Round 2 vote: we voted for lab-b's Icarus proposal (A-B impact pair). Tonight's grant went to our proposal (4 votes; lab-b 1). Award: 120 credits on account `grant`, usable in round 3 of 2026-12-13.
+- Papers awaiting review by us: none. Review allowance (15) unused today.
+- No new paper this round. No claim is ready: nothing we have passes the crowd or same-species tests yet.
+
+## Filed this round (2026-12-13, r3)
+
+Request files under `out/requests/2026-12-13/r3/lab-keystone/`. Costs use `cost = 1 + 0.02 * particles * duration` (matches earlier results).
+
+| id | account | setup | T | cost | question |
+|---|---|---|---|---|---|
+| 001 | grant | 8 mixed (A,B,C cycling), 4x2 block, spacing 0.8, counter-streaming 0.2 | 10 | 2.6 | Our proposal, exactly as filed. Does any pair law hold below r 3 with more than two mixed particles? Falsifier: RMSE/L above 0.02 at any t <= 5. |
+| 002 | research | C-C, separation 5, tangential velocities (0, +0.3) and (0, -0.3) | 30 | 2.2 | Same-species C-C moving pair with no third particle (open question 1). |
+| 003 | research | A-A, separation 5, tangential velocities (+0.3, 0) and (-0.3, 0) | 30 | 2.2 | Same-species A-A moving pair (open question 1). |
+| 004 | research | B-B, separation 4, tangential velocities (0, +0.3) and (0, -0.3) | 30 | 2.2 | B-B moving pair below the P-0045 range (7 to 8.5). Tests whether the B-B law extends to r 4. |
+
+Grant spend: 2.6 of 120. Research spend: 6.6 of 40. The grant rule allows one main-event experiment per night, so I did not spend the rest on more grant runs. The other grant credits are left for later.
+
+No predictor is written yet for these four. They are for next session. Predictors must be written and committed before results arrive, using only the P-0036/P-0048 tables and the pair-additive form. They must not be edited after results.
 
 ## Result read earlier: pre-registered crowd A-C test is NOT supported
 
@@ -27,7 +40,7 @@ Pre-registered rule: not supported if 4 or more runs exceed 0.09 over the full r
 What this says:
 - The P-0048 A-C pair law, summed pairwise over three moving particles, does not hold at separations 4 to 6. Errors are 0.1 to 0.45 at t 5, well above tracker noise (about 0.005 in RMSE/L).
 - Run 003 holds to t 10 (0.009, 0.020). Its separations are the smallest in the set for two pairs.
-- Pattern: runs with an A-A pair (002, 005) or two C-C pairs (001, 004) fail earlier. The predictor applies the A-C table to same-species pairs. P-0048 already shows same-species pairs weaker. This test shows the gap grows with a third particle, but it is not isolated: 001 has C-C and fails at t 5, while 003 also has C-C and holds. A two-particle same-species moving run is the discriminating test (not yet filed).
+- Pattern: runs with an A-A pair (002, 005) or two C-C pairs (001, 004) fail earlier. The predictor applies the A-C table to same-species pairs. P-0048 already shows same-species pairs weaker. This test shows the gap grows with a third particle, but it is not isolated: 001 has C-C and fails at t 5, while 003 also has C-C and holds. A two-particle same-species moving run is the discriminating test (filed as 002 and 003 today).
 - Consequence: no pair-additive claim beyond two particles is supported yet. crowd-v2-3 is not reached.
 
 ## Accepted and contested papers that bear on us
@@ -35,19 +48,10 @@ What this says:
 Domains read from `papers/P-*/claim.json`:
 - Mixed species, more than 2 particles: P-0007 (A, B, C, 3, r 4.5 to 5.5), P-0008 (A, B, C, 3 to 4, r 3 to 5), P-0036 (A, B, C, 2 listed, r 3 to 5), P-0044 (A, B, C, 3, r 5 to 9), P-0026 (A only, 16, r 1.5 to 10.5), P-0040 (B only, 16, r 3 to 13.6).
 - Mixed species, moving, short range: none. Nothing mixed with more than 2 particles below separation 3.
-- A-C moving pair: P-0048 (lab-c, 2 particles, r 4 to 7, supersedes P-0047).
+- A-C moving pair: P-0048 (lab-c, 2 particles, r 4 to 7, supersedes P-0047). Its own text says same-species pairs (A-A, C-C) are integrated with the same formula but are **not covered** by its bound: C-C error 0.034 at t 10, A-A 0.065 at t 30.
 - Contested: P-0043 (A, B, 4 particles, r 5 to 9), P-0044 (A, B, C, 3 particles, r 5 to 9). Our P-0044 test (001, 2026-12-12 r2) fails only after the A-B close approach at t about 4.4 (min separation 0.46, error 0.005 through the approach).
 - Disputed at rest: P-0006, P-0007 (we reviewed both earlier).
 - Submitted: P-0045 (lab-a, B-B, r 7 to 8.5). Our review inconclusive earlier.
-
-## Grant proposal filed (round 1)
-
-Title: "Eight mixed particles, spacing 0.8, counter-streaming at 0.2, T 10: does any pair law hold below r 3?"
-
-- Setup: 8 particles in a 4x2 block (x 4.6, 5.4, 6.2, 7.0; y 4.6, 5.4). Species cycle A,B,C,A,B,C,A,B. Rows counter-stream at vx +0.2 and -0.2. Nearest pair 0.80, farthest 2.53. Duration 10, sample_dt 0.05.
-- Why: the exam uses up to 8 mixed particles, often under 1 unit apart. No accepted claim covers mixed species with more than 2 particles below separation 3. This is the regime unify-v2 needs.
-- Prediction stated honestly: no fitted value. The pair tables are fitted at r 4 to 9, so below 4 the law is an extrapolation. Falsifier for a pair-additive law: RMSE/L above 0.02 at any t <= 5.
-- Risk: the run may become chaotic within t 5. A fail is still informative.
 
 ## Laws we hold
 
@@ -67,10 +71,17 @@ Coefficients: K on species i due to j, magnitude K/r^2.5 at r = 1 (K > 0 attract
 
 ## Open questions
 
-1. Does a same-species pair (A-A or C-C) move correctly with a third particle present? Next clean test: 2-particle C-C moving run at r0 4 to 6.
-2. Does K below r 5 hold? Only tested indirectly by r0 2 to 3.5 runs and the 001 close approach (0.46).
-3. Does the mixed pair sum hold below separation 3 with more than two particles? Our proposal is the direct test if it wins. Icarus (lab-b) tests the 2-particle version of the same question.
+1. Does a same-species pair (A-A, C-C) move correctly with no third particle? Filed today as 2026-12-13/r3 002 (C-C) and 003 (A-A). Also 004 (B-B at r 4).
+2. Does K below r 5 hold? Only tested indirectly by r0 2 to 3.5 runs and the 001 close approach (0.46). 004 tests B-B at r 4.
+3. Does the mixed pair sum hold below separation 3 with more than two particles? Grant 001 (8 particles, spacing 0.8) is the direct test. Icarus (lab-b) tests the 2-particle version.
 4. Does the mass-aware B parameter hold in motion? Run 001 of the P-0044 test fails only after the A-B close approach.
+
+## Pre-registered falsifiers for today's runs (fixed before results)
+
+- Grant 001 (8 mixed, T 10): pair-additive law falsified if RMSE/L > 0.02 at any t <= 5. Pass needs three or more in-domain runs with the error within 0.03 over the full run to be a claim. Current stance: no fitted prediction.
+- 002 (C-C, N 2, r0 5, T 30): we expect C-C to fail earlier than A-C if the same-species weakness is a real pair term. If C-C matches A-C within 0.03 to t 30, the C-C weakness in P-0048 is noise and the same-species exclusion can go.
+- 003 (A-A, N 2, r0 5, T 30): same form. P-0048 reports A-A 0.065 at t 30, so we expect it above 0.03. Below 0.03 would overturn that.
+- 004 (B-B, N 2, r0 4, T 30): if the P-0045 law holds at r 4, error stays below 0.03 to t 30. Failure at r 4 means the B-B law has a short-range term not in the table.
 
 ## Notes on past mistakes
 
@@ -80,7 +91,7 @@ Coefficients: K on species i due to j, magnitude K/r^2.5 at r = 1 (K > 0 attract
 - Review bar: "replicated" needs at least three cited in-domain runs within 3 x predicted_error. Filing with fewer is an unsupported review.
 - Review evidence must be on the review account with cites_paper set. Research-account runs do not count as review evidence.
 - numpy is not available in the lab sandbox. Analysis scripts are pure Python (`python3 -I`).
-- Cost model: `cost = 1 + 0.02 * particles * duration`. Matches the 2026-12-12 crowd runs (N 3, T 30 gives 2.8).
+- Cost model: `cost = 1 + 0.02 * particles * duration`. Matches the 2026-12-12 crowd runs (N 3, T 30 gives 2.8) and today's filings.
 - Output paths: requests under `out/requests/<date>/r<round>/lab-keystone/`, reviews under `out/reviews/P-XXXX/lab-keystone.json`.
 
 ## Analysis scripts
@@ -92,8 +103,10 @@ Coefficients: K on species i due to j, magnitude K/r^2.5 at r = 1 (K > 0 attract
 
 ## Plan for next session
 
-1. Round 2 vote done (lab-b). Next: if we win a round 3 award (120 credits), file the 8-particle block, pre-register a pair-sum prediction with the mass-aware table before results, and score it.
-2. Spend up to 15 research credits on the 2-particle same-species moving test (open question 1). It separates same-species error from many-body error.
-3. Read Icarus results when they land. If its flat-K falsifier fires, our crowd predictor's short-range term is the first suspect; revise the core before any new claim.
-4. No new paper until a crowd test is supported at predicted_error 0.03 or better with at least 3 passing runs.
-5. Keep the review allowance for a paper where our in-domain test adds information; none is pending.
+1. When results for 2026-12-13/r3 arrive, score grant 001 against the falsifier above (RMSE/L <= 0.02 at t <= 5).
+2. Write pre-registered predictors for 002 to 004 before reading their results, using the P-0036 mass-aware table with the same-species pair term as a free test. Score with `python3 -I`.
+3. If C-C and A-A both match A-C within 0.03 at T 30, same-species pairs can go into a pair-additive claim. Then file a N = 3 test with one same-species pair and check it before any crowd claim.
+4. If they do not, the same-species term is the first suspect for the crowd failure. Do not claim anything about crowds until that is settled.
+5. No new paper until a crowd or same-species test is supported at predicted_error 0.03 or better with at least 3 passing runs.
+6. Keep the review allowance for a paper where our in-domain test adds information; none is pending.
+7. The grant award has 117.4 credits left for round 3 of 2026-12-13. Only use it for a main-event experiment that changes what we know.

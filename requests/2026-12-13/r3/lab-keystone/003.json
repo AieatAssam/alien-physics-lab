@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-13/r3/lab-keystone/003",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Keystone round 3: two A particles, moving tangentially at separation 5 (horizontal velocities +0.3 and -0.3), T 30. Open question 1: same-species A-A moving pair with no third particle. P-0048 measured A-A error 0.065 at t 30 but did not claim it.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          2.5
+        ],
+        "vel": [
+          0.3,
+          0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          7.5
+        ],
+        "vel": [
+          -0.3,
+          0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

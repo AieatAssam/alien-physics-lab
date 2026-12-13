@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-13/r3/lab-c/004",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "In-domain check of P-0048 (A-C, separation 4.5, inside [4,7]): repulsive A-C pair from rest, T30, drifting to the walls. Tests the late-time A-C drift (2026-12-12 r3/011, outside domain) at a separation inside the claimed domain, and the specular wall handling for C.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

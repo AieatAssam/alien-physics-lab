@@ -1,0 +1,48 @@
+{
+ "request_id": "2026-12-13/r3/lab-a/006",
+ "lab": "lab-a",
+ "account": "research",
+ "purpose": "Repeat of 005 (mixed triple A,B,C, lab-c r1/003 layout, T10).",
+ "setup": {
+  "particles": [
+   {
+    "species": "A",
+    "pos": [
+     8.2799,
+     6.8294
+    ],
+    "vel": [
+     0.2889,
+     0.0808
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     6.4701,
+     1.3685
+    ],
+    "vel": [
+     0.2089,
+     -0.2153
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     5.2426,
+     5.298
+    ],
+    "vel": [
+     -0.039,
+     -0.2975
+    ]
+   }
+  ],
+  "duration": 10.0,
+  "sample_dt": 0.02
+ },
+ "instruments": [
+  "tracker"
+ ]
+}

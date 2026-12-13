@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-13/r3/lab-c/006",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Short-range repulsion, B-C from rest at separation 1.0, T10. Repulsive, strong short-range force (K held at 17.834 below r 5 in P-0036). Tests whether the law holds at r 1 without contact. Falsifier: full-run RMSE/L above 0.012.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

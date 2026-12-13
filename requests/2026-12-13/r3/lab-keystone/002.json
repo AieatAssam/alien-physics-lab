@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-13/r3/lab-keystone/002",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Keystone round 3: two C particles, moving tangentially at separation 5 (vertical velocities +0.3 and -0.3), T 30. Open question 1: does a same-species pair move correctly? P-0048 says C-C error is not covered by its bound.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          2.5,
+          5.0
+        ],
+        "vel": [
+          0,
+          0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.5,
+          5.0
+        ],
+        "vel": [
+          0,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

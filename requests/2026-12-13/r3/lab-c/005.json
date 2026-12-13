@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-13/r3/lab-c/005",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Short-range repulsion below the P-0048 domain: A-C from rest at separation 2.0, T10. Repulsive, no contact expected. Tests the P-0036 law at r 2 (the exam regime is below 4). Falsifier: full-run RMSE/L above 0.012.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

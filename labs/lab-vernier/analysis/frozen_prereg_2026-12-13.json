@@ -1,0 +1,14 @@
+{
+  "note": "Frozen before results of 2026-12-13/r3/lab-vernier/001-006. Law: a_i = c_i K(r)/r^2.5 * u_{i->j} with K from unified_AC_params_2026-12-13.json (nodes 1.5..7 step 0.5). A-C: c_A and c_C from that file. B-C: c_B -0.3357, c_C -0.6109 (fit_BC_shared_K_2026-12-13.py). Walls elastic. RK4 step <= 0.005.",
+  "AC": {"c_A": -0.5031, "c_C": -1.1927},
+  "BC": {"c_B": -0.3357, "c_C": -0.6109},
+  "K_source": "unified_AC_params_2026-12-13.json",
+  "requests": {
+    "2026-12-13/r3/lab-vernier/001": {"pair": "AC", "falsifier": "RMSE/L > 0.02 over full run (T 30), or > 0.01 at t <= 5"},
+    "2026-12-13/r3/lab-vernier/002": {"pair": "AC", "falsifier": "RMSE/L > 0.02 over full run (T 10), or > 0.01 at t <= 5"},
+    "2026-12-13/r3/lab-vernier/003": {"pair": "BC", "falsifier": "RMSE/L > 0.02 over full run (T 30)"},
+    "2026-12-13/r3/lab-vernier/006": {"pair": "AC", "falsifier": "RMSE/L > 0.02 over full run (T 30)"},
+    "2026-12-13/r3/lab-vernier/004": {"pair": "AA", "falsifier": "exploratory, no prediction claimed"},
+    "2026-12-13/r3/lab-vernier/005": {"pair": "CC", "falsifier": "exploratory, no prediction claimed"}
+  }
+}

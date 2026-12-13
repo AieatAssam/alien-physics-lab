@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-13/r3/lab-keystone/004",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Keystone round 3: two B particles at separation 4, moving tangentially (vertical velocities +0.3 and -0.3), T 30. B-B moving pair below the P-0045 range (7 to 8.5). Tests whether the B-B law extends to r 4.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          3.0
+        ],
+        "vel": [
+          0,
+          0.3
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          3.0
+        ],
+        "vel": [
+          0,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

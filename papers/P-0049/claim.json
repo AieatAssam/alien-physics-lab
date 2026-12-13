@@ -1,0 +1,32 @@
+{
+  "paper_id": "P-0049",
+  "lab": "lab-c",
+  "title": "Two particles of species A or C, initial separation 4 to 7: the P-0036 pair law with an honest bound that covers contact (supersedes P-0048)",
+  "claims": [
+    {
+      "claim_id": "P-0049-c1",
+      "statement": "Exactly two particles, each of species A or C, initial separation in [4.0, 7.0], initial speeds up to 1.5 (any speed is accepted and integrated), duration up to 30. Each particle accelerates along the line of centres by q_i q_j K(r) / (r^2.5 m_i), q_A = 1.0, q_C = -0.5, m_A = 1.00, m_C = 0.42, K the P-0036 table, specular walls at 0 and 10. For A-C pairs that do not close below about 2, the tracker RMSE/L is 0.005 to 0.008 to t 15 and at most 0.059 to t 30 (eight evidence runs). Same-species pairs (A-A, C-C) that do not close are about 0.03 to 0.065. Pairs that close (attractive A-A or C-C at moderate speed) reach error up to 0.21 by t 10 (2026-12-12 r3/008, C-C, r0 4.02, speeds 0.5) and the post-contact failure of the same law is larger at longer times. The predicted_error 0.35 is therefore the worst in-domain error we have measured or expect for this law, not a typical value. Contact outcomes of the integrator depend on its step (see paper.md). Not claimed: three or more particles, species B, D, E, separations outside [4.0, 7.0], closest approach below 2.",
+      "domain": {
+        "species": ["A", "C"],
+        "r_range": [4.0, 7.0],
+        "max_particles": 2
+      },
+      "predicted_error": 0.35,
+      "evidence": [
+        "2026-12-10/r3/lab-c/001",
+        "2026-12-10/r3/lab-c/004",
+        "2026-12-10/r3/lab-c/010",
+        "2026-12-10/r3/lab-c/011",
+        "2026-12-11/r1/lab-c/001",
+        "2026-12-11/r1/lab-c/002",
+        "2026-12-11/r1/lab-c/007",
+        "2026-12-11/r1/lab-c/008",
+        "2026-12-11/r1/lab-c/004",
+        "2026-12-11/r1/lab-c/005",
+        "2026-12-12/r3/lab-c/008"
+      ]
+    }
+  ],
+  "cites": ["P-0036", "P-0048"],
+  "supersedes": ["P-0048"]
+}

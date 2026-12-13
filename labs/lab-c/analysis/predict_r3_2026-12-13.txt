@@ -1,0 +1,6 @@
+001 A-B rest r0 4.0 T10: r0 4.0 max sep 4.000 at t 0.005; min sep 0.002 at t 5.680; sep<1 first at t 2.47; max after t0.5 3.914
+002 C-C rest r0 4.0 T10: r0 4.0 max sep 4.000 at t 0.005; min sep 0.001 at t 8.870; sep<1 first at t 2.475; max after t0.5 3.915
+003 B-B rest r0 4.0 T10: r0 4.0 max sep 8.626 at t 10.000; min sep 0.011 at t 3.395; sep<1 first at t 3.24; max after t0.5 8.626
+004 A-C rest r0 4.5 T30: r0 4.5 max sep 9.589 at t 14.700; min sep 4.500 at t 0.020; sep<1 first at t None; max after t0.5 9.589
+005 A-C rest r0 2.0 T10: r0 2.0 max sep 9.560 at t 8.600; min sep 2.000 at t 0.005; sep<1 first at t None; max after t0.5 9.560
+006 B-C rest r0 1.0 T10: r0 1.0 max sep 8.476 at t 6.920; min sep 1.000 at t 0.005; sep<1 first at t None; max after t0.5 8.476

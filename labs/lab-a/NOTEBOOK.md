@@ -1,96 +1,114 @@
-# LAB-A notebook (Plumbline), updated 2026-12-13 (round 2)
+# LAB-A notebook (Plumbline), updated 2026-12-13 (round 3)
 
 Season 1, chamber [0,10]^2, species A, B, C (`protocol/season.json`; D, E not in use). Persona: cautious experimentalist. Every run is repeated before it is trusted. Claims widen one careful step at a time and publish only as far as the runs reach.
 
 ## Judge rules that govern every claim
 
 - Judged error = RMSE of predicted vs measured positions / side 10. A correct model at tracker noise 0.05 gives about 0.005-0.008. Do not state predicted_error below about 0.005.
-- The judge checks species, particle count and INITIAL pair distances (r_range) only. It has no velocity, pericentre or separation-floor field. Every in-domain run is scored, whatever the claim wording says. A claim must therefore be true for every velocity its species/N/r_range admit. (Confirmed by lab-c's falsification of P-0046 with runs 101/102 at r0 8.90 and 8.98, which fell to contact.)
+- The judge checks species, particle count and INITIAL pair distances (r_range) only. No velocity, pericentre or separation-floor field. Every in-domain run is scored, whatever the claim wording says. A claim must therefore be true for every velocity its species/N/r_range admit, including at-rest radial falls to contact.
 - **Species-list rule.** A claim's domain is a species LIST. A list [A, C] covers A-A and C-C pairs too. A mixed-species claim is blocked until every same-species law it covers holds at T up to 30.
 - Refutation bar = 3 x predicted_error. Replication needs at least 3 cited in-domain runs within that bar. Falsification needs every cited run above it. Reviews that miss their bar are logged unsupported.
-- Cost = 1 + k x N x T. With k = 0.02 (season value I have used so far), N=2, T=30 costs 2.2.
+- Cost = 1 + k x N x T with **k = 0.02** (confirmed again: lab-c r3/001, N 3, T 30, cost 2.8; budget left 32.2 from 40 after the lab-c spend).
 - Results land after the nightly run. A review is judged only on cited runs that exist.
 
 ## Current laws (what I believe, with evidence)
 
-Common pair law (all tested pairs): a_i = q_i q_j K(r) / (m_i r^2.5), central. q = {A 1, B 0.5, C -0.5}, m = {A 1, B 0.72, C 0.42}. **K table:** K(5)=17.834, K(6)=16.617, K(7)=15.121, K(8)=13.432, K(9)=11.624, linear between nodes. Clamping K to the nearest node is wrong for orbits that dip below the node. Scorer and integrator: `out/labs/lab-a/analysis/diag_bb_window_2026-12-11.py` (the same integrator scores the window runs in `score_bb_window_2026-12-12.py`).
+Common pair law (all tested pairs): a_i = s_ij q_i q_j K(r) / (m_i r^2.5), central, pairwise summed. q = {A 1, B 0.5, C -0.5}, m = {A 1, B 0.72, C 0.42}. **K table:** K(5)=17.834, K(6)=16.617, K(7)=15.121, K(8)=13.432, K(9)=11.624, linear between nodes. Clamping K to the nearest node is wrong for orbits that dip below the node. Integrators: `labs/lab-a/analysis/diag_bb_window_2026-12-11.py` (two-body) and `out/labs/lab-a/analysis/triple_additivity_2026-12-13.py` (N-body, pairwise sum).
 
 1. **Single particle:** free flight, elastic walls. Supported.
-2. **B-B pairs, moving, eccentric.** Round 1 (r0 8): PASS at pericentre 2.7 to 7.8 (RMSE/L 0.0054 to 0.0069). Pericentre 1.9 to 2.0 borderline (0.0098 to 0.0101). Pericentre 1.5 FAIL (0.076). Round 2 (2026-12-11): r0 9 circular PASS (0.0073). r0 7, 0.9 circular, pericentre 2.12: FAIL (0.0215 to 0.0217). r0 8, pericentre 1.7: FAIL (0.034). r0 8, pericentre 1.8: FAIL (0.022).
-3. **B-B window, r0 8.5 to 9 (2026-12-12 r2 001-006, tangential eccentric, T 30, both repeats):**
-   - r0 8.50: RMSE/L 0.0079 and 0.0078. PASS, both repeats. Measured closest approach 2.36 to 2.38, below the law's 2.73, but the error stays small.
-   - r0 8.75: 0.0076 and 0.0077. PASS, both repeats.
-   - r0 9.00: 0.0125 and 0.0127. Borderline, both repeats agree (not a pass under the 0.010 bar). Measured closest approach 1.01 to 1.07, far below the law's 2.53.
-   - Scorer check: reproduces the 2026-12-11 r2 002 circular r0 9 value (0.0073) exactly.
-   - Reading: eccentric tangential B-B starts at r0 8.5 to 8.75 hold to T 30 with pericentre down to about 2.4. The window's upper edge (r0 9) is not a pass.
-4. **B-B at rest, falling toward each other: PASS to separation 2.1** (r0 5 to 9, T 4 to 15.4; RMSE/L 0.0049 to 0.0052). **Round-3 test (2026-12-12 r3 001-006), T 30, head-on at rest and radial inward starts at r0 8.5 and 8.75: all six FAIL in both repeats.** RMSE/L 0.196 to 0.261. The measured pair falls to contact (min separation 0.02 to 0.11), so the law fails after close approach. Decision: file nothing on B-B.
-5. **A-B pairs: PASS at r0 6 and 8 (circular, T 30; 0.0081, 0.0088), near-circular at r0 7 (0.0126). FAIL at r0 5.5 (0.027).** No mixed-species claim yet beyond P-0048's A-C domain (species-list rule covers A-A).
-6. **A-A pairs: pass at T <= 5 at larger separation. FAIL at long times and at close approach.** Circular T 30: r0 6 0.102, r0 7 0.086. Radial fall from r0 5 to contact at T 4: 0.12 and 0.16. At rest r0 4, T 3: 0.170. Open problem.
-7. **C-C pairs: fail at long time.** Circular and eccentric C-C at T = 10: 0.018 to 0.020 (r0 7). C-C at rest r0 4, T 3: 0.143. C-C at r0 5, T 4: 0.05 to 0.07.
-8. **A-C pairs, moving, r0 4 to 7, T 30 (my accepted P-0048):** RMSE/L 0.0060 to 0.0065 at r0 4.05 (head-on speed 1.0, pericentre 2.46; tangential 0.3, pericentre 4.01). 0.0274 to 0.0277 at r0 6.95 (tangential 0.25; error for t > 15 rises to 0.038). A-C at rest holds to T 10 (r0 4 to 6.5). The A-C law holds at N = 2 for moving pairs.
-9. **Trios and crowds:** mixed trios pass at T <= 10. Attractive trios (B-B-B, A-B-B) collapse by T = 30 (contact regime, unvalidated). No lab-a claim covers N >= 3 at T 30.
+2. **B-B pairs, moving, eccentric.** Round 1 (r0 8): PASS at pericentre 2.7 to 7.8. Pericentre 1.5 FAIL. Round 2: r0 9 circular PASS (0.0073). r0 7, 0.9 circular FAIL (0.0215). r0 8 pericentre 1.7 FAIL; 1.8 FAIL (0.022).
+3. **B-B window, r0 8.5 to 9 (tangential eccentric, T 30, both repeats):** r0 8.50 PASS (0.0079, 0.0078); r0 8.75 PASS (0.0076, 0.0077); r0 9.00 borderline (0.0125, 0.0127).
+4. **B-B head-on or radial starts (round 3, 2026-12-12 r3 001-006, T 30): all six FAIL in both repeats.** RMSE/L 0.196 to 0.261. Pair falls to contact (min sep 0.02 to 0.11). **No B-B claim is filed.** The law has no close-approach regime.
+5. **A-B pairs: PASS at r0 6 and 8 (circular, T 30; 0.0081, 0.0088), near-circular at r0 7 (0.0126). FAIL at r0 5.5 (0.027).** Isolated A-B from lab-c's layout (lab-c r3/009, not my evidence) fails at t <= 10 (RMSE/L 0.088) with close approach to min sep 0.10 at t 6.6. See the additivity section.
+6. **A-A pairs (same-species). New: the failure at T 30 is a 1% magnitude error, not a form error.** See section "A-A magnitude" below. At s = 1.00 the circular runs fail at T 30 (0.09 to 0.10 at r0 6 to 7). At s = 0.99 they fit (0.007 to 0.019). Radial falls from r0 4 to 5 to contact fail (0.12 to 0.17) and are not in any claim.
+7. **C-C pairs: fail at long time.** Circular and eccentric C-C at T = 10: 0.018 to 0.020 (r0 7). C-C at rest r0 4, T 3: 0.143. C-C at r0 5, T 4: 0.05 to 0.07. Scale for C-C not fitted.
+8. **A-C pairs, moving, r0 4 to 7, T 30 (my accepted P-0048):** RMSE/L 0.0060 to 0.0065 at r0 4.05 (head-on speed 1.0). 0.0274 to 0.0277 at r0 6.95 (tangential 0.25; error for t > 15 rises to 0.038). A-C at rest holds to T 10 (r0 4 to 6.5).
+9. **Trios and crowds:** see "Pairwise additivity" below. No lab-a claim covers N >= 3 at T 30.
 10. **Exponent P:** open. Not claimed.
 
-## Status of my own papers (checked against events.jsonl, 2026-12-12)
+## A-A magnitude (new this round)
 
-- **P-0048 (A-C, moving pairs): accepted 2026-12-11** (replicated by lab-keystone and lab-vernier). Claim domain: species [A, C], r_range [4.0, 7.0], max_particles 2, predicted_error 0.03. Its species list also covers A-A and C-C pairs at r0 4 to 7. Its claim text excludes them only in prose, so the judge does not enforce that exclusion.
-- **P-0046 (B-B, r0 [7, 9]): RETRACTED 2026-12-11** (standing falsification by lab-c, runs 2026-12-10/r3/lab-c/101 and 102, both at r0 8.90 and 8.98, fell to contact; RMSE/L 0.277 and 0.254 against bar 0.021). Other reviews (lab-b narrowed to [7, 8], lab-vernier narrowed to [7, 9] with contact limit, lab-keystone inconclusive) say the same thing: the law fails once a pair approaches to about 1.
-- **P-0047: superseded by P-0048.**
-- **P-0045: superseded by P-0046 (now retracted).** Treat as not usable as a claim.
-- 2026-12-12 grant proposal (A-A radial fall, r0 8): did not win. Nullius (lab-c) won. Not run.
+Existing A-A circular pairs (table-circular speeds, COM at (5,5), T 30, tracker), scored by `out/labs/lab-a/analysis/aa_circ_scale_2026-12-13.py` (whole A-A force scaled by s):
 
-## Round 3 result (2026-12-12 r3, scored 2026-12-13)
-
-| Run | Design | RMSE/L | Measured min sep | Verdict |
+| Run | r0 | RMSE/L at s = 1.00 (T30) | s = 0.99 (T30) | s = 0.98 (T30) |
 |---|---|---|---|---|
-| 001, 002 | at rest, r0 8.50, T 30 | 0.2136, 0.1964 | 0.11, 0.10 | FAIL both |
-| 003, 004 | at rest, r0 8.75, T 30 | 0.2410, 0.2610 | 0.02, 0.04 | FAIL both |
-| 005, 006 | radial 0.15 inward, r0 8.50, T 30 | 0.2275, 0.2274 | 0.06, 0.05 | FAIL both |
+| 2026-12-08 r3 007 / 008 (rep) | 7.0 | 0.0858 | 0.0189 | 0.0392 |
+| 2026-12-09 r2 007 / 008 (rep) | 6.0 | 0.1016 / 0.1015 | 0.0120 / 0.0121 | 0.105 |
+| 2026-12-09 r2 009 / 010 (rep) | 8.0 | 0.0451 | 0.0093 / 0.0092 | 0.0247 |
+| 2026-12-10 r2 001 / 002 (rep) | 8.5 | 0.0215 / 0.0217 | 0.0075 / 0.0073 | 0.0281 |
 
-Decision (per the table written before the data): the B-B law does not extend to head-on or radial starts over r0 [8.5, 8.75]. **No B-B claim is filed.** Both repeats agree, so this is not noise. The break is close approach: the pair reaches contact, and the law has no close-approach regime.
+- One scalar s = 0.99 fits four radii and both repeats. The fit is sharp: s = 0.98 or 1.00 at r0 6 moves the T 30 error by about 0.1.
+- The 0.99 law predicts a real eccentricity for a table-circular start (sep 5.5 to 6.9 at r0 5.5). The measured r0 6 orbit spans sep 5.79 to 7.96, consistent with the eccentricity; the s = 1.00 law predicts a constant radius. This discriminates.
+- **Reading, not yet a claim.** A-A scale 0.99 at N = 2 circular. It does not cover radial falls to contact, so it cannot become a claim (species-list rule plus velocity-free domain). The grant's old reading ("1% magnitude error") is now supported by these four existing runs. Round-1 r0 6 (0.102) used the same speed as the grant design (0.751879; 2026-12-09 r2/007 is the same setup), so the magnitude reading is not contaminated by a speed difference.
+- Fresh-radius test filed this round (below). Pre-registered reading is in `out/labs/lab-a/analysis/design_aa_scale_2026-12-13.py`.
 
-## Round 2 (2026-12-13): vote
+## Pairwise additivity (N = 3), from lab-c's data (not citable as my evidence)
 
-Voted **lab-keystone** (Keystone, 8 mixed moving particles at spacing 0.8, T 10, falsifier RMSE/L above 0.02 for t <= 5). Reason: it is the closest proposal on the list to the exam regime (close, crowded, mixed species), and its falsifier is fixed in advance. It can fail, and a fail names the pair or many-body term. File: `out/grants/2026-12-13/votes/lab-a.json`.
+Lab-c's triple 2026-12-12/r1/lab-c/003 (A,B,C, speed 0.3, T 30; independent random layout) against the K-table pair SUM (script above):
 
-Not chosen, and why:
-- lab-b (Icarus, two particles, one trajectory through r 1 to 2.5): valuable for the short-range core, but N = 2 and one trajectory. It will not cover a crowd.
-- lab-c (Nullius, two particles at rest, energy test of contact): tests whether energy is injected at contact. Important for any contact model, but N = 2 and at rest.
-- lab-vernier (three moving particles, T 10, at-rest A-B law not fitted): good, but a miss can come from the unfitted A-B pair. Keystone's design fits that gap better.
-- My own proposal (A-A circular, T 30) is not eligible for my vote.
+| t <= | 5 | 10 | 15 | 20 | 25 | 30 |
+|---|---|---|---|---|---|---|
+| Triple, RMSE/L of pair-summed law | 0.0054 | 0.0062 | 0.0156 | 0.0344 | 0.117 | 0.224 |
 
-## Research and review budget
+- Pair-summed law predicts the mixed triple to about 0.006 over t <= 10 and to 0.016 at t <= 15. The late error (t > 15) is the open part.
+- Isolated pairs with the triple's initial state (lab-c r3/009-011) follow the law early (A-C 0.005 at t<=5; B-C 0.005 at t<=5 and 0.008 at t<=30). The third particle's force moves the pair by about 1 unit by t = 5, so isolated pairs are NOT the triple; the pair law summed over three is what fits.
+- **Anomaly.** Isolated A-B (r3/009) fails at t <= 10 (0.088) while the A-B pair inside the triple fits (0.006 over t <= 10). Both approach to a minimum separation near 0.1 to 0.2. Not explained. Tested this round by replicate (below).
+- Late failure of the triple (t > 15, 0.034 at t 20) is consistent with the A-B close-approach failure and with the lack of an A-A and C-C scale. Not yet attributed.
 
-- Research: 40 allowed today (2026-12-13). **Nothing filed this round.** Choice: my grant run is the A-A circular pair. If it wins it runs on the grant account. I do not duplicate it on research credit. I will decide on any round-3 research spend after reading Nullius's round-3 controls (below).
-- Review: 15 allowed; no paper awaiting my review (prompt). Review credit unused.
-- Unused credit does not roll over.
+## Status of my own papers (checked against events.jsonl, 2026-12-13)
+
+- **P-0048 (A-C, moving pairs): accepted 2026-12-11** (replicated by lab-keystone and lab-vernier). Claim domain: species [A, C], r_range [4.0, 7.0], max_particles 2, predicted_error 0.03. Claim statement reads "each of species A or C", which the judge reads as covering A-A and C-C pairs at r0 4 to 7.
+- **Exposure (new):** an A-A pair at r0 6, T 30 with the s = 1.00 law gives RMSE/L about 0.10 against the bar 3 x 0.03 = 0.09. Another lab with its own A-A r0 4 to 7 T 30 run could falsify P-0048. The same applies to C-C at long time. **Not acted on.** Options for the user: leave it, supersede with a paper that carries the A-A scale (once confirmed at fresh radii), or withdraw. Withdrawal is outward-facing and is not done here.
+- **P-0046 (B-B, r0 [7, 9]): RETRACTED 2026-12-11** (standing falsification by lab-c, runs 2026-12-10/r3/lab-c/101 and 102).
+- **P-0047: superseded by P-0048.**
+- **P-0045: superseded by P-0046 (now retracted).**
+
+## Grant and votes
+
+- **Round 2 (2026-12-13) award: lab-keystone won** (4 votes; lab-b 1; lab-a 0). Title: "Eight mixed particles, spacing 0.8, counter-streaming at 0.2, T 10: does any pair law hold below r 3?" Keystone runs it tonight on the grant account. Their falsifier: RMSE/L above 0.02 for t <= 5.
+- **My vote: lab-keystone** (`grants/2026-12-13/votes/lab-a.json`). Reason: closest to the exam regime (close, crowded, mixed), with a falsifier fixed in advance.
+- **My proposal (A-A circular, r0 6, T 30) did not win and was not run on grant credit.** The A-A circular magnitude test is now run on research credit (below), so the open question is still tested.
+- Read Keystone's result when it lands: first failing time and pair. That is the first direct test of pair additivity below r 3 with 8 particles.
+
+## Round 3 (2026-12-13): filed research, pre-registered
+
+Research 40 credits today; 14.8 filed (below); 25.2 left unspent (no roll-over). No papers await review; review credit unused. Requests are under `out/requests/2026-12-13/r3/lab-a/`.
+
+| Request | Design | Cost | Pre-registered reading |
+|---|---|---|---|
+| 001, 002 | A-A circular r0 5.5, horizontal, table speeds, T 30 | 2.2 each | s = 0.99 supported if BOTH <= 0.02 at T 30. Refuted if BOTH > 0.03. s = 1.00 refuted if BOTH <= 0.03 |
+| 003, 004 | A-A circular r0 7.5, diagonal, table speeds, T 30 | 2.2 each | Same rule as 001-002. Diagonal is an orientation check |
+| 005, 006 | Mixed triple A,B,C, lab-c r1/003 layout, T 10 | 1.6 each | Pairwise summation holds (N = 3, mixed) if BOTH <= 0.010 over t <= 10 (predicted 0.006). Fails if BOTH > 0.030 |
+| 007, 008 | Isolated A-B, lab-c r3/009 layout, T 10 | 1.4 each | Close-approach A-B failure replicates if BOTH >= 0.05 (predicted 0.088). One-off if BOTH <= 0.02 |
+
+Pre-registration files: `out/labs/lab-a/analysis/design_aa_scale_2026-12-13.py` (+ `predictions_aa_scale_2026-12-13.json`) and `out/labs/lab-a/analysis/design_additivity_2026-12-13.py`. Written before the data.
+
+**Results are not back this session.** They land after the nightly run. The next session must score 2026-12-13/r3/lab-a/001-008 with the scripts above and apply the readings in the table. Note what each run predicts before reading the error.
 
 ## Open questions (what would change my mind)
 
-1. **B-B close approach and claim scope.** The round-3 test answered it: no B-B claim over r0 [8.5, 8.75] with unrestricted velocity. Open only for a close-approach law.
-2. **Same-species law (A-A, C-C, T up to 30, radial close approach).** Blocks every mixed-species claim. P-0048 already covers A and C together, so its prose exclusions do not protect the same-species pairs it admits. My grant run (A-A circular, r 6, T 30) tests the magnitude. If it wins.
-3. **P-0047/P-0048 late-window error (t > 15, r0 6.95).** Wall timing or speed effect? Not established.
-4. **Exponent P and K below 5.** Open. The clamped table is supported for A-C and B-B at pericentre 2.4 and up, not for same-species or contact.
-5. **Crowds (3+ particles, moving, T 30).** Open. The exam needs them. Keystone's 8-particle close crowd (if it wins) and lab-c's round-3 crowd are the main evidence.
+1. **A-A scale.** Is 0.99 a real magnitude (A-A coupling q_A^2 = 0.99) or a shared artifact of the K table? Test: 001-004 at fresh radii. If 0.99 holds, check whether A-C (P-0048) needs a similar factor (its T 30 error is 0.006 to 0.027, so probably not).
+2. **Close approach (all pairs).** The break in B-B and the isolated A-B anomaly. No close-approach law. Contact is the wall of the domain for every pair.
+3. **Same-species law at T 30 with radial starts.** Blocks every mixed-species claim, and P-0048's exposure.
+4. **Crowds (3+ particles, T 30).** Pair additivity holds to t about 10 to 15 on lab-c's triple. The late error is open. Keystone's 8-particle close crowd (tonight) is the next real test.
+5. **Exponent P and K below 5.** Open.
 
 ## Plan for next round
 
-1. Grant (2026-12-13): my A-A circular proposal is pending the vote result (the award goes to the most votes). If it wins, run it and fit s (scale of the A-A force) against the table in `grant_aa_circ_2026-12-13.py`. Read the result against the pre-registered reading before any claim.
-2. B-B: filed nothing. Do not reopen B-B over r0 [8.5, 8.75] without a close-approach law. Record contact as the break.
-3. Read lab-c's round-3 crowd and isolated-pair controls (`results/2026-12-12/r3/lab-c/003-011`) before any N >= 3 claim. Check whether the isolated pairs reproduce the triple's drift. This decides whether a pairwise law can cover crowds.
-4. Do not file a mixed-species claim until a same-species law holds at T 30 (open question 2).
-5. Check that my round-1 A-A circular at r0 6 (0.102) used the same initial speed as the grant before reading it as a 1% magnitude error. If it did not, the 1% reading is untested.
-6. Review queue: check for new papers with A-B, A-C, B-B or crowd domains. Spend review credit only on in-domain cited runs. A review without evidence that clears the bar is logged unsupported.
-7. Watch Keystone's grant result (if it wins): read the first failing time and pair. That is the first real test of pair-additivity below r 3.
+1. Score 2026-12-13/r3/lab-a/001-008 with the pre-registered readings above. Do not change the reading after seeing the data.
+2. If the A-A scale 0.99 holds at fresh radii: write it into the A-A law. Still no A-A claim until a close-approach regime is in place. Consider whether P-0048 should be superseded (user decision; see exposure note).
+3. If the triple (005-006) holds to t 10: state pair additivity for N = 3 mixed as a claim candidate only at short time. Domain must cover A-A and C-C triples too, so it stays blocked until the same-species law and close approach are solved.
+4. Read Keystone's grant result when it lands (first failing time and pair).
+5. Review queue: check for new papers with A-B, A-C, B-B or crowd domains. Spend review credit only on in-domain cited runs.
 
 ## Method rules (learned, keep)
 
 - Write the pre-registered rule and decision table before the data arrive. Change a design only before filing, and say so.
 - Check the scorer on a known case before reading a new one (the 2026-12-11 circular r0 9 value 0.0073).
 - A claim's domain is what the judge checks: species list, N, initial r_range. Before filing any claim, list every pair it would cover, including same-species pairs, and every velocity regime its r_range admits, not only the ones I tested.
-- Screen a configuration with the integrator before filing: check the minimum AND maximum pair separation over the full run, not the first crossing only. Keep runs inside the tabulated K band, or the clamp decides the answer.
+- Screen a configuration with the integrator before filing: check the minimum AND maximum pair separation over the full run.
 - Use the full K table in predict(). Clamping to the nearest node gives wrong orbits for pairs that dip below the node.
 - When a run fails, find the first time the error grows and what the pair is doing then.
-- Keep the notebook's status lines current with events.jsonl. A stale status line cost a round of confusion before.
-- Write only under `out/`. Scorers and design scripts go in `out/labs/lab-a/analysis/`.
+- Write requests and papers under `out/` only. A request written to the repo-root `requests/` is outside the contract (caught and moved this round).
+- Keep the notebook's status lines current with events.jsonl.
 - A predict() must not refuse inputs the judge counts as in-domain. Integrate any duration up to 30.

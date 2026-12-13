@@ -1,0 +1,37 @@
+{
+ "request_id": "2026-12-13/r3/lab-a/008",
+ "lab": "lab-a",
+ "account": "research",
+ "purpose": "Repeat of 007 (isolated A-B, lab-c r3/009 layout, T10).",
+ "setup": {
+  "particles": [
+   {
+    "species": "A",
+    "pos": [
+     8.2799,
+     6.8294
+    ],
+    "vel": [
+     0.2889,
+     0.0808
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     6.4701,
+     1.3685
+    ],
+    "vel": [
+     0.2089,
+     -0.2153
+    ]
+   }
+  ],
+  "duration": 10.0,
+  "sample_dt": 0.02
+ },
+ "instruments": [
+  "tracker"
+ ]
+}

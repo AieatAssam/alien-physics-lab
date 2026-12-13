@@ -1,0 +1,9 @@
+h=0.002 001 A-B rest r0 4.0 T10: max sep 4.000, max after t0.5 3.914, min 0.0018
+h=0.002 002 C-C rest r0 4.0 T10: max sep 4.000, max after t0.5 3.915, min 0.0012
+h=0.002 003 B-B rest r0 4.0 T10: max sep 8.626, max after t0.5 8.626, min 0.0112
+h=0.0005 001 A-B rest r0 4.0 T10: max sep 4.000, max after t0.5 3.919, min 0.0075
+h=0.0005 002 C-C rest r0 4.0 T10: max sep 4.944, max after t0.5 4.944, min 0.0171
+h=0.0005 003 B-B rest r0 4.0 T10: max sep 4.147, max after t0.5 4.147, min 0.0112
+h=0.0001 001 A-B rest r0 4.0 T10: max sep 4.115, max after t0.5 4.115, min 0.0050
+h=0.0001 002 C-C rest r0 4.0 T10: max sep 4.049, max after t0.5 4.049, min 0.0171
+h=0.0001 003 B-B rest r0 4.0 T10: max sep 4.000, max after t0.5 3.950, min 0.0109

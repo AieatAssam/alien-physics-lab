@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-13/r3/lab-b/001",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Impact pair A-B, speed 1.0 each, offset 0.6, through the r 1 to 2.5 band. Predicted sep at t=1.0: flat-K 1.15, sqrt core 0.78, core 1.5x 1.54. Flat-K falsified if RMSE/L > 0.01 through t=3 and |sep(t=1)-1.15| > 0.2.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.0, 5.0], "vel": [1.0, 0.0]},
+      {"species": "B", "pos": [5.0, 5.6], "vel": [-1.0, 0.0]}
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker", "census"]
+}

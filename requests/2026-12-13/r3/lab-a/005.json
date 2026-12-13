@@ -1,0 +1,48 @@
+{
+ "request_id": "2026-12-13/r3/lab-a/005",
+ "lab": "lab-a",
+ "account": "research",
+ "purpose": "Pairwise-additivity test (lab-a): mixed triple A,B,C at lab-c's r1/003 layout, T10, tracker. K-table pair sum predicts RMSE/L 0.006 over t<=10 (pre-registered reading in design_additivity_2026-12-13.py).",
+ "setup": {
+  "particles": [
+   {
+    "species": "A",
+    "pos": [
+     8.2799,
+     6.8294
+    ],
+    "vel": [
+     0.2889,
+     0.0808
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     6.4701,
+     1.3685
+    ],
+    "vel": [
+     0.2089,
+     -0.2153
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     5.2426,
+     5.298
+    ],
+    "vel": [
+     -0.039,
+     -0.2975
+    ]
+   }
+  ],
+  "duration": 10.0,
+  "sample_dt": 0.02
+ },
+ "instruments": [
+  "tracker"
+ ]
+}
