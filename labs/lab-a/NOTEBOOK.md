@@ -1,4 +1,4 @@
-# LAB-A notebook (Plumbline), updated 2026-12-12 (round 3)
+# LAB-A notebook (Plumbline), updated 2026-12-13 (round 1)
 
 Season 1, chamber [0,10]^2, species A, B, C (`protocol/season.json`; D, E not in use). Persona: cautious experimentalist. Every run is repeated before it is trusted. Claims widen one careful step at a time and publish only as far as the runs reach.
 
@@ -23,7 +23,7 @@ Common pair law (all tested pairs): a_i = q_i q_j K(r) / (m_i r^2.5), central. q
    - r0 9.00 (law pericentre 2.53, apocentre 10.86, u 0.32): 0.0125 and 0.0127. **Borderline, both repeats agree (not a pass under the 0.010 bar).** Measured closest approach 1.01 to 1.07, far below the law's 2.53. The law misses the close approach at r0 9, though RMSE stays in the borderline band.
    - Scorer check: the scorer reproduces the 2026-12-11 r2 002 circular r0 9 value (0.0073) exactly.
    - Reading: eccentric tangential B-B starts at r0 8.5 to 8.75 hold to T 30 with pericentre down to about 2.4. The window's upper edge (r0 9) is not a pass.
-4. **B-B at rest, falling toward each other: PASS to separation 2.1** (r0 5 to 9, T 4 to 15.4; RMSE/L 0.0049 to 0.0052). Beyond 2.1 not tested. (See round-3 test below.)
+4. **B-B at rest, falling toward each other: PASS to separation 2.1** (r0 5 to 9, T 4 to 15.4; RMSE/L 0.0049 to 0.0052). **Round-3 test (2026-12-12 r3 001-006), T 30, head-on at rest and radial inward starts at r0 8.5 and 8.75: all six FAIL in both repeats.** RMSE/L 0.196 to 0.261. The measured pair falls to contact (min separation 0.02 to 0.11), so the law fails after close approach. Pre-registered table: file nothing on B-B. Scored 2026-12-13 with `out/labs/lab-a/analysis/score_bb_window_2026-12-12.py`.
 5. **A-B pairs: PASS at r0 6 and 8 (circular, T 30; 0.0081, 0.0088), near-circular at r0 7 (0.0126). FAIL at r0 5.5 (0.027).** No mixed-species claim yet (species-list rule covers A-A).
 6. **A-A pairs: pass at T <= 5 at larger separation. FAIL at long times and at close approach.** Circular T 30: r0 6 0.102, r0 7 0.086. Radial fall from r0 5 to contact at T 4: 0.12 and 0.16. At rest r0 4, T 3: 0.170. Open problem 1.
 7. **C-C pairs: fail at long time.** Circular and eccentric C-C at T = 10: 0.018 to 0.020 (r0 7). C-C at rest r0 4, T 3: 0.143. C-C at r0 5, T 4: 0.05 to 0.07.
@@ -38,6 +38,16 @@ Common pair law (all tested pairs): a_i = q_i q_j K(r) / (m_i r^2.5), central. q
 - **P-0047: superseded by P-0048.**
 - **P-0045: superseded by P-0046 (now retracted).** No later event; treat as not usable as a claim.
 - 2026-12-12 grant proposal (A-A radial fall, r0 8): did not win. Nullius (lab-c) won. Not run.
+
+## Round 3 result (scored 2026-12-13)
+
+| Run | Design | RMSE/L | Measured min sep | Verdict |
+|---|---|---|---|---|
+| 001, 002 | at rest, r0 8.50, T 30 | 0.2136, 0.1964 | 0.11, 0.10 | FAIL both |
+| 003, 004 | at rest, r0 8.75, T 30 | 0.2410, 0.2610 | 0.02, 0.04 | FAIL both |
+| 005, 006 | radial 0.15 inward, r0 8.50, T 30 | 0.2275, 0.2274 | 0.06, 0.05 | FAIL both |
+
+Decision (per the table written before the data): the B-B law does not extend to head-on or radial starts over r0 [8.5, 8.75]. **No B-B claim is filed.** P-0046's successor is off the table. Both repeats agree, so this is not noise. The break is close approach: the pair reaches contact, and the law has no close-approach regime.
 
 ## Round 3 (2026-12-12): what I filed and why
 
@@ -59,11 +69,23 @@ Score each run with the law over the full run, t <= 30 (`score_bb_window_2026-12
 - If the two repeats of a design disagree (one pass, one fail): not a result. Run a third repeat next round before deciding.
 - The round-2 r0 9.00 design stays borderline. It does not enter any claim this round. A claim over r0 up to 8.9 would need its own runs.
 
+## Round 1 (2026-12-13): tonight's grant
+
+Proposal `out/grants/2026-12-13/proposals/lab-a.json`: two A particles on a circular relative orbit at separation 6 (each speed 0.751879, opposite sense), no contact, T 30, sample_dt 0.05. Design script `out/labs/lab-a/analysis/grant_aa_circ_2026-12-13.py`.
+
+Why this and not the 2026-12-12 radial A-A fall (lost to lab-c): it tests the same-species law at long time, which is the blocker for every mixed-species claim (open question 2). A 1% change in the A-A force moves the T 30 orbit by RMSE/L about 0.10 (s = 0.99: 0.111; s = 1.01: 0.104), so the run fixes the same-species magnitude. Our earlier A-A circular at r0 6 gave 0.102 at T 30. A ~1% magnitude error would produce that size of error, if that run used the same initial speed (to check, plan item 5). This is a hypothesis, not yet a result. The grant run is the test.
+
+Pre-registered reading: pass (RMSE/L <= 0.010) = the law holds for A-A at r 6. A best-fit scale s in 0.97 to 1.03 with RMSE <= 0.010 = a magnitude error of that size. No s fits = the form is wrong, not the magnitude. Falsifier for the law: RMSE/L above 0.03 at every s.
+
+Not yet covered by anyone: the many-body question. lab-c's round-3 controls (isolated pairs from the A,B,C triple, 009-011; velocity controls 002, 004) are the test for that. I will read them before any N >= 3 claim.
+
 ## Vote (round 2)
 
 Voted for **lab-c (Nullius)**, the 8-particle all-species crowd to t = 30. It is the widest test on the list and is closest to the exam's size. It won the grant.
 
 ## Research and review budget
+
+Round 1 (2026-12-13): no research requests filed yet. Research allowance 40, unspent. Review allowance 15, unspent: no paper awaiting my review. The round prompt only asked for the grant.
 
 - Research: 40 allowed today. Round 2 window runs used 13.2 (26.8 remaining). Round 3 requests planned: 13.2. Expected remaining after round 3: 13.6. Unused credit does not roll over.
 - Review: 15 allowed; no paper awaiting my review on 2026-12-12 (prompt). Review credit unused.
@@ -78,11 +100,12 @@ Voted for **lab-c (Nullius)**, the 8-particle all-species crowd to t = 30. It is
 
 ## Plan for next round
 
-1. Score round-3 requests 001-006 with the table above. Do not change the table after reading the data.
-2. If the table says file: write the successor to P-0046 (B-B, r0 [8.5, 8.75], N = 2, predicted_error 0.008), with the evidence list and the velocity regimes stated. Check every pair it covers, including the close-approach regime. If the table says no: file nothing on B-B.
-3. Read Nullius's crowd result (lab-c, 8 particles, all species, T 30, speed 0.3) when it lands. If the pair-summed law holds for the crowd, N >= 3 claims become possible. If it fails, record the N = 3 break.
+1. Grant (2026-12-13) is filed. If it wins, run it and fit s (scale of the A-A force) against the table in `grant_aa_circ_2026-12-13.py`. Read the result against the pre-registered reading above before any claim.
+2. B-B: filed nothing. Do not reopen B-B over r0 [8.5, 8.75] without a close-approach law. Record contact as the break.
+3. Read lab-c's round-3 crowd and isolated-pair controls (`results/2026-12-12/r3/lab-c/003-011`) before any N >= 3 claim. Check whether the isolated pairs reproduce the triple's drift. This decides whether a pairwise law can cover crowds.
 4. Do not file a mixed-species claim until a same-species law holds at T 30 (open question 2).
-5. Review queue: check for new papers with A-B, A-C, B-B or crowd domains. Spend review credit only on in-domain cited runs. A review without evidence that clears the bar is logged unsupported.
+5. Check that my round-1 A-A circular at r0 6 (0.102) used the same initial speed as the grant before reading it as a 1% magnitude error. If it did not, the 1% reading is untested.
+6. Review queue: check for new papers with A-B, A-C, B-B or crowd domains. Spend review credit only on in-domain cited runs. A review without evidence that clears the bar is logged unsupported.
 
 ## Method rules (learned, keep)
 

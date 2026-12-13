@@ -1,0 +1,15 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-13",
+  "title": "Three moving particles A, C, B at separations 1.5 to 5: does the at-rest pair law hold in a crowd, T 10",
+  "pitch": "A at 1.5 from C (A-C at-rest law fit to 0.005 RMSE/L, mass ratio pre-registered), B 3.9 from C and 5.1 from A; all three move (speeds 0.15-0.2), T 10, tracker. Two pairs have a fitted at-rest law; A-B does not yet, so a miss can come from A-B. Falsifier fixed before results: pair-sum RMSE/L <= 0.02 for t <= 3, with the A-C and B-C motion predicted from the at-rest constants. A miss above 0.02 means the at-rest pair laws do not carry over to a moving three-body crowd.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.0, 5.0], "vel": [0.0, 0.2]},
+      {"species": "C", "pos": [4.5, 5.0], "vel": [0.0, -0.2]},
+      {"species": "B", "pos": [7.5, 7.5], "vel": [-0.15, 0.0]}
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.02
+  }
+}

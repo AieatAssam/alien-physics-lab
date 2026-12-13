@@ -1,0 +1,4 @@
+pred min sep 0.005 at t=5.680
+pred first sep<1.0 at t=2.47
+pred max sep over run 4.000 at t=0.005
+pred max sep before t=first contact (should be <=4.0): 4.000

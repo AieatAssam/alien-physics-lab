@@ -1,0 +1,100 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-13",
+  "title": "Eight mixed particles, spacing 0.8, counter-streaming at 0.2, T 10: does any pair law hold below r 3?",
+  "pitch": "Eight mixed particles in a 4x2 block at spacing 0.8 (nearest pair 0.8, farthest 2.53), species A,B,C cycling, rows counter-streaming at speed 0.2, T 10. Exam runs go down to contact with up to 8 mixed particles. No accepted claim covers mixed species with more than 2 particles below separation 3 (P-0008 starts at 3). We predict no fitted value here: the pair tables are fitted at r 4 to 9. Falsifier for a pair-additive law: RMSE/L above 0.02 at any t <= 5. Pass: a wide claim for close crowds. Fail: the first failing time and pair locate the short-range force or a many-body term.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.6,
+          4.6
+        ],
+        "vel": [
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.4,
+          4.6
+        ],
+        "vel": [
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.2,
+          4.6
+        ],
+        "vel": [
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.0,
+          4.6
+        ],
+        "vel": [
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.6,
+          5.4
+        ],
+        "vel": [
+          -0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.4,
+          5.4
+        ],
+        "vel": [
+          -0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.2,
+          5.4
+        ],
+        "vel": [
+          -0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          5.4
+        ],
+        "vel": [
+          -0.2,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-13",
+  "title": "A-A circular pair at separation 6, T30: is the same-species force off by about 1% in magnitude?",
+  "pitch": "Two A on a circular relative orbit at separation 6 (speed 0.752 each, opposite sense), no contact, T 30. Our same-species law (K table, equal masses) predicts RMSE/L <= 0.010 at tracker noise 0.05. Sensitivity: a 1% change in the A-A force gives RMSE/L about 0.10 at T 30, so the run fixes the same-species magnitude. Pre-registered reading: pass = the law holds for A-A at r 6. Best-fit scale s in 0.97-1.03 with RMSE <= 0.010 = magnitude error of that size. No s fits = the form is wrong. Falsifier: RMSE/L above 0.03 at every s.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.751879
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          8.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.751879
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  }
+}

@@ -1,0 +1,200 @@
+== 2026-12-12/r3/lab-c/001 species=ABC n=3 T=30.0 vmax=0.00 status=ok cost=2.8 events=0
+   A0-B1: init=5.776 min=0.101 at t=19.42; contact t=8.48, post-contact max sep 4.75 at t=29.98; end=4.72
+   A0-C2: init=3.380 min=1.226 at t=25.36; no contact (<0.5); end=6.38
+   B1-C2: init=4.169 min=1.564 at t=25.64; no contact (<0.5); end=7.50
+   full RMSE/L=0.2209 (falsifier 0.012)
+   windows 0-5:0.0052 5-10:0.0243 10-15:0.0626 15-20:0.1005 20-25:0.2668 25-30:0.4551
+   t=0.50 RMSE/L=0.0026
+   t=1.00 RMSE/L=0.0050
+   t=1.40 RMSE/L=0.0044
+   t=2.00 RMSE/L=0.0066
+== 2026-12-12/r3/lab-c/002 species=ABC n=3 T=30.0 vmax=0.15 status=ok cost=2.8 events=0
+   A0-B1: init=5.852 min=0.017 at t=13.74; contact t=11.20, post-contact max sep 7.87 at t=30.00; end=7.87
+   A0-C2: init=3.443 min=2.343 at t=29.14; no contact (<0.5); end=3.87
+   B1-C2: init=4.048 min=1.351 at t=27.60; no contact (<0.5); end=4.32
+   full RMSE/L=0.2222 (falsifier 0.012)
+   windows 0-5:0.0054 5-10:0.0083 10-15:0.1008 15-20:0.1873 20-25:0.2885 25-30:0.4098
+   t=0.50 RMSE/L=0.0041
+   t=1.00 RMSE/L=0.0056
+   t=1.40 RMSE/L=0.0045
+   t=2.00 RMSE/L=0.0051
+== 2026-12-12/r3/lab-c/003 species=ABCABCAB n=8 T=30.0 vmax=0.30 status=ok cost=5.8 events=0
+   A0-B1: init=3.016 min=0.029 at t=25.32; contact t=4.42, post-contact max sep 10.28 at t=9.88; end=2.08
+   A0-C2: init=6.117 min=1.256 at t=19.44; no contact (<0.5); end=3.88
+   A0-A3: init=3.104 min=0.133 at t=1.22; contact t=1.18, post-contact max sep 12.58 at t=28.98; end=8.86
+   A0-B4: init=6.805 min=0.041 at t=2.60; contact t=2.54, post-contact max sep 9.89 at t=28.78; end=6.62
+   A0-C5: init=6.051 min=0.683 at t=16.44; no contact (<0.5); end=7.04
+   A0-A6: init=6.835 min=0.053 at t=7.02; contact t=5.94, post-contact max sep 9.61 at t=23.46; end=1.89
+   A0-B7: init=8.591 min=0.024 at t=16.56; contact t=9.66, post-contact max sep 8.63 at t=21.82; end=4.64
+   B1-C2: init=3.102 min=0.370 at t=14.76; contact t=14.76, post-contact max sep 11.14 at t=27.12; end=2.02
+   B1-A3: init=4.185 min=0.051 at t=3.12; contact t=1.36, post-contact max sep 11.67 at t=29.06; end=6.78
+   B1-B4: init=4.280 min=0.064 at t=22.86; contact t=22.80, post-contact max sep 9.25 at t=27.38; end=4.93
+   B1-C5: init=6.644 min=0.287 at t=10.38; contact t=10.38, post-contact max sep 9.91 at t=24.14; end=5.06
+   B1-A6: init=5.989 min=0.322 at t=29.26; contact t=29.24, post-contact max sep 3.91 at t=30.00; end=3.91
+   B1-B7: init=6.706 min=0.688 at t=5.50; no contact (<0.5); end=4.75
+   C2-A3: init=6.732 min=2.046 at t=17.46; no contact (<0.5); end=5.26
+   C2-B4: init=3.037 min=1.054 at t=20.54; no contact (<0.5); end=4.99
+   C2-C5: init=8.503 min=0.121 at t=14.30; contact t=8.58, post-contact max sep 11.64 at t=16.70; end=4.38
+   C2-A6: init=6.718 min=2.282 at t=3.32; no contact (<0.5); end=5.77
+   C2-B7: init=5.975 min=0.579 at t=26.70; no contact (<0.5); end=4.41
+   A3-B4: init=5.948 min=0.101 at t=11.42; contact t=11.38, post-contact max sep 10.14 at t=25.10; end=4.79
+   A3-C5: init=2.949 min=0.368 at t=9.48; contact t=9.48, post-contact max sep 11.37 at t=22.54; end=2.99
+   A3-A6: init=4.237 min=0.052 at t=14.74; contact t=3.42, post-contact max sep 11.26 at t=29.76; end=10.68
+   A3-B7: init=6.681 min=0.094 at t=14.12; contact t=12.30, post-contact max sep 9.83 at t=17.70; end=9.11
+   B4-C5: init=6.667 min=0.035 at t=26.88; contact t=26.84, post-contact max sep 11.08 at t=28.72; end=1.82
+   B4-A6: init=4.179 min=0.297 at t=20.18; contact t=20.18, post-contact max sep 8.31 at t=22.84; end=7.96
+   B4-B7: init=2.939 min=0.250 at t=13.88; contact t=13.86, post-contact max sep 9.49 at t=15.04; end=9.30
+   C5-A6: init=3.046 min=0.696 at t=26.26; no contact (<0.5); end=8.65
+   C5-B7: init=6.031 min=0.252 at t=23.42; contact t=23.38, post-contact max sep 8.78 at t=30.00; end=8.78
+   A6-B7: init=2.985 min=0.100 at t=1.44; contact t=1.40, post-contact max sep 10.27 at t=7.10; end=5.83
+   full RMSE/L=0.3610 (falsifier 0.012)
+   windows 0-5:0.1876 5-10:0.3365 10-15:0.3909 15-20:0.4132 20-25:0.3878 25-30:0.4000
+   t=0.50 RMSE/L=0.0058
+   t=1.00 RMSE/L=0.0048
+   t=1.40 RMSE/L=0.0129
+   t=2.00 RMSE/L=0.1116
+== 2026-12-12/r3/lab-c/004 species=ABCABCAB n=8 T=30.0 vmax=0.00 status=ok cost=5.8 events=0
+   A0-B1: init=2.832 min=0.473 at t=29.66; contact t=29.66, post-contact max sep 2.07 at t=29.98; end=2.02
+   A0-C2: init=5.910 min=1.532 at t=27.96; no contact (<0.5); end=6.47
+   A0-A3: init=2.888 min=0.045 at t=4.84; contact t=1.14, post-contact max sep 9.88 at t=17.62; end=5.64
+   A0-B4: init=6.654 min=0.321 at t=27.94; contact t=27.88, post-contact max sep 4.73 at t=29.98; end=4.72
+   A0-C5: init=5.893 min=0.431 at t=14.76; contact t=14.76, post-contact max sep 10.24 at t=22.86; end=8.96
+   A0-A6: init=6.537 min=0.150 at t=19.42; contact t=7.82, post-contact max sep 9.93 at t=14.98; end=2.38
+   A0-B7: init=8.272 min=0.049 at t=18.68; contact t=10.94, post-contact max sep 6.85 at t=13.80; end=5.51
+   B1-C2: init=3.078 min=1.058 at t=19.58; no contact (<0.5); end=4.66
+   B1-A3: init=4.188 min=0.156 at t=29.18; contact t=1.36, post-contact max sep 9.70 at t=26.74; end=3.62
+   B1-B4: init=4.364 min=0.058 at t=26.32; contact t=15.44, post-contact max sep 13.45 at t=22.30; end=2.72
+   B1-C5: init=6.655 min=0.805 at t=17.22; no contact (<0.5); end=8.08
+   B1-A6: init=5.945 min=0.174 at t=13.80; contact t=9.90, post-contact max sep 7.38 at t=17.52; end=3.06
+   B1-B7: init=6.673 min=0.280 at t=25.18; contact t=25.14, post-contact max sep 8.12 at t=26.60; end=3.86
+   C2-A3: init=6.759 min=2.246 at t=23.26; no contact (<0.5); end=2.67
+   C2-B4: init=3.124 min=0.509 at t=21.88; no contact (<0.5); end=2.31
+   C2-C5: init=8.531 min=0.371 at t=28.78; contact t=28.74, post-contact max sep 5.36 at t=30.00; end=5.36
+   C2-A6: init=6.738 min=2.404 at t=17.54; no contact (<0.5); end=5.91
+   C2-B7: init=6.053 min=2.839 at t=28.10; no contact (<0.5); end=5.20
+   A3-B4: init=6.084 min=0.053 at t=6.26; contact t=6.22, post-contact max sep 9.04 at t=20.58; end=1.20
+   A3-C5: init=3.007 min=2.642 at t=20.74; no contact (<0.5); end=7.90
+   A3-A6: init=4.238 min=0.052 at t=29.26; contact t=6.02, post-contact max sep 9.88 at t=26.80; end=6.12
+   A3-B7: init=6.651 min=0.119 at t=27.24; contact t=10.84, post-contact max sep 11.84 at t=14.60; end=2.56
+   B4-C5: init=6.732 min=2.098 at t=27.16; no contact (<0.5); end=7.10
+   B4-A6: init=4.223 min=0.067 at t=15.26; contact t=1.70, post-contact max sep 10.84 at t=13.38; end=4.96
+   B4-B7: init=2.932 min=0.786 at t=19.48; no contact (<0.5); end=3.17
+   C5-A6: init=2.992 min=1.009 at t=25.68; no contact (<0.5); end=6.98
+   C5-B7: init=5.910 min=0.440 at t=15.68; contact t=15.68, post-contact max sep 10.52 at t=29.42; end=10.27
+   A6-B7: init=2.918 min=0.018 at t=1.50; contact t=1.44, post-contact max sep 11.71 at t=13.94; end=6.90
+   full RMSE/L=0.3277 (falsifier 0.012)
+   windows 0-5:0.1272 5-10:0.2700 10-15:0.2407 15-20:0.3868 20-25:0.4283 25-30:0.4057
+   t=0.50 RMSE/L=0.0040
+   t=1.00 RMSE/L=0.0043
+   t=1.40 RMSE/L=0.0096
+   t=2.00 RMSE/L=0.0836
+== 2026-12-12/r3/lab-c/005 species=ABCABCAB n=8 T=30.0 vmax=0.30 status=ok cost=5.8 events=0
+   A0-B1: init=2.616 min=0.058 at t=27.04; contact t=17.34, post-contact max sep 10.32 at t=19.20; end=3.69
+   A0-C2: init=5.059 min=0.393 at t=28.56; contact t=28.56, post-contact max sep 5.92 at t=29.38; end=1.58
+   A0-A3: init=2.407 min=0.109 at t=19.36; contact t=0.88, post-contact max sep 10.22 at t=12.98; end=5.30
+   A0-B4: init=5.594 min=0.039 at t=7.20; contact t=1.84, post-contact max sep 10.35 at t=29.14; end=3.73
+   A0-C5: init=4.909 min=1.464 at t=8.02; no contact (<0.5); end=5.46
+   A0-A6: init=5.606 min=0.028 at t=26.56; contact t=6.32, post-contact max sep 10.52 at t=29.14; end=5.91
+   A0-B7: init=7.119 min=0.232 at t=12.56; contact t=12.52, post-contact max sep 9.94 at t=16.82; end=5.24
+   B1-C2: init=2.444 min=1.036 at t=23.74; no contact (<0.5); end=5.04
+   B1-A3: init=3.585 min=0.360 at t=1.06; contact t=1.02, post-contact max sep 12.42 at t=24.48; end=3.01
+   B1-B4: init=3.514 min=0.108 at t=8.02; contact t=7.98, post-contact max sep 11.18 at t=25.34; end=0.79
+   B1-C5: init=5.612 min=1.317 at t=14.30; no contact (<0.5); end=8.14
+   B1-A6: init=5.057 min=0.146 at t=23.38; contact t=22.42, post-contact max sep 8.84 at t=29.92; end=8.73
+   B1-B7: init=5.646 min=0.246 at t=22.24; contact t=22.22, post-contact max sep 11.10 at t=24.60; end=2.73
+   C2-A3: init=5.591 min=0.547 at t=26.58; no contact (<0.5); end=6.03
+   C2-B4: init=2.534 min=0.352 at t=20.12; contact t=20.10, post-contact max sep 11.05 at t=29.38; end=5.21
+   C2-C5: init=7.045 min=0.157 at t=14.18; contact t=14.14, post-contact max sep 10.53 at t=22.80; end=4.00
+   C2-A6: init=5.596 min=0.502 at t=27.92; no contact (<0.5); end=6.03
+   C2-B7: init=5.051 min=0.212 at t=15.14; contact t=15.10, post-contact max sep 9.73 at t=24.54; end=6.81
+   A3-B4: init=4.977 min=0.086 at t=16.82; contact t=4.56, post-contact max sep 13.36 at t=18.60; end=3.78
+   A3-C5: init=2.502 min=2.065 at t=17.20; no contact (<0.5); end=7.69
+   A3-A6: init=3.619 min=0.044 at t=21.84; contact t=21.82, post-contact max sep 12.37 at t=29.78; end=11.09
+   A3-B7: init=5.660 min=0.065 at t=10.34; contact t=10.30, post-contact max sep 12.32 at t=15.28; end=5.50
+   B4-C5: init=5.520 min=0.504 at t=23.24; no contact (<0.5); end=8.57
+   B4-A6: init=3.473 min=0.191 at t=9.82; contact t=1.28, post-contact max sep 10.64 at t=25.34; end=8.31
+   B4-B7: init=2.518 min=0.108 at t=9.70; contact t=1.30, post-contact max sep 9.71 at t=15.28; end=2.01
+   C5-A6: init=2.537 min=2.349 at t=3.66; no contact (<0.5); end=9.07
+   C5-B7: init=5.013 min=0.162 at t=18.12; contact t=18.04, post-contact max sep 11.17 at t=29.88; end=10.43
+   A6-B7: init=2.477 min=0.044 at t=1.52; contact t=1.02, post-contact max sep 11.09 at t=17.30; end=8.55
+   full RMSE/L=0.3770 (falsifier 0.012)
+   windows 0-5:0.1791 5-10:0.3626 10-15:0.4560 15-20:0.4111 20-25:0.3799 25-30:0.4105
+   t=0.50 RMSE/L=0.0057
+   t=1.00 RMSE/L=0.0091
+   t=1.40 RMSE/L=0.0567
+   t=2.00 RMSE/L=0.1642
+== 2026-12-12/r3/lab-c/006 species=BCABCABC n=8 T=30.0 vmax=0.30 status=ok cost=5.8 events=0
+   B0-C1: init=2.971 min=0.303 at t=8.82; contact t=8.80, post-contact max sep 10.15 at t=14.00; end=3.85
+   B0-A2: init=6.052 min=0.013 at t=16.42; contact t=11.56, post-contact max sep 6.69 at t=30.00; end=6.69
+   B0-B3: init=2.922 min=0.036 at t=23.60; contact t=14.94, post-contact max sep 4.99 at t=17.26; end=0.99
+   B0-C4: init=6.727 min=0.903 at t=9.98; no contact (<0.5); end=1.51
+   B0-A5: init=5.949 min=0.011 at t=18.04; contact t=13.18, post-contact max sep 8.58 at t=24.94; end=5.58
+   B0-B6: init=6.844 min=0.455 at t=13.64; contact t=3.12, post-contact max sep 13.02 at t=16.98; end=10.15
+   B0-C7: init=8.454 min=1.276 at t=10.86; no contact (<0.5); end=8.86
+   C1-A2: init=3.081 min=1.076 at t=28.56; no contact (<0.5); end=3.01
+   C1-B3: init=4.170 min=0.956 at t=4.84; no contact (<0.5); end=3.90
+   C1-C4: init=4.281 min=0.099 at t=8.12; contact t=7.76, post-contact max sep 10.36 at t=10.52; end=3.50
+   C1-A5: init=6.643 min=0.977 at t=25.18; no contact (<0.5); end=1.99
+   C1-B6: init=6.160 min=0.645 at t=19.16; no contact (<0.5); end=9.41
+   C1-C7: init=6.728 min=0.251 at t=23.84; contact t=23.82, post-contact max sep 13.34 at t=29.34; end=6.07
+   A2-B3: init=6.750 min=0.100 at t=22.60; contact t=14.66, post-contact max sep 7.58 at t=29.30; end=6.49
+   A2-C4: init=3.072 min=1.546 at t=7.50; no contact (<0.5); end=5.93
+   A2-A5: init=8.520 min=0.042 at t=19.14; contact t=13.28, post-contact max sep 8.25 at t=24.54; end=1.11
+   A2-B6: init=6.939 min=0.192 at t=28.22; contact t=13.50, post-contact max sep 12.90 at t=16.96; end=8.55
+   A2-C7: init=6.125 min=0.319 at t=24.12; contact t=24.06, post-contact max sep 8.96 at t=27.02; end=3.74
+   B3-C4: init=6.021 min=0.669 at t=30.00; no contact (<0.5); end=0.67
+   B3-A5: init=3.026 min=0.088 at t=7.22; contact t=1.78, post-contact max sep 8.87 at t=24.94; end=5.38
+   B3-B6: init=4.403 min=0.455 at t=1.68; contact t=1.68, post-contact max sep 9.58 at t=22.42; end=9.21
+   B3-C7: init=6.680 min=0.446 at t=21.32; contact t=21.26, post-contact max sep 10.85 at t=28.18; end=8.28
+   C4-A5: init=6.685 min=0.702 at t=27.52; no contact (<0.5); end=4.83
+   C4-B6: init=4.376 min=0.274 at t=22.12; contact t=22.08, post-contact max sep 8.96 at t=24.22; end=8.64
+   C4-C7: init=3.054 min=0.064 at t=18.78; contact t=1.34, post-contact max sep 10.72 at t=24.36; end=7.61
+   A5-B6: init=2.975 min=0.009 at t=8.68; contact t=1.52, post-contact max sep 11.06 at t=16.98; end=8.38
+   A5-C7: init=5.882 min=1.207 at t=28.80; no contact (<0.5); end=4.23
+   B6-C7: init=2.915 min=0.915 at t=29.54; no contact (<0.5); end=5.67
+   full RMSE/L=0.3117 (falsifier 0.012)
+   windows 0-5:0.1008 5-10:0.2841 10-15:0.3397 15-20:0.3168 20-25:0.3772 25-30:0.3667
+   t=0.50 RMSE/L=0.0046
+   t=1.00 RMSE/L=0.0065
+   t=1.40 RMSE/L=0.0174
+   t=2.00 RMSE/L=0.0375
+== 2026-12-12/r3/lab-c/007 species=AB n=2 T=10.0 vmax=0.50 status=ok cost=1.4 events=0
+   A0-B1: init=3.971 min=0.061 at t=1.66; contact t=1.61, post-contact max sep 8.73 at t=4.33; end=4.42
+   full RMSE/L=0.1062 (falsifier 0.012)
+   windows 0-5:0.0738 5-10:0.1309
+   t=0.50 RMSE/L=0.0061
+   t=1.00 RMSE/L=0.0058
+   t=1.40 RMSE/L=0.0029
+   t=2.00 RMSE/L=0.0042
+== 2026-12-12/r3/lab-c/008 species=CC n=2 T=10.0 vmax=0.50 status=ok cost=1.4 events=0
+   C0-C1: init=4.018 min=0.068 at t=8.15; contact t=1.50, post-contact max sep 10.00 at t=5.92; end=8.69
+   full RMSE/L=0.2106 (falsifier 0.012)
+   windows 0-5:0.1864 5-10:0.2323
+   t=0.50 RMSE/L=0.0064
+   t=1.00 RMSE/L=0.0098
+   t=1.40 RMSE/L=0.0133
+   t=2.00 RMSE/L=0.1002
+== 2026-12-12/r3/lab-c/009 species=AB n=2 T=30.0 vmax=0.30 status=ok cost=2.2 events=0
+   A0-B1: init=5.770 min=0.099 at t=6.56; contact t=6.52, post-contact max sep 9.87 at t=8.00; end=6.75
+   full RMSE/L=0.3452 (falsifier 0.012)
+   windows 0-5:0.0050 5-10:0.1272 10-15:0.5647 15-20:0.2446 20-25:0.4694 25-30:0.3163
+   t=0.50 RMSE/L=0.0061
+   t=1.00 RMSE/L=0.0035
+   t=1.40 RMSE/L=0.0053
+   t=2.00 RMSE/L=0.0052
+== 2026-12-12/r3/lab-c/010 species=BC n=2 T=30.0 vmax=0.30 status=ok cost=2.2 events=0
+   B0-C1: init=4.086 min=3.930 at t=0.14; no contact (<0.5); end=7.88
+   full RMSE/L=0.0085 (falsifier 0.012)
+   windows 0-5:0.0051 5-10:0.0055 10-15:0.0065 15-20:0.0084 20-25:0.0104 25-30:0.0124
+   t=0.50 RMSE/L=0.0043
+   t=1.00 RMSE/L=0.0056
+   t=1.40 RMSE/L=0.0031
+   t=2.00 RMSE/L=0.0066
+== 2026-12-12/r3/lab-c/011 species=AC n=2 T=30.0 vmax=0.30 status=ok cost=2.2 events=0
+   A0-C1: init=3.335 min=3.335 at t=0.00; no contact (<0.5); end=7.36
+   full RMSE/L=0.0213 (falsifier 0.012)
+   windows 0-5:0.0054 5-10:0.0058 10-15:0.0079 15-20:0.0113 20-25:0.0282 25-30:0.0409
+   t=0.50 RMSE/L=0.0017
+   t=1.00 RMSE/L=0.0027
+   t=1.40 RMSE/L=0.0033
+   t=2.00 RMSE/L=0.0031

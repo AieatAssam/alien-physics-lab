@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-13/r1/lab-vernier/002",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "A-C head-on at separation 2.5, speed 0.2 each toward the other. Tests the moving A-C law near closest approach. Pre-registered: A-C k_A -6.9, k_C -16.5, p 2.3; B-C k_B -4.3, k_C -7.2, p 2.1. Falsifier: RMSE/L above 0.02 at t <= 3.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.75,
+          5.0
+        ],
+        "vel": [
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.25,
+          5.0
+        ],
+        "vel": [
+          -0.2,
+          0.0
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

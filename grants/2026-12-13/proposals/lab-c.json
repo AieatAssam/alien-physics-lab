@@ -1,0 +1,34 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-13",
+  "title": "A-B pair released from rest, r0 4.0: does separation stay within 4.0 after contact? (energy test)",
+  "pitch": "Energy test of the contact rule. A and B at rest, 4.0 apart, tracker and census, T 10, sample_dt 0.005. An attractive central pair released from rest cannot separate beyond its start unless energy is added at contact. P-0036 predicts first contact at t 2.47 and max separation 4.00. Our head-on pairs with speeds 0.5 (2026-12-12 r3/007, A-B, r0 4.0) reached 8.7 after contact; C-C (r3/008) reached 10.0. Falsifier: any sample above 4.3 after t 0.5 means post-contact energy is injected, so no conservative contact model can be used. Published as measured.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.005
+  }
+}
