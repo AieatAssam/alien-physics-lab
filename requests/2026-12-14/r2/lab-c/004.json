@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-14/r2/lab-c/004",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "A-C repulsive pair, A moving tangentially at 0.5 past C at rest, separation 1.2 along y, T2.0. Tests the multiplier for a non-radial velocity at r 1.2. Predicted pair differences: F_exp vs F_inv2 0.004, vs unscaled 0.014 to 0.018. Falsifier: full RMSE/L above 0.012 for the better scaled form.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          3.0
+        ],
+        "vel": [
+          0.5,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          4.2
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

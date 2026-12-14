@@ -1,0 +1,5 @@
+001_BC_r1.5_rest_T1.5: pair RMSE/L between forms F_exp-F_inv2=0.0019, F_exp-F_one=0.0064, F_inv2-F_one=0.0045 | min sep per form F_exp=1.50, F_inv2=1.50, F_one=1.50 | inside=True
+002_AC_r0.7_rest_T1.0: pair RMSE/L between forms F_exp-F_inv2=0.0069, F_exp-F_one=0.0259, F_inv2-F_one=0.0326 | min sep per form F_exp=0.70, F_inv2=0.70, F_one=0.70 | inside=True
+003_BC_r1.5_moving_T2: pair RMSE/L between forms F_exp-F_inv2=0.0029, F_exp-F_one=0.0101, F_inv2-F_one=0.0072 | min sep per form F_exp=1.44, F_inv2=1.44, F_one=1.45 | inside=True
+005_BC_r0.5_rest_T0.6: pair RMSE/L between forms F_exp-F_inv2=0.0292, F_exp-F_one=0.0207, F_inv2-F_one=0.0499 | min sep per form F_exp=0.50, F_inv2=0.50, F_one=0.50 | inside=True
+004_AC_r1.2_tangential_T2: pair RMSE/L between forms F_exp-F_inv2=0.0044, F_exp-F_one=0.0177, F_inv2-F_one=0.0137 | min sep per form F_exp=1.20, F_inv2=1.20, F_one=1.20 | inside=True

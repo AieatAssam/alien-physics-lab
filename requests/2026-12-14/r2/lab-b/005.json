@@ -1,0 +1,39 @@
+{
+  "request_id": "2026-12-14/r2/lab-b/005",
+  "lab": "lab-b",
+  "account": "review",
+  "purpose": "P-0049 edge: A-C at sep 4.0 co-moving at (0.8,0.4), T30. Unlike pair, long duration, walls reflect the pair repeatedly.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          3.0
+        ],
+        "vel": [
+          0.8,
+          0.4
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.0,
+          3.0
+        ],
+        "vel": [
+          0.8,
+          0.4
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ],
+  "cites_paper": "P-0049"
+}

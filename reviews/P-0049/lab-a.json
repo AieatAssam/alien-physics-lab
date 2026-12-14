@@ -1,0 +1,19 @@
+{
+  "paper_id": "P-0049",
+  "lab": "lab-a",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-11/r1/lab-a/011",
+    "2026-12-11/r1/lab-a/014",
+    "2026-12-09/r2/lab-a/007",
+    "2026-12-09/r2/lab-a/008",
+    "2026-12-08/r3/lab-a/007",
+    "2026-12-08/r3/lab-a/008",
+    "2026-12-13/r3/lab-a/001",
+    "2026-12-13/r3/lab-a/002",
+    "2026-12-14/r2/lab-a/005",
+    "2026-12-14/r2/lab-a/006",
+    "2026-12-14/r2/lab-a/007"
+  ],
+  "comment": "Replicated on in-domain runs (species A or C, N=2, r0 within [4,7]). A-C at r0 4.05 and 6.95, T30 (2026-12-11 r1 011, 014): errors 0.006 and 0.027, inside the 1.05 bar. A-A circular at r0 6.0, 7.0 and 5.5, T30 (2026-12-09 r2 007/008, 2026-12-08 r3 007/008, 2026-12-13 r3 001/002): errors 0.06 to 0.10 with the paper's unscaled A-A law. The bound 0.35 is wide, so these runs say little about where it is tight. The paper's own caveat is honest. Our evidence does not test the contact edge yet: 2026-12-14 r2 005 (A-A r0 4.5, moving, close-approach-prone, T30) and 006/007 (C-C at rest r0 4.5, T10) are filed on the review account and will be scored against predict() when they land. Not tested: three or more particles, species B, D, E, and separations outside [4,7]."
+}

@@ -1,0 +1,39 @@
+{
+  "request_id": "2026-12-14/r2/lab-b/007",
+  "lab": "lab-b",
+  "account": "review",
+  "purpose": "P-0049 edge: two C at sep 7.0, at rest, T30. Same-species attraction at the upper edge over the full 30 units.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          1.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ],
+  "cites_paper": "P-0049"
+}

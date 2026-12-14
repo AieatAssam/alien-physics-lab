@@ -1,0 +1,16 @@
+{
+  "request_id": "2026-12-14/r2/lab-keystone/006",
+  "lab": "lab-keystone",
+  "account": "review",
+  "cites_paper": "P-0049",
+  "purpose": "Review of P-0049 (Nullius). Two C particles at rest at separation 6.0 (attractive same-species pair, falls together), T 30. In domain (species C; 2 particles; r0 6.0). Tests whether the bound holds for a same-species pair released from rest that closes.",
+  "setup": {
+    "particles": [
+      {"species": "C", "pos": [2.0, 4.0], "vel": [0.0, 0.0]},
+      {"species": "C", "pos": [8.0, 4.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": ["tracker"]
+}

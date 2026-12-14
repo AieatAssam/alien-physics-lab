@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-14/r2/lab-c/003",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "B-C repulsive pair moving toward each other at 0.4 each, r 1.5 at (3,5)/(4.5,5), T2.0. Velocity-independence check of the short-range multiplier (run 001 is at rest). Predicted min separation 1.44. Falsifier: full RMSE/L above 0.012 for the better scaled form, which would mean a velocity term is needed.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.4,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.5,
+          5.0
+        ],
+        "vel": [
+          -0.4,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

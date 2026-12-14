@@ -1,0 +1,16 @@
+{
+  "request_id": "2026-12-14/r2/lab-keystone/001",
+  "lab": "lab-keystone",
+  "account": "review",
+  "cites_paper": "P-0049",
+  "purpose": "Review of P-0049 (Nullius). A-C pair, tangential at separation 5.0, speeds 0.3 opposite, T 30. In domain (species A, C; 2 particles; r0 5.0). Moving-pair test of the bound at T 30.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.5, 5.0], "vel": [0.0, 0.3]},
+      {"species": "C", "pos": [7.5, 5.0], "vel": [0.0, -0.3]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": ["tracker"]
+}

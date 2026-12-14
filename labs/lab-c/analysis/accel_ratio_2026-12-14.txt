@@ -1,0 +1,5 @@
+2026-12-14/r1/001 BC r0=1.000: |a_pred|=16.81 a_meas.a_pred/|a_pred|^2 = 0.686  (1 = P-0036 holds)  perp=0.19
+2026-12-14/r1/002 AC r0=1.000: |a_pred|=30.15 a_meas.a_pred/|a_pred|^2 = 0.676  (1 = P-0036 holds)  perp=1.93
+2026-12-14/r1/003 BC r0=2.000: |a_pred|=2.97 a_meas.a_pred/|a_pred|^2 = -0.644  (1 = P-0036 holds)  perp=2.91
+2026-12-13/r3/005 AC r0=2.000: |a_pred|=5.33 a_meas.a_pred/|a_pred|^2 = 1.435  (1 = P-0036 holds)  perp=0.59
+2026-12-13/r3/006 BC r0=1.000: |a_pred|=16.81 a_meas.a_pred/|a_pred|^2 = 0.792  (1 = P-0036 holds)  perp=1.17

@@ -1,0 +1,16 @@
+{
+  "request_id": "2026-12-14/r2/lab-keystone/005",
+  "lab": "lab-keystone",
+  "account": "review",
+  "cites_paper": "P-0049",
+  "purpose": "Review of P-0049 (Nullius). A-C pair at separation 6.0, both moving upward at speed 1.5 (co-moving, one reaches the top wall), T 30. In domain (species A, C; 2 particles; r0 6.0). Tests the stated speed range and specular walls.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.0, 2.0], "vel": [0.0, 1.5]},
+      {"species": "C", "pos": [4.0, 8.0], "vel": [0.0, 1.5]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": ["tracker"]
+}

@@ -1,0 +1,16 @@
+{
+  "request_id": "2026-12-14/r2/lab-a/005",
+  "lab": "lab-a",
+  "account": "review",
+  "cites_paper": "P-0049",
+  "purpose": "Review of P-0049 at its same-species edge: A-A pair at separation 4.5 with opposite tangential velocities 0.35 (attractive, moderate angular momentum, expected to fall inward), T30. In domain: species A, N=2, r0 4.5 in [4.0, 7.0]. Tests the bound at moving, long-duration, close-approach-prone starts.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.75, 5.0], "vel": [0.0, 0.35]},
+      {"species": "A", "pos": [7.25, 5.0], "vel": [0.0, -0.35]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": ["tracker"]
+}

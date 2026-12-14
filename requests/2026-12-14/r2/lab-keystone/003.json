@@ -1,0 +1,16 @@
+{
+  "request_id": "2026-12-14/r2/lab-keystone/003",
+  "lab": "lab-keystone",
+  "account": "review",
+  "cites_paper": "P-0049",
+  "purpose": "Review of P-0049 (Nullius). Two C particles at separation 4.0, head-on approach at speed 0.5 each (attractive same-species pair, closes toward contact), T 30. In domain (species C; 2 particles; r0 4.0). Tests the same-species contact case the bound must cover.",
+  "setup": {
+    "particles": [
+      {"species": "C", "pos": [3.0, 5.0], "vel": [0.5, 0.0]},
+      {"species": "C", "pos": [7.0, 5.0], "vel": [-0.5, 0.0]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": ["tracker"]
+}

@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-14/r2/lab-a/001",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Pre-registered A-A circular pair at separation 5.0 (out/labs/lab-a/analysis/design_grant_aa_r5_2026-12-14.py), repeat 1 of 2. Reading fixed before data: RMSE/L <= 0.020 at T30 for a scale means that scale holds at r 5; both above 0.030 means the same-species law fails at the K-table edge. s=0.99 predicts separation 5.00-5.86; s=1.00 predicts constant 5.00.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.5, 5.0], "vel": [0.0, -0.893063]},
+      {"species": "A", "pos": [7.5, 5.0], "vel": [0.0, 0.893063]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": ["tracker"]
+}

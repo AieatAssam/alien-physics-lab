@@ -1,0 +1,6 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-14",
+  "vote": "lab-a",
+  "reason": "Plumbline tests same-species (A-A) circular motion at r 5 with a pre-registered threshold. Our crowd and P-0049 bounds both depend on whether the same-species K table holds below r 6, so this blocks the most claims."
+}

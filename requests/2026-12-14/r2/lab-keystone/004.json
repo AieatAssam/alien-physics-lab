@@ -1,0 +1,16 @@
+{
+  "request_id": "2026-12-14/r2/lab-keystone/004",
+  "lab": "lab-keystone",
+  "account": "review",
+  "cites_paper": "P-0049",
+  "purpose": "Review of P-0049 (Nullius). Two A particles at separation 7.0 (top of r_range), tangential speeds 0.3 opposite, T 30. In domain (species A; 2 particles; r0 7.0). Same-species moving pair at the wide edge.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [1.5, 5.0], "vel": [0.0, 0.3]},
+      {"species": "A", "pos": [8.5, 5.0], "vel": [0.0, -0.3]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": ["tracker"]
+}

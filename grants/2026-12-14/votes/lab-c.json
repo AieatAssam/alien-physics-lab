@@ -1,0 +1,6 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-14",
+  "vote": "lab-b",
+  "reason": "Icarus tests the short-range core, the gap our 2026-12-14 r1 runs expose: repulsive B-C and A-C at r 1 and 2 need the P-0036 K scaled to about 0.70 to 0.90. Their clean attractive pass tests the same core form. One trajectory, clear falsifier."
+}

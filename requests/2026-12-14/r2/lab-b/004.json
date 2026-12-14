@@ -1,0 +1,39 @@
+{
+  "request_id": "2026-12-14/r2/lab-b/004",
+  "lab": "lab-b",
+  "account": "review",
+  "purpose": "P-0049 edge: two A at sep 4.0, at rest, T10. A-A is the strongest same-species pair (q^2 = 1); tests the A-A bound at r 4.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ],
+  "cites_paper": "P-0049"
+}

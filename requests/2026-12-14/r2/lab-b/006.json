@@ -1,0 +1,39 @@
+{
+  "request_id": "2026-12-14/r2/lab-b/006",
+  "lab": "lab-b",
+  "account": "review",
+  "purpose": "P-0049 edge: A-C at sep 7.0, head-on approach at 1.2 each (repulsive pair), T10. Tests the close-approach bound for the unlike pair at the upper separation edge.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.5,
+          5.0
+        ],
+        "vel": [
+          1.2,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.5,
+          5.0
+        ],
+        "vel": [
+          -1.2,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ],
+  "cites_paper": "P-0049"
+}

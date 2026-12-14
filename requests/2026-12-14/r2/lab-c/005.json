@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-14/r2/lab-c/005",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "B-C repulsive pair at rest, r 0.5 at (5,5)/(5.5,5), T0.6. Tests the tail below r 1 at the spacing the exam often uses. F_exp vs F_inv2 differ by 0.029 and unscaled vs F_exp by 0.021. Falsifier: full RMSE/L above 0.012 for F_exp; if F_exp fails and F_inv2 holds, the tail is 1/r^2-like.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.6,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

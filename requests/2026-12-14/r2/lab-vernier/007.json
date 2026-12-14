@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-14/r2/lab-vernier/007",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Same-species and A-B characterisation at rest, T 2.5: B-B horizontal sep 5.0 at rest. Pre-registered: charge-mass coefficient QiQj/Mi with the A-C K(r); full RMSE/L > 0.012 falsifies.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.5,
+    "sample_dt": 0.00125
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

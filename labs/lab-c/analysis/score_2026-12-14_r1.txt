@@ -1,0 +1,24 @@
+== 2026-12-14/r1/lab-c/001 species=BC T=1.0 cost=1.04
+   B0-C1: init=0.908 min=0.852 at t=0.04; no contact (<0.5); end=3.87
+   full RMSE/L=0.0149 (falsifier 0.012)
+   t=0.250 RMSE/L=0.0118
+   t=0.500 RMSE/L=0.0117
+   t=0.750 RMSE/L=0.0200
+   t=1.000 RMSE/L=0.0235
+   end: meas [[4.961, 2.985], [8.828, 2.948]] pred [[4.706, 3.0], [9.219, 3.0]]
+== 2026-12-14/r1/lab-c/002 species=AC T=1.0 cost=1.04
+   A0-C1: init=0.967 min=0.917 at t=0.01; no contact (<0.5); end=5.31
+   full RMSE/L=0.0199 (falsifier 0.012)
+   t=0.250 RMSE/L=0.0131
+   t=0.500 RMSE/L=0.0115
+   t=0.750 RMSE/L=0.0283
+   t=1.000 RMSE/L=0.0288
+   end: meas [[3.217, 6.945], [8.524, 6.992]] pred [[3.006, 7.0], [9.057, 7.0]]
+== 2026-12-14/r1/lab-c/003 species=BC T=1.0 cost=1.04
+   B0-C1: init=2.023 min=1.879 at t=0.22; no contact (<0.5); end=3.03
+   full RMSE/L=0.0052 (falsifier 0.012)
+   t=0.250 RMSE/L=0.0014
+   t=0.500 RMSE/L=0.0065
+   t=0.750 RMSE/L=0.0065
+   t=1.000 RMSE/L=0.0088
+   end: meas [[2.574, 2.953], [5.607, 2.915]] pred [[2.56, 3.0], [5.754, 3.0]]

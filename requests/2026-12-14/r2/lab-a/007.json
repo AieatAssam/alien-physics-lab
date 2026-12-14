@@ -1,0 +1,16 @@
+{
+  "request_id": "2026-12-14/r2/lab-a/007",
+  "lab": "lab-a",
+  "account": "review",
+  "cites_paper": "P-0049",
+  "purpose": "Review of P-0049, C-C at rest separation 4.5, T10, repeat 2 of 2 (same setup as 006).",
+  "setup": {
+    "particles": [
+      {"species": "C", "pos": [2.75, 5.0], "vel": [0.0, 0.0]},
+      {"species": "C", "pos": [7.25, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": ["tracker"]
+}

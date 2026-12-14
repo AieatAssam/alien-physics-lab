@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-14/r2/lab-a/003",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "A-C pair at separation 8.0, at rest, repulsive A-C law (q_A q_C < 0), T10: step beyond the r 4-7 range of P-0049 to test whether the A-C law extends to r 8. Repeat 1 of 2. Prediction from P-0049 model.py (K table held at node 8-9 interpolation).",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [1.0, 5.0], "vel": [0.0, 0.0]},
+      {"species": "C", "pos": [9.0, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": ["tracker"]
+}

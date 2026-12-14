@@ -1,0 +1,16 @@
+{
+  "request_id": "2026-12-14/r2/lab-a/006",
+  "lab": "lab-a",
+  "account": "review",
+  "cites_paper": "P-0049",
+  "purpose": "Review of P-0049 at its contact edge: C-C pair released from rest at separation 4.5 (attractive same-species, q_C^2 > 0), T10. In domain: species C, N=2, r0 4.5 in [4.0, 7.0]. Repeat 1 of 2. Paper reports error 0.21 at t10 for a C-C start at 4.02; this tests the same edge at a different separation.",
+  "setup": {
+    "particles": [
+      {"species": "C", "pos": [2.75, 5.0], "vel": [0.0, 0.0]},
+      {"species": "C", "pos": [7.25, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": ["tracker"]
+}
