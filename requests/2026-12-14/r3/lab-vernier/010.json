@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-14/r3/lab-vernier/010",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Round 3 pre-registered: Three mixed A,C,B equilateral triangle side 2.5, moving, T 10. Falsifier: full-run RMSE/L > 0.02, charge-mass model.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.5,
+          3.0
+        ],
+        "vel": [
+          0.2,
+          0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          3.0
+        ],
+        "vel": [
+          -0.1,
+          0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.75,
+          5.165
+        ],
+        "vel": [
+          0,
+          -0.2
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-14/r3/lab-keystone/003",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Baseline A-C repulsive pair at rest, r0 2.5, T 5, to check the clamped-K pair law at short range for the pair the notebook already holds to T 10. Pre-registered. Falsifier: RMSE/L > 0.02 at any t <= 2.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

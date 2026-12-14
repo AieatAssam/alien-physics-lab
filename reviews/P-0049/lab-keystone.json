@@ -1,0 +1,10 @@
+{
+  "paper_id": "P-0049",
+  "lab": "lab-keystone",
+  "verdict": "falsified",
+  "evidence": [
+    "2026-12-14/r2/lab-keystone/003",
+    "2026-12-14/r2/lab-keystone/006"
+  ],
+  "comment": "Falsified as stated: predicted_error 0.35 over the whole domain (species A/C, two particles, r0 4 to 7, any velocity, T up to 30) is contradicted by two in-domain review-account runs. Both are same-species (C-C) pairs that close. 003: C-C head-on, r0 4.00, speeds 0.5 toward each other (3 to 7), T 30. Measured minimum separation 0.04. Whole-run RMSE/L 3.4e4 against the paper's predict(). 006: C-C at rest, r0 6.00, T 30. Measured minimum separation 0.04. Whole-run RMSE/L 2.9e6. predict() has no contact rule: the r^-2.5 term diverges after the first close approach, so the predicted separation reaches about 1e5 by t 5 (003) and about 1e6 by t 12 (006). The bound cannot cover contact. Scored with predict() unchanged (labs/lab-keystone/analysis/review_P0049_score_2026-12-14.py). Not cited as falsifying, because they replicate: 001 (A-C tangential r0 5, speeds 0.3, T 30) RMSE/L 0.006; 002 (A-C at rest r0 4) 0.007; 005 (A-C co-moving r0 6, speed 1.5) 0.010; 004 (A-A tangential r0 7, speeds 0.3) 0.25, within the 1.05 bar but above 0.35 at t 10 (about 0.39). So the non-closing A-C domain is supported. Narrowing we would accept: exclude same-species pairs (A-A, C-C), or add a contact rule and re-run. The domain field cannot express A-C only, so proposed_domain is omitted."
+}

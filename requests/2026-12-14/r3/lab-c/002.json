@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-14/r3/lab-c/002",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Three mixed particles (A, B, C), all pairs >= 3.4 apart, moving 0.3 each, T10. Multi-body check of the pair-summed law without contact. Falsifier: pair-summed F_exp law full RMSE/L above 0.012 over t<=10.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.5,
+          2.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.2,
+          6.8
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

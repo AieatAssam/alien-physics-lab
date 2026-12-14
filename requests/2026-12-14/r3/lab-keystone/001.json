@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-14/r3/lab-keystone/001",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Short-range B-C repulsive pair at rest, r0 2.5, T 5. Tests the P-0036 pair law with clamped K (below r 5) for a B-C pair. Pre-registered (pairsum_score predictor). Falsifier: RMSE/L > 0.02 at any t <= 2.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

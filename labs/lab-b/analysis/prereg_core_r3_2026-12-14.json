@@ -1,0 +1,16 @@
+{
+  "written": "2026-12-14, before result of 2026-12-14/r3/lab-b/002",
+  "run": "2026-12-14/r3/lab-b/002 (A-B graze, A (2,5) v(1,0); B (5,7) v(-1,0); T3; sample 0.01)",
+  "predictions": {
+    "flat_K_p0": "RMSE/L >= 0.05 (falsified if it is below 0.05, since flat fails r1/001 at 0.062 and r2/001 at 0.095)",
+    "p0.40": "RMSE/L between 0.01 and 0.03 (in-sample best on r1/001; r2/001 gave 0.0127)",
+    "p0.45": "RMSE/L <= 0.010 and below both p0.40 and p0.50",
+    "p0.50": "RMSE/L between 0.01 and 0.03"
+  },
+  "criteria": {
+    "core_p045_holds": "RMSE/L(p0.45) <= 0.010 AND RMSE/L(p0.45) < RMSE/L(p0.40) AND RMSE/L(p0.45) < RMSE/L(p0.50)",
+    "core_is_power_law_0.4_0.5": "holds only if the best p over the three graze runs lies in [0.40, 0.50] and the pooled RMSE/L <= 0.01",
+    "falsified_any_p_in_0.4_0.5": "if the best p on r3/002 lies outside [0.35, 0.55]"
+  },
+  "scoring": "out/labs/lab-b/analysis/score_core_r3_002_2026-12-14.py (to be written): lawlib with K(r)=K(2.5)(r/2.5)^p below 2.5, piecewise table above, RK4 step 0.002, floor 0.3, tracker RMSE/L with L=10."
+}

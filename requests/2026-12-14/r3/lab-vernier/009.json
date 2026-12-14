@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-14/r3/lab-vernier/009",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Round 3 pre-registered: B-C at sep 2.5 horizontal, C moving +0.3 along y, T 30 (repeat of r1/011 with different geometry). Falsifier: full-run RMSE/L > 0.03, charge-mass model.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.5,
+          3.0
+        ],
+        "vel": [
+          0,
+          0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.0,
+          3.0
+        ],
+        "vel": [
+          0,
+          0.3
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

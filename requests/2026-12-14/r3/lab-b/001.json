@@ -1,0 +1,28 @@
+{
+  "request_id": "2026-12-14/r3/lab-b/001",
+  "lab": "lab-b",
+  "account": "review",
+  "purpose": "P-0049 edge: ONE particle (species A) at rest-ish, T10. Inside the claim domain (max_particles 2, no pair so r_range vacuous) but predict() raises ValueError for len(particles) != 2. Tests whether the claim refuses in-domain single-particle setups, which the exam (1 to 8 particles) can contain.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          5.0
+        ],
+        "vel": [
+          0.7,
+          0.3
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ],
+  "cites_paper": "P-0049"
+}

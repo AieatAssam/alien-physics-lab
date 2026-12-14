@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-14/r3/lab-b/002",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Core-exponent discrimination, third A-B graze (offset 2.0 in y, speed 1.0 each, T3). Pre-registered before the result: predicted RMS separation between core p=0.40 and p=0.50 is 0.0205 (min sep 0.66 at p=0.45). Tests whether a single core exponent near p=0.45 explains both earlier grazes (r1/001 best p=0.40, r2/001 best p=0.50, joint best p=0.45).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          5.0
+        ],
+        "vel": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          7.0
+        ],
+        "vel": [
+          -1.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

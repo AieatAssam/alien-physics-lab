@@ -1,0 +1,59 @@
+{
+  "request_id": "2026-12-14/r3/lab-c/003",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Four mixed particles (A, B, C, B), pair separations 3 to 5, moving 0.4, T20. Mixed-species crowd of four with repulsive A-C and B-C pairs and attractive A-B and B-B pairs. Falsifier: F_exp full RMSE/L above 0.012 over t<=20.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.4,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.4
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.4
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.5,
+          5.5
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      }
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

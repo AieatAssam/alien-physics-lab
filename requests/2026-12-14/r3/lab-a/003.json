@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-14/r3/lab-a/003",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "B-C pair, moving, r0 4.0, opposite tangential 0.3, T30, repeat 1 of 2. B-C is the one species pair with no moving test by lab-a; the pair law predicts B-C repulsion (q_B q_C < 0), no collapse (screened min sep 4.0). Pre-registered: RMSE/L <= 0.02 at T30 in both repeats = B-C law holds moving; both above 0.03 = fails.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}
