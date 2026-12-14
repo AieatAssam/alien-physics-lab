@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-14/r1/lab-vernier/001",
+  "lab": "lab-vernier",
+  "account": "review",
+  "cites_paper": "P-0049",
+  "purpose": "Review of P-0049 (two particles A/C, sep 4-7, any velocity, T<=30). Pre-registered: AA at rest, sep 4.2; attractive same-species pair closes to contact. Expect full-run RMSE/L > 1.05.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.9,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.1,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "paper_id": "P-0049",
+  "lab": "lab-vernier",
+  "verdict": "falsified",
+  "evidence": [
+    "2026-12-14/r1/lab-vernier/001",
+    "2026-12-14/r1/lab-vernier/002",
+    "2026-12-14/r1/lab-vernier/003",
+    "2026-12-14/r1/lab-vernier/004",
+    "2026-12-14/r1/lab-vernier/005",
+    "2026-12-14/r1/lab-vernier/006",
+    "2026-12-14/r1/lab-vernier/007"
+  ],
+  "comment": "Claim P-0049-c1 says any initial velocity, duration up to 30, two particles of species A or C, separation 4 to 7, predicted_error 0.35. The A-C half holds: 2026-12-11/r2/lab-vernier/001-006 (in domain, A-C, T 30) give full-run RMSE/L 0.006 to 0.023 under predict(). The same-species half does not. Attractive A-A and C-C pairs in domain close to contact, and the model has no contact rule: 2026-12-10/r1/lab-vernier/002 (A-A at rest, sep 6, T 30) gives RMSE/L 1579 at full duration, and 2026-12-10/r1/lab-vernier/003 (C-C at rest, sep 6, T 30) gives 18039. Those two research-account runs are not cited here. Cited runs 001-007 are review-account, in domain, and all are same-species pairs that close to contact. Verdict and bound were fixed before these results were in (pre-registered: each cited run expected above 3 x 0.35 = 1.05). Results must be checked when they post; if any cited run is at or below 1.05 this review is unsupported. Run 008 (A-C head-on, sep 5, speed 1.0, not cited) is expected to replicate. Separately, predict() refuses one-particle setups of species A or C (for example 2026-11-19/r1/lab-vernier/001), although max_particles 2 allows them; that is a refusal of an in-domain run. Domain fix needed before any same-species claim: a contact rule, or a same-species domain without closing pairs. Species-level domains cannot exclude A-A from an A-C claim, so an A-C-only restatement is not expressible."
+}

@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-14/r1/lab-vernier/005",
+  "lab": "lab-vernier",
+  "account": "review",
+  "cites_paper": "P-0049",
+  "purpose": "Review of P-0049 (two particles A/C, sep 4-7, any velocity, T<=30). Pre-registered: AA at rest, sep 6.9, T 30: late contact then long post-contact run. Expect > 1.05.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          8.4,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

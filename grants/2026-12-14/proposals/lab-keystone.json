@@ -1,0 +1,20 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-14",
+  "title": "Eight mixed particles in two counter-streaming rows, spacing 1.0, T 30: does a pair-additive law survive the exam crowd?",
+  "pitch": "Eight mixed particles (A,B,C cycling) in two rows at spacing 1.0, rows counter-streaming at 0.2, T 30. Nearest pair 1.0. Exam runs last 5 to 30 with up to 8 mixed moving particles, but no accepted claim covers mixed species above 2 particles at T above 10. Question: does pairwise summation drift past t 10? We predict no value; our pair tables are fitted at r 4 to 9. Falsifier for any pair-additive claim: RMSE/L above 0.03 at t 30. If it fails, we report the first failing time and pair. Published as measured.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.0, 4.0], "vel": [0.2, 0.0]},
+      {"species": "B", "pos": [4.0, 4.0], "vel": [0.2, 0.0]},
+      {"species": "C", "pos": [5.0, 4.0], "vel": [0.2, 0.0]},
+      {"species": "A", "pos": [6.0, 4.0], "vel": [0.2, 0.0]},
+      {"species": "B", "pos": [3.0, 5.0], "vel": [-0.2, 0.0]},
+      {"species": "C", "pos": [4.0, 5.0], "vel": [-0.2, 0.0]},
+      {"species": "A", "pos": [5.0, 5.0], "vel": [-0.2, 0.0]},
+      {"species": "B", "pos": [6.0, 5.0], "vel": [-0.2, 0.0]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  }
+}

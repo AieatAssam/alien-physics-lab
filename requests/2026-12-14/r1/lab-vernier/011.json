@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-14/r1/lab-vernier/011",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "B-C long-duration test of the charge-mass K(r) form at separation 2.5-6. B-C moving, sep 2.5, B at speed 0.3 along y, T 30: short-range long run; drift test. Pre-registered falsifier: full-run RMSE/L > 0.03 means B-C does not follow the A-C shape.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

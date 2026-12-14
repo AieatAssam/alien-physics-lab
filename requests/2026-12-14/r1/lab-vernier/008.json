@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-14/r1/lab-vernier/008",
+  "lab": "lab-vernier",
+  "account": "review",
+  "cites_paper": "P-0049",
+  "purpose": "Review of P-0049 (two particles A/C, sep 4-7, any velocity, T<=30). Pre-registered: A-C head-on at speed 1.0 each from sep 5, repulsive. NOT CITED; expected to replicate (<= 0.02 to T 30).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          7.0
+        ],
+        "vel": [
+          0.0,
+          -1.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-14",
+  "title": "Three-body pair-sum test at 2.5 spacing: A, C and B moving, T 10",
+  "pitch": "Tests whether pairwise additivity holds for a moving three-particle crowd at 2.5 spacing, away from contact. Two pairs are validated in motion: A-C (unified K(r), 1.5-7, T up to 30, RMSE/L 0.005-0.046, 2026-12-13 out-of-sample) and B-C (power fit, separation 1.5-3.5, T 5). The A-B pair at separation 5.0 is the unvalidated one and is kept at the largest distance. Prediction: sum of the pair terms, A-B from the same charge-mass form. Falsifier: RMSE/L above 0.02 at t <= 3 means pairwise additivity fails at 2.5 spacing, not only at contact. Earlier crowd failures were at spacing about 1.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.0, 5.0], "vel": [0.0, 0.2]},
+      {"species": "C", "pos": [4.5, 5.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [7.0, 5.0], "vel": [0.0, -0.2]}
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.005
+  }
+}

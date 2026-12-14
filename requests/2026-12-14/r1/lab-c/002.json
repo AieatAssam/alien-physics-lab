@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-14/r1/lab-c/002",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "A-C from rest at r 1.0, (4.5,7)/(5.5,7), T1.0. Tests the short-range law for A-C; 2026-12-13 r3/005 (A-C at r 2.0) was 0.0152 full and 0.002 to 0.007 pre-t 1.4. Falsifier: full RMSE/L vs P-0036 above 0.012 over t <= 1.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.5,
+          7.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.5,
+          7.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

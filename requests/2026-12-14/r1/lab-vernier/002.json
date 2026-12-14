@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-14/r1/lab-vernier/002",
+  "lab": "lab-vernier",
+  "account": "review",
+  "cites_paper": "P-0049",
+  "purpose": "Review of P-0049 (two particles A/C, sep 4-7, any velocity, T<=30). Pre-registered: CC at rest, sep 4.5; closes to contact. Expect > 1.05.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          2.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-14/r1/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "B-C from rest at r 1.0 at a new position (6,3)/(7,3), T1.0. Replicates 2026-12-13 r3/006 (B-C r 1.0, which missed P-0036 by 0.014 at t 0.5) away from its first location. Falsifier: full RMSE/L vs P-0036 above 0.012 over t <= 1.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.0,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

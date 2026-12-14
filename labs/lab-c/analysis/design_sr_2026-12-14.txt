@@ -1,0 +1,4 @@
+r001 B-C r1 at 6/7: pos min 3.000 max 9.219; sep min 1.000, sep at end [4.513]
+r002 A-C r1 at 4.5/5.5: pos min 3.006 max 9.057; sep min 1.000, sep at end [6.051]
+r003 B-C r2 at 3/5: pos min 2.560 max 5.754; sep min 2.000, sep at end [3.194]
+grant 4-particle: pos min 1.986 max 7.755; sep min 1.000, sep at end [4.579, 4.977, 5.892, 7.296, 5.197, 3.95]

@@ -1,0 +1,14 @@
+{
+  "lab": "lab-b",
+  "date": "2026-12-14",
+  "title": "Clean grazing A-B pass, offset 2.5, speed 1.0, T 3: which short-range core form holds",
+  "pitch": "Our 12-13 impact pairs (r3/001, r3/002) nearly collide (min separation 0.04 and 0.08) and miss flat-K by RMSE/L 0.03, so flat-K's falsifier is met for both. This run uses offset 2.5 so the pair crosses the r 1 to 2.5 band with minimum separation above 0.8 and no contact. Predicted separation at t=2.0: flat-K 1.06, sqrt core 1.39, 1.5x core 1.64. Variants differ by RMSE/L 0.07 to 0.10 over t<=3. Flat-K falsified if RMSE/L > 0.02 over t<=3. Pass: a core-form fit from one clean trajectory.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.0, 5.0], "vel": [1.0, 0.0]},
+      {"species": "B", "pos": [5.0, 7.5], "vel": [-1.0, 0.0]}
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  }
+}
