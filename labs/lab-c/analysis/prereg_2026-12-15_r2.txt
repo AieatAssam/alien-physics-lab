@@ -1,0 +1,9 @@
+Pre-registration for 2026-12-15 r2 001 (A-C at rest, r 3.0, T 30) and 002 (B-C at rest, r 3.0, T 30).
+Written before scoring. Falsifier (unchanged): F_exp full RMSE/L above 0.012 => fail.
+Predictions:
+- 001 (A-C): F_exp full in [0.005, 0.030]; F_one full in [0.005, 0.030]. Expect late drift (t>=10) larger than at r 4.5 (which held to T30).
+- 002 (B-C): F_exp full <= 0.012 (expected pass; B-C at r 4+ held to T30 in earlier runs).
+Reading rules (pre-registered):
+- If 001 fails and 002 passes: H-AC-separation (A-C specific, r-dependent drift below 3.5).
+- If both fail with similar error: pairwise T-dependent term, not species-specific.
+- If both pass: the 2026-12-14 r3 001 drift at r 3.39 is not reproduced at r 3.0; treat as noise or init-specific.

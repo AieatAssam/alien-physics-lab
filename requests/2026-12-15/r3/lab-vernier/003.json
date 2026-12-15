@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-15/r3/lab-vernier/003",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "3-body A,B,C triangle side 3.5, moving at 0.3 (A +x, B +y, C -x-y), T 5. Motion test at separation >= 3.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.25,
+          3.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.75,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          6.031088913245535
+        ],
+        "vel": [
+          -0.3,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.0025
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

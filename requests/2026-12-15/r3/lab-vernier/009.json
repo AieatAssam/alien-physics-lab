@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-15/r3/lab-vernier/009",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "A-B pair at rest, sep 1.0 horizontal, T 1.5. Probes the close-range core (contact-adjacent).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.5,
+    "sample_dt": 0.00075
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

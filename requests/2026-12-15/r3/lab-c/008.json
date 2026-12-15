@@ -1,0 +1,103 @@
+{
+  "request_id": "2026-12-15/r3/lab-c/008",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Eight mixed particles on a 3x3 grid minus one (spacing 3.0), speeds 0.2, T 30, dt 0.015. Exam-size crowd at spacing 3 for the full run.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2,
+          2
+        ],
+        "vel": [
+          0.2,
+          0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5,
+          2
+        ],
+        "vel": [
+          -0.2,
+          0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8,
+          2
+        ],
+        "vel": [
+          0,
+          0.2
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          2,
+          5
+        ],
+        "vel": [
+          0,
+          -0.2
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5,
+          5
+        ],
+        "vel": [
+          0.2,
+          0.2
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8,
+          5
+        ],
+        "vel": [
+          -0.2,
+          -0.2
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          2,
+          8
+        ],
+        "vel": [
+          0.2,
+          -0.2
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5,
+          8
+        ],
+        "vel": [
+          -0.2,
+          0.2
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

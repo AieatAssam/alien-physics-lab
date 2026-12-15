@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-15/r3/lab-a/007",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "B-B pair, r0 8.5 or 8.0. REST r0 8.5 rep3 (third replicate of 2026-12-12 r3 001/002 setup). Census+tracker, T20, dt 0.02. Repeats of identical setups test whether an encounter outcome is reproducible: agree to tracker noise (~0.1 mean pair diff) over the run = deterministic; split after the closest approach = not reproducible. Census checks species changes.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.0
+        ]
+      }
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

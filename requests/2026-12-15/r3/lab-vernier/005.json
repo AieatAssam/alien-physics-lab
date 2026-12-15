@@ -1,0 +1,59 @@
+{
+  "request_id": "2026-12-15/r3/lab-vernier/005",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "4-body mixed square side 3.5, radial expansion speed 0.3 about the centre, T 5. Motion test at 4 bodies.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.25,
+          3.25
+        ],
+        "vel": [
+          -0.21428571428571425,
+          -0.21428571428571425
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.75,
+          3.25
+        ],
+        "vel": [
+          0.21428571428571425,
+          -0.21428571428571425
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.75,
+          6.75
+        ],
+        "vel": [
+          0.21428571428571425,
+          0.21428571428571425
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.25,
+          6.75
+        ],
+        "vel": [
+          -0.21428571428571425,
+          0.21428571428571425
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.0025
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

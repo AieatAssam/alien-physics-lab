@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-15/r3/lab-a/005",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "B-B pair, r0 8.5 or 8.0. S3 v0.15 (K-law pericentre ~0.3) rep1. Census+tracker, T20, dt 0.02. Repeats of identical setups test whether an encounter outcome is reproducible: agree to tracker noise (~0.1 mean pair diff) over the run = deterministic; split after the closest approach = not reproducible. Census checks species changes.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.15
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.15
+        ]
+      }
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

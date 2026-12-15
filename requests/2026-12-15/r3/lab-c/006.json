@@ -1,0 +1,103 @@
+{
+  "request_id": "2026-12-15/r3/lab-c/006",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Eight mixed particles in two rows of four at spacing 1.2, rows moving 0.3 toward each other, T 30, dt 0.015. Exam-like tight crowd; pre-registered falsifier on t<=1 only (contact-limited full run).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          4.5
+        ],
+        "vel": [
+          0,
+          0.3
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.2,
+          4.5
+        ],
+        "vel": [
+          0,
+          0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.4,
+          4.5
+        ],
+        "vel": [
+          0,
+          0.3
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.6,
+          4.5
+        ],
+        "vel": [
+          0,
+          0.3
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.0,
+          5.7
+        ],
+        "vel": [
+          0,
+          -0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.2,
+          5.7
+        ],
+        "vel": [
+          0,
+          -0.3
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.4,
+          5.7
+        ],
+        "vel": [
+          0,
+          -0.3
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.6,
+          5.7
+        ],
+        "vel": [
+          0,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

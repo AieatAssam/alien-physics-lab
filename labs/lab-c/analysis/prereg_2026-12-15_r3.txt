@@ -1,0 +1,15 @@
+Pre-registration, lab-c 2026-12-15 round 3 (requests 001-011, research account, cost 32.36; day total with round 2 is 36.76 of 40).
+Predictions are in prereg_2026-12-15_r3.json (computed from the P-0036 K table with F_exp and F_one before filing).
+
+Reading rules, fixed before any result arrives:
+- 001-004 (attractive pairs at r 2.5, T 6, dt 0.005): measured first time the pair separation falls below 0.5 (from a fit or from the tracker).
+  If |t_meas - t_F_one| < |t_meas - t_F_exp|, F_one is favoured for attractive pairs (no s(r) on attractive pairs). Otherwise F_exp.
+  Predicted first-contact times: AA 0.85 (F_one) / 0.90 (F_exp); CC 1.105 / 1.165; AB 1.10 / 1.16; BB 1.445 / 1.525.
+  Falsifier for the pre-contact law: RMSE/L over t <= 0.8 above 0.012 on any of 001-004.
+- 005 (8 mixed, spacing 2.5, speeds 0.1, T 10): falsifier is RMSE/L over t <= 0.8 (pre-contact) above 0.012. Full run is reported but contact-limited.
+- 006 (8 mixed tight cluster, spacing 1.2): falsifier is RMSE/L over t <= 0.25 above 0.012. Full run contact-limited.
+- 007 (3 mixed, spacing 3.0): falsifier RMSE/L over t <= 1.0 above 0.012. Full run reported.
+- 008 (8 mixed grid, spacing 3.0, speeds 0.2): falsifier RMSE/L over t <= 1.0 above 0.012.
+- 009 and 010 (5 particles): falsifier RMSE/L over t <= 1.0 above 0.012 (009) and full-run F_one RMSE/L above 0.012 for 010 (at rest, no predicted early contact between pairs closer than 2, so a full-run failure is informative).
+- Any run that the model cannot integrate (none expected) is recorded as a failed replication under the review rule.
+- 011 (4 mixed, spacing about 4, speeds 0.2, T 30, dt 0.015): falsifier RMSE/L over t <= 1.0 above 0.012. Full run reported.

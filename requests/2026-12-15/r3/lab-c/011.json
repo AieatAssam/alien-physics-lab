@@ -1,0 +1,59 @@
+{
+  "request_id": "2026-12-15/r3/lab-c/011",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Four mixed particles A, B, A, C, spacing about 4, speeds 0.2, T 30, dt 0.015. Four-particle mixed crowd at moderate spacing, long run; spends the remaining round budget.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2,
+          3
+        ],
+        "vel": [
+          0.2,
+          0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6,
+          3
+        ],
+        "vel": [
+          -0.2,
+          0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4,
+          7
+        ],
+        "vel": [
+          0,
+          -0.2
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          8,
+          7
+        ],
+        "vel": [
+          -0.1,
+          -0.1
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

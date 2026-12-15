@@ -1,0 +1,16 @@
+== 2026-12-15/r2/lab-c/001 species=AC T=30.0 cost=2.2 events=0 samples=2000
+   A0-C1: init=3.081 min=2.872 at t=0.18; no contact (<0.5); end=3.16
+   F_exp  RMSE/L full=0.0285  t<=1=0.0054
+   F_inv2 RMSE/L full=0.0278  t<=1=0.0054
+   F_one  RMSE/L full=0.0144  t<=1=0.0053
+   best flat multiplier on P-0036 K: s=1.00 RMSE/L=0.0144
+   t~3.0: F_exp=0.0044 F_inv2=0.0044 F_one=0.0054
+
+== 2026-12-15/r2/lab-c/002 species=BC T=30.0 cost=2.2 events=0 samples=2000
+   B0-C1: init=3.005 min=2.857 at t=0.07; no contact (<0.5); end=2.97
+   F_exp  RMSE/L full=0.0198  t<=1=0.0051
+   F_inv2 RMSE/L full=0.0197  t<=1=0.0051
+   F_one  RMSE/L full=0.0107  t<=1=0.0051
+   best flat multiplier on P-0036 K: s=1.00 RMSE/L=0.0107
+   t~3.0: F_exp=0.0068 F_inv2=0.0066 F_one=0.0047
+

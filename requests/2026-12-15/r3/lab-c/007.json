@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-15/r3/lab-c/007",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Three mixed particles A, B, C at spacing 3.0, speeds 0.3, T 30, dt 0.015. Three-particle law (crowd-v2-3 test) with contact expected for the A-B pair.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.5,
+          2.5
+        ],
+        "vel": [
+          0.3,
+          0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.5,
+          2.5
+        ],
+        "vel": [
+          0,
+          0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.5,
+          5.5
+        ],
+        "vel": [
+          0,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

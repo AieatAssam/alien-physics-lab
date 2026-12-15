@@ -1,0 +1,103 @@
+{
+  "request_id": "2026-12-15/r3/lab-vernier/006",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "8-body mixed 3x3 grid minus centre at spacing 4.0 (min pair 4.0), radial speed 0.15, T 5. Tests pair-sum at 8 bodies, moving, separations >= 4.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.0,
+          1.0
+        ],
+        "vel": [
+          -0.10606601717798211,
+          -0.10606601717798211
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.0,
+          5.0
+        ],
+        "vel": [
+          -0.15,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          1.0,
+          9.0
+        ],
+        "vel": [
+          -0.10606601717798211,
+          0.10606601717798211
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          1.0
+        ],
+        "vel": [
+          0.0,
+          -0.15
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          9.0
+        ],
+        "vel": [
+          0.0,
+          0.15
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          9.0,
+          1.0
+        ],
+        "vel": [
+          0.10606601717798211,
+          -0.10606601717798211
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          9.0,
+          5.0
+        ],
+        "vel": [
+          0.15,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.0,
+          9.0
+        ],
+        "vel": [
+          0.10606601717798211,
+          0.10606601717798211
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.0025
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

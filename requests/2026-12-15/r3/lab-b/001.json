@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-15/r3/lab-b/001",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Bound A-A orbit, r0 7, tangential 0.6 each way, predicted pericentre 2.81 (flat K, no core). Tests whether the P-0037 K table holds over a long bound orbit when the pair never enters the core (min sep >= 2.5). Pre-registered: RMSE/L <= 0.01 to T30.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.6
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          8.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.6
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

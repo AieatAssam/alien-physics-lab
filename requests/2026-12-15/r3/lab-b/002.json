@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-15/r3/lab-b/002",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Bound B-B orbit, r0 8, tangential 0.3 each way, predicted pericentre 2.98 (flat K). Species test of the same long-orbit question for B. Pre-registered: RMSE/L <= 0.01 to T30.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}
