@@ -1,0 +1,25 @@
+{
+  "written": "2026-12-15, before any result of 2026-12-15/r1/lab-b/001-005",
+  "law": "lab-b pair sum: P-0037 K table flat outside [2.5, 9], K(r)=K(2.5)(r/2.5)^p for r<2.5, specular walls, no contact rule",
+  "001_CC_graze_T3": {
+    "design_scan_rms_p040_vs_p050": 0.0201,
+    "criterion_species_universal": "best p in [0.40, 0.50] and RMSE/L(p0.45) <= 0.010 on C-C; if C-C needs p outside [0.35, 0.55], the core is species-dependent and the pooled A-B claim is restricted to A-B"
+  },
+  "002_AA_graze_T3_deep": {
+    "design_scan_rms_p040_vs_p050": 0.0354,
+    "min_sep_predicted_law": 0.38,
+    "criterion": "best p in [0.35, 0.55]; flat (p=0) RMSE/L >= 0.05 would confirm the core is needed"
+  },
+  "003_AB_graze_T3_deep": {
+    "design_scan_rms_p040_vs_p050": 0.0336,
+    "min_sep_predicted_law": 0.35,
+    "criterion": "best p in [0.35, 0.55]; RMSE/L <= 0.02 at p in [0.40, 0.50]"
+  },
+  "004_crowd8_T10": {
+    "prediction": "RMSE/L <= 0.01 for t <= 2, then growing; pair sum holds pre-contact only. Falsified if RMSE/L <= 0.01 over full T10 with min sep above 0.5 (would show the pair sum is right for crowds)",
+    "note": "a bound 8-body crowd with spacing 1.5 is expected to approach within 1; fail is the expected outcome"
+  },
+  "005_crowd8_T30": {
+    "prediction": "RMSE/L > 0.05 by t = 15: the pair sum without a contact rule does not hold over exam length for a bound crowd"
+  }
+}

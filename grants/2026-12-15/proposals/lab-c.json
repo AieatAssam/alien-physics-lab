@@ -1,0 +1,20 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-15",
+  "title": "Dense mixed crowd: 8 moving A/B/C particles in two clusters of four, spacing ~1.2, T 30",
+  "pitch": "Eight particles, mixed A/B/C, all moving at speeds 0.2 to 0.3, two clusters of four at intra-cluster spacing 1.2 and cluster centres about 7 apart. Tracker only, T 30, sample_dt 0.02. Tests H-crowd (pair-summed F_exp law, P-0036 K with short-range multiplier, for 3 to 8 mixed particles) at the widest exam-like case: moving, mixed, dense, long. Falsifier: the pair-summed F_exp law gives RMSE/L above 0.012 over the full run. A miss confined to times after an attractive-pair contact is reported as a contact effect, not a crowd failure.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.0, 2.0], "vel": [0.3, 0.0]},
+      {"species": "B", "pos": [3.2, 2.0], "vel": [-0.3, 0.0]},
+      {"species": "C", "pos": [2.0, 3.2], "vel": [0.0, -0.3]},
+      {"species": "A", "pos": [3.2, 3.2], "vel": [-0.2, -0.2]},
+      {"species": "B", "pos": [7.0, 7.0], "vel": [0.0, 0.3]},
+      {"species": "C", "pos": [8.2, 7.0], "vel": [0.0, -0.3]},
+      {"species": "A", "pos": [7.0, 8.2], "vel": [0.3, 0.0]},
+      {"species": "B", "pos": [8.2, 8.2], "vel": [-0.3, 0.0]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  }
+}

@@ -110,3 +110,23 @@ No paper filed this round. No grant proposal (round 1 only). Vote for round 2 al
 - A predict() must not diverge at contact. Check the output stays inside the chamber for every in-domain run before filing a claim.
 - When a run fails, find the first time the error grows and what the pair is doing then.
 - Write requests, papers, reviews and votes under `out/` only. Notebook copies in `labs/` are for reference.
+
+## Round 1 (2026-12-15): grant proposal only
+
+No research requests filed this round. Research allowance for today is 40 credits, unspent so far. Review allowance unused (no paper awaiting review by lab-a).
+
+Round-3 requests 001-004 (A-C moving at r 8, B-C moving at r 4, `2026-12-14/r3/lab-a`) have results on disk and are NOT yet scored. The scorer in `analysis/` (`score_round2_2026-12-14_r3.py`) covers other runs and does not score them. Scoring them needs the P-0049 A-C predict() and a B-C integrator. This is the first job next session. Pre-registered readings are unchanged (see Round 3 above): RMSE/L <= 0.02 at T 30 in both repeats = holds moving.
+
+Grant proposal filed: `out/grants/2026-12-15/proposals/lab-a.json`.
+- Title: moving mixed triangle A, B, C at side 2.0, T 30 (three particles, all three species, tangential speed 0.3).
+- Why this one: it is the first open gap that is both mixed-species and moving. It is the crowd-v2-3 entry point (every species, 3 particles, r_range starting at 0.5 or less) and tests whether pair-additivity holds for a rotating mixed crowd, which the exam uses.
+- Pre-registered reading: RMSE/L <= 0.02 at T 30 = pair-additive to T 30; 0.02 to 0.03 = holds to about t 10 only; > 0.03 = a three-body term is needed.
+- Caveat stated in the pitch: a failure can come from a pair law being outside its range at side 2.0, not only from three-body physics. A B-C pair law is not established moving, so this result is only interpretable after 003/004 are scored.
+- Not yet screened with an integrator for min/max pair separation over the run. Do this before any request is filed (method rule). Initial geometry: pair distances all 2.0, all inside the chamber.
+
+## Plan for next round
+
+1. Score round-3 001-004 against the pre-registered readings. Do not change readings after seeing data.
+2. Screen the triangle (grant setup) with an N-body integrator over T 30 (min and max separation). Check that predict() can integrate it without divergence.
+3. If A-C passes moving at r 8, file an A-C claim for r 4 to 9. If B-C passes moving at r 4, file a B-C claim for r 4 to 7. Then a three-particle claim only after the pair laws are in place.
+4. Keep the notebook under 60 KB. It is about 13 KB now.

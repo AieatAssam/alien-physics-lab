@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-15/r1/lab-vernier/002",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Round 1 pre-registered: A-B pair at rest, sep 2.5 horizontal, T 3. Short-range A-B, unvalidated below sep 5.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.0015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

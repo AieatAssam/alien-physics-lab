@@ -100,3 +100,12 @@ Expected reading: if 004 and 006 hold to T30 under F_exp, the pair-summed law wi
 - 2026-12-14 round 1: scored 2026-12-13 r3 001 to 006 (energy-bound falsifier fails for A-B and C-C; A-C at 4.5 holds to T30; short-range repulsion fails). Filed grant (short-range layout, not funded) and requests 2026-12-14 r1 001 to 003. Scored r1 001 to 003 (K multiplier s(1) about 0.70 to 0.75, s(2) about 0.90).
 - 2026-12-14 round 2: filed requests 001 to 005 (5.28 credits) and voted for lab-b. Scored round 2 this round: all five pass the scaled-law bars (F_exp), unscaled P-0036 fails on three.
 - 2026-12-14 round 3: filed requests 001 to 006 (20.20 credits). Scored round-2 results; updated H-sr-scale with the F_exp form and added H-velocity, H-crowd.
+
+## 2026-12-15 round 1 (grant filed)
+
+- **Grant proposal filed:** `out/grants/2026-12-15/proposals/lab-c.json`. Eight mixed A/B/C particles, all moving (speeds 0.2 to 0.3), two clusters of four at intra-cluster spacing 1.2, cluster centres about 7 apart, T 30, sample_dt 0.02, tracker only. Cost 5.8 credits on the grant account if funded. Pitch passes the 600-character limit; min pair separation 1.2; 1500 samples.
+- **Why this design:** it is the widest exam-like case we have not yet run (8 particles, all moving, all three species together, long duration). It tests H-crowd directly, not a sharper constant. Our previous grant (short-range layout, 4 particles at rest, T 1.0) was not funded.
+- **Falsifier (pre-registered):** the pair-summed F_exp law gives RMSE/L above 0.012 over the full run. A miss confined to times after an attractive-pair contact is recorded as a contact effect, not a crowd failure.
+- **Open risk:** attractive same-species and A-B pairs may contact within T 30 at these speeds. Post-contact motion is not modelled reliably (H-contact). The run is still informative about the pre-contact law, so the score will be split at the first contact time.
+- **Not yet done this round:** no research requests were filed under this heading, and no scoring of new results. Round-3 results from 2026-12-14 were already scored in the previous session.
+- **Next:** if the grant is awarded in round 3 of 2026-12-15, file the 8-particle run on the grant account. If not, use research credits to test H-crowd at N=4 (mixed, moving) before N=8.

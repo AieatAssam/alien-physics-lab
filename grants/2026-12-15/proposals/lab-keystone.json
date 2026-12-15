@@ -1,0 +1,20 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-15",
+  "title": "Eight mixed A/B/C particles at rest, spacing 2.4 to 2.5, T 20: does pair additivity hold in a crowd?",
+  "pitch": "Eight particles, species A B C A / B C A B, at rest on two rows (y 3.5 and 6.0, x 2.0 to 9.2 step 2.4). Minimum separation 2.4, so no close encounters. T 20, dt 0.05. Our pair-sum predictor (mass-aware, clamped K) is pre-registered before results. Falsifier: RMSE/L > 0.02 by t 5 means the crowd fails at non-closing spacing, so pair additivity or a three-body term is wrong. Pass to T 20 means mixed crowds work at spacing >= 2.4, which tests the crowd claim beyond the close-spacing failures in 2026-12-14 r2 007 to 010.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.0, 3.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [4.4, 3.5], "vel": [0.0, 0.0]},
+      {"species": "C", "pos": [6.8, 3.5], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [9.2, 3.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [2.0, 6.0], "vel": [0.0, 0.0]},
+      {"species": "C", "pos": [4.4, 6.0], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [6.8, 6.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [9.2, 6.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.05
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-15/r1/lab-b/002",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "A-A graze, offset 2.0, speed 1.0, T3: deep approach (min sep ~0.4) to probe the core exponent.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          5.0
+        ],
+        "vel": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          7.0
+        ],
+        "vel": [
+          -1.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

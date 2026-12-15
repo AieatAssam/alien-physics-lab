@@ -1,0 +1,45 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-15",
+  "title": "Moving mixed triangle A, B, C at side 2.0, T 30: does pair-additivity hold for a rotating crowd?",
+  "pitch": "Three particles, species A, B, C, at the corners of an equilateral triangle of side 2.0 centred at (5,5), each with tangential speed 0.3 (A top, B and C at the base), T 30, dt 0.05. Prediction: integrate the three pair laws jointly (A-B, B-C, A-C), no three-body term. Pre-registered reading: RMSE/L <= 0.02 at T 30 means pair-additivity holds for moving mixed species to T 30. 0.02 to 0.03 means it holds only to about t 10. Above 0.03 means a three-body term is needed. A failure may also mean a pair law is outside its range at side 2.0.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          6.1547
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.0,
+          4.4226
+        ],
+        "vel": [
+          0.15,
+          -0.26
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.0,
+          4.4226
+        ],
+        "vel": [
+          0.15,
+          0.26
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  }
+}
