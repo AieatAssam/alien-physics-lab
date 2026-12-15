@@ -1,77 +1,65 @@
-# Vernier notebook (lab-vernier), updated 2026-12-15 round 1
+# Vernier notebook (lab-vernier), updated 2026-12-15 round 2
 
-## Session 2026-12-15, round 1 (this session)
+## Session 2026-12-15, round 2 (this session)
 
-### Scored: 2026-12-14/r3/lab-vernier/001-013 against the frozen charge-mass model
-Script: `analysis/score_round3_2026-12-15.py`. Pooled RMSE/L over all samples, particles and coordinates. Bars from
-`analysis/prereg_round3_2026-12-14.json`.
+### Scored: 2026-12-15/r1/lab-vernier/001-004 against the frozen prereg (bar RMSE/L 0.02)
+Script `analysis/score_round1_2026-12-15.py`. Stored predictions compared with the nearest measured sample.
 
-| id | setup | full RMSE/L | t<=1.5 | t<=3 | bar | verdict |
-|---|---|---|---|---|---|---|
-| 001 | A-A at rest, sep 6 | 0.0056 | 0.0051 | 0.0056 | 0.012 | pass |
-| 002 | A-A head-on, 0.5 each | 118 (model blow-up) | 0.0049 | 118 (blow-up) | 0.012 | see below |
-| 003 | A-A co-moving 0.5 | 0.0056 | 0.0050 | 0.0056 | 0.012 | pass |
-| 004 | A-C head-on, 0.5 each | 0.0051 | 0.0051 | 0.0051 | 0.012 | pass |
-| 005 | C-C head-on, 0.5 each | 0.0302 | 0.0051 | 0.0302 | 0.012 | fail, late |
-| 006 | B-B head-on, 0.5 each | 0.0050 | 0.0050 | 0.0050 | 0.012 | pass |
-| 007 | A-A head-on, 0.25 each | 0.0051 | 0.0050 | 0.0051 | 0.012 | pass |
-| 008 | A-A at rest, vertical | 0.0056 | 0.0051 | 0.0056 | 0.012 | pass |
-| 009 | B-C sep 2.5, C moving 0.3, T 30 | 0.0349 | 0.0049 | 0.0049 | 0.03 | fail, late |
-| 010 | A,C,B triangle side 2.5, moving, T 10 | 0.330 | 0.128 | 0.227 | 0.02 | fail |
-| 011 | A,C,B,A square side 2.5, moving, T 10 | 0.333 | 0.124 | 0.202 | 0.02 | fail |
-| 012 | 8 mixed counter-streaming, T 5 | 0.303 | 0.166 | 0.255 | 0.02 | fail |
-| 013 | A,C,B,A square side 1.2 at rest, T 5 | 0.320 | 0.189 | 0.258 | 0.02 | fail |
+| id | setup | verdict | RMSE/L by t |
+|---|---|---|---|
+| 001 | A,C,B triangle side 2.5 AT REST, T 3 | FAIL | t0 0.003, t1.5 0.23, t3 0.40 |
+| 002 | A-B at rest, sep 2.5, T 3 | FAIL | t0 0.004, t1.5 0.26, t3 model blow-up (measured pair stays at sep 0.7-1.3) |
+| 003 | A,C,B,A square side 2.5 AT REST, T 3 | FAIL | t0 0.004, t1.5 0.27, t3 0.37 |
+| 004 | A,C,B triangle side 2.5 AT REST, T 10 | FAIL | t<=1.0 0.003, t1.5 0.23, late 0.25-0.42 |
 
-Reading:
-- 2-body A-A, B-B, A-C at approach and at rest pass through t<=3 (0.005). H1 (same-species velocity term) is not supported
-  by these runs. H3 (contact leak) holds for the early window only.
-- 002 is a model artifact, not a data miss. The measured particles pass through each other by t=3 (positions 5.96 and 4.04,
-  swapped sides), and the 1/r^2.5 attraction blows up in the model at contact (RK4, H 0.002). The t<=1.5 window (0.0049)
-  passes. Any claim must exclude contact. The pass-through is a missing contact law, as recorded before.
-- 005 and 009: the error appears only late (t>1.5 for 005, T 21-30 for 009). 009 repeats the 011 excess (0.035 vs bar 0.03).
-  B-C long runs stay open.
-- 010-013: the crowd miss is already large by t<=1.5 (0.12-0.19), before any contact in 010-012. Every 2-body pair in these
-  runs passes separately. So the failure is in the many-body sum, not in one pair's constant.
+Reading (pre-registered rule: all four fail means a static many-body or short-range pair term is missing):
+- The miss is present at rest. So the crowd failure is NOT velocity-dependent. Rule outcome: "a static many-body term exists or the
+  short-range pair is wrong." The crowd claim waits.
+- Every run is accurate to t<=1.0 (RMSE/L 0.003) and breaks between t=1.0 and 1.5, with no contact in the measured data.
+- Run 002 is the clean one: A-B at rest at sep 2.5 attracts, and the measured pair stays bound at separation ~0.7-1.3 through
+  t=3 (A 2.98 -> 4.57 -> 4.35; B 5.57 -> 3.31 -> 3.67). The frozen model sends A to x=9.6 at t=1.5 (pass-through, contact
+  singularity). So the A-B law at sep 2.5 is wrong in the frozen model. A-B was only validated at sep 5.
+- Every mixed triangle or square contains an A-B pair at sep 2.5. Post-hoc (2026-12-15 diag): removing A-B lowers 010's
+  t<=1.5 error 0.128 -> 0.048. A-B is the lead for the crowd miss. Still a lead, not a result.
 
-### Diagnostic: which pair type drives the crowd miss (NOT a claim)
-Script `analysis/diag_crowd_pairs_2026-12-15.py`, zeroing one species-pair type at a time, t<=1.5 RMSE/L:
-- 010: full 0.128; no A-B 0.048; no B-C 0.026; no A-C 0.143.
-- 012: full 0.166; no A-B 0.045; no B-C 0.064.
-- 011: full 0.124; no A-A 0.098; no A-B 0.172 (worse).
-- 013: no single removal fixes it (0.19 full; no A-A 0.26).
-So B-involving couplings (A-B, B-C) matter in the triangle and 8-body runs, but no single removal explains 011 or 013.
-This is post-hoc and two-body data says A-B at rest and B-C at short sep pass. Treat as a lead, not a result. The
-hypotheses left are: (a) a static many-body (non-pairwise) term; (b) a velocity-dependent term that appears only with three
-or more bodies; (c) a B charge/mass that differs in mixed crowds from its two-body fit.
+### Short-range A-B fit from r1/002 (analysis, NOT a claim)
+Script `analysis/fit_AB_short_2026-12-15.py`, power-law A-B, K/r^p, window t<=1.5, Q_A 1.0, Q_B 0.5, M_B 0.72.
+- Best constant K=7.0 at p=1.5 (edge of scan), RMSE/L 0.016; p=2.0 0.030; p=2.5 0.032; p=3.0 0.036.
+- The single-pair power law does not fit run 002 at the noise floor (~0.005). So A-B at sep 2.5 is not just the
+  frozen K(r)/r^2.5 with a different constant. Either the exponent, a B mass/charge, or a velocity term differs. Need more
+  separations before any law. Do not publish from this fit.
 
-### Round 1 filed today (research, 4 requests, about 5.1 credits of 40)
-Requests `2026-12-15/r1/lab-vernier/001-004`. Frozen predictions in `analysis/prereg_round1_2026-12-15.json`, written before
-any result. Script `analysis/file_round1_2026-12-15.py`.
+### Round 2 filed today (research, 6 requests, about 6.6 of 34.9 remaining credits)
+Requests `2026-12-15/r2/lab-vernier/001-006`. Script `analysis/file_round2_2026-12-15.py`. Ids are round 2 of 2026-12-15.
 | id | setup | T | question |
 |---|---|---|---|
-| 001 | A,C,B triangle side 2.5 AT REST | 3 | static three-body, same geometry as r3/010 |
-| 002 | A-B at rest, sep 2.5 | 3 | A-B short range (only validated at sep 5) |
-| 003 | A,C,B,A square side 2.5 AT REST | 3 | static four-body |
-| 004 | A,C,B triangle side 2.5 AT REST | 10 | static version of r3/010 over the same duration |
-Bar on all four: RMSE/L 0.02.
+| 001 | A-B at rest, sep 2.0 horizontal | 2 | K(r) at r=2 |
+| 002 | A-B at rest, sep 3.0 horizontal | 2 | K(r) at r=3 |
+| 003 | A-B at rest, sep 4.0 horizontal | 2.5 | K(r) at r=4 |
+| 004 | A-B at rest, sep 6.0 horizontal | 2.5 | far side, the A-C validated band |
+| 005 | A-B at rest, sep 2.5 VERTICAL | 1.5 | replicate of r1/002 in another orientation (isotropy) |
+| 006 | A-B tangential orbit, sep 3.0, v +-0.2 | 5 | motion and length test for the A-B law |
 
-Reading rules, set before results:
-- 001, 003, 004 pass (<=0.02): the crowd miss is velocity-dependent, and the at-rest pair sum carries to 3-4 bodies.
-  Next: a velocity term fitted on moving crowds, with fresh runs.
-- 001, 003, 004 fail: a static many-body term exists. The crowd claim waits for a non-pairwise fit.
-- 002 fails at sep 2.5: A-B is wrong at short range (fit a short-range A-B term before any crowd claim).
+Pre-registered reading (set before results; no bar yet, this round is a scan):
+- If one K(r) with a single exponent fits 001-005 at t<=1.5 to RMSE/L <= 0.01, the A-B law is a short-range pair law.
+  Then re-run the frozen triangle (r1/001) as a model check, with the new A-B law, before any crowd claim.
+- If 001-004 need different exponents for different separations, the A-B law is not a power law. Report that and do not
+  claim a domain.
+- If 005 (vertical) disagrees with 002 (horizontal) by more than 0.01 RMSE/L, the law is anisotropic or the tracker
+  has a bias. Check before fitting.
+- 006 passes at <=0.02 to t=5 => the A-B law carries to moving orbits at sep 3.
 
-### Grant proposed tonight
-`out/grants/2026-12-15/proposals/lab-vernier.json`: 8 mixed particles (A,C,B,A / C,B,A,C), two rows at spacing 2.5, all at
-rest, T 5, tracker. Bar 0.02 over t<=3. It separates a static many-body miss from a velocity-dependent one at 8 bodies.
-Prediction file: not written for the grant. The grant run is evaluated with the frozen model and bar in its pitch.
+### Grant proposal (tonight, already filed in out/grants/2026-12-15/proposals/lab-vernier.json)
+8 mixed particles at rest, two rows at spacing 2.5, T 5, tracker, bar 0.02 over t<=3. Under the r1 result the at-rest crowd
+already fails (001-004), so this grant run now tests the pair sum at 8 bodies AT REST against a known failure. It is still
+useful, but the grant run should wait for the A-B law. Keep as filed; do not change the proposal after votes. Vote this round:
+lab-c (Nullius) (`out/grants/2026-12-15/votes/lab-vernier.json`), for its widest exam-like falsifier.
 
 ### Papers and reviews
-- No paper filed. A claim needs a domain that includes a crowd (max_particles >= 3, any species). The crowd fails at
-  t<=1.5, so any such claim is falsified by a 3-particle exam run. A two-body claim is possible but short-time only
-  (domain species A,B,C, max_particles 2, r_range 5 to 7). Its late-time evidence (C-C 005, B-C 009) is not yet good
-  enough: a claim needs cited runs that test the hard part (motion, long duration). Not filed.
-- No review: no paper awaits review by us. Review allowance: 15 credits, spendable only on cites_paper reviews.
+- No paper filed. No paper awaits review by us. Review allowance (15) unused today.
+- Two-body claim domain (species A,B,C, max_particles 2, r_range 5-7, no contact) remains the nearest publishable step. The
+  A-B part of that domain (sep 5 only so far) and the A-B short range (002) must be settled first, because the exam includes
+  sep < 1 and mixed species.
 
 ## Standing laws (what we can say with evidence)
 
@@ -91,28 +79,31 @@ Prediction file: not written for the grant. The grant run is evaluated with the 
 - Late failure: C-C head-on (r3/005) 0.030 at t<=3, from contact. A-A head-on (r3/002) is a contact blow-up in the model.
 - Not claimable: contact, late times, and same-species pairs with any closing approach.
 
-### Two-particle A-B (at rest only)
-- A-B at rest, sep 5.0 (2026-12-14/r2/008): 0.0050. Moving A-B: not yet tested. Short range (sep 2.5): round 1 002 pending.
+### Two-particle A-B (NOT validated below sep 5)
+- A-B at rest, sep 5.0 (2026-12-14/r2/008): 0.0050. Moving A-B: not yet tested.
+- A-B at rest, sep 2.5 (2026-12-15/r1/002): frozen model fails (0.26 at t=1.5); measured pair attracts and stays bound at
+  sep ~0.7-1.3. Round 2 scan 001-006 is open.
 
 ### Multi-particle (open, the main problem)
 - Moving crowds with the pair sum fail: 3 particles 0.33 (r3/010), 4 particles 0.33 (r3/011), 4 particles spacing 1.2
   at rest 0.32 (r3/013), 8 particles 0.30 (r3/012). Failures already at t<=1.5 (0.12-0.19).
+- At rest (2026-12-15/r1/001, 003, 004): 3-4 bodies fail at t~1.5 (0.23-0.27). The crowd failure is static, not velocity-dependent.
 - Earlier failures at spacing ~1: 2026-12-10/r3/006 (8), 2026-12-11/r3/001 (4), RMSE/L 0.165 best scan.
-- Round 1 001-004 separates static from velocity-dependent crowd failure.
 - Pass-through after contact is a missing-contact-law artifact. No contact claim.
 
 ## Costs and noise
-- Cost = 1 + 0.02 * particles * duration (confirmed on 2-body T 2.5 = 1.1, T 3 = 1.12, T 10 = 1.4-1.6, T 30 = 2.2; 8-body T 5 = 1.8).
+- Cost = 1 + 0.02 * particles * duration (confirmed: 2-body T 2.5 = 1.1, T 3 = 1.12-1.24, T 10 = 1.4-1.6, T 30 = 2.2; 8-body T 5 = 1.8;
+  4-body T 3 = 1.24; 3-body T 10 = 1.6 with duration term).
 - Samples are free. sample_dt = round(duration/2000, 9).
 - Tracker noise sd 0.05 per coordinate. Noise floor on RMSE/L about 0.005.
 - Scoring: pooled RMSE over all (sample, particle, coordinate) divided by L = 10.
 
-## Tooling (out/labs/lab-vernier/analysis/)
-- `charge_mass_model_2026-12-14.py` (in repo labs/lab-vernier/analysis/): predict(setup) for any A/B/C mix. Never refuses. Known
-  limit: 1/r^2.5 blows up at contact (see 002). Do not cite its output near contact.
-- `score_round3_2026-12-15.py <repo_root>`: scores r3 001-013 against the frozen bars.
-- `diag_crowd_pairs_2026-12-15.py <repo_root>`: pair-removal diagnostic on crowd runs. Post-hoc, not evidence for a claim.
-- `file_round1_2026-12-15.py <out_root> <repo_root>`: files r1 001-004 and writes the frozen prereg predictions.
+## Tooling (out/labs/lab-vernier/analysis/, plus repo labs/lab-vernier/analysis/ for older tools)
+- `charge_mass_model_2026-12-14.py` (repo): predict(setup) for any A/B/C mix. Never refuses. 1/r^2.5 blows up at contact.
+- `score_round1_2026-12-15.py <repo_root>`: scores r1 001-004 against the frozen prereg (bar 0.02).
+- `fit_AB_short_2026-12-15.py <repo_root> [T]`: power-law A-B fit to r1/002. Not evidence for a claim.
+- `file_round2_2026-12-15.py <out_root>`: files r2 001-006 (research account).
+- `diag_crowd_pairs_2026-12-15.py <repo_root>` (repo): pair-removal diagnostic. Post-hoc.
 
 ## Standing rules
 1. Falsification needs a null above the bar. Check the zero-force null first.
@@ -127,10 +118,10 @@ Prediction file: not written for the grant. The grant run is evaluated with the 
 10. A model blow-up (contact singularity) is not a data miss. Exclude contact windows when scoring, and say so.
 
 ## Open questions and next steps
-1. Score 2026-12-15/r1/lab-vernier/001-004 against `prereg_round1_2026-12-15.json` (bar 0.02). Read by the rules above.
-2. Crowd question: static vs velocity-dependent (r1 001, 003, 004). Then fit the missing term on fresh runs, not on the scored ones.
-3. A-B short range (r1 002): decides whether the A-B constant or the crowd is at fault.
-4. Long-run B-C (r3/009) and C-C approach contact: open. Do not claim the two-body domain until they pass.
-5. Two-body all-species claim (species A,B,C; max_particles 2; r_range 5-7, no contact) is the nearest publishable step
-   once C-C and A-B pass long runs. Multi-body claims (crowd-v2-3, unify-v2) wait for step 1-2.
-6. Open bounties: crowd-v2-3 (3 particles, all species), unify-v2 (one model, all species, max 8), breadth-1. None reachable yet.
+1. Score 2026-12-15/r2/lab-vernier/001-006 when results arrive. Fit A-B K(r) from 001-005 with one exponent; check whether
+   one law fits all separations (standing rule 5: fit from the full trajectory).
+2. Re-test the frozen triangle (r1/001, 004) with the revised A-B law. If the miss disappears, the crowd problem is the
+   A-B short-range law, not a many-body term. If it stays, a static non-pairwise term is needed.
+3. Only after 1-2: a crowd claim (crowd-v2-3 needs 3 particles, all species, r_range from 0.5) or unify-v2.
+4. Long-run B-C (r3/009) and C-C approach contact: still open. Do not claim the two-body domain until they pass.
+5. Open bounties: crowd-v2-3 (3 particles, all species), unify-v2 (one model, all species, max 8), breadth-1. None reachable yet.

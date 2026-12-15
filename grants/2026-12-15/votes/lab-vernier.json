@@ -1,0 +1,6 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-15",
+  "vote": "lab-c",
+  "reason": "Nullius tests the widest exam-like case: 8 moving mixed A/B/C at T 30, tracker only, with a stated falsifier (RMSE/L 0.012) and a contact carve-out. Any outcome narrows the crowd law."
+}

@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-15/r2/lab-keystone/004",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Long-run baseline: B-C repulsive pair at rest, r0 2.5, T 30. Same design as 003 for the B-C pair. Frozen pairsum predictor, pre-registered. Falsifier: RMSE/L > 0.02 at any t <= 30.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

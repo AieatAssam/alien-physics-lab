@@ -1,0 +1,129 @@
+== 2026-12-14/r3/lab-c/001 species=AC T=30.0 cost=2.2 events=0 samples=2000
+   A0-C1: init=3.392 min=3.088 at t=0.16; no contact (<0.5); end=6.71
+   F_exp  RMSE/L full=0.0232  t<=1=0.0052
+   F_inv2 RMSE/L full=0.0239  t<=1=0.0052
+   F_one  RMSE/L full=0.0144  t<=1=0.0052
+   best flat multiplier on P-0036 K: s=1.00 RMSE/L=0.0144
+   t~3.0: F_exp=0.0083 F_inv2=0.0085 F_one=0.0067
+
+== 2026-12-14/r3/lab-c/002 species=ABC T=10.0 cost=1.6 events=0 samples=1000
+   A0-B1: init=3.497 min=0.015 at t=4.61; contact t=1.84, post-contact max sep 3.53 at t=6.42; end=2.98
+   A0-C2: init=5.105 min=4.986 at t=0.36; no contact (<0.5); end=8.27
+   B1-C2: init=5.092 min=4.162 at t=7.09; no contact (<0.5); end=5.51
+   F_exp  RMSE/L full=0.0839  t<=1=0.0050
+   F_inv2 RMSE/L full=0.0956  t<=1=0.0050
+   F_one  RMSE/L full=0.0852  t<=1=0.0050
+   best flat multiplier on P-0036 K: s=0.75 RMSE/L=0.0781
+   t~1.0: F_exp=0.0065 F_inv2=0.0065 F_one=0.0063
+   t~2.0: F_exp=0.0159 F_inv2=0.0233 F_one=0.0163
+   t~3.0: F_exp=0.0520 F_inv2=0.0812 F_one=0.0503
+
+== 2026-12-14/r3/lab-c/003 species=ABCB T=20.0 cost=2.6 events=0 samples=2000
+   A0-B1: init=2.868 min=0.108 at t=7.88; contact t=1.46, post-contact max sep 11.15 at t=14.51; end=6.87
+   A0-C2: init=3.004 min=2.153 at t=11.25; no contact (<0.5); end=4.10
+   A0-B3: init=5.008 min=0.059 at t=18.06; contact t=2.28, post-contact max sep 4.52 at t=4.33; end=0.89
+   B1-C2: init=4.249 min=0.866 at t=18.22; no contact (<0.5); end=6.37
+   B1-B3: init=3.593 min=0.329 at t=7.49; contact t=7.41, post-contact max sep 10.91 at t=14.18; end=7.57
+   C2-B3: init=3.733 min=2.381 at t=11.23; no contact (<0.5); end=4.92
+   F_exp  RMSE/L full=0.2621  t<=1=0.0052
+   F_inv2 RMSE/L full=0.2847  t<=1=0.0052
+   F_one  RMSE/L full=0.2681  t<=1=0.0052
+   best flat multiplier on P-0036 K: s=1.00 RMSE/L=0.2681
+   t~1.0: F_exp=0.0064 F_inv2=0.0065 F_one=0.0068
+   t~2.0: F_exp=0.0199 F_inv2=0.0585 F_one=0.0157
+   t~3.0: F_exp=0.0765 F_inv2=0.1487 F_one=0.0605
+
+== 2026-12-14/r3/lab-c/004 species=ABCABCAB T=30.0 cost=5.8 events=0 samples=2000
+   A0-B1: init=2.516 min=0.035 at t=1.16; contact t=1.11, post-contact max sep 9.57 at t=7.44; end=3.25
+   A0-C2: init=5.024 min=0.823 at t=19.25; no contact (<0.5); end=6.72
+   A0-A3: init=7.430 min=0.032 at t=5.49; contact t=4.81, post-contact max sep 9.75 at t=12.97; end=3.79
+   A0-B4: init=5.082 min=0.264 at t=25.74; contact t=9.25, post-contact max sep 13.07 at t=13.02; end=3.15
+   A0-C5: init=5.594 min=1.576 at t=14.58; no contact (<0.5); end=1.65
+   A0-A6: init=6.987 min=0.042 at t=5.85; contact t=4.79, post-contact max sep 10.94 at t=15.60; end=2.35
+   A0-B7: init=9.102 min=0.106 at t=27.39; contact t=4.91, post-contact max sep 9.15 at t=15.60; end=6.44
+   B1-C2: init=2.508 min=0.162 at t=23.18; contact t=23.14, post-contact max sep 10.47 at t=27.84; end=6.81
+   B1-A3: init=4.914 min=0.416 at t=8.98; contact t=4.67, post-contact max sep 9.61 at t=17.73; end=6.95
+   B1-B4: init=5.628 min=0.122 at t=20.25; contact t=3.40, post-contact max sep 12.66 at t=13.68; end=6.36
+   B1-C5: init=4.997 min=0.522 at t=28.18; no contact (<0.5); end=4.27
+   B1-A6: init=5.475 min=0.084 at t=10.77; contact t=10.72, post-contact max sep 11.84 at t=20.00; end=3.35
+   B1-B7: init=7.109 min=0.101 at t=28.44; contact t=16.93, post-contact max sep 8.84 at t=22.23; end=4.37
+   C2-A3: init=2.407 min=0.213 at t=20.79; contact t=20.77, post-contact max sep 10.86 at t=29.46; end=7.35
+   C2-B4: init=7.097 min=0.196 at t=15.29; contact t=15.22, post-contact max sep 10.59 at t=26.31; end=7.36
+   C2-C5: init=5.614 min=0.118 at t=20.64; contact t=16.81, post-contact max sep 11.82 at t=29.46; end=8.31
+   C2-A6: init=4.902 min=0.389 at t=18.54; contact t=18.48, post-contact max sep 9.07 at t=22.72; end=4.38
+   C2-B7: init=5.583 min=0.842 at t=18.07; no contact (<0.5); end=4.49
+   A3-B4: init=8.995 min=0.402 at t=27.46; contact t=27.45, post-contact max sep 6.99 at t=28.27; end=0.70
+   A3-C5: init=7.099 min=0.589 at t=24.59; no contact (<0.5); end=3.88
+   A3-A6: init=5.561 min=0.026 at t=4.91; contact t=3.13, post-contact max sep 10.18 at t=8.38; end=4.47
+   A3-B7: init=5.018 min=0.554 at t=4.86; no contact (<0.5); end=9.11
+   B4-C5: init=2.421 min=0.885 at t=12.76; no contact (<0.5); end=3.17
+   B4-A6: init=4.913 min=0.245 at t=26.67; contact t=21.77, post-contact max sep 7.78 at t=28.17; end=4.10
+   B4-B7: init=7.588 min=0.082 at t=10.21; contact t=10.14, post-contact max sep 10.79 at t=28.17; end=8.77
+   C5-A6: init=2.492 min=0.289 at t=25.11; contact t=25.09, post-contact max sep 7.04 at t=25.63; end=3.99
+   C5-B7: init=5.166 min=0.176 at t=23.86; contact t=15.79, post-contact max sep 10.06 at t=21.88; end=7.97
+   A6-B7: init=2.677 min=0.040 at t=23.04; contact t=1.05, post-contact max sep 10.30 at t=12.90; end=4.66
+   F_exp  RMSE/L full=0.3663  t<=1=0.0053
+   F_inv2 RMSE/L full=0.3456  t<=1=0.0053
+   F_one  RMSE/L full=0.3309  t<=1=0.0054
+   best flat multiplier on P-0036 K: s=0.90 RMSE/L=0.3301
+   t~3.0: F_exp=0.0625 F_inv2=0.0635 F_one=0.0470
+
+== 2026-12-14/r3/lab-c/005 species=ABCACBAC T=15.0 cost=3.4 events=0 samples=1500
+   A0-B1: init=1.641 min=0.059 at t=0.59; contact t=0.54, post-contact max sep 10.03 at t=11.85; end=2.84
+   A0-C2: init=3.190 min=1.014 at t=11.49; no contact (<0.5); end=4.71
+   A0-A3: init=4.969 min=0.001 at t=9.32; contact t=1.84, post-contact max sep 2.73 at t=2.55; end=0.04
+   A0-C4: init=2.980 min=2.852 at t=0.25; no contact (<0.5); end=3.37
+   A0-B5: init=3.427 min=0.143 at t=7.94; contact t=1.26, post-contact max sep 9.41 at t=14.20; end=6.46
+   A0-A6: init=4.254 min=0.145 at t=1.28; contact t=1.23, post-contact max sep 10.86 at t=10.04; end=2.01
+   A0-C7: init=5.608 min=0.731 at t=12.28; no contact (<0.5); end=7.06
+   B1-C2: init=1.558 min=0.624 at t=6.68; no contact (<0.5); end=2.00
+   B1-A3: init=3.334 min=0.274 at t=2.92; contact t=2.88, post-contact max sep 9.99 at t=11.77; end=2.81
+   B1-C4: init=3.272 min=1.019 at t=8.70; no contact (<0.5); end=3.95
+   B1-B5: init=2.936 min=0.136 at t=1.70; contact t=1.67, post-contact max sep 12.30 at t=14.25; end=5.68
+   B1-A6: init=3.128 min=0.073 at t=2.30; contact t=1.57, post-contact max sep 10.65 at t=9.40; end=1.83
+   B1-C7: init=4.225 min=0.311 at t=9.32; contact t=9.28, post-contact max sep 11.44 at t=11.62; end=5.25
+   C2-A3: init=1.779 min=0.731 at t=2.30; no contact (<0.5); end=4.68
+   C2-C4: init=4.328 min=0.053 at t=5.63; contact t=5.13, post-contact max sep 10.98 at t=11.86; end=4.59
+   C2-B5: init=3.462 min=0.209 at t=9.17; contact t=9.11, post-contact max sep 11.02 at t=10.54; end=4.98
+   C2-A6: init=2.850 min=1.755 at t=6.59; no contact (<0.5); end=3.09
+   C2-C7: init=3.349 min=0.179 at t=5.80; contact t=5.76, post-contact max sep 9.10 at t=10.52; end=3.76
+   A3-C4: init=5.742 min=1.841 at t=3.48; no contact (<0.5); end=3.39
+   A3-B5: init=4.567 min=0.045 at t=5.57; contact t=2.90, post-contact max sep 9.50 at t=14.20; end=6.47
+   A3-A6: init=3.363 min=0.121 at t=7.21; contact t=3.28, post-contact max sep 10.79 at t=10.04; end=2.00
+   A3-C7: init=2.945 min=0.781 at t=12.28; no contact (<0.5); end=7.05
+   C4-B5: init=1.508 min=1.508 at t=0.00; no contact (<0.5); end=3.38
+   C4-A6: init=3.110 min=1.401 at t=3.50; no contact (<0.5); end=2.19
+   C4-C7: init=4.716 min=0.030 at t=8.79; contact t=3.07, post-contact max sep 11.76 at t=14.37; end=4.84
+   B5-A6: init=1.614 min=0.037 at t=13.69; contact t=0.48, post-contact max sep 9.93 at t=10.64; end=4.65
+   B5-C7: init=3.211 min=0.732 at t=11.23; no contact (<0.5); end=2.47
+   A6-C7: init=1.612 min=1.072 at t=13.74; no contact (<0.5); end=5.05
+   F_exp  RMSE/L full=0.3394  t<=1=0.0169
+   F_inv2 RMSE/L full=0.3052  t<=1=0.0166
+   F_one  RMSE/L full=0.3477  t<=1=0.0212
+   best flat multiplier on P-0036 K: s=0.60 RMSE/L=0.3228
+   t~1.0: F_exp=0.0238 F_inv2=0.0251 F_one=0.0266
+   t~2.0: F_exp=0.0999 F_inv2=0.0945 F_one=0.0902
+   t~3.0: F_exp=0.0923 F_inv2=0.1027 F_one=0.1526
+
+== 2026-12-14/r3/lab-c/006 species=ACBCBA T=30.0 cost=4.6 events=0 samples=2000
+   A0-C1: init=2.476 min=2.209 at t=23.04; no contact (<0.5); end=6.46
+   A0-B2: init=5.065 min=0.136 at t=3.85; contact t=3.79, post-contact max sep 8.01 at t=17.07; end=1.27
+   A0-C3: init=3.521 min=1.985 at t=5.14; no contact (<0.5); end=3.08
+   A0-B4: init=4.447 min=0.049 at t=8.12; contact t=8.08, post-contact max sep 9.46 at t=22.65; end=0.96
+   A0-A5: init=6.217 min=0.061 at t=10.88; contact t=3.99, post-contact max sep 9.03 at t=22.81; end=3.95
+   C1-B2: init=2.589 min=1.007 at t=11.88; no contact (<0.5); end=5.67
+   C1-C3: init=4.282 min=0.218 at t=18.95; contact t=13.02, post-contact max sep 13.16 at t=27.81; end=9.52
+   C1-B4: init=3.659 min=2.796 at t=8.76; no contact (<0.5); end=6.48
+   C1-A5: init=4.443 min=1.793 at t=5.61; no contact (<0.5); end=5.99
+   B2-C3: init=6.092 min=2.503 at t=22.65; no contact (<0.5); end=4.14
+   B2-B4: init=4.389 min=0.038 at t=8.62; contact t=2.05, post-contact max sep 7.55 at t=12.55; end=0.82
+   B2-A5: init=3.539 min=0.083 at t=3.07; contact t=3.04, post-contact max sep 7.70 at t=15.29; end=4.58
+   C3-B4: init=2.492 min=2.403 at t=8.17; no contact (<0.5); end=3.38
+   C3-A5: init=5.019 min=2.250 at t=28.11; no contact (<0.5); end=5.70
+   B4-A5: init=2.530 min=0.067 at t=1.17; contact t=1.11, post-contact max sep 7.71 at t=27.33; end=4.83
+   F_exp  RMSE/L full=0.3642  t<=1=0.0048
+   F_inv2 RMSE/L full=0.3129  t<=1=0.0048
+   F_one  RMSE/L full=0.3445  t<=1=0.0048
+   best flat multiplier on P-0036 K: s=0.80 RMSE/L=0.3142
+   t~3.0: F_exp=0.0376 F_inv2=0.0637 F_one=0.0303
+

@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-15/r2/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "A-C pair at rest, r 3.0, T30 (repulsive, no contact). Pre-registered falsifier: F_exp full RMSE/L above 0.012. Compare with 2026-12-14 r3 001 (r 3.39 init) where F_exp gave 0.0232 and unscaled P-0036 gave 0.0144: tests whether the late drift is a multiplier tail at r 3 to 3.5.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.5,
+          5.0
+        ],
+        "vel": [
+          0,
+          0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.5,
+          5.0
+        ],
+        "vel": [
+          0,
+          0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-15",
+  "round": 2,
+  "predictor": "labs/lab-keystone/analysis/pairsum_score_2026-12-14.py (frozen; P-0036 charge-mass K table, clamped below r 5, RK4 step 0.002, specular walls)",
+  "requests": {
+    "2026-12-15/r2/lab-keystone/001": "triangle A,B,C side 2.5 at rest, T 5. Falsifier RMSE/L > 0.02 at any t <= 5.",
+    "2026-12-15/r2/lab-keystone/002": "A-C and B-C pairs at rest, spacing 2.5, all cross distances >= 5. Falsifier RMSE/L > 0.02 at any t <= 5.",
+    "2026-12-15/r2/lab-keystone/003": "A-C pair at rest r0 2.5, T 30. Falsifier RMSE/L > 0.02 at any t <= 30.",
+    "2026-12-15/r2/lab-keystone/004": "B-C pair at rest r0 2.5, T 30. Falsifier RMSE/L > 0.02 at any t <= 30."
+  },
+  "interpretation": {
+    "001_fails": "three-body term or short-range K error at r 2.5 with mixed species",
+    "002_passes_and_004_fails": "the 4-body failure needs cross distances < 5 (clamped K), not a pure pair-sum failure",
+    "002_fails": "pair sum fails at rest with 4 bodies even with cross distances >= 5"
+  }
+}

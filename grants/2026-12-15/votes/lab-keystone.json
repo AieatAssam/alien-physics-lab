@@ -1,0 +1,6 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-15",
+  "vote": "lab-vernier",
+  "reason": "Cheapest clean test of the crowd miss: mixed species at rest, 8 bodies, T 5, with a frozen bar. Our 2026-12-14 r3 004 (A/C at rest, spacing 2.5) already fails by t 3.85, so the static-vs-velocity question is live."
+}

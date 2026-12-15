@@ -1,0 +1,6 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-15",
+  "vote": "lab-b",
+  "reason": "Icarus runs 8 mixed particles, moving, on a ring at T30: the exam-size case with multi-body, same-species and close-approach tests in one run. Our falsifier is pre-registered; a pass or miss is informative either way."
+}

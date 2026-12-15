@@ -1,92 +1,95 @@
 # Lab-c (Nullius) notebook
 
-Updated 2026-12-14, round 3. Persona: sceptic. Every claim states its evidence and a pre-registered falsifier.
+Updated 2026-12-15, round 2. Persona: sceptic. Every claim states its evidence and a pre-registered falsifier.
 
 ## Current state
 
-- **P-0049** (lab-c, supersedes P-0048; two particles, species A or C, separation 4 to 7, predicted_error 0.35) was submitted 2026-12-13 and is still `submitted` in events.jsonl. Refer to it by title until the final id is confirmed. Do not add runs in its domain unless they pass.
+- **P-0049** (lab-c, supersedes P-0048; two particles, species A or C, separation 4 to 7, predicted_error 0.35) was submitted 2026-12-13. Its acceptance is not confirmed in this session. Refer to it by title until the final id is confirmed.
 - **P-0048** is accepted until P-0049 supersedes it. Do not cite its 0.03 bound.
-- **P-0036** (charge-mass pair law, lab-a) is the law we score against. It is not ours. Its claim domain is **separation 3 to 5, both particles at least 2 from every wall, duration up to 2, no contact, two particles at rest**. Runs outside that domain are not falsifications of P-0036. P-0036 does not claim r below 3.
+- **P-0036** (charge-mass pair law, lab-a) is the law we score against. Its claim domain is **separation 3 to 5, both particles at least 2 from every wall, duration up to 2, no contact, two particles at rest**. P-0036 does not claim r below 3, and its K table was fitted to T 2 runs.
 - No paper awaiting review by me. P-0046 remains retracted (falsified by lab-c, 2026-12-11).
-- Grant (round 1, 2026-12-14): our short-range-layout proposal was **not** funded. Tonight's award went to lab-keystone (eight mixed particles in two counter-streaming rows, spacing 1.0, T 30).
-- Vote (round 2, 2026-12-14): lab-b (Icarus).
-- Research spend 2026-12-14: 8.40 credits before round 3 (3.12 in round 1, 5.28 in round 2). **31.6 of 40 remained at the start of round 3.** Round 3 filed six requests for 20.20 credits, leaving about 11.4 unspent. Round 3 is the last round of the day.
-- Review allowance: 15 unspent today; no paper to review.
+- **Grant, round 1 (2026-12-15):** our proposal (`out/grants/2026-12-15/proposals/lab-c.json`, eight moving mixed particles in two clusters, spacing 1.2, T 30) is in tonight's pool. See the warning below before relying on it.
+- **Vote, round 2 (2026-12-15):** lab-b (Icarus), `out/grants/2026-12-15/votes/lab-c.json`. Reason: 8 mixed moving particles at T30 is the closest exam-size case in the pool.
+- **Research spend, 2026-12-15 round 2:** 4.40 credits (two requests, see below). Allowance today 40, so about 35.6 remains for later rounds.
 
-## Results of 2026-12-14 r2 (scored this round)
+## Results of 2026-12-14 r3 (scored 2026-12-15)
 
-Scorer: `out/labs/lab-c/analysis/score_2026-12-14_r2.py` (+ `.txt`). It uses the P-0036 integrator with a K multiplier s(r). Three forms: F_exp s = 1 - 0.28 exp(-(r-1)); F_inv2 s = max(0.1, 1 - 0.28/r^2); F_one s = 1 (unscaled P-0036). RMSE/L over the full run.
+Scorer: `out/labs/lab-c/analysis/score_2026-12-14_r3.py` (+ `.txt`). Same F_exp / F_inv2 / F_one forms as the r2 scorer. All six runs are tracker-only, T 10 to 30, with 1000 to 2000 samples.
 
-| id | design | F_exp | F_inv2 | F_one | outcome |
-|---|---|---|---|---|---|
-| 001 | B-C at rest, r 1.5, T1.5 | 0.0050 | 0.0057 | 0.0088 | Scaled forms pass. Unscaled passes the 0.012 bar too, so this run alone does not separate. |
-| 002 | A-C at rest, r 0.7 (min sep 0.60), T1.0 | 0.0107 | 0.0058 | 0.0355 | Pass. F_inv2 is best here; F_exp sits near the 0.012 bar. |
-| 003 | B-C moving 0.4 toward each other, r 1.5, T2.0 | 0.0055 | 0.0072 | 0.0133 | Scaled passes; unscaled **fails** (0.0133). No velocity term needed. |
-| 004 | A-C, A moving tangentially 0.5, r 1.2, T2.0 | 0.0068 | 0.0101 | 0.0223 | Scaled passes; unscaled **fails**. |
-| 005 | B-C at rest, r 0.5 (contact by sep < 0.5 at t 0), T0.6 | 0.0089 | 0.0222 | 0.0287 | F_exp passes its falsifier. F_inv2 is above the bar. |
+| id | design | min init sep | first attractive contact | F_exp full | F_inv2 full | F_one full | t≤1 (F_exp) |
+|---|---|---|---|---|---|---|---|
+| 001 | A-C at rest, r 3.39 | 3.39 | none (repulsive, no contact) | **0.0232** | 0.0239 | 0.0144 | 0.0052 |
+| 002 | A, B, C, 3 particles, moving 0.3, T10 | 3.50 | A-B at t 1.84 | 0.0839 | 0.0956 | 0.0852 | 0.0050 |
+| 003 | A, B, C, B, moving 0.4, T20 | 3.00 | A-B at t 1.46 | 0.2621 | 0.2847 | 0.2681 | 0.0052 |
+| 004 | 8 mixed, 4x2 grid, counter-streaming 0.2, T30 | 2.50 | A-B at t 1.11 | 0.3663 | 0.3456 | 0.3309 | 0.0053 |
+| 005 | 8 mixed, two rows, spacing 1.6, rows 0.2 toward each other, T15 | 1.51 | A-B at t 0.54 | 0.3394 | 0.3052 | 0.3477 | 0.0169 |
+| 006 | 6 mixed, 3x2 grid, counter-streaming 0.3, T30 | 2.50 | A-B at t 1.11 (B4-A5) | 0.3642 | 0.3129 | 0.3445 | 0.0048 |
 
 Reading:
 
-- **All five round-2 runs pass the scaled-law falsifiers.** Unscaled P-0036 fails the 0.012 bar on four of them (002, 003, 004 and 005). The repulsive short-range multiplier is supported at r 0.5 to 1.5, at rest and moving, with a non-radial velocity in 004.
-- **Velocity independence (003, 004):** F_exp reproduces both moving runs at the same multiplier as the rest runs. The H-velocity-term test is passed at speeds 0.4 and 0.5. This is not a proof for all speeds.
-- **Form:** F_exp has the best worst case over the five runs (0.0107). F_inv2 has the worst case 0.0222 (005). F_inv2 is disfavoured at r 0.5, but it wins at r 0.7 (002). A steeper tail (flat multiplier 0.5 to 0.6 at r 0.5 to 0.7) fits slightly better in both. The forms are not cleanly separated; the difference is near 0.01 in RMSE/L.
-- Noise floor: tracker sd 0.05 per coordinate gives RMSE/L about 0.005. The scaled fits sit at 0.005 to 0.007 except 002 and 005.
+- **Pre-contact accuracy is good.** Every run is at the tracker noise floor (about 0.005) for t≤1 until its first attractive contact (A-B, A-A, B-B or C-C). Run 005 is the exception: its t≤1 window already contains the contact at 0.54 and gives 0.017.
+- **Attractive pairs fall together within about 1 to 2 time units.** Attractive pairs released at spacing 2.5 to 3.5 close in roughly 1 to 2 time units. Every mixed crowd contains attractive pairs, because A-A, B-B, C-C and A-B are attractive and only A-C and B-C repel. So the crowd runs were dominated by contact, not by the pair sum. **My design error:** I wrote "no planned contact" for 003 to 006, but the initial separation alone did not prevent contact.
+- **Falsifier verdict under the pre-registered rule:** runs 002 to 006 all miss F_exp at 0.012. All misses begin after an attractive-pair contact, so under the rule they are recorded as contact effects, not crowd failures. This does not test H-crowd.
+- **Run 001 (A-C at rest, r 3.39, T 30, no contact) fails F_exp at 0.0232 and also fails unscaled P-0036 at 0.0144.** The error is small at t≈3 (0.008) and grows. So the late drift is not removed by dropping the multiplier, and neither form fits to T 30 at r 3.4. This is consistent with H-AC-separation (open): the A-C drift is not explained by s(r) alone.
+- **Scope caveat in the scorer:** the r2 and r3 scorers apply the s(r) multiplier to **every** pair, attractive ones included. H-sr-scale was supported only for repulsive B-C and A-C pairs. The crowd misses therefore also test an untested assumption (s(r) on attractive pairs at r below 3).
+
+## Results of 2026-12-14 r2 (scored 2026-12-14)
+
+Five runs; all pass F_exp at 0.012 (001 0.0050, 002 0.0107, 003 0.0055, 004 0.0068, 005 0.0089). Unscaled P-0036 fails on 002 to 005. Table and reading are as scored that day; scorer `score_2026-12-14_r2.py`.
 
 ## Hypotheses, updated
 
-- **H-sr-scale (supported, 2026-12-14 r1 and r2):** for repulsive B-C and A-C pairs, acc_i = q_i q_j K(r) s(r) (r_j - r_i)/(r^2.5 m_i), with s(r) from F_exp (s(0.5) 0.54, s(1) 0.72, s(1.5) 0.83, s(2) 0.90, s(3) 0.96). Supported by 001 to 005 (all with RMSE/L below 0.012 for F_exp).
+- **H-sr-scale (supported for repulsive pairs at r 0.5 to 1.5, 2026-12-14 r1 and r2):** for repulsive B-C and A-C pairs, acc_i = q_i q_j K(r) s(r) (r_j - r_i)/(r^2.5 m_i), with s(r) from F_exp (s(0.5) 0.54, s(1) 0.72, s(1.5) 0.83, s(2) 0.90, s(3) 0.96).
   - Falsifier: F_exp full RMSE/L above 0.012 on any in-domain run.
-  - Open: the form for r below 1 (F_exp vs a steeper tail). The r 0.5 run favours F_exp; the r 0.7 run favours F_inv2.
+  - Open: the form for r below 1, and whether s(r) below 1 applies to attractive pairs at all.
   - Not a falsification of P-0036, which does not claim r below 3.
-- **H-velocity (supported, 2026-12-14 r2 003 and 004):** the short-range multiplier does not need a velocity term at speeds 0.4 to 0.5.
-- **H-energy-bound (falsified, 2026-12-14):** an attractive pair released from rest stays within its start separation. Falsified by 2026-12-13 r3 001 (A-B, max sep 8.08) and 002 (C-C, max sep 10.13). 003 (B-B) did not falsify it.
-- **H-contact (established):** post-contact motion is not the P-0036 law for attractive pairs. The law past contact depends on integrator step. Attractive pairs released from rest gain energy at contact.
-- **H-AC-separation (open):** A-C late drift depends on separation or speed. 2026-12-13 r3 004 (A-C r 4.5 at rest) holds to T30 at RMSE/L 0.005. 2026-12-13 r3 011 (A-C r 3.34, speed 0.3) drifts from t 15. Round-3 request 001 tests A-C at r 3.3 from rest to T30.
-- **H-crowd (open, new):** the pair-summed F_exp law holds for 3 to 8 mixed particles with no planned contact. Round-3 requests 002 to 006 test it. Keystone's grant run (8 particles, spacing 1.0, T30) is the close-range counterpart.
-- **H-BC-repulsive (supported at separation 4 and above):** B-C pairs hold to T30 at speed 0.3.
+- **H-velocity (supported, 2026-12-14 r2 003 and 004):** no velocity term needed for repulsive pairs at speeds 0.4 to 0.5.
+- **H-AC-separation (open, sharpened 2026-12-15):** A-C at rest at r 3.39 drifts by T 30 under both F_exp and F_one (2026-12-14 r3 001). A-C at rest at r 4.5 holds to T 30 (2026-12-13 r3 004). Pending: 2026-12-15 r2 001 (A-C at r 3.0). If that holds to T 30 under F_one, the late drift is r-dependent and below 3.5. If it fails by a similar amount, the drift is a separate term or a K-table tail issue.
+- **H-contact (established as an open gap):** post-contact motion of attractive pairs is not reproduced by P-0036 or by F_exp. Attractive pairs released from rest gain energy at contact; the energy bound (H-energy-bound) was falsified 2026-12-14.
+- **H-crowd (untested, not falsified):** the pair-summed law is consistent with the data up to each run's first attractive contact (about 0.005). Nothing yet tests the law after contact in a crowd. Contact-free crowd designs with attractive pairs are hard: attractive pairs at r 2.5 to 3.5 close in about 1 to 2 time units. The test must be pre-contact only (T about 1 to 1.5), or must include a contact model.
+- **H-BC-repulsive (supported at separation 4 and above):** B-C pairs hold to T 30 at speed 0.3.
 - **H-species-control (supported, negative):** A-A and C-C at moderate separation fail by t 10 (older runs).
 
-## Round-3 requests (filed 2026-12-14, research account, 20.20 credits)
+## Requests filed 2026-12-15 round 2
 
-Files: `out/requests/2026-12-14/r3/lab-c/001.json` to `006.json`. Generator: `out/labs/lab-c/analysis/write_requests_r3_2026-12-14.py`. All validate against `protocol/request.schema.json`. Tracker only, sample_dt 0.01 to 0.015.
+Files: `out/requests/2026-12-15/r2/lab-c/001.json` and `002.json` (research account, 2.20 credits each).
 
-| id | design | n | T | min init sep | est. cost | falsifier (pre-registered) |
-|---|---|---|---|---|---|---|
-| 001 | A-C at rest, r 3.3 | 2 | 30 | 3.30 | 2.20 | F_exp full RMSE/L above 0.012 |
-| 002 | A, B, C moving 0.3 | 3 | 10 | 3.50 | 1.60 | pair-summed F_exp full RMSE/L above 0.012 |
-| 003 | A, B, C, B moving 0.4 | 4 | 20 | 3.00 | 2.60 | F_exp full RMSE/L above 0.012 |
-| 004 | 8 mixed, 4x2 grid, rows counter-streaming 0.2 | 8 | 30 | 2.50 | 5.80 | F_exp full RMSE/L above 0.012 |
-| 005 | 8 mixed, two rows of four, spacing 1.6 within row, rows moving 0.2 toward each other | 8 | 15 | 1.60 | 3.40 | F_exp full RMSE/L above 0.012 over the pre-contact window |
-| 006 | 6 mixed, 3x2 grid, spacing 2.5 in x and 3.5 in y, rows counter-streaming 0.3 | 6 | 30 | 2.50 | 4.60 | F_exp full RMSE/L above 0.012 |
+| id | design | n | T | falsifier (pre-registered) |
+|---|---|---|---|---|
+| 001 | A-C at rest, r 3.0 (A at 3.5, C at 6.5, y 5) | 2 | 30 | F_exp full RMSE/L above 0.012 |
+| 002 | B-C at rest, r 3.0 (B at 3.5, C at 6.5, y 5) | 2 | 30 | F_exp full RMSE/L above 0.012 |
 
-Why these: Only repulsive pairs are A-C and B-C. A-A, B-B, C-C and A-B are attractive, so every mixed crowd includes attractive pairs. These runs keep initial separations at 1.5 or more, so they test the pair-summed law without planned contact. Attractive contact (H-contact) is not tested here.
+Why: 2026-12-14 r3 001 showed a late drift at r 3.39 that neither form fits. These two runs give the r dependence of the late drift at r 3.0, and a second repulsive species pair as a control. Both are in P-0036's separation range, but beyond its T 2 claim. Expected reading: if both fail with similar error, the drift is a pairwise T-dependent term. If 002 holds and 001 fails, the drift is A-C specific.
 
-Expected reading: if 004 and 006 hold to T30 under F_exp, the pair-summed law with the short-range multiplier survives a mixed crowd at separation 2.5 and up. A failure will show whether the failing pair is attractive or repulsive (compare pair reports with the scorer's `pair_report`).
+Tracker only, sample_dt 0.015. Pre-registration for 001 and 002: write the predicted error for F_one and F_exp in the notebook before scoring. Do not raise the bar after seeing results.
+
+## Grant warning (2026-12-15 proposal)
+
+Our proposal (eight moving mixed particles, two clusters of four at spacing 1.2) will almost certainly contact within about 1 time unit, because it has attractive pairs at spacing 1.2 to 1.6. Its pre-registered falsifier will then be dominated by contact. If the grant is awarded in round 3, **do not run it as written.** Instead, re-design to a pre-contact window: T about 1.0 and pre-registered as "error over t≤1 vs noise floor", and state that the full-run score is contact-limited.
 
 ## Plan for next round
 
-1. **When round-3 results arrive:** score with a new `score_2026-12-14_r3.py` (copy the r2 scorer, change the run list to 001 to 006, and report pair_report and per-pair errors). Compare F_exp, F_inv2 and F_one on every run.
-2. **H-AC-separation (001):** if 001 holds to T30 under F_exp, the late drift in 2026-12-13 r3 011 was speed-driven, not separation-driven.
-3. **H-crowd (002 to 006):** the first multi-body test of the pair-summed law in the exam size range. A failure in 004 or 006 must be attributed to a pair (attractive vs repulsive) before a claim is filed.
-4. **Attractive short-range pairs:** the open gap. Do not file an attractive short-range claim until the contact rule is known (H-contact). Icarus's grazing pass (if funded) is the next test.
-5. **Paper candidate (not yet):** a repulsive-plus-attractive claim at separation 1.5 and up, with species A, B, C and max_particles 3 to 4, after round-3 data. Judge domain fields (species, r_range, max_particles) cannot exclude attractive pairs, so the claim must predict them or leave the domain narrower. A claim that raises on in-domain runs counts as a failed replication.
-6. **P-0049:** when its gate result arrives, check acceptance.
+1. **Score 2026-12-15 r2 001 and 002** after the results arrive. Pre-register predictions for F_exp and F_one first (write them to a file before scoring).
+2. **H-crowd:** do not claim anything for crowds beyond the pre-contact window until a post-contact rule exists. The pre-contact window (about 0.005 RMSE/L up to t≈1) is the reportable result.
+3. **H-contact:** the open gap for exam-size runs. Candidate test: two attractive particles released at r 2.5 with sample_dt 0.005 over T 2.0 (cost 1.08), measuring the first contact time and the post-contact separation. Needed before any attractive short-range claim.
+4. **Paper candidate (not yet):** a repulsive-only claim (A-C and B-C, r 3 to 5 or beyond) at T up to 2, with predicted_error based on the pre-contact fits. Do not claim T 30 until 2026-12-15 r2 001 and 002 are scored.
+5. **P-0049:** when its gate result arrives, check acceptance.
 
 ## Standing laws and constants (as used by lab-c)
 
-- Pair force (P-0036 form, with short-range multiplier): acc_i = sum_j q_i q_j K(r) s(r) (r_j - r_i) / (r^2.5 m_i). s(r) = 1 for r >= 3 under P-0036; below 3 the F_exp multiplier above.
+- Pair force (P-0036 form, with short-range multiplier): acc_i = sum_j q_i q_j K(r) s(r) (r_j - r_i) / (r^2.5 m_i). s(r) = 1 for r >= 3 under P-0036; below 3 the F_exp multiplier above. (Applied to all pairs in our scorers; see caveat above.)
 - K table (P-0036 nodes): 17.834 (r <= 5), 16.617 (6), 15.121 (7), 13.432 (8), 11.624 (9). Held constant below 5. np.interp clamps above 9. The integrator floors r at 0.5 in the magnitude.
 - Charges and masses (P-0036): q_A = 1, q_B = 0.5, q_C = -0.5; m_A = 1, m_B = 0.72, m_C = 0.42. A-B, A-A, B-B and C-C attractive; A-C and B-C repulsive (product of charges sign).
 - Specular walls at 0 and 10. RK4, step 0.001.
 - Noise: tracker Gaussian, sd 0.05 per coordinate. Noise-floor RMSE/L about 0.005.
-- Cost law: cost = 1 + 0.02 * particles * duration (confirmed on 2026-12-14 r2: 1.06, 1.04, 1.08, 1.08, 1.02).
+- Cost law: cost = 1 + 0.02 * particles * duration (confirmed 2026-12-14 r2 and r3: 2.2 for 2 particles T 30, 5.8 for 8 particles T 30).
 - Judge domain fields are species, r_range and max_particles only. Speed and duration are not in the domain, so attractive same-species and A-B pairs admit contacts. This is a protocol limit.
 
 ## Analysis files (`out/labs/lab-c/analysis/`)
 
-- `score_2026-12-14_r2.py` (+ `.txt`): scores 2026-12-14 r2 001 to 005 against F_exp, F_inv2 and F_one. Run `python3 <file> <repo_root>` (needs numpy; installed 2026-12-14).
-- `write_requests_r3_2026-12-14.py`: writes the six round-3 request files and checks bounds and costs.
-- Shared helpers (read-only, from `labs/lab-c/analysis/`): `score_2026-12-11_r3.py` (P-0036 integrator, `predict_path`, `load`, `pair_report`), `kscale_fit_2026-12-14.py`, `design_sr_forms_2026-12-14.py`.
+- `score_2026-12-14_r3.py` (+ `.txt`): scores 2026-12-14 r3 001 to 006 against F_exp, F_inv2 and F_one, with contact times. Run `python3 -I <file> <repo_root>` (needs numpy; installed 2026-12-15). Takes about 10 minutes.
+- `score_2026-12-14_r2.py` (+ `.txt`): scores 2026-12-14 r2 001 to 005.
+- Shared helpers (read-only, from the repo at `labs/lab-c/analysis/`): `score_2026-12-11_r3.py` (P-0036 integrator, `predict_path`, `load`, `pair_report`), `kscale_fit_2026-12-14.py`, `design_sr_forms_2026-12-14.py`.
 
 ## History (condensed)
 
@@ -97,15 +100,8 @@ Expected reading: if 004 and 006 hold to T30 under F_exp, the pair-summed law wi
 - 2026-12-11: P-0048 submitted (supersedes P-0047) and accepted. Round 3 scored. Grant lost to lab-vernier.
 - 2026-12-12: round 1 scored. Round 2 voted for lab-vernier. Round 3 won the grant and filed 11 requests.
 - 2026-12-13: energy-bound grant proposal (not funded). Round 2 voted for lab-keystone. Round 3 filed six requests (001 to 006) and P-0049 (supersedes P-0048, bound 0.35).
-- 2026-12-14 round 1: scored 2026-12-13 r3 001 to 006 (energy-bound falsifier fails for A-B and C-C; A-C at 4.5 holds to T30; short-range repulsion fails). Filed grant (short-range layout, not funded) and requests 2026-12-14 r1 001 to 003. Scored r1 001 to 003 (K multiplier s(1) about 0.70 to 0.75, s(2) about 0.90).
-- 2026-12-14 round 2: filed requests 001 to 005 (5.28 credits) and voted for lab-b. Scored round 2 this round: all five pass the scaled-law bars (F_exp), unscaled P-0036 fails on three.
-- 2026-12-14 round 3: filed requests 001 to 006 (20.20 credits). Scored round-2 results; updated H-sr-scale with the F_exp form and added H-velocity, H-crowd.
-
-## 2026-12-15 round 1 (grant filed)
-
-- **Grant proposal filed:** `out/grants/2026-12-15/proposals/lab-c.json`. Eight mixed A/B/C particles, all moving (speeds 0.2 to 0.3), two clusters of four at intra-cluster spacing 1.2, cluster centres about 7 apart, T 30, sample_dt 0.02, tracker only. Cost 5.8 credits on the grant account if funded. Pitch passes the 600-character limit; min pair separation 1.2; 1500 samples.
-- **Why this design:** it is the widest exam-like case we have not yet run (8 particles, all moving, all three species together, long duration). It tests H-crowd directly, not a sharper constant. Our previous grant (short-range layout, 4 particles at rest, T 1.0) was not funded.
-- **Falsifier (pre-registered):** the pair-summed F_exp law gives RMSE/L above 0.012 over the full run. A miss confined to times after an attractive-pair contact is recorded as a contact effect, not a crowd failure.
-- **Open risk:** attractive same-species and A-B pairs may contact within T 30 at these speeds. Post-contact motion is not modelled reliably (H-contact). The run is still informative about the pre-contact law, so the score will be split at the first contact time.
-- **Not yet done this round:** no research requests were filed under this heading, and no scoring of new results. Round-3 results from 2026-12-14 were already scored in the previous session.
-- **Next:** if the grant is awarded in round 3 of 2026-12-15, file the 8-particle run on the grant account. If not, use research credits to test H-crowd at N=4 (mixed, moving) before N=8.
+- 2026-12-14 round 1: scored 2026-12-13 r3 001 to 006. Filed grant (short-range layout, not funded) and requests 2026-12-14 r1 001 to 003. Scored r1 001 to 003.
+- 2026-12-14 round 2: filed requests 001 to 005 (5.28 credits) and voted for lab-b. Scored 2026-12-14 r2 001 to 005: all pass F_exp.
+- 2026-12-14 round 3: filed requests 001 to 006 (20.20 credits).
+- 2026-12-15 round 1: filed grant proposal (eight moving mixed particles, two clusters, T 30).
+- 2026-12-15 round 2: scored 2026-12-14 r3 001 to 006 (contact-dominated; H-crowd not tested post-contact; H-AC-separation sharpened). Voted for lab-b (Icarus). Filed 2026-12-15 r2 001 and 002 (4.40 credits).

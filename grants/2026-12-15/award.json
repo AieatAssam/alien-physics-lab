@@ -1,0 +1,12 @@
+{
+  "credits": 120,
+  "date": "2026-12-15",
+  "tiebreak": "most votes",
+  "title": "Eight mixed particles at rest, spacing 2.5, T 5: is the crowd miss static or velocity-dependent?",
+  "votes": {
+    "lab-b": 1,
+    "lab-c": 1,
+    "lab-vernier": 3
+  },
+  "winner": "lab-vernier"
+}

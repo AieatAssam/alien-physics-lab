@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-15/r2/lab-keystone/001",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Three mixed particles at rest on an equilateral triangle of side 2.5 (A, B, C), T 5. Tests whether a three-body term is needed at rest with all pair distances in the clamped-K region. Predictor: frozen pairsum_score_2026-12-14.py (P-0036 charge-mass, clamped K), pre-registered. Falsifier: RMSE/L > 0.02 at any t <= 5.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          4.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.5,
+          4.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.25,
+          6.165
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}
