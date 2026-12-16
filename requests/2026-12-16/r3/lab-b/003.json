@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-16/r3/lab-b/003",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "A-B bound orbit, T30, min predicted sep 3.1, max 6.1. Held-out test of the A-B coupling: flat K scale 0.995 vs 1.000. Pre-registered: scale 0.995 gives RMSE/L <= 0.010; scale 1.000 gives >= 0.04. Also checks whether the A-B shortfall holds when the pair stays near 3.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.6983,
+          4.8924
+        ],
+        "vel": [
+          -0.1492,
+          0.5967
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.5403,
+          8.0144
+        ],
+        "vel": [
+          0.1492,
+          -0.5967
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,230 @@
+== 2026-12-15/r3/lab-c/001 [research] species=AA n=2 T=6.0 dt=0.005 samples=1201 cost=1.24 events=0
+   purpose: A-A pair at rest, r 2.5, T 6, dt 0.005. Attractive same-species pair: first-contact time and post-contact separation (H-contact).
+   A0-A1: init=2.447 min=0.039 at t=1.88; contact t=0.90, post-contact max sep 10.07 at t=3.21; end=2.70
+   P-0036 pair-summed law: RMSE/L all t=0.1607  t<=4 0.1918
+     t= 1.00 RMSE/L=0.0212
+     t= 2.00 RMSE/L=0.0127
+     t= 3.00 RMSE/L=0.3718
+     t= 4.00 RMSE/L=0.0827
+     t= 6.00 RMSE/L=0.0169
+   predicted min pair sep (any pair, any time) = 0.011
+== 2026-12-15/r3/lab-c/002 [research] species=CC n=2 T=6.0 dt=0.005 samples=1201 cost=1.24 events=0
+   purpose: C-C pair at rest, r 2.5, T 6, dt 0.005. Attractive same-species pair, second species control for 001 (H-contact).
+   C0-C1: init=2.590 min=0.017 at t=1.87; contact t=1.03, post-contact max sep 9.94 at t=4.20; end=5.57
+   P-0036 pair-summed law: RMSE/L all t=0.1918  t<=4 0.1108
+     t= 1.00 RMSE/L=0.0185
+     t= 2.00 RMSE/L=0.1058
+     t= 3.00 RMSE/L=0.0502
+     t= 4.00 RMSE/L=0.3626
+     t= 6.00 RMSE/L=0.2732
+   predicted min pair sep (any pair, any time) = 0.010
+== 2026-12-15/r3/lab-c/003 [research] species=AB n=2 T=6.0 dt=0.005 samples=1201 cost=1.24 events=0
+   purpose: A-B pair at rest, r 2.5, T 6, dt 0.005. Attractive mixed pair: tests whether the attractive law holds at r 2.5 with B present (H-contact, H-sr-scale o
+   A0-B1: init=2.458 min=0.111 at t=1.21; contact t=1.15, post-contact max sep 8.33 at t=3.33; end=2.77
+   P-0036 pair-summed law: RMSE/L all t=0.2162  t<=4 0.1861
+     t= 1.00 RMSE/L=0.0040
+     t= 2.00 RMSE/L=0.0623
+     t= 3.00 RMSE/L=0.2477
+     t= 4.00 RMSE/L=0.3522
+     t= 6.00 RMSE/L=0.1591
+   predicted min pair sep (any pair, any time) = 0.009
+== 2026-12-15/r3/lab-c/004 [research] species=BB n=2 T=6.0 dt=0.005 samples=1201 cost=1.24 events=0
+   purpose: B-B pair at rest, r 2.5, T 6, dt 0.005. Attractive same-species pair with B; species coverage for H-contact.
+   B0-B1: init=2.621 min=0.026 at t=1.57; contact t=1.50, post-contact max sep 10.07 at t=5.02; end=1.74
+   P-0036 pair-summed law: RMSE/L all t=0.1390  t<=4 0.1060
+     t= 1.00 RMSE/L=0.0049
+     t= 2.00 RMSE/L=0.0715
+     t= 3.00 RMSE/L=0.1747
+     t= 4.00 RMSE/L=0.1204
+     t= 6.00 RMSE/L=0.0234
+   predicted min pair sep (any pair, any time) = 0.000
+== 2026-12-15/r3/lab-c/005 [research] species=ABCABCAB n=8 T=10.0 dt=0.01 samples=1001 cost=2.6 events=0
+   purpose: Eight mixed particles on a 3x3 grid minus one (spacing 2.5), speeds 0.1, T 10, dt 0.01. Crowd of exam size at moderate spacing; pre-contact and post-c
+   A0-B1: init=2.501 min=0.149 at t=1.29; contact t=0.98, post-contact max sep 9.84 at t=4.99; end=4.47
+   A0-C2: init=5.024 min=2.555 at t=9.67; no contact (<0.5); end=4.51
+   A0-A3: init=2.583 min=0.053 at t=9.02; contact t=2.54, post-contact max sep 3.72 at t=7.68; end=0.65
+   A0-B4: init=3.598 min=0.030 at t=8.70; contact t=1.12, post-contact max sep 6.73 at t=9.99; end=6.68
+   A0-C5: init=5.629 min=1.247 at t=9.60; no contact (<0.5); end=4.01
+   A0-A6: init=5.001 min=0.099 at t=5.68; contact t=1.13, post-contact max sep 6.68 at t=10.00; end=6.68
+   A0-B7: init=5.671 min=0.120 at t=1.26; contact t=1.23, post-contact max sep 6.91 at t=9.99; end=6.86
+   B1-C2: init=2.523 min=0.166 at t=5.77; contact t=2.72, post-contact max sep 9.12 at t=7.01; end=4.24
+   B1-A3: init=3.538 min=0.749 at t=1.29; no contact (<0.5); end=4.25
+   B1-B4: init=2.481 min=0.239 at t=1.13; contact t=1.10, post-contact max sep 10.48 at t=5.14; end=6.61
+   B1-C5: init=3.570 min=0.501 at t=10.00; no contact (<0.5); end=0.50
+   B1-A6: init=5.548 min=0.645 at t=1.17; no contact (<0.5); end=7.68
+   B1-B7: init=5.044 min=0.089 at t=1.27; contact t=1.25, post-contact max sep 10.20 at t=5.18; end=6.22
+   C2-A3: init=5.595 min=2.672 at t=9.43; no contact (<0.5); end=3.87
+   C2-B4: init=3.491 min=2.392 at t=9.99; no contact (<0.5); end=2.50
+   C2-C5: init=2.551 min=0.034 at t=1.07; contact t=1.03, post-contact max sep 10.51 at t=6.75; end=3.87
+   C2-A6: init=7.049 min=3.192 at t=7.75; no contact (<0.5); end=3.45
+   C2-B7: init=5.635 min=2.192 at t=6.33; no contact (<0.5); end=2.42
+   A3-B4: init=2.528 min=0.021 at t=2.50; contact t=0.91, post-contact max sep 6.03 at t=10.00; end=6.03
+   A3-C5: init=4.958 min=0.655 at t=9.52; no contact (<0.5); end=3.77
+   A3-A6: init=2.418 min=0.027 at t=8.31; contact t=1.06, post-contact max sep 6.09 at t=9.98; end=6.06
+   A3-B7: init=3.516 min=0.049 at t=4.02; contact t=1.77, post-contact max sep 6.21 at t=10.00; end=6.21
+   B4-C5: init=2.431 min=2.429 at t=0.06; no contact (<0.5); end=6.29
+   B4-A6: init=3.559 min=0.070 at t=1.35; contact t=1.19, post-contact max sep 3.41 at t=8.95; end=1.77
+   B4-B7: init=2.564 min=0.042 at t=5.19; contact t=1.47, post-contact max sep 5.10 at t=7.22; end=0.85
+   C5-A6: init=5.534 min=2.286 at t=8.18; no contact (<0.5); end=7.30
+   C5-B7: init=3.521 min=0.666 at t=8.26; no contact (<0.5); end=5.95
+   A6-B7: init=2.497 min=0.053 at t=9.43; contact t=1.42, post-contact max sep 4.06 at t=6.27; end=2.62
+   P-0036 pair-summed law: RMSE/L all t=0.3507  t<=4 0.2022
+     t= 1.00 RMSE/L=0.0166
+     t= 2.00 RMSE/L=0.1963
+     t= 3.00 RMSE/L=0.3034
+     t= 4.00 RMSE/L=0.2810
+     t= 6.00 RMSE/L=0.4369
+     t= 8.00 RMSE/L=0.3901
+     t=10.00 RMSE/L=0.5071
+   predicted min pair sep (any pair, any time) = 0.006
+== 2026-12-15/r3/lab-c/006 [research] species=ABCABCAB n=8 T=30.0 dt=0.015 samples=2001 cost=5.8 events=0
+   purpose: Eight mixed particles in two rows of four at spacing 1.2, rows moving 0.3 toward each other, T 30, dt 0.015. Exam-like tight crowd; pre-registered fal
+   A0-B1: init=1.205 min=0.032 at t=12.48; contact t=0.38, post-contact max sep 9.91 at t=29.92; end=9.79
+   A0-C2: init=2.294 min=0.614 at t=24.31; no contact (<0.5); end=7.27
+   A0-A3: init=3.597 min=0.053 at t=2.97; contact t=1.35, post-contact max sep 10.16 at t=8.88; end=7.59
+   A0-B4: init=1.210 min=0.098 at t=2.34; contact t=0.28, post-contact max sep 10.61 at t=22.36; end=5.46
+   A0-C5: init=1.771 min=0.487 at t=22.32; contact t=22.32, post-contact max sep 10.36 at t=24.51; end=2.06
+   A0-A6: init=2.680 min=0.012 at t=26.28; contact t=1.32, post-contact max sep 9.26 at t=19.53; end=0.32
+   A0-B7: init=3.824 min=0.064 at t=19.50; contact t=1.32, post-contact max sep 9.39 at t=29.91; end=9.23
+   B1-C2: init=1.089 min=0.382 at t=23.23; contact t=23.14, post-contact max sep 9.22 at t=27.68; end=2.90
+   B1-A3: init=2.391 min=0.075 at t=18.64; contact t=6.08, post-contact max sep 10.70 at t=28.53; end=4.20
+   B1-B4: init=1.731 min=0.109 at t=0.42; contact t=0.38, post-contact max sep 10.10 at t=3.75; end=5.46
+   B1-C5: init=1.255 min=0.149 at t=3.46; contact t=3.42, post-contact max sep 10.24 at t=18.77; end=8.12
+   B1-A6: init=1.678 min=0.035 at t=2.23; contact t=2.19, post-contact max sep 10.46 at t=5.55; end=10.06
+   B1-B7: init=2.685 min=0.012 at t=15.42; contact t=12.58, post-contact max sep 10.10 at t=26.55; end=3.17
+   C2-A3: init=1.304 min=0.981 at t=27.34; no contact (<0.5); end=4.31
+   C2-B4: init=2.606 min=0.045 at t=15.96; contact t=15.95, post-contact max sep 11.14 at t=17.09; end=4.29
+   C2-C5: init=1.605 min=0.136 at t=14.87; contact t=1.99, post-contact max sep 10.60 at t=23.43; end=5.89
+   C2-A6: init=1.136 min=0.914 at t=24.22; no contact (<0.5); end=7.51
+   C2-B7: init=1.715 min=0.904 at t=21.16; no contact (<0.5); end=4.49
+   A3-B4: init=3.831 min=0.127 at t=1.30; contact t=1.24, post-contact max sep 10.19 at t=21.81; end=2.15
+   A3-C5: init=2.668 min=0.624 at t=3.71; no contact (<0.5); end=5.56
+   A3-A6: init=1.670 min=0.046 at t=0.38; contact t=0.36, post-contact max sep 10.45 at t=8.54; end=7.91
+   A3-B7: init=1.066 min=0.064 at t=1.08; contact t=0.28, post-contact max sep 9.41 at t=21.48; end=1.80
+   B4-C5: init=1.284 min=0.309 at t=20.94; contact t=16.29, post-contact max sep 12.52 at t=28.53; end=3.42
+   B4-A6: init=2.448 min=0.014 at t=1.23; contact t=1.17, post-contact max sep 10.14 at t=22.05; end=5.78
+   B4-B7: init=3.714 min=0.068 at t=1.93; contact t=1.78, post-contact max sep 10.56 at t=9.12; end=3.88
+   C5-A6: init=1.168 min=0.406 at t=22.47; contact t=22.47, post-contact max sep 10.45 at t=24.49; end=2.38
+   C5-B7: init=2.436 min=0.384 at t=24.27; contact t=24.25, post-contact max sep 10.05 at t=28.52; end=7.24
+   A6-B7: init=1.269 min=0.077 at t=1.02; contact t=0.30, post-contact max sep 9.54 at t=30.00; end=9.54
+   P-0036 pair-summed law: RMSE/L all t=0.3947  t<=4 0.1986
+     t= 1.00 RMSE/L=0.0536
+     t= 1.99 RMSE/L=0.1401
+     t= 3.00 RMSE/L=0.2790
+     t= 4.00 RMSE/L=0.3607
+     t= 6.00 RMSE/L=0.3478
+     t= 8.00 RMSE/L=0.4235
+     t=10.00 RMSE/L=0.4036
+   predicted min pair sep (any pair, any time) = 0.005
+== 2026-12-15/r3/lab-c/007 [research] species=ABC n=3 T=30.0 dt=0.015 samples=2001 cost=2.8 events=0
+   purpose: Three mixed particles A, B, C at spacing 3.0, speeds 0.3, T 30, dt 0.015. Three-particle law (crowd-v2-3 test) with contact expected for the A-B pair.
+   A0-B1: init=3.016 min=0.074 at t=1.53; contact t=1.48, post-contact max sep 9.17 at t=13.04; end=1.82
+   A0-C2: init=2.961 min=2.262 at t=16.23; no contact (<0.5); end=6.01
+   B1-C2: init=4.330 min=2.196 at t=6.45; no contact (<0.5); end=7.16
+   P-0036 pair-summed law: RMSE/L all t=0.2727  t<=4 0.0365
+     t= 1.00 RMSE/L=0.0046
+     t= 1.99 RMSE/L=0.0390
+     t= 3.00 RMSE/L=0.0521
+     t= 4.00 RMSE/L=0.0409
+     t= 6.00 RMSE/L=0.1416
+     t= 8.00 RMSE/L=0.4180
+     t=10.00 RMSE/L=0.1995
+   predicted min pair sep (any pair, any time) = 0.044
+== 2026-12-15/r3/lab-c/008 [research] species=ABCABCAB n=8 T=30.0 dt=0.015 samples=2001 cost=5.8 events=0
+   purpose: Eight mixed particles on a 3x3 grid minus one (spacing 3.0), speeds 0.2, T 30, dt 0.015. Exam-size crowd at spacing 3 for the full run.
+   A0-B1: init=2.966 min=0.450 at t=1.23; contact t=1.23, post-contact max sep 11.18 at t=10.86; end=6.08
+   A0-C2: init=6.017 min=0.201 at t=29.52; contact t=29.50, post-contact max sep 5.04 at t=29.95; end=5.02
+   A0-A3: init=2.927 min=0.048 at t=1.93; contact t=1.45, post-contact max sep 10.25 at t=8.43; end=0.57
+   A0-B4: init=4.196 min=0.112 at t=9.22; contact t=8.52, post-contact max sep 8.01 at t=21.48; end=5.95
+   A0-C5: init=6.698 min=1.090 at t=11.05; no contact (<0.5); end=7.08
+   A0-A6: init=6.010 min=0.065 at t=28.30; contact t=1.51, post-contact max sep 10.68 at t=9.64; end=0.42
+   A0-B7: init=6.614 min=0.023 at t=26.47; contact t=12.11, post-contact max sep 10.48 at t=29.97; end=10.35
+   B1-C2: init=3.051 min=1.081 at t=29.95; no contact (<0.5); end=1.10
+   B1-A3: init=4.176 min=0.175 at t=2.67; contact t=2.59, post-contact max sep 11.11 at t=8.88; end=5.54
+   B1-B4: init=2.953 min=0.046 at t=1.56; contact t=1.51, post-contact max sep 11.30 at t=27.81; end=3.13
+   B1-C5: init=4.269 min=0.583 at t=12.69; no contact (<0.5); end=5.00
+   B1-A6: init=6.741 min=0.147 at t=21.45; contact t=7.88, post-contact max sep 11.49 at t=27.97; end=5.66
+   B1-B7: init=5.954 min=0.205 at t=13.72; contact t=1.64, post-contact max sep 9.75 at t=12.03; end=4.88
+   C2-A3: init=6.739 min=0.826 at t=29.55; no contact (<0.5); end=4.50
+   C2-B4: init=4.294 min=1.651 at t=22.57; no contact (<0.5); end=2.70
+   C2-C5: init=3.112 min=0.056 at t=11.91; contact t=1.27, post-contact max sep 9.67 at t=27.24; end=4.61
+   C2-A6: init=8.624 min=0.858 at t=29.59; no contact (<0.5); end=4.61
+   C2-B7: init=6.802 min=0.586 at t=23.49; no contact (<0.5); end=5.59
+   A3-B4: init=2.993 min=0.090 at t=2.35; contact t=2.29, post-contact max sep 10.85 at t=8.71; end=5.59
+   A3-C5: init=5.988 min=0.151 at t=24.49; contact t=24.45, post-contact max sep 7.76 at t=25.81; end=6.84
+   A3-A6: init=3.084 min=0.035 at t=29.45; contact t=1.56, post-contact max sep 8.97 at t=14.92; end=0.28
+   A3-B7: init=4.187 min=0.198 at t=12.11; contact t=10.74, post-contact max sep 9.89 at t=30.00; end=9.89
+   B4-C5: init=2.995 min=0.585 at t=24.27; no contact (<0.5); end=1.92
+   B4-A6: init=4.331 min=0.019 at t=21.57; contact t=16.54, post-contact max sep 5.67 at t=29.94; end=5.56
+   B4-B7: init=3.002 min=0.188 at t=28.59; contact t=1.77, post-contact max sep 8.68 at t=20.75; end=4.74
+   C5-A6: init=6.755 min=0.393 at t=24.15; contact t=24.11, post-contact max sep 10.20 at t=27.24; end=6.74
+   C5-B7: init=4.256 min=0.447 at t=15.55; contact t=15.55, post-contact max sep 10.96 at t=29.45; end=5.13
+   A6-B7: init=2.970 min=0.214 at t=12.63; contact t=12.58, post-contact max sep 9.98 at t=29.98; end=9.93
+   P-0036 pair-summed law: RMSE/L all t=0.3937  t<=4 0.2134
+     t= 1.00 RMSE/L=0.0048
+     t= 1.99 RMSE/L=0.1252
+     t= 3.00 RMSE/L=0.2934
+     t= 4.00 RMSE/L=0.4059
+     t= 6.00 RMSE/L=0.3560
+     t= 8.00 RMSE/L=0.3962
+     t=10.00 RMSE/L=0.4747
+   predicted min pair sep (any pair, any time) = 0.001
+== 2026-12-15/r3/lab-c/009 [research] species=ABCAC n=5 T=20.0 dt=0.01 samples=2001 cost=3.0 events=0
+   purpose: Five mixed particles A, B, C, A, C at spacings 2.2 to 6, speeds 0.2, T 20, dt 0.01. Five-particle mixed crowd.
+   A0-B1: init=4.050 min=0.135 at t=2.34; contact t=2.30, post-contact max sep 10.59 at t=9.83; end=4.55
+   A0-C2: init=4.488 min=1.932 at t=17.52; no contact (<0.5); end=4.08
+   A0-A3: init=7.854 min=0.077 at t=6.25; contact t=6.21, post-contact max sep 8.04 at t=13.81; end=3.93
+   A0-C4: init=4.970 min=1.523 at t=10.62; no contact (<0.5); end=4.39
+   B1-C2: init=4.556 min=1.272 at t=4.14; no contact (<0.5); end=8.60
+   B1-A3: init=5.362 min=0.084 at t=17.27; contact t=14.02, post-contact max sep 10.98 at t=18.91; end=6.77
+   B1-C4: init=6.399 min=1.432 at t=8.08; no contact (<0.5); end=8.90
+   C2-A3: init=4.241 min=1.440 at t=18.73; no contact (<0.5); end=5.39
+   C2-C4: init=2.140 min=0.060 at t=0.86; contact t=0.80, post-contact max sep 8.49 at t=15.63; end=1.57
+   A3-C4: init=6.069 min=1.523 at t=18.62; no contact (<0.5); end=4.40
+   P-0036 pair-summed law: RMSE/L all t=0.3029  t<=4 0.1390
+     t= 1.00 RMSE/L=0.0133
+     t= 2.00 RMSE/L=0.0919
+     t= 3.00 RMSE/L=0.1957
+     t= 4.00 RMSE/L=0.2586
+     t= 6.00 RMSE/L=0.3144
+     t= 8.00 RMSE/L=0.3557
+     t=10.00 RMSE/L=0.3723
+   predicted min pair sep (any pair, any time) = 0.044
+== 2026-12-15/r3/lab-c/010 [research] species=CABAC n=5 T=30.0 dt=0.015 samples=2001 cost=4.0 events=0
+   purpose: Five mixed particles at rest in a plus shape (A, B, C, A, C), spacing 2.0, T 30, dt 0.015. Long rest crowd, five particles, all species present.
+   C0-A1: init=1.974 min=1.888 at t=0.14; no contact (<0.5); end=3.35
+   C0-B2: init=2.071 min=0.796 at t=27.73; no contact (<0.5); end=8.11
+   C0-A3: init=1.967 min=1.797 at t=0.01; no contact (<0.5); end=11.82
+   C0-C4: init=2.158 min=0.093 at t=0.72; contact t=0.65, post-contact max sep 9.36 at t=29.43; end=8.77
+   A1-B2: init=2.927 min=0.159 at t=4.91; contact t=2.70, post-contact max sep 11.24 at t=15.15; end=6.73
+   A1-A3: init=2.797 min=0.025 at t=4.29; contact t=1.48, post-contact max sep 8.65 at t=30.00; end=8.65
+   A1-C4: init=4.130 min=2.374 at t=5.71; no contact (<0.5); end=6.29
+   B2-A3: init=4.037 min=0.113 at t=7.77; contact t=7.74, post-contact max sep 10.39 at t=10.32; end=7.42
+   B2-C4: init=3.036 min=1.379 at t=18.21; no contact (<0.5); end=3.00
+   A3-C4: init=2.797 min=2.744 at t=0.01; no contact (<0.5); end=4.45
+   P-0036 pair-summed law: RMSE/L all t=0.3616  t<=4 0.0868
+     t= 1.00 RMSE/L=0.0157
+     t= 1.99 RMSE/L=0.0590
+     t= 3.00 RMSE/L=0.1460
+     t= 4.00 RMSE/L=0.1165
+     t= 6.00 RMSE/L=0.2828
+     t= 8.00 RMSE/L=0.2756
+     t=10.00 RMSE/L=0.4694
+   predicted min pair sep (any pair, any time) = 0.043
+== 2026-12-15/r3/lab-c/011 [research] species=ABCA n=4 T=30.0 dt=0.015 samples=2001 cost=3.4 events=0
+   purpose: Four mixed particles A, B, A, C, spacing about 4, speeds 0.2, T 30, dt 0.015. Four-particle mixed crowd at moderate spacing, long run; spends the rema
+   A0-B1: init=4.064 min=0.083 at t=2.34; contact t=2.31, post-contact max sep 10.53 at t=21.34; end=8.17
+   A0-C2: init=4.431 min=3.365 at t=30.00; no contact (<0.5); end=3.37
+   A0-A3: init=7.137 min=0.129 at t=12.25; contact t=4.17, post-contact max sep 9.70 at t=21.04; end=4.75
+   B1-C2: init=4.470 min=2.120 at t=13.59; no contact (<0.5); end=6.46
+   B1-A3: init=4.379 min=0.045 at t=14.29; contact t=14.23, post-contact max sep 9.89 at t=29.13; end=8.42
+   C2-A3: init=3.950 min=1.961 at t=29.71; no contact (<0.5); end=2.35
+   P-0036 pair-summed law: RMSE/L all t=0.3379  t<=4 0.0354
+     t= 1.00 RMSE/L=0.0065
+     t= 1.99 RMSE/L=0.0042
+     t= 3.00 RMSE/L=0.0392
+     t= 4.00 RMSE/L=0.0939
+     t= 6.00 RMSE/L=0.1825
+     t= 8.00 RMSE/L=0.2412
+     t=10.00 RMSE/L=0.1827
+   predicted min pair sep (any pair, any time) = 0.012

@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-16/r3/lab-c/001",
+  "lab": "lab-c",
+  "account": "grant",
+  "purpose": "Grant main event (award 2026-12-16): A-B pair at rest, separation 2.0 at (4,5),(6,5), T 30, dt 0.015. Tests whether the pair law extends through first contact (H-contact).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

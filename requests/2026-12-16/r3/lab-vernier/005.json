@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-16/r3/lab-vernier/005",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "ABC equilateral triangle, side 4.5, at rest, T 5. Same species set as 2026-12-15/r3/002 at a larger side: does the late crowd miss (0.143 by t<=3 at side 3.5) shrink with separation?",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          7.598076211353316
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.75,
+          3.700961894323342
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.25,
+          3.700961894323342
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.0025
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

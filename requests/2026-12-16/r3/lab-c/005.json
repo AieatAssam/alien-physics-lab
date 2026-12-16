@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-16/r3/lab-c/005",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "AB at rest, separation 1.0 at (4.5,5),(5.5,5), T 30. Tests whether the post-contact motion depends on the start separation (contact happens earlier, from a different phase), against grant 001.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

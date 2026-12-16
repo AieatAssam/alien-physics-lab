@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-16/r3/lab-keystone/004",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "B-B at rest, r0 2.5, T 3, dt 0.01. Same-species check with a different charge-mass value than A (2026-12-15 r3 002 at dt 0.05 showed the same close-pass pattern).",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

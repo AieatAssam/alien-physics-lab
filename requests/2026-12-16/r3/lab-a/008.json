@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-16/r3/lab-a/008",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "BB rest r0 7.5, T 30 (repeat 2/2). Pre-registered (lab-a, 2026-12-16 r3). Tests whether B-B pairs at rest at r0 7.5 (inside P-0045 domain [7.0, 8.5]) stay on the circular-law path to T 30. Prediction: if the at-rest start stays inside 0.021 (3 x 0.007) for both repeats, the rest start is not a failure mode at r0 7.5. If both repeats split from the law after first contact, at-rest starts in P-0045's domain are unsafe and its r_range must shrink.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.25,
+          5.0
+        ],
+        "vel": [
+          0,
+          0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.75,
+          5.0
+        ],
+        "vel": [
+          0,
+          0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

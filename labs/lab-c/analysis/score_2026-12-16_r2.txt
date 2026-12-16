@@ -1,0 +1,84 @@
+== 2026-12-16/r2/lab-c/001 [research] species=AA n=2 T=10.0 dt=0.01 samples=1001 cost=1.4 events=0
+   purpose: AA-impact at sep 3.16, speeds 0.3 toward each other, T 10. Post-contact test for same-species attraction with a non-head-on approach.
+   A0-A1: init=3.166 min=0.098 at t=4.43; contact t=1.09, post-contact max sep 10.07 at t=6.42; end=6.64
+   P-0036 pair-summed law: RMSE/L all t=0.1598  t<=4 0.0346
+     t= 1.00 RMSE/L=0.0059
+     t= 2.00 RMSE/L=0.0312
+     t= 3.00 RMSE/L=0.0367
+     t= 4.00 RMSE/L=0.1138
+     t= 6.00 RMSE/L=0.2082
+     t= 8.00 RMSE/L=0.2247
+     t=10.00 RMSE/L=0.3111
+   predicted min pair sep (any pair, any time) = 0.041
+== 2026-12-16/r2/lab-c/002 [research] species=AB n=2 T=10.0 dt=0.01 samples=1001 cost=1.4 events=0
+   purpose: AB-impact, same geometry as 001. Tests the A-B contact rule off the head-on line.
+   A0-B1: init=3.254 min=0.056 at t=1.41; contact t=1.33, post-contact max sep 10.98 at t=4.88; end=4.83
+   P-0036 pair-summed law: RMSE/L all t=0.2726  t<=4 0.1175
+     t= 1.00 RMSE/L=0.0065
+     t= 2.00 RMSE/L=0.0365
+     t= 3.00 RMSE/L=0.1483
+     t= 4.00 RMSE/L=0.2545
+     t= 6.00 RMSE/L=0.4082
+     t= 8.00 RMSE/L=0.2769
+     t=10.00 RMSE/L=0.2942
+   predicted min pair sep (any pair, any time) = 0.046
+== 2026-12-16/r2/lab-c/003 [research] species=CC n=2 T=10.0 dt=0.01 samples=1001 cost=1.4 events=0
+   purpose: CC-impact, same geometry as 001. Species control for the C attractive pair.
+   C0-C1: init=3.084 min=0.139 at t=2.56; contact t=1.22, post-contact max sep 10.68 at t=5.42; end=8.38
+   P-0036 pair-summed law: RMSE/L all t=0.2244  t<=4 0.1334
+     t= 1.00 RMSE/L=0.0092
+     t= 2.00 RMSE/L=0.0372
+     t= 3.00 RMSE/L=0.1852
+     t= 4.00 RMSE/L=0.2897
+     t= 6.00 RMSE/L=0.2598
+     t= 8.00 RMSE/L=0.2237
+     t=10.00 RMSE/L=0.2965
+   predicted min pair sep (any pair, any time) = 0.047
+== 2026-12-16/r2/lab-c/004 [research] species=BB n=2 T=10.0 dt=0.01 samples=1001 cost=1.4 events=0
+   purpose: BB-impact, same geometry as 001. Species control for the B attractive pair.
+   B0-B1: init=3.073 min=0.055 at t=7.04; contact t=1.60, post-contact max sep 3.63 at t=9.48; end=3.49
+   P-0036 pair-summed law: RMSE/L all t=0.0582  t<=4 0.0321
+     t= 1.00 RMSE/L=0.0036
+     t= 2.00 RMSE/L=0.0237
+     t= 3.00 RMSE/L=0.0504
+     t= 4.00 RMSE/L=0.0548
+     t= 6.00 RMSE/L=0.0395
+     t= 8.00 RMSE/L=0.0839
+     t=10.00 RMSE/L=0.1002
+   predicted min pair sep (any pair, any time) = 0.058
+== 2026-12-16/r2/lab-c/005 [research] species=AB n=2 T=10.0 dt=0.01 samples=1001 cost=1.4 events=0
+   purpose: AB-grazing: higher speed and smaller offset, so the pair may pass near contact without a head-on collapse. Pre-contact test at speed 0.6.
+   A0-B1: init=3.073 min=0.070 at t=1.09; contact t=1.03, post-contact max sep 4.90 at t=4.65; end=4.05
+   P-0036 pair-summed law: RMSE/L all t=0.1212  t<=4 0.0444
+     t= 1.00 RMSE/L=0.0073
+     t= 2.00 RMSE/L=0.0451
+     t= 3.00 RMSE/L=0.0583
+     t= 4.00 RMSE/L=0.0701
+     t= 6.00 RMSE/L=0.2037
+     t= 8.00 RMSE/L=0.1579
+     t=10.00 RMSE/L=0.1009
+   predicted min pair sep (any pair, any time) = 0.073
+== 2026-12-16/r2/lab-c/006 [research] species=AA n=2 T=30.0 dt=0.015 samples=2001 cost=2.2 events=0
+   purpose: AA-impact, same geometry as 001, T 30. Long-window post-contact test for a same-species pair.
+   A0-A1: init=3.103 min=0.095 at t=1.12; contact t=1.09, post-contact max sep 12.81 at t=15.97; end=4.72
+   P-0036 pair-summed law: RMSE/L all t=0.2705  t<=4 0.0343
+     t= 1.00 RMSE/L=0.0045
+     t= 1.99 RMSE/L=0.0297
+     t= 3.00 RMSE/L=0.0317
+     t= 4.00 RMSE/L=0.1153
+     t= 6.00 RMSE/L=0.2041
+     t= 8.00 RMSE/L=0.2280
+     t=10.00 RMSE/L=0.3052
+   predicted min pair sep (any pair, any time) = 0.034
+== 2026-12-16/r2/lab-c/007 [research] species=AB n=2 T=30.0 dt=0.015 samples=2001 cost=2.2 events=0
+   purpose: AB-impact, same geometry as 001, T 30. Long-window post-contact test for a mixed pair under a different initial condition from the grant (at rest, sep
+   A0-B1: init=3.120 min=0.027 at t=6.48; contact t=1.35, post-contact max sep 5.28 at t=17.25; end=2.00
+   P-0036 pair-summed law: RMSE/L all t=0.1348  t<=4 0.0325
+     t= 1.00 RMSE/L=0.0076
+     t= 1.99 RMSE/L=0.0276
+     t= 3.00 RMSE/L=0.0415
+     t= 4.00 RMSE/L=0.0542
+     t= 6.00 RMSE/L=0.0755
+     t= 8.00 RMSE/L=0.1313
+     t=10.00 RMSE/L=0.1143
+   predicted min pair sep (any pair, any time) = 0.046

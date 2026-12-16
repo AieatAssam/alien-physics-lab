@@ -1,0 +1,72 @@
+{
+ "2026-12-16/r3/lab-c/001": {
+  "request": "2026-12-16/r3/lab-c/001",
+  "species": "AB",
+  "init_sep": null,
+  "first_contact": {
+   "A0-B1": 0.735
+  },
+  "init_sep_pairs": {
+   "A0-B1": 2.0
+  }
+ },
+ "2026-12-16/r3/lab-c/002": {
+  "request": "2026-12-16/r3/lab-c/002",
+  "species": "AA",
+  "init_sep": null,
+  "first_contact": {
+   "A0-A1": 0.57
+  },
+  "init_sep_pairs": {
+   "A0-A1": 2.0
+  }
+ },
+ "2026-12-16/r3/lab-c/003": {
+  "request": "2026-12-16/r3/lab-c/003",
+  "species": "BB",
+  "init_sep": null,
+  "first_contact": {
+   "B0-B1": 0.965
+  },
+  "init_sep_pairs": {
+   "B0-B1": 2.0
+  }
+ },
+ "2026-12-16/r3/lab-c/004": {
+  "request": "2026-12-16/r3/lab-c/004",
+  "species": "CC",
+  "init_sep": null,
+  "first_contact": {
+   "C0-C1": 0.735
+  },
+  "init_sep_pairs": {
+   "C0-C1": 2.0
+  }
+ },
+ "2026-12-16/r3/lab-c/005": {
+  "request": "2026-12-16/r3/lab-c/005",
+  "species": "AB",
+  "init_sep": null,
+  "first_contact": {
+   "A0-B1": 0.195
+  },
+  "init_sep_pairs": {
+   "A0-B1": 1.0
+  }
+ },
+ "2026-12-16/r3/lab-c/006": {
+  "request": "2026-12-16/r3/lab-c/006",
+  "species": "ABC",
+  "init_sep": null,
+  "first_contact": {
+   "A0-B1": 0.825,
+   "A0-C2": null,
+   "B1-C2": null
+  },
+  "init_sep_pairs": {
+   "A0-B1": 2.0,
+   "A0-C2": 2.0,
+   "B1-C2": 2.0
+  }
+ }
+}

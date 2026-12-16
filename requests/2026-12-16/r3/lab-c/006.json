@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-16/r3/lab-c/006",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "A,B,C equilateral triangle at rest, side 2.0, T 30. First 3-body data with all three species at rest, for the three-particle law (crowd-v2-3).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          6.732051
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

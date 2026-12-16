@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-16",
+  "round": 3,
+  "requests": ["2026-12-16/r3/lab-keystone/001", "002", "003", "004"],
+  "design": "A-A at rest r0 2.5 (x3 repeats, dt 0.01, T 3); B-B at rest r0 2.5 (T 3, dt 0.01).",
+  "prediction_1": "Determinism: pairwise RMSE/L between repeats 001, 002, 003 (same positions per sample) is at most 0.012, about 1.7 times the tracker-noise floor sqrt(2)*0.05/10 = 0.0071. If above 0.012 at t < 1, the close pass is not reproducible and the pass cannot be a fixed law.",
+  "prediction_2": "Outbound speed: if reproducible, the mean repeat trajectory reproduces 2026-12-15 r3 001 (separation 4.5 near t 1.5, speed about 7.6) within 0.02 RMSE/L over t 0 to 3.",
+  "prediction_3": "Early time: P-0024 (A-A law, domain r0 2.5-3.0, T <= 0.6) gives separation 2.04 at t 0.5 (measured 2.03 in 2026-12-15 r3 001). Pre-registered as a pass if repeat mean separation at t 0.5 is within 0.05 of 2.04.",
+  "prediction_4": "B-B: the same close-pass pattern (separation below 1 within t 2, outbound speed not consistent with a conservative central force from rest at 2.5).",
+  "predictor": "labs/lab-keystone/analysis/pairsum_score_2026-12-14.py (pair-sum, P-0036 table, clamped) and P-0024 (A-A, lab-keystone). Both are frozen.",
+  "cost_estimate": 4.48
+}

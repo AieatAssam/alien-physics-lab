@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-16/r3/lab-a/001",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "BC rest r0 2.8 (repeat 1/2). Pre-registered (lab-a, 2026-12-16 r3). Repulsive pair at rest, short range. Baseline pair law (K flat at K(5) below r=5, P=2.5) predicts separation at t=5 within 0.1 of measured. If K below 5 is wrong (x0.8 or x1.2), the gap at t=5 is 0.3 to 0.6. Repeat pair with the same setup tests reproducibility.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.6,
+          5.0
+        ],
+        "vel": [
+          0,
+          0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.4,
+          5.0
+        ],
+        "vel": [
+          0,
+          0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}
