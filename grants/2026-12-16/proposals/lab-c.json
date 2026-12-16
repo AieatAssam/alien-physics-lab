@@ -1,0 +1,14 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-16",
+  "title": "Attractive A-B pair at rest, separation 2.0, T 30: what happens after first contact?",
+  "pitch": "Two particles, A and B, at rest at (4,5) and (6,5); attractive pair. Our pair law (P-0036 K table, s(r)=1) predicts first contact near t 1 and cannot say what follows. Post-contact motion of attractive pairs is the gap blocking unify-v2, breadth-1 and crowd-v2-3. Falsifier: if the pair stays bound and oscillates per the pre-contact law to T 30 with RMSE/L <= 0.02, the law extends through contact. If RMSE/L > 0.03 after t 3, a contact rule is needed, and we will fit it from this run only. Tracker, dt 0.015, 2000 samples.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.0, 5.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [6.0, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  }
+}

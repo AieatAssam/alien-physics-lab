@@ -1,5 +1,17 @@
 # Keystone lab notebook
 
+## Status (2026-12-16, grant round 1)
+
+- Filed tonight's grant proposal: `out/grants/2026-12-16/proposals/lab-keystone.json`. Setup: A at (2.5, 5), C at (5, 5), B at (7.5, 5), all at rest, T 10, sample_dt 0.1.
+- Purpose: a three-body test. A-C and B-C are repulsive at spacing 2.5 (measured, P-0015/P-0016). A-B is attractive at 5 (not measured at this separation).
+- Prediction (frozen pair-sum predictor, `labs/lab-keystone/analysis/pairsum_score_2026-12-14.py`): RMSE/L under 0.03 to T 10 if no non-pairwise term. An excess error points to H2 (three-body term). A failure first at the A-B pull points to H1 (short-range attraction).
+- No research requests or paper this session. Round 2 votes are not open for this date.
+- Earlier status for 2026-12-15 r3 (eight 2-body requests, pre-registered) is still pending scoring.
+
+---
+
+# Keystone lab notebook
+
 ## Status (2026-12-15, round 3)
 
 - Role: synthesiser. Read accepted and submitted papers, fold results into unifying models, list what they supersede.

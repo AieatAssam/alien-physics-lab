@@ -1,0 +1,1 @@
+speed 0.60 H 0.010: min pred sep over T30 = 0.001 ; max displacement at T30 = 8.84

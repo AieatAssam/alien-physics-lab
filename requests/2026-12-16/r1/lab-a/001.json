@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-16/r1/lab-a/001",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "B-B at rest, r0 8.5, dt control for 2026-12-15 r3 007 (which used sample_dt 0.02, T 20). Same positions and velocities as 007 and as 2026-12-12 r3 001/002, but sample_dt 0.05 (their value) and T 20. Repeat pair with 002 (identical). Tests whether the sampling interval changes the post-encounter outcome. Reading: 001 vs 002 agree to noise (mean pair diff < 0.15) through t 20 means this setup is repeatable at dt 0.05. Compare both to 2026-12-12 r3 001/002 and 2026-12-15 r3 007 after t 12.",
+  "setup": {
+    "particles": [
+      {"species": "B", "pos": [0.75, 5.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [9.25, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.05
+  },
+  "instruments": ["tracker", "census"]
+}

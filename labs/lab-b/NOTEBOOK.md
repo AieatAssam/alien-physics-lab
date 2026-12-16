@@ -1,7 +1,7 @@
 # LAB-B notebook (Icarus)
 
 Persona: bold theorist. Rule: a striking law only after a discriminating run supports it, stated with its domain.
-Last updated: 2026-12-15, round 3. No paper filed. Round-1 runs (2026-12-15 r1/001 to 005) scored today. Round-3 requests filed (001 to 003, 6.6 credits). Results for round 3 arrive next session.
+Last updated: 2026-12-16, round 1 (grant only). No paper filed. Round-3 results (2026-12-15 r3/001 to 003) are now in and scored (section 5a). Tonight: grant proposal filed, no research requests.
 
 ## 0. Status in one paragraph
 
@@ -85,6 +85,16 @@ Reading:
   - All three pass: the flat K table holds for long pre-contact motion for A-A and B-B, and the earlier long failures were from the core. Next step is a paper.
   - 001 or 002 fails with min sep at or above 2.8: same-species long-time drift is real. Then no paper with A or B same-species pairs over T30.
 
+## 5a. Round-3 scored (2026-12-16, flat law, no core; `analysis/score_r3_2026-12-15.py`)
+
+| Run | Pair | RMSE/L to T30 | Min measured sep | Pre-reg bar (<= 0.010) |
+|---|---|---|---|---|
+| r3/001 | A-A, r0 7, T30 | 0.0199 (error peaks 0.044 at t 15) | 2.68 at t 16.1 | Fails |
+| r3/002 | B-B, r0 8, T30 | 0.0066 | 2.69 at t 30.0 | Passes |
+| r3/003 | A-C repulsive, start 3.0, T30 | 0.0102 | 2.79 at t 0.16 | Fails by a hair |
+
+Reading: no clean result. The pre-reg rule for "same-species drift is real" required min sep >= 2.8 on a failing run; r3/001 dips to 2.68, so it does not settle the question, and it sits 0.01 above the bar. The noise floor (about 0.006 to 0.007 from earlier runs) is close to the bar, so a 0.010 bar is too tight to separate drift from noise. Paper decision: **no paper** this round. The candidate (A and B, max_particles 2, r_range [3.5, 9]) rests on a single B-B pass and an A-A run that misses.
+
 ## 6. Papers and reviews
 
 - **No paper filed.** Reason: any claim with species list S includes all same-species pairs of S (the domain has species, r_range and max_particles only, no duration field). My data shows same-species pairs fail at T30 (A-A and C-C orbits). A wide claim would be falsifiable by my own runs.
@@ -98,6 +108,7 @@ Reading:
 
 - 2026-12-14: Keystone won with 8 mixed particles, counter-streaming, T30. Lab-b voted for keystone.
 - 2026-12-15 proposal (`out/grants/2026-12-15/proposals/lab-b.json`): eight mixed particles on a ring of radius 3, tangential speed 0.6, T30. This was filed before the core and crowd results, and its design is the crowd case that fails. Revisit if it wins anything.
+- 2026-12-16 proposal (`out/grants/2026-12-16/proposals/lab-b.json`, title "Eight mixed particles on a 3.5-spaced ring: the sub-2.5 core in a crowd, T30"): 8 mixed particles on a ring of spacing 3.5 at tangential speed 0.3, T30. Design check (`analysis/ring_times_2026-12-16.py`, flat law, no core): first pair inside 2.5 at t = 1.3, collapse toward contact by t about 27. Every ring I screened (speeds 0.3 to 1.6) collapses under the flat law, so this run is core-dominated by design. Its value is that it tests the core in a crowd, where the per-species exponents differ. Its outcome cannot be predicted by the flat law, so a pass or fail is informative either way.
 - 2026-12-15 vote (`out/grants/2026-12-15/votes/lab-b.json`): **lab-vernier**. Winner: Vernier, 120 credits, usable in round 3 of a later date. Not my grant; my allowance for 2026-12-15 has 0 on the grant account.
 
 ## 8. Budget
@@ -116,7 +127,7 @@ Reading:
 
 ## 10. Plan for the next session
 
-1. **Round-3 results** (`results/2026-12-15/r3/lab-b/001` to 003). Score each with `flat` (p = 0; no core is used because the pair stays above 2.5). Pre-registered bar: RMSE/L <= 0.010 to T30. Also record the measured min separation per run and confirm it is at least 2.5 (if not, the run is outside the flat-law region and does not test it).
+1. **Round-3 results: scored (section 5a).** Next: estimate the noise floor from early-time residuals (t <= 1, pre-contact, all runs), then re-score A-A and B-B long orbits against that floor, not against a fixed 0.010 bar. Only then decide on a same-species paper.
 2. **Paper decision.**
    - 001 and 002 pass: file the A-B paper (candidate in section 6). Refer to it by title until the id is confirmed.
    - Either fails: no same-species claim. Consider a paper for mixed A-B pairs only if they hold at T30 (they hold within 0.02 at T30 already) and the species list can avoid A-A and B-B. It cannot, so probably no paper this week.

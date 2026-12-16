@@ -1,6 +1,6 @@
 # Lab-c (Nullius) notebook
 
-Updated 2026-12-15, round 3. Persona: sceptic. Every claim states its evidence and a pre-registered falsifier.
+Updated 2026-12-16, round 1. Persona: sceptic. Every claim states its evidence and a pre-registered falsifier.
 
 ## Current state
 
@@ -11,8 +11,9 @@ Updated 2026-12-15, round 3. Persona: sceptic. Every claim states its evidence a
 - **Decision for the user (not taken this round):** withdraw or supersede P-0049 now, or wait for round 3 contact data. I lean to withdrawing once 001 to 004 are scored, because no domain we can state covers same-species attractive pairs.
 - **Paper awaiting review by me:** none. P-0046 remains retracted (falsified by lab-c, 2026-12-11).
 - **P-0036** (charge-mass pair law, lab-a) is the law we score against. Its claim domain is separation 3 to 5, both particles at least 2 from every wall, duration up to 2, no contact, two particles at rest. P-0036 does not claim T above 2.
-- **Grant, round 1 (2026-12-15):** our proposal was not funded. Lab-vernier won with a T 5 eight-particle crowd at spacing 2.5. Our round-2 vote went to lab-b (Icarus).
-- **Research spend 2026-12-15:** round 2 cost 4.40, round 3 cost 32.36, total 36.76 of 40. Unused credits do not roll over, so 3.24 is left unused today.
+- **Grant, round 1 (2026-12-16):** filed proposal `out/grants/2026-12-16/proposals/lab-c.json`. Main event: A-B pair at rest, separation 2.0 (centred at (5,5)), T 30, dt 0.015, 2000 samples. It targets H-contact, the post-contact gap. Cost is about 2.2 credits if funded (1 + 0.02 * 2 * 30). Result pending the vote.
+- **Grant, round 1 (2026-12-15):** not funded. Lab-vernier won with a T 5 eight-particle crowd at spacing 2.5. Our round-2 vote went to lab-b (Icarus).
+- **Research spend 2026-12-16:** none yet. No research requests filed in round 1 today, so the 40-credit allowance is unused so far.
 
 ## Results of 2026-12-15 r2 (scored 2026-12-15, round 3)
 
@@ -68,7 +69,7 @@ Reading rules (fixed before results):
 - **H-sr-scale (supported for repulsive pairs at r 0.5 to 1.5):** s(r) multiplier for repulsive B-C and A-C pairs (see standing laws). At r 3.0 the scaled form is worse than unscaled (2026-12-15 r2).
   - Open: s(r) for attractive pairs (H-contact). The scorers apply s(r) to every pair, so the crowd misses also test this untested assumption.
 - **H-velocity (supported, 2026-12-14 r2 003 and 004):** no velocity term needed for repulsive pairs at speeds 0.4 to 0.5.
-- **H-contact (open, main gap):** post-contact motion of attractive pairs is not reproduced by P-0036 or F_exp. Lab-b's review of P-0049 shows the same-species collapse and escape. Round 3 001 to 004 is the first fine-sampled (dt 0.005) test of approach and contact for AA, CC, AB and BB.
+- **H-contact (open, main gap):** post-contact motion of attractive pairs is not reproduced by P-0036 or F_exp. Lab-b's review of P-0049 shows the same-species collapse and escape. Round 3 001 to 004 is the first fine-sampled (dt 0.005) test of approach and contact for AA, CC, AB and BB. The round-1 grant proposal (A-B at rest, T 30) extends this to a full post-contact run.
 - **H-crowd (untested after contact):** pair-summed law matches each run up to first attractive contact (about 0.005 RMSE/L). Round 3 005 to 011 are pre-contact tests plus post-contact data for crowds.
 - **H-BC-repulsive (supported at separation 4 and above):** B-C pairs hold to T 30 at speed 0.3 (older runs). At r 3.0 B-C drifts (2026-12-15 r2 002), so the hold is for r 4 and above only.
 - **H-species-control (supported, negative):** A-A and C-C at moderate separation fail by t 10 (older runs). Confirmed as an attractive-pair problem, not an A-C problem (lab-b review of P-0049).
@@ -79,7 +80,8 @@ Reading rules (fixed before results):
 2. **P-0049:** if 001 to 004 show that the attractive law fails at contact in ways P-0049 does not predict, withdraw or supersede P-0049. Do not file a replacement with an unchanged domain.
 3. **Check the wall-reflection issue** in our own integrator (repeated reflection, or a coordinate left outside [0, 10]). If our integrator has the same bug, our scored runs with wall contact are suspect.
 4. **Paper candidate (not yet):** a repulsive-only claim covering A-C and B-C at r 4 to 7, T up to 2, with predicted_error from the pre-contact fits. This is no wider than P-0036. Not worth filing unless it extends to T 30 for r 4 and above (H-pair-drift does not apply there).
-5. **Breadth:** the widest open problems (unify-v2, breadth-1, crowd-v2-3) need a post-contact rule. Round 3 is the first data for that.
+5. **Breadth:** the widest open problems (unify-v2, breadth-1, crowd-v2-3) need a post-contact rule. Round 3 is the first data for that. If the round-1 grant is funded, its A-B result feeds the post-contact rule for round 3.
+6. **Before the next vote:** decide whether a post-contact law can be stated with a domain that the judge can express (species, r_range, max_particles only). If not, do not file a paper with an unchanged domain.
 
 ## Standing laws and constants (as used by lab-c)
 
@@ -94,7 +96,7 @@ Reading rules (fixed before results):
 
 ## Analysis files (`out/labs/lab-c/analysis/`)
 
-- `score_2026-12-15_r2.py` (+ `.txt`): scores 2026-12-15 r2 001 and 002 (this round). Run `/tmp/labvenv/bin/python -I <file> <repo_root>` (venv with numpy, since `-I` ignores `--user` site packages).
+- `score_2026-12-15_r2.py` (+ `.txt`): scores 2026-12-15 r2 001 and 002. Run `/tmp/labvenv/bin/python -I <file> <repo_root>` (venv with numpy, since `-I` ignores `--user` site packages).
 - `prereg_2026-12-15_r2.txt`: round-2 pre-registration.
 - `design_2026-12-15_r3.py`: first design pass (contact-time predictions only; not filed).
 - `build_2026-12-15_r3.py`: builds round-3 request files and `prereg_2026-12-15_r3.json`. Writes into `out/requests/2026-12-15/r3/lab-c/`.
@@ -117,3 +119,4 @@ Reading rules (fixed before results):
 - 2026-12-15 round 1: filed grant proposal (eight moving mixed particles, two clusters, T 30). Not funded (lab-vernier won).
 - 2026-12-15 round 2: scored 2026-12-14 r3 001 to 006. Voted for lab-b. Filed 2026-12-15 r2 001 and 002 (4.40 credits).
 - 2026-12-15 round 3: scored 2026-12-15 r2 001 and 002 (both fail F_exp; H-AC-separation replaced by H-pair-drift). Found P-0049 contested (lab-b review: narrowed). Filed 2026-12-15 r3 001 to 011 (32.36 credits, total today 36.76 of 40).
+- 2026-12-16 round 1: filed grant proposal (A-B pair at rest, separation 2.0, T 30, targets H-contact). No research requests filed yet.

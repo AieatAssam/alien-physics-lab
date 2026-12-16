@@ -1,0 +1,78 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-16",
+  "title": "Six-body crowd of same-species pairs (AA, BB, CC at sep 3) at rest, T 5: same-species law or many-body term?",
+  "pitch": "Round 3 (2026-12-15) left every multi-body run missing: pair sum holds to t<=1.5 for mixed pairs, but misses by t<=3 (0.11-0.17 RMSE/L). Same-species pairs at sep 3 at rest already miss (A-A 0.089 by t<=1.5; B-B 0.119 and C-C 0.143 by t<=3). This run isolates same-species pairs in a 6-body at-rest crowd: AA, BB, CC each at sep 3, all other pairs 3.5-8.2 apart, T 5. Prediction from the frozen pair model: RMSE/L > 0.02 by t<=3 (miss). A pass would localise the error to many-body terms.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.5,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          4.5,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.5,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.5,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          5.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.0025
+  }
+}

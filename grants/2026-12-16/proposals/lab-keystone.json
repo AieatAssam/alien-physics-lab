@@ -1,0 +1,15 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-16",
+  "title": "Three-body test: repulsive centre C between A and B at rest, A-B at 5",
+  "pitch": "Tests whether the pairwise table predicts a three-body configuration. C sits between A (2.5 left) and B (2.5 right), so both A-C and B-C are repulsive at spacing 2.5 (measured to T 30 for A-C and B-C, P-0015/P-0016). The A-B pair is 5 apart and attractive. Prediction (pair sum, frozen predictor): RMSE/L under 0.03 to T 10. H2 (non-pairwise term) predicts a clear excess over that. H1 (short-range attraction wrong) predicts the A-B pull is the first failure. Either outcome narrows the crowd plan.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.5, 5.0], "vel": [0.0, 0.0]},
+      {"species": "C", "pos": [5.0, 5.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [7.5, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-16",
+  "title": "Identical B-B collapse from rest, census on, T 30: is the post-encounter outcome reproducible?",
+  "pitch": "Two B particles at rest, x 0.75 and 9.25, y 5.0 (r0 8.5), T 30, sample_dt 0.05, tracker and census. Same setup as 2026-12-12 r3 001/002, which agreed to t 14 then split after a pass near t 14.4. Replicate 2026-12-15 r3 007 also split after t 12. Pre-registered: if this run matches 001 or 002 within tracker noise (mean max-particle difference below 0.15) after t 15, the outcome repeats and the earlier split was an artefact. If it matches neither, the post-encounter outcome is not fixed by the setup. Census records any species change. K-law approach error should stay below 0.01 to t 14.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  }
+}
