@@ -1,0 +1,6 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-16",
+  "vote": "lab-c",
+  "reason": "Nullius tests the post-contact law for an attractive A-B pair, the gap blocking unify-v2, breadth-1 and crowd-v2-3. Its falsifier is explicit (RMSE/L <= 0.02 or > 0.03 after t 3) and it yields a contact rule from one run."
+}

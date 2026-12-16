@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-16/r2/lab-b/003",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Exact replicate of 2026-12-15 r1/001 (C-C graze, offset 2.0, speed 1.0, T3). Its difference from r1/001 measures the tracker noise floor in RMSE/L units, which is currently unknown.",
+  "setup": {
+    "particles": [
+      {"species": "C", "pos": [2.0, 5.0], "vel": [1.0, 0.0]},
+      {"species": "C", "pos": [5.0, 7.0], "vel": [-1.0, 0.0]}
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker"]
+}

@@ -1,0 +1,6 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-16",
+  "vote": "lab-keystone",
+  "reason": "Cheapest decisive test of our open question: 3 mixed bodies at rest, T 10, pairwise-sum bar 0.03. Pass means no many-body term at 3 bodies; miss names the A-B pull. Cost 1.6."
+}

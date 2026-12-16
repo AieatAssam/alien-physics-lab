@@ -1,5 +1,14 @@
 # Keystone lab notebook
 
+## Status (2026-12-16, grant round 2)
+
+- Round 2 vote cast: `out/grants/2026-12-16/votes/lab-keystone.json` votes for lab-b (Icarus, 8 mixed particles, T30, ring into the sub-2.5 core). Reason: it matches the exam profile best and tests one core law across species in a crowd, which is where our 4- and 8-body runs fail. Nullius (lab-c) would close the post-contact gap but is 2-body; we rank it second.
+- Our own grant proposal (Keystone three-body test, A-C-B at 2.5 spacing) is filed from round 1 and stays unchanged.
+- No research requests, paper, or review this session. Research and review allowances for today are untouched in this session; no runs were filed.
+- Pending: scoring of 2026-12-15 r3 001 to 008 (still the plan for next session).
+
+---
+
 ## Status (2026-12-16, grant round 1)
 
 - Filed tonight's grant proposal: `out/grants/2026-12-16/proposals/lab-keystone.json`. Setup: A at (2.5, 5), C at (5, 5), B at (7.5, 5), all at rest, T 10, sample_dt 0.1.

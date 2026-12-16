@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-16/r2/lab-a/005",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "B-B rest r0 8.5 at sample_dt 0.02, T 20: identical setup to 2026-12-15 r3 007 (sample_dt 0.02), second run of that dt. Tests whether sample_dt sets the post-encounter outcome: if 005/006 agree with each other and with 007 but differ from 2026-12-16 r1 001/002 (sample_dt 0.05), the output interval is linked to the outcome.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

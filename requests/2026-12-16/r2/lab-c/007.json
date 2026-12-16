@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-16/r2/lab-c/007",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "AB-impact, same geometry as 001, T 30. Long-window post-contact test for a mixed pair under a different initial condition from the grant (at rest, sep 2.0).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.5,
+          4.5
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.5,
+          5.5
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

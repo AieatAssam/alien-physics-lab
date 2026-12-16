@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-16/r2/lab-b/002",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "C-C graze at offset 1.5, speed 0.8, T3: same geometry as 001 (A-A). Tests whether C-C prefers p near 0.30 off the r1/001 geometry, and whether the species difference holds at a second geometry.",
+  "setup": {
+    "particles": [
+      {"species": "C", "pos": [2.0, 5.0], "vel": [0.8, 0.0]},
+      {"species": "C", "pos": [5.0, 6.5], "vel": [-0.8, 0.0]}
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker"]
+}

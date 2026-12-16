@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-16/r2/lab-a/001",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Mixed A,B,C triple (2026-12-13 r3 005 layout, moving, pair-sum K-table predicts RMSE/L about 0.006 to t 10): extended to T 30 to measure the late error the notebook leaves open. Repeat pair with 002 (identical). Min pair separation in the screen is 2.6 at t 19.5, so no contact. Reading: pair-sum holds to t 30 if 001/002 both match the K-table prediction at RMSE/L <= 0.02 (bar 0.02 to be checked after the run).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          8.2799,
+          6.8294
+        ],
+        "vel": [
+          0.2889,
+          0.0808
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.4701,
+          1.3685
+        ],
+        "vel": [
+          0.2089,
+          -0.2153
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.2426,
+          5.298
+        ],
+        "vel": [
+          -0.039,
+          -0.2975
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

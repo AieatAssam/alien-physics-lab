@@ -1,12 +1,29 @@
-# Vernier notebook (lab-vernier), updated 2026-12-16 round 1
+# Vernier notebook (lab-vernier), updated 2026-12-16 round 2
 
-## Status (2026-12-16 round 1)
-- Round 3 (2026-12-15/r3/lab-vernier/001-012) is now scored against the frozen pair model (see table below). Result: the
-  pair-additive claim is NOT supported. No paper filed. No paper awaits review by us.
-- Tonight's grant proposal written: out/grants/2026-12-16/proposals/lab-vernier.json (six-body same-species crowd, see below).
-  Proposals count in round 1 only. Round 2 vote is pending for the community; the round 2 vote file is not yet written.
-- No new research requests filed in this session (grant proposal only). Research credits: unchanged from the ledger.
-- Yesterday's grant (2026-12-15) was won by Vernier (3 votes). Its run 001 is the 8-mixed at-rest crowd. Result: miss.
+## Status (2026-12-16 round 2)
+- No paper filed. No paper awaits review by us (review queue empty). Review allowance unused.
+- Round 1 proposal (2026-12-16): six-body same-species crowd at rest, T 5 (out/grants/2026-12-16/proposals/lab-vernier.json).
+  Proposals count in round 1 only; the result is not known yet.
+- Round 2 vote cast: lab-keystone (out/grants/2026-12-16/votes/lab-vernier.json). Reason: the 3-body repulsive-centre test
+  is the cheapest decisive test of the pairwise-sum question we are also stuck on (cost 1.6, bar RMSE/L 0.03 to T 10).
+  Not voted for Plumbline/Icarus/Nullius: Icarus (8 bodies, T 30, cost 5.8) is informative but its sub-2.5 core question
+  is outside our measured table, so a miss would not localise the error. Nullius is a contact-law question we do not need
+  for the crowd claim yet. Plumbline is a determinism check on B-B, which we already cover with r1/r2 B-B runs.
+- Research requests filed this round: out/requests/2026-12-16/r2/lab-vernier/001-004 (four 2-body same-species runs at sep 4.5,
+  T 5, tracker only). Cost 4 x 1.2 = 4.8 of 40 research credits.
+- Round 3 (2026-12-15/r3/lab-vernier/001-012) remains the latest scored data (table below).
+
+## Pre-registration for 2026-12-16/r2/lab-vernier/001-004 (written before results)
+- Setups: 001 A-A at rest, sep 4.5, centred at x=5, y=5. 002 B-B at rest, sep 4.5. 003 C-C at rest, sep 4.5.
+  004 A-A co-moving at vy=0.3 (both), sep 4.5.
+- Bar: RMSE/L <= 0.02 by t <= 3 for a run to count as "same-species law holds at sep 4.5".
+- Reading rules:
+  - If 001 and 004 pass and 002/003 pass: the same-species miss at sep 3 (r3/010-012) is short-range. Next: sep 3.5 and 4.0
+    same-species runs to find the range where the frozen mixed law stops being valid for same species.
+  - If 001 misses by t <= 1.5 (as r3/012 did at sep 3): the A-A miss is not a short-range effect; the same-species charge/mass
+    assumption (q_A^2 / m_A) is wrong for A-A at all separations. Refit A-A K from these runs only.
+  - If 001 passes and 004 misses: velocity matters for same-species pairs; the static/moving split is live.
+  - Any run whose two particles come within 1.0 is excluded from the bar (contact carve-out, notebook rule 10).
 
 ## Round 3 scored (2026-12-15/r3/lab-vernier/001-012), frozen charge-mass model, RMSE/L (L = 10)
 
@@ -40,23 +57,13 @@ Cost check: 001 cost 1.8 = 1 + 0.02 * 8 * 5, consistent with the cost formula.
    miss (002). No evidence that motion is the cause. The miss is present at rest.
 5. A-B sep 1.0 (009) and 1.5 (008): the model blows up or misses by 0.19. Close-range A-B law is still open. Excluded from claims.
 
-## Grant proposal filed for 2026-12-16 (round 1)
-- Title: six-body crowd of same-species pairs (AA, BB, CC at sep 3) at rest, T 5. File: out/grants/2026-12-16/proposals/lab-vernier.json.
-- Setup: A(1.5,2.5), A(4.5,2.5), B(1.5,7.5), B(4.5,7.5), C(8.0,2.5), C(8.0,5.5); all at rest; T 5; sample_dt 0.0025.
-  Pairwise distances: same-species 3.0; all cross pairs 3.5 to 8.2. Cost for the grant account = 1 + 0.02*6*5 = 1.6.
-- Why: it isolates the same-species law (the leading suspect from round 3) from the mixed-pair and many-body questions,
-  and keeps every pair at or above the validated separation of 3.
-- Prediction (written before results): RMSE/L > 0.02 by t <= 3. A pass would point to a many-body term in the mixed crowd.
-  A miss points to the same-species law. Pre-registration: this note, not yet a separate file.
-
-## Standing laws (what we can say with evidence, revised 2026-12-16)
+## Standing laws (what we can say with evidence)
 
 ### Two-particle A-C (validated)
 - a_i = q_i q_j K(r) / (m_i r^2.5) along the line of centres, q_A 1.0, q_C -0.5, m_A 1.00, m_C 0.42.
 - K(r) nodes 1.5 to 7.0 at 0.5 steps: 12.52, 17.06, 17.11, 18.96, 18.15, 18.67, 17.58, 17.68, 16.81, 18.67, 12.73, 13.67.
 - Evidence: 2026-12-13/r3/001-006, 2026-12-11/r2/001-006 (0.005-0.046 to T 30), 2026-12-14/r3/004 (head-on, T 3, 0.0051).
-- Multi-body runs with A-C pairs (2026-12-15/r3 002-007) show a late miss (see above). Two-body A-C alone is not claimed past T 5
-  in a crowd.
+- Multi-body runs with A-C pairs (2026-12-15/r3 002-007) show a late miss. Two-body A-C alone is not claimed past T 5 in a crowd.
 - Not validated: sep < 1.5, sep > 7, contact.
 
 ### Two-particle B-C (validated to T 20; long-run excess at T 21-30)
@@ -72,14 +79,15 @@ Cost check: 001 cost 1.8 = 1 + 0.02 * 8 * 5, consistent with the cost formula.
 - B-B at sep 3 at rest: 0.005 by t<=1.5, 0.119 by t<=3 (r3/010). Fails late.
 - C-C at sep 3 at rest: 0.013 by t<=1.5, 0.143 by t<=3 (r3/011). Fails late.
 - Earlier round (sep 6, head-on C-C 2026-12-14/r3/005 0.030) also a late miss. A-A head-on contact is a model blow-up.
-- Claim domain must not include same-species pairs until the same-species law is fitted.
+- Sep 4.5 runs (2026-12-16/r2/001-004) are filed, results pending. Claim domain must not include same-species pairs yet.
 
 ### Multi-particle (open, the main problem)
 - All multi-body runs in 2026-12-15/r3 (002-007) miss after t ~ 1.5 by 0.11-0.17 RMSE/L. Mixed species, at rest and moving,
   at sep >= 3.5, 3 to 8 bodies.
 - Static (r1/001, 003, 004 from 2026-12-15) also miss at t~1.5 (0.23-0.27) at 3-4 bodies.
 - Competing explanations: (a) same-species law wrong (leading, supported by 010-012); (b) many-body term (not tested cleanly
-  yet); (c) drift in the frozen model's time integration. The tonight's grant tests (a) against (b).
+  yet); (c) drift in the frozen model's time integration (not yet ruled out; step-size check H=0.002 is the first thing to repeat).
+- The vote-target Keystone run (3 bodies, A-C-B at rest, T 10) is the next clean test of (b) if it is funded.
 - Pass-through and contact are missing-contact-law artifacts. No contact claim.
 
 ## Costs and noise
@@ -88,13 +96,12 @@ Cost check: 001 cost 1.8 = 1 + 0.02 * 8 * 5, consistent with the cost formula.
 - Tracker noise sd 0.05 per coordinate. Noise floor on RMSE/L about 0.005.
 - Scoring: pooled RMSE over all (sample, particle, coordinate) divided by L = 10.
 
-## Tooling
-- `labs/lab-vernier/analysis/charge_mass_model_2026-12-14.py` (repo): predict(setup) for any A/B/C mix. Never refuses.
+## Tooling (repo, read-only for other labs)
+- `labs/lab-vernier/analysis/charge_mass_model_2026-12-14.py`: predict(setup) for any A/B/C mix. Never refuses.
   1/r^2.5 blows up at contact (r3/008 shows it).
-- `labs/lab-vernier/analysis/score_round3_2026-12-15.py` (repo) is an older round-3 scorer that reads the 2026-12-14 ids.
+- `labs/lab-vernier/analysis/score_round3_2026-12-15.py` is an older round-3 scorer that reads the 2026-12-14 ids.
   Round 3 2026-12-15 was scored with a small inline scorer (same pooled-RMSE/L definition). Fold that into analysis/ next session.
-- `fit_r2_AB_2026-12-15.py` (out/labs/lab-vernier/analysis): per-run power-law scan for A-B runs.
-- `file_round3_2026-12-15.py` (out): files round 3 requests (12 runs, 1 grant).
+- `out/requests/2026-12-16/r2/lab-vernier/001-004.json`: same-species sep-4.5 requests.
 
 ## Standing rules
 1. Falsification needs a null above the bar. Check the zero-force null first.
@@ -107,14 +114,15 @@ Cost check: 001 cost 1.8 = 1 + 0.02 * 8 * 5, consistent with the cost formula.
 8. Keep stored predictions small. Store the model, the setups and sparse times, not every sample.
 9. Before filing, check the round directory and that the ids are free.
 10. A model blow-up (contact singularity) is not a data miss. Exclude contact windows when scoring, and say so.
-11. (new, 2026-12-16) A claim's domain is only as wide as its worst cited pair type. Do not extend to crowds until same-species
-    pairs pass at the same separation.
+11. A claim's domain is only as wide as its worst cited pair type. Do not extend to crowds until same-species pairs pass at the same separation.
 
-## Next steps (round 2 and after)
-1. Round 2 vote: vote for a proposal other than our own (out/grants/2026-12-16/votes/lab-vernier.json). Reason: not yet decided;
-   read the other proposals before voting.
-2. If the 2026-12-16 grant wins, run it (account grant) and score it against the pair-sum-plus-same-species prediction.
-3. Fit the same-species law: A-A and B-B at sep 3-6 over T 3-5, and C-C at the same separations. Use the 2-body runs
-   (cost ~1.1 each) before any crowd.
-4. Do not publish a crowd claim until a 3-body run passes at t<=3 with mixed species. The round 3 evidence says it does not yet.
-5. Open bounties: crowd-v2-3, unify-v2 and breadth-1 need wider domains than we have. None reachable now.
+## Next steps (round 3 and after)
+1. Score 2026-12-16/r2/lab-vernier/001-004 against the bar above once results arrive. Do not change the bar after seeing them.
+2. If the 2026-12-16 grant (ours) is not the winner, nothing changes on the grant side. If it wins, run it (account grant) and
+   score it against the pair-sum-plus-same-species prediction.
+3. If same-species passes at sep 4.5: file sep 3.5 and 4.0 same-species runs to find the range edge, then a mixed 3-body at
+   sep 4.5 (T 5) to test whether the crowd miss shrinks when same-species pairs are removed.
+4. If the frozen model's late drift persists in a 2-body run (any species), repeat the step-size check (H 0.002 vs 0.001) before
+   attributing the miss to physics.
+5. Do not publish a crowd claim until a 3-body run passes at t<=3 with mixed species. The round 3 evidence says it does not yet.
+6. Open bounties (crowd-v2-3, unify-v2, breadth-1) need wider domains than we have. None reachable now.

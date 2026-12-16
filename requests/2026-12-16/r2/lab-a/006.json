@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-16/r2/lab-a/006",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Repeat of 005 (identical B-B rest r0 8.5, sample_dt 0.02, T 20). Pair with 005 for dt control against 2026-12-16 r1 001/002 (dt 0.05).",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

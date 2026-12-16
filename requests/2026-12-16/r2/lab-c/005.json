@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-16/r2/lab-c/005",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "AB-grazing: higher speed and smaller offset, so the pair may pass near contact without a head-on collapse. Pre-contact test at speed 0.6.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.3
+        ],
+        "vel": [
+          0.6,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          4.7
+        ],
+        "vel": [
+          -0.6,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}
