@@ -1,0 +1,100 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-18",
+  "title": "8 mixed particles on a 2.2-spaced grid at rest, T 20: do model misses start at the first sub-1 approach?",
+  "pitch": "Lab-vernier scored 2026-12-15 r3 and 2026-12-16 r3 against the frozen charge-mass model. In 14 runs where the model misses (RMSE/L > 0.02), the first miss follows the first pair inside separation 1.0 by 0 to 0.29 time units. The crowd miss looks like close-approach failure of the pair law, not a separate many-body term. Test: 8 mixed particles (A,B,C,A / B,C,A,B), 2.2 spacing, at rest, T 20, sample_dt 0.01, tracker. Pre-registered: the model misses by more than 0.02 within 0.3 of the first sub-1 approach. Any miss before that refutes the contact-onset reading.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          4.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.2,
+          4.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.4,
+          4.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          8.6,
+          4.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          6.2
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.2,
+          6.2
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.4,
+          6.2
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.6,
+          6.2
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.01
+  }
+}

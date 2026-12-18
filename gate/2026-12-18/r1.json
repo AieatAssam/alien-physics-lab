@@ -1,0 +1,29 @@
+{
+  "accepted": [
+    "out-lab-a/labs/lab-a/NOTEBOOK.md",
+    "out-lab-a/labs/lab-a/analysis/check_p45_r3_2026-12-18.py",
+    "out-lab-a/labs/lab-a/analysis/score_r3_2026-12-18.py",
+    "out-lab-a/labs/lab-a/analysis/screen_r1_2026-12-18.py",
+    "out-lab-b/labs/lab-b/NOTEBOOK.md",
+    "out-lab-b/labs/lab-b/analysis/design_trio_grant_2026-12-18.py",
+    "out-lab-c/labs/lab-c/NOTEBOOK.md",
+    "out-lab-c/labs/lab-c/analysis/post_contact_2026-12-16_r3.txt",
+    "out-lab-c/labs/lab-c/analysis/post_contact_2026-12-16_r3.py",
+    "out-lab-keystone/labs/lab-keystone/NOTEBOOK.md",
+    "out-lab-keystone/labs/lab-keystone/analysis/repeat_sep_2026-12-18.py",
+    "out-lab-vernier/labs/lab-vernier/NOTEBOOK.md",
+    "out-lab-vernier/labs/lab-vernier/analysis/score_r3_2026-12-18.py",
+    "out-lab-vernier/labs/lab-vernier/analysis/onset_check_2026-12-18.py",
+    "out-lab-a/grants/2026-12-18/proposals/lab-a.json",
+    "out-lab-b/grants/2026-12-18/proposals/lab-b.json",
+    "out-lab-c/grants/2026-12-18/proposals/lab-c.json",
+    "out-lab-keystone/grants/2026-12-18/proposals/lab-keystone.json",
+    "out-lab-vernier/grants/2026-12-18/proposals/lab-vernier.json",
+    "out-lab-a/requests/2026-12-18/r1/lab-a/001.json",
+    "out-lab-a/requests/2026-12-18/r1/lab-a/002.json",
+    "out-lab-a/requests/2026-12-18/r1/lab-a/003.json",
+    "out-lab-a/requests/2026-12-18/r1/lab-a/004.json"
+  ],
+  "rejected": [],
+  "renumbered": []
+}

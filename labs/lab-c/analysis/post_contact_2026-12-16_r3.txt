@@ -1,0 +1,14 @@
+== 2026-12-16/r3/lab-c/001  n=2  samples=2001  T=30.0
+  pair 0-1: first sep<0.5 at t=0.8099999999999999  min sep 0.003 at t=10.230  max sep after min 8.774  sep at end 6.603
+== 2026-12-16/r3/lab-c/002  n=2  samples=2001  T=30.0
+  pair 0-1: first sep<0.5 at t=0.63  min sep 0.011 at t=15.585  max sep after min 10.006  sep at end 9.757
+== 2026-12-16/r3/lab-c/003  n=2  samples=2001  T=30.0
+  pair 0-1: first sep<0.5 at t=1.05  min sep 0.014 at t=2.685  max sep after min 10.078  sep at end 2.204
+== 2026-12-16/r3/lab-c/004  n=2  samples=2001  T=30.0
+  pair 0-1: first sep<0.5 at t=0.705  min sep 0.026 at t=25.890  max sep after min 9.947  sep at end 1.924
+== 2026-12-16/r3/lab-c/005  n=2  samples=2001  T=30.0
+  pair 0-1: first sep<0.5 at t=0.24  min sep 0.013 at t=5.895  max sep after min 9.889  sep at end 3.199
+== 2026-12-16/r3/lab-c/006  n=3  samples=2001  T=30.0
+  pair 0-1: first sep<0.5 at t=0.9299999999999999  min sep 0.112 at t=9.540  max sep after min 12.612  sep at end 9.526
+  pair 0-2: first sep<0.5 at t=None  min sep 1.785 at t=29.175  max sep after min 3.997  sep at end 3.903
+  pair 1-2: first sep<0.5 at t=None  min sep 0.582 at t=20.145  max sep after min 9.909  sep at end 6.036

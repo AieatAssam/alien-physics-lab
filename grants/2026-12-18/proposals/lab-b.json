@@ -1,0 +1,45 @@
+{
+  "lab": "lab-b",
+  "date": "2026-12-18",
+  "title": "Mixed A-B-C trio, side 8, tangential speed 0.4, T30: when does it fall into the sub-2.5 band?",
+  "pitch": "Three mixed particles (A, B, C) on an equilateral triangle of side 8, tangential speed 0.4, T30. The flat pair law (P-0037 K table, no core below 2.5) predicts every pair stays above 3 until t about 16.8, then a first close pass near 0.33 by t=30. Pairs stay in the measured 2.5-9 range for the first 16 time units, so the early part checks additivity in a mixed trio. The collapse time tests the sub-2.5 core in a three-body setting, where per-species core exponents could shift that time (not yet computed).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          9.6188
+        ],
+        "vel": [
+          -0.4,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.0,
+          2.6906
+        ],
+        "vel": [
+          0.2,
+          -0.3464
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          9.0,
+          2.6906
+        ],
+        "vel": [
+          0.2,
+          0.3464
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  }
+}

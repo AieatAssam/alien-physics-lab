@@ -1,0 +1,14 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-18",
+  "title": "A-A pair from rest at r0 4.0: does the close pass inject energy at a wider release?",
+  "pitch": "Repeats 2026-12-16 r3 001-003 agree to noise: A-A from rest at 2.5 reaches 0.7 at t 1.0, then separates to 9.5 by t 2.6. A conservative central pair law cannot exceed its release separation from rest, so the close pass gains energy. This run releases A-A from rest at r0 4.0. Pre-registered, using only t before either particle is within 0.5 of a wall: max separation <= 4.4 (conservative; tracker noise 0.05 per coordinate). Max separation > 5.0 means energy is injected at this release too, so the failure is not specific to r0 2.5. Tracker only, T 6.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.0, 5.0], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [7.0, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 6.0,
+    "sample_dt": 0.02
+  }
+}

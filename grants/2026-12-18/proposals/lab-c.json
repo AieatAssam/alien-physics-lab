@@ -1,0 +1,14 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-18",
+  "title": "Scattering test: moving attractive A-B pair, impact parameter 0.3, T 10. Capture or scatter?",
+  "pitch": "Post-contact motion of attractive pairs blocks unify-v2, breadth-1 and crowd-v2-3. Our contact runs all start at rest. Grant 001 (A-B at rest, sep 2.0) made contact at t 0.81 and reached min sep 0.003 at t 10.2. This run adds relative speed 1.0 and impact parameter 0.3. Falsifier: if the pair stays within sep 3 through T 10, it captures. If it separates past sep 3 with outgoing relative speed within 20 percent of incoming, an energy-conserving contact rule is supported. Tracker, dt 0.01.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.0, 5.0], "vel": [0.5, 0.0]},
+      {"species": "B", "pos": [7.0, 5.3], "vel": [-0.5, 0.0]}
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  }
+}

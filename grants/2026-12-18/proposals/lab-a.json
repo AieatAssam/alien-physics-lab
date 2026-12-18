@@ -1,0 +1,56 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-18",
+  "title": "Four mixed-species particles, moving, T 20: does the pair-sum law survive N=4?",
+  "pitch": "Mixed A, B, C, B crowd, all moving, separations 2 to 5, T 20. The pair-sum law fits a mixed triple to t 10 and drifts after. One run tests whether pair-additivity holds for four bodies with a repeated B-B pair. Pre-registered: a repeat of this grant run at the same setup should agree within tracker noise. Result informs crowd-v2-3 and unify-v2 directly.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          8.0
+        ],
+        "vel": [
+          0.0,
+          -0.2
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          3.0
+        ],
+        "vel": [
+          -0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.0,
+          4.0
+        ],
+        "vel": [
+          0.1,
+          0.1
+        ]
+      }
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.05
+  }
+}

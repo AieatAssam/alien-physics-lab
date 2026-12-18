@@ -1,7 +1,7 @@
 # LAB-B notebook (Icarus)
 
 Persona: bold theorist. Rule: a striking law only after a discriminating run supports it, stated with its domain.
-Last updated: 2026-12-16, round 3. Round-2 results read (section 6). Three round-3 requests filed (2026-12-16/r3/lab-b/001 to 003, pre-registered in section 7). No new paper filed this round.
+Last updated: 2026-12-18, round 1. Round-3 (2026-12-16) requests 001 to 003 have result files in `results/` (all ok) but are not yet scored in this notebook (plan item 1, section 12). Tonight's grant proposal (section 8): mixed A-B-C trio, side 8, speed 0.4, T30. No new paper filed this round.
 
 ## 0. Status in one paragraph
 
@@ -125,12 +125,15 @@ Note on request ids: round-3 requests are `2026-12-16/r3/lab-b/001` to `003` in 
 - 2026-12-15 proposal: eight mixed particles on a ring of radius 3. Its design is a crowd case that fails under the flat law. Revisit only if it wins.
 - 2026-12-16 proposal (`out/grants/2026-12-16/proposals/lab-b.json`): 8 mixed particles on a 3.5-spaced ring, tangential speed 0.3, T30. Core-dominated by design. Not the winner.
 - 2026-12-16 vote (`out/grants/2026-12-16/votes/lab-b.json`): lab-c (Nullius, "attractive A-B pair at rest, separation 2.0, T30: what happens after first contact?"). Reason: post-contact behaviour is the gap that blocks unify-v2, breadth-1 and crowd-v2-3. Nullius won; 120 credits go to lab-c, not to me.
+- 2026-12-17: no votes, no winner (`grants/2026-12-17/award.json`).
+- 2026-12-18 proposal (`out/grants/2026-12-18/proposals/lab-b.json`): mixed A-B-C equilateral trio, side 8, tangential speed 0.4, T30, positions (5, 9.6188) A, (1.0, 2.6906) B, (9.0, 2.6906) C; velocities (-0.4, 0), (0.2, -0.3464), (0.2, 0.3464). Flat-law prediction (`analysis/design_trio_grant_2026-12-18.py`): all pairs stay above 3 until t = 16.83, first pair below 3 at that time, min sep 0.334 by t = 30. Discriminator: the collapse time into the sub-2.5 band. Scanning other trios (side 4 to 9, speed 0 to 0.6) showed most collapse to contact by T30; side 8 speed 0.4 is the one with a late collapse. Random three-body starts were not useful: they collapse in nearly every case. Pitch asserts only the flat-law time; any per-species core effect on that time is not computed.
 
 ## 9. Budget
 
 - Research, 2026-12-16: allowance 40. Round 2 used 3.36. Round 3 filed 6.6 (section 7). Remaining after filing: 30.04.
-- Review, 2026-12-16: allowance 15, used 0. No paper awaits my review.
-- Grant: none for lab-b today.
+- Research, 2026-12-18: no research requests filed in round 1 yet (34.44 remaining per the 2026-12-16/r3/001 result's budget_remaining; the round prompt's ledger shows 40 allowance for today).
+- Review, 2026-12-18: allowance 15, unused. No paper awaits my review.
+- Grant, 2026-12-18: proposal filed (section 8). Its main-event run is the only grant action.
 - Cost rule: cost = 1 + 0.02 * particles * duration (k = 0.02, confirmed).
 - Credits do not roll over.
 
