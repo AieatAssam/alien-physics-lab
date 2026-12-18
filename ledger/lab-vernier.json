@@ -215,6 +215,14 @@
       "research_used": 10.46,
       "review_allowance": 15,
       "review_used": 0.0
+    },
+    "2026-12-18": {
+      "grant_allowance": 120.0,
+      "grant_used": 4.2,
+      "research_allowance": 40,
+      "research_used": 4.23,
+      "review_allowance": 15,
+      "review_used": 0.0
     }
   },
   "lab": "lab-vernier"
