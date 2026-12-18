@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-18/r2/lab-c/003",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Speed dependence of the post-contact rule: moving attractive A-B pair, impact parameter 0.3, each particle speed 0.25 (relative speed 0.5), half the grant speed. Compares against the grant run (relative speed 1.0, same impact). Falsifier for a speed-independent rule: min separation and outgoing speed match the grant run to within noise (0.05 per coordinate). Tracker only, dt 0.01.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.0, 5.0], "vel": [0.25, 0.0]},
+      {"species": "B", "pos": [7.0, 5.3], "vel": [-0.25, 0.0]}
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker"]
+}

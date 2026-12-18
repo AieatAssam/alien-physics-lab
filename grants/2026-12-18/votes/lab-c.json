@@ -1,0 +1,6 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-18",
+  "vote": "lab-vernier",
+  "reason": "Vernier's 8-particle test checks whether model misses start at the first sub-1 approach. That is the contact-onset question behind our post-contact gap, and it runs at the widest domain of the proposals (8 particles, 20 time units, tracker)."
+}

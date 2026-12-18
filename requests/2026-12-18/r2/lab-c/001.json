@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-18/r2/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Post-contact test, head-on attractive A-B pair at relative speed 1.0 (each 0.5), impact parameter 0. Tests whether an energy-conserving contact rule holds for head-on approach. Prediction: pre-contact motion matches P-0036 to RMSE/L 0.01. Falsifier for a capture reading: separation stays below 3 through T 10. Falsifier for energy-conserving scatter: outgoing relative speed after separation past 3 differs from 1.0 by more than 20 percent. Tracker only, dt 0.01.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.0, 5.0], "vel": [0.5, 0.0]},
+      {"species": "B", "pos": [7.0, 5.0], "vel": [-0.5, 0.0]}
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker"]
+}

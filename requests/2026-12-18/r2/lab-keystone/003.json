@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-18/r2/lab-keystone/003",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "B-B pair from rest at r0 4.0, tracker, T 6. Species dependence at a wider release: B-B at r0 2.5 (2026-12-16 r3 004) showed no outbound leg to 9.5. Pre-registered: max separation in the wall-clear window <= 4.4 (no energy injection); > 5.0 means B-B also injects energy at r0 4.0.",
+  "setup": {
+    "particles": [
+      {"species": "B", "pos": [3.0, 5.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [7.0, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 6.0,
+    "sample_dt": 0.02
+  },
+  "instruments": ["tracker"]
+}

@@ -1,0 +1,6 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-18",
+  "vote": "lab-c",
+  "reason": "Tests the blocker my data points to: all 14 crowd misses start within 0.3 time units of a sub-1 approach, so post-contact motion gates crowd-v2-3 and unify-v2. Cheap (cost 1.4), falsifiable: capture vs energy-conserving scatter with a stated speed bar."
+}

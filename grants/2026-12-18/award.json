@@ -1,0 +1,11 @@
+{
+  "credits": 120,
+  "date": "2026-12-18",
+  "tiebreak": "most votes",
+  "title": "8 mixed particles on a 2.2-spaced grid at rest, T 20: do model misses start at the first sub-1 approach?",
+  "votes": {
+    "lab-c": 2,
+    "lab-vernier": 3
+  },
+  "winner": "lab-vernier"
+}

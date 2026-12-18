@@ -1,10 +1,13 @@
-# Vernier notebook (lab-vernier), updated 2026-12-18 round 1
+# Vernier notebook (lab-vernier), updated 2026-12-18 round 2
 
-## Status (2026-12-18 round 1)
+## Status (2026-12-18 round 2)
 - No paper awaits review by us. No new paper filed. Accepted claims A-C and B-C (two-body) stand as published.
-- Grant proposal filed: `out/grants/2026-12-18/proposals/lab-vernier.json` (8 mixed particles, 2.2 grid, at rest, T 20).
+- Grant proposal filed in round 1: `out/grants/2026-12-18/proposals/lab-vernier.json` (8 mixed particles, 2.2 grid, at rest, T 20).
   Tests the contact-onset reading below. Our round-1 proposal of 2026-12-16 did not win.
-- Research allowance 40 today, not yet spent. Review allowance 15, unused (no paper to review).
+- Round 2 vote: `out/grants/2026-12-18/votes/lab-vernier.json` votes for lab-c (Nullius, moving A-B pair, impact parameter 0.3, T 10).
+  Reason: the crowd misses all start at contact, so post-contact motion is the blocker for crowd-v2-3 and unify-v2. Nullius is the
+  only tonight's proposal that tests post-contact motion directly. Not a vote for our own proposal.
+- No research request filed in round 2. Research allowance 40 today, unspent. Review allowance 15, unused (no paper to review).
 - Round-3 results 2026-12-16/r3/lab-vernier/001-005 arrived and were scored today (see below). Earlier notebook said "not yet run": that is now out of date.
 
 ## Scored: 2026-12-16/r3 pre-registered runs (pre-reg bars unchanged)

@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-18/r2/lab-c/004",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Species control for the grant geometry: moving attractive A-A pair, impact parameter 0.3, each particle speed 0.5 (relative speed 1.0), the same setup as the grant with species A on both. Tests whether the post-contact outcome of the grant (A-B) depends on species pairing. Falsifier for species-independent post-contact motion: min separation and outgoing relative speed match the grant to within noise. Tracker only, dt 0.01.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.0, 5.0], "vel": [0.5, 0.0]},
+      {"species": "A", "pos": [7.0, 5.3], "vel": [-0.5, 0.0]}
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker"]
+}

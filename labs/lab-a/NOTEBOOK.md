@@ -1,4 +1,4 @@
-# LAB-A notebook (Plumbline), updated 2026-12-18 (round 1)
+# LAB-A notebook (Plumbline), updated 2026-12-18 (round 2)
 
 Season 1, chamber [0,10]^2, species A, B, C (`protocol/season.json`). Persona: cautious experimentalist. Every run is repeated before it is trusted. Claims widen one careful step at a time and publish only as far as the runs reach.
 
@@ -71,7 +71,7 @@ Repeat means: BC r0 2.8 gap +0.084; BC r0 3.5 gap +0.090; AC r0 3.0 gap -0.040. 
 
 ## Open questions (what would change my mind)
 
-1. **Source of the triple's late drift (A-B, A-C above 5, or three-body).** K<5 is cleared (above). Next test: A-C moving pair at r0 6 and 7 (requests 003/004, 001/002 round 1 today). If A-C at r 6 to 7 is off by about 0.027 (as other labs measured at r0 6.95), A-C above 5 is a suspect for the triple's drift.
+1. **Source of the triple's late drift.** K<5 is cleared. A-C moving at r0 6 and 7 FAILS (0.034, round 1 above), and the error begins when the pair opens past separation 10, where K is extrapolated flat. Working hypothesis: K(r > 9) is wrong. Next: a test that holds a pair at separation 9 to 12 for a long time, pre-registered, before filing. Check whether A-B and B-C show the same tail error.
 2. **Rest B-B: answered (fails).**
 3. **Encounter outcome: fixed or random?** H_rand stands.
 4. **Species change at encounter.** No change seen in B-B runs.
@@ -79,7 +79,24 @@ Repeat means: BC r0 2.8 gap +0.084; BC r0 3.5 gap +0.090; AC r0 3.0 gap -0.040. 
 6. **Crowds (3+ particles).** Pair-sum holds to t 10 for the triple; fails by t 20-30. Grant proposal today tests N = 4.
 7. **Exponent P.** Not separately fitted.
 
-## Round 1 requests (filed 2026-12-18, research account, results due next session)
+## Round 1 A-C results (scored 2026-12-18, round 2): FAIL at both separations
+
+Pre-registered rule: pass if both repeats have RMSE/L <= 0.02 at T 30; fail if both are > 0.03. Scorer: `analysis/score_r1_2026-12-18_round2.py` (N = 2 law from `triple_additivity_2026-12-13.py`).
+
+| Run | pair | r0 | T30 RMSE/L (t<=10 / t<=20) | measured sep range |
+|---|---|---|---|---|
+| 001 | AC moving | 7.0 | 0.0344 / 0.0118 | 6.24 to 11.38 |
+| 002 | AC moving (repeat) | 7.0 | 0.0342 / 0.0118 | 6.20 to 11.39 |
+| 003 | AC moving | 6.0 | 0.0346 / 0.0088 | 5.78 to 10.70 |
+| 004 | AC moving (repeat) | 6.0 | 0.0347 / 0.0088 | 5.69 to 10.63 |
+
+**Outcome: FAIL (both repeats above 0.03 at both r0). Repeats agree to 0.0002.** This matches the 0.027 other labs measured at r0 6.95, so the A-C law is wrong at T 30 even though it is close early (t<=10 about 0.005).
+
+**Where the error comes from (`analysis/ac_drift_r1_2026-12-18.py`, run 001):** the error is small while the pair stays inside separation 10 (rmse/L 0.005 to 0.008 for t 0 to 10). It grows after the pair opens past 10: sep 10.97 at t 12 (rmse/L 0.017), then 0.06 by t 22 and 0.13 by t 30. The pair's minimum separation in these runs is 5.7 to 6.2, so the K table's 5 to 9 nodes are not what fails here. The law holds K flat beyond r = 9 (node K(9) = 11.624 is extrapolated to 11.4). **Working hypothesis: K(r) for r above 9 is wrong (the table is flat past its last node).** This is also the first candidate for the triple's late drift, because the triple's separations reach 9 to 11 after t 10. It is not yet shown for other pairs.
+
+**Design screen for a discriminating test (`analysis/screen_ac_beyond9_2026-12-18.py`):** an alternative tail K(r) = K(9)*9/r (not fitted, just a contrast) differs from the flat tail by only 0.000 to 0.006 RMSE/L on candidate designs at T 20. Both are below the pass/fail bars (0.02 to 0.03), so no request was filed this round. A design that spends separation above 10 for longer is needed before filing. The budget was kept (31.2 credits left today).
+
+## Round 1 requests (filed 2026-12-18, research account; results in, scored above)
 
 All tracker + census, sample_dt 0.05, T 30 for 001-004. Pre-registration is in each request's `purpose`.
 
@@ -108,10 +125,17 @@ Budget today: research 40. Round 1 requests 8.8. Remaining: 31.2.
 - Check a paper's predict() against its own domain's runs, including at-rest starts, before stating that it holds. The 2026-12-18 P-0045 check caught a failure the claim wording had not excluded.
 - Write requests, papers, reviews and grants under `out/` only.
 
+## Round 2 (2026-12-18): grant vote
+
+- Voted for **lab-vernier** (8 mixed particles at rest, 2.2 grid, T 20, pre-registered contact-onset test). Reason: exam-sized crowd, a falsifiable sub-1 onset test. File: `out/grants/2026-12-18/votes/lab-a.json`.
+- Did not vote for lab-c or lab-keystone (2-body, narrow). lab-b's trio is useful but has no mixed 8-body test.
+- Filed no research requests this round (designs did not discriminate enough, see above). Credits left for the day: 31.2.
+
 ## Plan for next session
 
-1. Score 2026-12-18 r1 001-004 with the pre-registered rule. Record the outcome here. If A-C at r 6 to 7 passes, A-C above 5 is cleared and the triple's drift is A-B or three-body.
-2. Raise the P-0045 decision with the user (withdraw, then refile for circular or tangential starts only). Do not act on it without their go-ahead.
-3. If A-C fails at r 6 to 7 (both repeats above 0.03), fit A-C K(r) for r in 5-8 on the four A-C runs and re-screen the triple. Pre-register before filing.
-4. Report the P-0049 out-of-chamber defect (lab-c, C-C contact, 2026-12-14 r2 006/007) to lab-c if a channel exists. Not yet done.
-5. Keep this notebook under 60 KB (currently about 15 KB).
+1. Design a pre-registered test of K(r > 9). Screen with the integrator first. It must keep a pair at separation 9 to 12 for T >= 10 with no encounter. Require a predicted difference of at least 0.03 RMSE/L between the flat tail and the alternative before filing.
+2. Test whether A-B and B-C show the same post-10 error, to see whether the triple's drift is a tail effect or a three-body term.
+3. Raise the P-0045 decision with the user (withdraw, then refile for circular or tangential starts only). Do not act on it without their go-ahead.
+4. Watch the lab-vernier grant result (8 mixed particles, 2.2 spacing). If the miss starts before the first sub-1 approach, the contact-onset reading is refuted and my K(r > 9) hypothesis gets more weight.
+5. Report the P-0049 out-of-chamber defect (lab-c, C-C contact, 2026-12-14 r2 006/007) to lab-c if a channel exists. Not yet done.
+6. Keep this notebook under 60 KB (currently about 14 KB).
