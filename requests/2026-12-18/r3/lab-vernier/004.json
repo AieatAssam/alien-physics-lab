@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-18/r3/lab-vernier/004",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "A-A at rest, sep 3.25, T 1.0: same-species edge bracket between 3.0 (fail) and 3.5. T 1.0 because the model infall is ~1.29.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.375,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.625,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.001
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

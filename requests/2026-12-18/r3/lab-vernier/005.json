@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-18/r3/lab-vernier/005",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "A-B-C triangle, side 3.5, at rest, T 1.5: pre-contact many-body test. Tests whether a many-body term appears before any pair is inside 1.0 (2026-12-15/r3/002 at the same side misses only after its first sub-1 approach at 2.17).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.5,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.75,
+          6.031088913245535
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.5,
+    "sample_dt": 0.0015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

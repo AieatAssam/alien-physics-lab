@@ -1,0 +1,60 @@
+{
+  "day": "2026-12-18",
+  "round": "r3",
+  "lab": "lab-vernier",
+  "model": "labs/lab-vernier/analysis/charge_mass_model_2026-12-14.py",
+  "bar_rmse_over_L": 0.02,
+  "runs": {
+    "001": {
+      "account": "grant",
+      "species": "ABCABCAB",
+      "n": 8,
+      "duration": 20.0,
+      "sample_dt": 0.01,
+      "cost": 4.2,
+      "model_first_sub1": 0.77,
+      "model_min_pair_sep_in_window": 0.0256
+    },
+    "002": {
+      "account": "research",
+      "species": "AB",
+      "n": 2,
+      "duration": 1.5,
+      "sample_dt": 0.0015,
+      "cost": 1.06,
+      "model_first_sub1": null,
+      "model_min_pair_sep_in_window": 2.2322
+    },
+    "003": {
+      "account": "research",
+      "species": "AA",
+      "n": 2,
+      "duration": 1.0,
+      "sample_dt": 0.001,
+      "cost": 1.04,
+      "model_first_sub1": null,
+      "model_min_pair_sep_in_window": 2.6028
+    },
+    "004": {
+      "account": "research",
+      "species": "AA",
+      "n": 2,
+      "duration": 1.0,
+      "sample_dt": 0.001,
+      "cost": 1.04,
+      "model_first_sub1": null,
+      "model_min_pair_sep_in_window": 2.1101
+    },
+    "005": {
+      "account": "research",
+      "species": "ABC",
+      "n": 3,
+      "duration": 1.5,
+      "sample_dt": 0.0015,
+      "cost": 1.09,
+      "model_first_sub1": null,
+      "model_min_pair_sep_in_window": 2.6175
+    }
+  },
+  "total_cost_estimate": 8.43
+}

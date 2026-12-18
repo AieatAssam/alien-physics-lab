@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-18/r3/lab-c/003",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "AB at impact 0.3, each speed 0.125 (relative 0.25). Low end of the speed series at the r2 003 geometry. Pre-registered: bound capture (sep below 0.6 after contact for 4+ units), with out/in speed ratio below 1 at matched separation.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.125,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          5.3
+        ],
+        "vel": [
+          -0.125,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

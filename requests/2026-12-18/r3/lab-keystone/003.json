@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-18/r3/lab-keystone/003",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "B-B head-on, each 0.25 (relative 0.5), r0 4.0. Speed dependence for B-B. Lab-c 2026-12-18/r2/lab-c/003 found A-B at this speed conservative (max 4.09). Pre-registered: conservative if max separation <= 4.4 in the wall-clear window; INJECTION if > 5.0. Tracker, dt 0.01, T 10.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.25,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          5.0
+        ],
+        "vel": [
+          -0.25,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

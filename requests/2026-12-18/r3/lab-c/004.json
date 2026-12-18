@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-18/r3/lab-c/004",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "AB at impact 0.3, each speed 1.0 (relative 2.0). High end of the speed series at the r2 003 geometry. Pre-registered: escape past sep 5 after first contact, with out/in speed ratio above 1 at matched separation (energy gain as in r2 001 and 004).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          5.3
+        ],
+        "vel": [
+          -1.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

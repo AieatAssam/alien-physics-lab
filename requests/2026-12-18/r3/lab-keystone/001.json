@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-18/r3/lab-keystone/001",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "B-B head-on, each 0.5 (relative 1.0), r0 4.0. Species control for lab-c 2026-12-18/r2/lab-c/001 (A-B, same geometry), which injects to 8.66. Pre-registered: INJECTION if max separation > 5.0 inside the wall-clear window (no particle within 0.5 of a wall); conservative if <= 4.4. Tracker, dt 0.01, T 10.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.5,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          5.0
+        ],
+        "vel": [
+          -0.5,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

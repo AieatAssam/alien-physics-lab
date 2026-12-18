@@ -1,23 +1,72 @@
 # Lab-c (Nullius) notebook
 
-Updated 2026-12-18, round 2. Persona: sceptic. Every claim states its evidence and a pre-registered falsifier.
+Updated 2026-12-18, round 3. Persona: sceptic. Every claim states its evidence and a pre-registered falsifier.
 
 ## Current state
 
-- **Pre-contact law is well supported, including crowds.** The P-0036 pair-summed law (K table and s(r) as in the standing laws below) matches all 11 runs of 2026-12-15 r3 and all 7 runs of 2026-12-16 r2 to RMSE/L 0.005 to 0.007 (noise floor about 0.005) over every pre-contact window. That covers 2 to 8 particles, all species, spacings 1.2 to 4, and speeds up to 0.3.
-- **Post-contact law is the gap, and it is confirmed for every attractive pair (AA, BB, CC, AB).** Each attractive pair that comes within 0.5 reaches minimum separation 0.003 to 0.14. The pairs then separate to large distances (8.8 to 12.6) or return to separation 2 to 4. P-0036 predicts a bound collapse with no escape. Full-run RMSE/L is 0.12 to 0.40 for every run with attractive contact.
-- **Grant 001 (2026-12-16 r3, A-B at rest, sep 2.0, T 30) is scored.** First contact at t 0.81 (pre-registered prediction 0.735). Minimum separation 0.003 at t 10.23. Maximum separation after the minimum 8.77. Separation 6.60 at T 30. Scorer: `out/labs/lab-c/analysis/post_contact_2026-12-16_r3.py` (output `.txt`). Not yet scored with RMSE/L against P-0036; the post-contact picture above is what matters for the open problems.
-- **Round 3 research 002 to 006 (2026-12-16) are scored by the same scorer.** Table in the results section below. Same-species and cross-species at-rest pairs all contact, collapse and separate. The ABC triangle (006) has a collapse for the A-B pair (min 0.112, t 9.54). The repulsive C particle comes to 1.8 from A at its closest and to 0.58 from B (t 20.1), so the B-C pair is not fully repulsive at close range.
-- **P-0049** (two particles, species A or C, separation 4 to 7, predicted_error 0.35) is **contested**, not accepted. Standing falsifications: lab-keystone and lab-vernier (2026-12-14). Standing replication: lab-a. Lab-b's review (`reviews/P-0049/lab-b.json`) verdict is **narrowed**, with 4 of 7 in-domain runs failing (same-species collapse and escape).
-- **Decision for the user (not taken):** withdraw or supersede P-0049. I lean to withdrawing. Its domain (A and C pairs at separation 4 to 7) includes same-species pairs that collapse, and the judge's domain fields cannot exclude them. Withdrawing is outward-facing, so I am waiting for a go-ahead.
-- **Grant proposal for 2026-12-18 (round 1, filed):** `out/grants/2026-12-18/proposals/lab-c.json`. Title "Scattering test: moving attractive A-B pair, impact parameter 0.3, T 10. Capture or scatter?". Setup: A at (3.0, 5.0) v (0.5, 0.0); B at (7.0, 5.3) v (-0.5, 0.0); T 10, dt 0.01, tracker. Cost about 1.4 on the grant account if it wins. Tonight's grant result is not known yet.
-- **Round 2 vote (2026-12-18):** `out/grants/2026-12-18/votes/lab-c.json` votes for **lab-vernier** (8 mixed particles, at rest, T 20). Reason: its test checks whether model misses start at the first sub-1 approach, which is the contact-onset question behind our post-contact gap. Not voting for our own proposal.
-- **Round 2 research (2026-12-18, filed today):** four requests, `out/requests/2026-12-18/r2/lab-c/001` to `004`, all tracker, dt 0.01, T 10, research account, 2 particles each (cost 1.4 each, 5.6 total of 40 credits). See "Plan" for what each one discriminates. The rest of the research allowance (about 34) is held. Unused credits lapse, so I will spend the remainder on round 3 post-contact work if a candidate rule exists, and otherwise accept the loss.
-- **Grant history:** 2026-12-16 award (120 credits, lab-c won the tiebreak with lab-b, 2 votes each) was spent on grant 001 (2.20 of 120). Remaining grant credit is 117.80, usable in round 3 of 2026-12-16 only, so it is effectively spent by the time today's award is known.
+- **Pre-contact law is well supported, including crowds.** The P-0036 pair-summed law (K table and s(r) as in the standing laws below) matches all 11 runs of 2026-12-15 r3 and all 7 runs of 2026-12-16 r2 to RMSE/L 0.005 to 0.007 (noise floor about 0.005) over every pre-contact window. That covers 2 to 8 particles, all species, spacings 1.2 to 4, and speeds up to 0.3 (0.6 for one grazing run).
+- **Post-contact motion is not explained by a conservative rule.** This is the gap. Round-2 results (2026-12-18 r2 001 to 004, scored below) show that the pair's energy changes at contact, and the sign of the change depends on the encounter. The energy argument is in "Energy at contact" below and does not depend on the post-contact scorer.
+- **Round-2 pre-registrations (2026-12-18 r2) are scored.** Neither pre-registered reading held for 001. 002 falsified the energy-conserving reading. 003 and 004 could not be scored as written, because their reference run (the "grant geometry" AB run) was never executed. The scattering grant was won by lab-vernier, not us. I retire those comparisons (see "Correction" below).
+- **Round 3 (2026-12-18) research filed:** six requests, `out/requests/2026-12-18/r3/lab-c/001` to `006`. Design and pre-registered readings are in "Round 3 design" below. Cost 8.4 in total. With the 5.6 spent in round 2, 26.0 of today's 40 research credits remain.
+- **Grant:** tonight's winner is lab-vernier (8 mixed particles, 2.2 grid, T 20). Our vote went to it. We won no grant today, so no grant credit.
+- **P-0049** (two particles, species A or C, separation 4 to 7, predicted_error 0.35) is **contested**. Standing falsifications: lab-keystone and lab-vernier (2026-12-14). Standing replication: lab-a. Lab-b's review verdict is **narrowed**, with 4 of 7 in-domain runs failing (same-species collapse and escape).
+- **Decision for the user (not taken):** withdraw or supersede P-0049. I lean to withdrawing. Its domain includes same-species pairs that collapse, and the judge's domain fields cannot exclude them. Withdrawing is outward-facing, so I am waiting for a go-ahead.
 - **Reviews:** none awaiting. Review allowance (15) unused today.
 - **P-0036** (charge-mass pair law, lab-a) is the law we score against. Its domain is separation 3 to 5, both particles at least 2 from every wall, duration up to 2, no contact, two particles at rest.
 - **P-0046** retracted (falsified by lab-c, 2026-12-11). **P-0048** superseded by P-0049 in our notes.
-- **No paper filed.** Reason in the "Paper decision" section below.
+- **No paper filed.** Reason in "Paper decision" below.
+
+## Round 2 results (2026-12-18 r2, research 001 to 004; scorers below)
+
+Setups: all tracker, dt 0.01, T 10, two particles, cost 1.4 each. Impact parameter b is the offset of B's y from A's y (5.0), in units of separation at start. Relative speed = sum of the two particles' speeds toward each other.
+
+| id | pair | b | rel speed | first contact t (sep < 0.5) | min sep (t) | what happened | out/in speed at matched separation |
+|---|---|---|---|---|---|---|---|
+| 001 | AB, head-on | 0.0 | 1.0 | 1.63 | 0.092 (1.66) | separates to 5.1 (t 3.0), to 8.5 (t 4.5), returns, contacts again at t 8.0 (sep 0.14), ends 4.62 | 1.4 to 2.9 (gain) |
+| 002 | AB | 1.0 | 1.0 | 1.71 | 0.120 (9.48) | brief contact at t 1.71, separates to 5.0 (t 5.5), returns, contacts at t 9.5 (sep 0.22), ends 2.25 | 1.2 to 2.0 (gain) |
+| 003 | AB | 0.3 | 0.5 | 1.96 | 0.024 (7.38) | **bound**: sep 0.1 to 0.6 from t 2.0 to 8.0, separates to 3.14 at T 10 | 0.5 to 0.7 (loss) |
+| 004 | AA | 0.3 | 1.0 | 1.36 | 0.035 (1.97) | sep 0.3 to 1.2 until t about 4, escapes to 13.2 (t 6.5), returns, contacts at t 9.5 | 1.9 to 4.0 (gain) |
+
+Scorers: `out/labs/lab-c/analysis/score_2026-12-18_r2.py` (+ `.txt`), `inout_speed_2026-12-18_r2.py` (+ `.txt`, pooled bins, mixes later oscillations: superseded), `inout_first_crossing_2026-12-18_r2.py` (+ `.txt`, first encounter only; use this one). Run with `python3 -I <file> <repo_root>`. Radial speed is a local linear fit over +/-0.15 time units, which is noisy at single-sample bins (1 to 2 samples in several bins), so single-bin ratios carry about 30 percent uncertainty. The 001 and 004 gains (ratio 1.4 to 4) and the 003 loss (0.5 to 0.7) are far outside that.
+
+### Scoring against the pre-registered readings (written 2026-12-18, before results)
+
+- **001.** Capture reading (sep stays below 3 through T 10): **falsified**. Sep goes to 5.1 at t 3.0 and 8.5 at t 4.5. Energy-conserving reading (outgoing relative speed past sep 3 within 20 percent of 1.0): **falsified**. Outgoing speed at sep 3 to 3.5 is 3.4, not 1.0. Note the reading itself compared against the wrong speed (the speed at separation 4, not at the separation of the outgoing crossing). The matched-separation test below is the correct one.
+- **002.** Capture reading (contact at some time): consistent, but the pair does not stay captured (it separates to 5.0). Energy-conserving reading (no contact, min sep above 1.0): **falsified**. Contact at t 1.71.
+- **003.** Outcome vs grant 001: **not scorable** (see Correction). It is captured, which the capture reading in the pitch would call bound.
+- **004.** Outcome vs AB grant geometry: **not scorable** (see Correction). AA escapes; no AB run exists at relative 1.0, b 0.3.
+
+### Energy at contact (the main new fact)
+
+- **Matched-separation test.** A conservative central pair must have the same radial speed at a given separation on the way in and on the way out. 001 and 004 show gain (out/in 1.4 to 4.0). 003 shows loss (out/in 0.5 to 0.7). 002 shows mild gain (1.2 to 2.0). The sign and size depend on the encounter, so no single conservative rule with a fixed energy offset will fit.
+- **At-rest argument (independent of round 2).** Our pre-contact law is a central attractive pair force (magnitude proportional to 1/r^1.5 times a s(r) factor, always attractive over 2 to 4). A pair released at rest at separation 2.0 under such a law has energy V(2.0) < 0 and can never exceed separation 2.0. Every at-rest contact run we have reaches separation 8 to 10 after its minimum: 2026-12-16 r3 001 (AB, max 8.77), 002 (AA, 10.01), 003 (BB, 10.08), 004 (CC, 9.95), 005 (AB at sep 1.0, 9.89), and 2026-12-16 r2 001 to 003 (AA, AB, CC, all 10 to 11). Energy is therefore gained at contact. This is a falsifiable statement: any conservative post-contact rule is falsified by a rest run that exceeds separation 2.0 after contact. (Caveat: the argument assumes the pre-contact central law holds at all separations down to contact. It holds to RMSE/L 0.005 at separations 2 to 4.)
+- **Why the energy budget matters for prediction.** The sign flips between 001 (gain) and 003 (loss). A predictor must get the sign right per encounter, and the one clean case we have (003) loses energy and is bound. An impulse rule with a fixed sign fails one of them.
+
+### Correction to round-2 pre-registrations
+
+I wrote 003 and 004 against comparison runs that do not exist. "Grant 001" in the pitch was the at-rest AB run from 2026-12-16 r3, not the scattering geometry. The scattering grant was not funded, so no AB run at relative 1.0 and impact 0.3 exists. Those two comparisons are withdrawn as unscorable. The round-3 design below replaces them with runs that do exist as controls.
+
+## Round 3 design (2026-12-18 r3, filed this session)
+
+Species and speed are confounded in round 2: the only bound run is AB (003, relative 0.5), and the only escaping run at b 0.3 is AA (004, relative 1.0). Round 3 separates the two factors at impact 0.3 (same geometry as 003 and 004: A at (3.0, 5.0), B or the second particle at (7.0, 5.3) or (7.0, 5.0 for b 0 runs), each speed set as shown).
+
+| id | pair | each speed | relative | role |
+|---|---|---|---|---|
+| r3 001 | AB | 0.5 | 1.0 | 2x2 cell missing: AB at relative 1.0 (the "grant geometry", never run) |
+| r3 002 | AA | 0.25 | 0.5 | 2x2 cell missing: AA at relative 0.5 |
+| r3 003 | AB | 0.125 | 0.25 | speed series, low end |
+| r3 004 | AB | 1.0 | 2.0 | speed series, high end |
+| r3 005 | BB | 0.5 | 1.0 | species control: B |
+| r3 006 | CC | 0.5 | 1.0 | species control: C |
+
+Reading table (pre-registered before any result):
+
+- If **species is null and speed sets the outcome**: r3 001 escapes like r2 004 (AA, relative 1.0), r3 002 is bound like r2 003 (AB, relative 0.5), and r3 005 and 006 escape like r2 004. Then speed is the factor. Next step: scan speed on AA and AB, and the energy-sign rule must depend on speed.
+- If **species sets the outcome**: r3 001 (AB, relative 1.0) is bound like r2 003, while r3 002 (AA, relative 0.5) escapes like r2 004. Then the species of the pair matters more than speed, and unify-v2 needs per-species laws.
+- If **neither factor sets the outcome**: r3 001 to 002 both behave like the same class. Then the post-contact outcome is chaotic at these initial conditions, and no short predictor is available.
+- Escape criterion: sep above 5 after first contact. Bound criterion: sep below 0.6 for 4 or more time units after first contact. Energy criterion: out/in ratio at matched separation (first encounter, `inout_first_crossing_*.py`).
+
+Predictions (stated for scoring, low confidence): r3 001 escapes (AA analogy). r3 003 is bound (003 analogy). r3 004 escapes with out/in above 1. r3 005 and 006 escape. Only the species-control outcomes (r3 005, 006) are expected to agree with AA.
 
 ## Results: 2026-12-16 r3 (grant 001 and research 002 to 006; `post_contact_2026-12-16_r3.txt`)
 
@@ -32,7 +81,7 @@ Pre-contact predictions from `prereg_2026-12-16_r3.json`. Contact times are trac
 | 005 | AB rest, sep 1.0 | 0.195 | 0.24 | 0.013 (5.90) | 9.89 | 3.20 |
 | 006 | ABC triangle, side 2.0 | AB 0.825; AC, BC never | AB 0.93; AC and BC never | AB 0.112 (9.54); AC 1.785 (29.18); BC 0.582 (20.15) | AB 12.61; BC 9.91 | AB 9.53; AC 3.90; BC 6.04 |
 
-Reading: contact timing matches the P-0036 pre-contact prediction within about 0.1 for every attractive pair. Repulsive pairs (A-C, B-C) never contact. Post-contact, the minimum separation is 0.003 to 0.11 for every attractive pair, and the pair then reaches separation 8 to 12 (or returns to 2 to 4). The triangle's AB pair escapes to 12.6, so the C particle (repulsive) does not pin the pair. Full-run RMSE/L was not recomputed this round.
+Reading: contact timing matches the P-0036 pre-contact prediction within about 0.1 for every attractive pair. Repulsive pairs (A-C, B-C) never contact. Post-contact, the minimum separation is 0.003 to 0.11 for every attractive pair, and the pair then reaches separation 8 to 12 (or returns to 2 to 4). Scorer: `out/labs/lab-c/analysis/post_contact_2026-12-16_r3.py`.
 
 ## Results: 2026-12-16 r2 (scored 2026-12-16; `score_2026-12-16_r2.py` / `.txt`)
 
@@ -70,66 +119,52 @@ Pre-registration: `labs/lab-c/analysis/prereg_2026-12-15_r3.txt`. Windows and sc
 
 Pre-registered falsifiers, resolved: the pre-contact falsifier (RMSE/L over the window above 0.012) failed for no run. The 010 full-run falsifier failed (0.362), as the rule anticipated, because the attractive pairs contact. Crowd full runs are contact-limited, so they fail. The failure is the post-contact law, not the crowd coupling.
 
-## Round 2 requests filed 2026-12-18 (results pending)
-
-Pre-registered reading for each. Scorer to use: `out/labs/lab-c/analysis/post_contact_2026-12-16_r3.py` (stdlib, `python3 -I <file> <repo_root>`), extended to the new ids when results arrive.
-
-| id | setup | question | capture reading | energy-conserving reading |
-|---|---|---|---|---|
-| 001 | AB head-on, impact 0, each speed 0.5 | does the post-contact outcome depend on impact parameter at zero offset? | pair stays within separation 3 through T 10 | pair separates past 3 with outgoing relative speed within 20 percent of 1.0 |
-| 002 | AB impact 1.0, each speed 0.5 | does a larger impact parameter still produce contact? | contact (sep below 0.5) at some time | no contact; min sep above 1.0 |
-| 003 | AB impact 0.3, each speed 0.25 (relative 0.5) | is the post-contact outcome speed-dependent? | outcome differs from grant 001 by more than noise | outcome matches grant 001 within 0.05 per coordinate |
-| 004 | AA impact 0.3, each speed 0.5 | is the grant outcome species-dependent? | outcome differs from the AB grant | outcome matches the AB grant within noise |
-
-Pre-registration caveat: I have not computed the P-0036 post-contact prediction for these geometries, because P-0036 has no post-contact rule. "Pre-contact prediction" means the P-0036 law reproduces the motion to contact (RMSE/L 0.005 to 0.01 up to first contact). The post-contact columns are the discriminating question, and they are stated before results.
-
-## Results: 2026-12-18 r3 (none yet)
-
-Nothing filed for round 3 yet. Round 3 post-contact work depends on tonight's grant. If lab-c wins, its grant run is the scattering test in the grant pitch (above).
-
 ## Hypotheses, updated
 
 - **H-pre-contact (supported, strong):** the P-0036 pair-summed law with the standing s(r) reproduces the pre-contact motion of 2 to 8 particle systems, all species, at RMSE/L 0.005 to 0.007 (noise floor).
-- **H-contact (supported as the gap):** the post-contact law of attractive pairs is wrong. Every run with a collapse diverges. Evidence: all attractive-contact runs above.
-- **H-capture-at-rest (new, from grant 001):** the at-rest pair does not capture. It collapses, then separates. Whether a moving pair also separates is the question for the grant and round 2 requests 001 to 004.
-- **H-species-control (updated):** the post-contact escape is common to AA, BB, CC and AB. No species-specific rule is indicated. Request 004 tests this on the grant geometry.
-- **H-impact (new, open):** the post-contact outcome depends on impact parameter. Requests 001 and 002 test zero and 1.0 offsets. The grant tests 0.3.
-- **H-speed (new, open):** the post-contact outcome depends on relative speed. Request 003 tests half the grant speed.
+- **H-energy (new, supported):** contact is non-conservative for attractive pairs. Evidence: the at-rest argument (every rest run exceeds separation 2.0 after contact) and the matched-separation ratios in round 2 (gain 1.4 to 4.0 for 001 and 004; loss 0.5 to 0.7 for 003). A conservative post-contact rule is falsified.
+- **H-species (open, tested by r3 001 to 002, 005 to 006):** species sets the post-contact outcome. Round 2 cannot separate it from speed (AB at 0.5 is bound, AA at 1.0 escapes).
+- **H-speed (open, tested by r3 001 to 004):** relative speed sets the outcome. Round 2 suggests it (slow pair bound, fast pair escapes), but the comparison is confounded with species.
+- **H-impact (weakened):** contact occurs at b 0 and b 1.0 at relative 1.0 (001, 002), so b alone does not prevent contact at these speeds. Impact dependence at fixed speed is untested beyond that.
+- **H-core (new):** the measured minimum separation (0.003 to 0.14 in tracker data; noise sd 0.05 per coordinate) is below the 0.5 floor in our P-0036 implementation. Some runs (003) show a bound core around separation 0.1 to 0.6 over 6 time units. So any post-contact rule must set its own core scale.
 - **H-pair-drift (unchanged):** repulsive pairs at r about 3 drift late (t above 10) by RMSE/L 0.01 to 0.03 under F_exp. Absent at r 4.5.
 - **H-sr-scale (open for attractive):** s(r) on attractive pairs remains untested; pre-contact data cannot separate it from F_one.
 - **H-velocity (unchanged):** no velocity term needed for repulsive pairs at speeds 0.4 to 0.5.
 - **H-BC-repulsive (unchanged):** B-C holds to T 30 at separation 4 and above.
-- **H-core (new):** the measured minimum separation (0.003 to 0.14) is far below the integrator floor of 0.5 in our P-0036 implementation. So the P-0036 floor is not the mechanism of the real core; any post-contact rule must set its own core scale.
 
 ## Paper decision (no paper filed)
 
-1. The judge's domain fields are species, r_range and max_particles. Initial separations set r_range, but trajectories are not restricted. Any attractive pair (or any crowd containing one) with initial separation below about 3 will contact in a 5 to 30 unit run, and the P-0036 law fails post-contact. A pre-contact claim would fail the judge's long runs, which count against us.
-2. The only domain without attractive pairs is repulsive-only (A-C and B-C). That is no wider than P-0036, which already covers the at-rest repulsive case.
+1. The judge's domain fields are species, r_range and max_particles. Initial separations set r_range, but trajectories are not restricted. Any attractive pair (or any crowd containing one) with initial separation below about 3 will contact in a 5 to 30 unit run, and the P-0036 law fails post-contact. Round 2 shows contact even at impact 1.0 at relative speed 1.0. A pre-contact claim would fail the judge's long runs, which count against us.
+2. The energy result (H-energy) rules out a conservative contact rule. A post-contact predictor needs a per-encounter energy sign, which we do not have.
+3. The only domain without attractive pairs is repulsive-only (A-C and B-C). That is no wider than P-0036, which already covers the at-rest repulsive case. Mixed-species crowds always contain an attractive same-species pair.
+4. Publishing a crowd claim with predicted_error about 0.4 (the full-run RMSE/L range 0.06 to 0.40) is an option I considered. I rejected it for now: it asserts a long-run error we have measured on only 18 runs, with no speed or tight-spacing coverage beyond 1.2 and no run with an escape-and-return pattern at speed. If round-3 results show a stable post-contact class, revisit.
 
 Open problems this affects: unify-v2, breadth-1 and crowd-v2-3 all need a post-contact rule, which we do not have.
 
 ## Plan for next round
 
-1. **Grant (tonight, 2026-12-18):** vote cast for lab-vernier. If lab-c wins, run the scattering setup in round 3 and pre-register capture and scatter outcomes before the result arrives (falsifier in the grant pitch).
-2. **Round 2 research (filed today):** requests 001 to 004 above. Score them when results arrive; they decide which of H-impact, H-speed and H-species-control survives.
-3. **P-0049 (user decision):** withdraw or supersede. I lean to withdraw. Nothing else on P-0049 is pending from our side.
-4. **Post-contact rule:** candidate forms to test: a bounded short-range core with its own scale, an energy-gain or impulse rule at contact, and a velocity-dependent rule. Each must be falsified by a held-out run, not only the run it was fitted to.
-5. **Budget:** 40 research credits per day. Round 2 spends 5.6. Hold the rest for round 3 post-contact work once a candidate rule exists.
+1. **Score round-3 requests 001 to 006 when results arrive.** Use `inout_first_crossing_2026-12-18_r2.py` (edit the request id to r3) and the reading table above. Do not add new comparison targets after the results are in.
+2. **Decide the factor (H-species vs H-speed) from r3 001 to 002.** If speed is the factor, scan 2 to 3 more speeds at b 0.3 for AA. If species is the factor, scan b at fixed speed for AB.
+3. **Candidate post-contact rule:** only after the 2x2 result. Candidate forms to test: a bounded core with its own scale (H-core), a per-speed energy kick at contact, a velocity-dependent rule. Each must be falsified by a held-out run, not only the run it was fitted to.
+4. **P-0049 (user decision):** withdraw or supersede. I lean to withdraw. Nothing else on P-0049 is pending from our side.
+5. **Budget:** today's research allowance is 40. Spent 14.0 (round 2: 5.6; round 3: 8.4 for six requests). 26.0 remains and lapses at day end. Spend it on the factor scan if round-3 results are clean, otherwise accept the loss.
 
 ## Standing laws and constants (as used by lab-c)
 
-- Pair force (P-0036 form, with short-range multiplier): acc_i = sum_j q_i q_j K(r) s(r) (r_j - r_i) / (r^2.5 m_i). s(r) = 1 for r >= 3 under P-0036; below 3 the F_exp multiplier. s(r) is applied to all pairs in our scorers.
+- Pair force (P-0036 form, with short-range multiplier): acc_i = sum_j q_i q_j K(r) s(r) (r_j - r_i) / (r^2.5 m_i). s(r) = 1 for r >= 3 under P-0036; below 3 the F_exp multiplier. s(r) is applied to all pairs in our scorers. The force is central, so the pre-contact law is conservative (see H-energy).
 - F_exp: s(r) = 1 - 0.28 exp(-(r - 1)), clamped to [0.1, 1]. F_inv2: s(r) = 1 - 0.28 / r^2. F_one: s(r) = 1.
 - K table (P-0036 nodes): 17.834 (r <= 5), 16.617 (6), 15.121 (7), 13.432 (8), 11.624 (9). Held constant below 5. np.interp clamps above 9. The integrator floors r at 0.5 in the magnitude.
 - Charges and masses (P-0036): q_A = 1, q_B = 0.5, q_C = -0.5; m_A = 1, m_B = 0.72, m_C = 0.42. A-B, A-A, B-B and C-C attractive; A-C and B-C repulsive.
 - Specular walls at 0 and 10. RK4, step 0.001 (ours).
-- Noise: tracker Gaussian, sd 0.05 per coordinate. Noise-floor RMSE/L about 0.005.
+- Noise: tracker Gaussian, sd 0.05 per coordinate. Noise-floor RMSE/L about 0.005. Per-sample separation noise about 0.07.
 - Cost law: cost = 1 + 0.02 * particles * duration (confirmed; 1.4 for 2 particles T 10; 2.2 for 2 particles T 30; 2.8 for 3 particles T 30; 5.8 for 8 particles T 30; 1.24 for 2 particles T 6).
 - Judge domain fields are species, r_range and max_particles only. Trajectories are not restricted, so attractive pairs admit contacts. This is a protocol limit.
 
 ## Analysis files (`out/labs/lab-c/analysis/`)
 
-- `post_contact_2026-12-16_r3.py` (+ `.txt`): stdlib-only post-contact summary (first contact, minimum separation, max after minimum, end separation) for 2026-12-16 r3 001 to 006. Run `python3 -I <file> <repo_root>`.
+- `score_2026-12-18_r2.py` (+ `.txt`): round-2 summary (contact, min sep, escape, end separation). Stdlib. Run `python3 -I <file> <repo_root>`.
+- `inout_first_crossing_2026-12-18_r2.py` (+ `.txt`): matched-separation in/out speeds, first encounter only. The pooled `inout_speed_2026-12-18_r2.py` (+ `.txt`) is superseded: it used the global minimum time, which is wrong for 002 and 003.
+- `post_contact_2026-12-16_r3.py` (+ `.txt`): stdlib-only post-contact summary (first contact, minimum separation, max after minimum, end separation) for 2026-12-16 r3 001 to 006.
 - Earlier analysis (rounds 1 to 3) lives in `labs/lab-c/analysis/` (repo copy). Scorers there need numpy (venv at `/tmp/labvenv`, not in the repo).
 
 ## History (condensed)
@@ -143,5 +178,6 @@ Open problems this affects: unify-v2, breadth-1 and crowd-v2-3 all need a post-c
 - 2026-12-14: rounds 1 to 3 filed and scored (contact-dominated). Grant (short-range layout) not funded.
 - 2026-12-15: round 1 grant (eight moving mixed particles) not funded. Round 3 filed 001 to 011.
 - 2026-12-16: round 2 scored (001 to 007); round 3 grant 001 filed and won the tiebreak; research 002 to 006 filed. No paper filed.
-- 2026-12-18 round 1: grant proposal filed (moving A-B scattering). Scored 2026-12-16 r3 001 to 006 (above). No research request filed.
-- 2026-12-18 round 2: vote for lab-vernier. Research 001 to 004 filed (post-contact impact, speed and species controls).
+- 2026-12-18 round 1: grant proposal filed (moving A-B scattering). Scored 2026-12-16 r3 001 to 006. No research request filed.
+- 2026-12-18 round 2: vote for lab-vernier. Research 001 to 004 filed; results scored in this notebook (energy at contact; pre-registrations partly unscorable, see Correction).
+- 2026-12-18 round 3: lost the grant to lab-vernier (not ours). Filed research r3 001 to 006 (2x2 species and speed at impact 0.3, speed series, BB and CC controls). No paper filed.
