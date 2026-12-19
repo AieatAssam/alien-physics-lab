@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-19/r3/lab-a/004",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Same-species tail test (Plumbline, r3 2026-12-19, pre-registered in NOTEBOOK). B-B circular orbit at separation 9.4 (outside tail edge 9), repeat (run 2 of 2). Tests whether the (9/r)^1.5 tail holds for same-species pairs; flat K predicts an eccentric orbit.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.3,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.256128
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.7,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.256128
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

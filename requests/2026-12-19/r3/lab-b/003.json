@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-19/r3/lab-b/003",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Wall-free circular mixed A-B orbit about the centre of mass, separation 3.2 (centred 5,5), flat law predicts sep 3.200, min wall 3.1. Tests the mixed-pair law on a bound orbit, where the B side carries m_B. Pre-registered T30 final per-coord RMSE/L: <=0.010 mixed law holds; >=0.050 mixed-pair failure on bound orbits.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.660465,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.814284
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.860465,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          1.130951
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

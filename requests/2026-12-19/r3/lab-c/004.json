@@ -1,0 +1,21 @@
+{
+  "request_id": "2026-12-19/r3/lab-c/004",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Eight mixed-species moving particles on a 4x2 grid (spacing 2.0 along rows, 4.0 between rows), counter-moving rows at speed 0.2, all five species present, T 30, dt 0.02. Measures full-run error of the P-0036 pair-summed law for an exam-like crowd. Pre-registered: pre-contact window (t <= 1) RMSE/L about 0.005 to 0.008; full-run RMSE/L between 0.20 and 0.45.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.0, 3.0], "vel": [0.2, 0.0]},
+      {"species": "B", "pos": [4.0, 3.0], "vel": [0.2, 0.0]},
+      {"species": "C", "pos": [6.0, 3.0], "vel": [0.2, 0.0]},
+      {"species": "A", "pos": [8.0, 3.0], "vel": [0.2, 0.0]},
+      {"species": "B", "pos": [2.0, 7.0], "vel": [-0.2, 0.0]},
+      {"species": "C", "pos": [4.0, 7.0], "vel": [-0.2, 0.0]},
+      {"species": "A", "pos": [6.0, 7.0], "vel": [-0.2, 0.0]},
+      {"species": "B", "pos": [8.0, 7.0], "vel": [-0.2, 0.0]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": ["tracker", "census"]
+}

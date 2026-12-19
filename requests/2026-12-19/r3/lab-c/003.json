@@ -1,0 +1,16 @@
+{
+  "request_id": "2026-12-19/r3/lab-c/003",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Three mixed-species moving particles (A, B, C), all moving, nearest separation about 2.5, T 30, dt 0.02. Measures full-run long-duration error of the P-0036 pair-summed law for a moving mixed triple. Pre-registered: pre-contact window (t <= 1) RMSE/L about 0.005 to 0.008 (noise floor); full-run RMSE/L between 0.10 and 0.35 (contacts expected for the A-B pair).",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.0, 2.0], "vel": [0.3, 0.1]},
+      {"species": "B", "pos": [5.0, 2.5], "vel": [-0.2, 0.2]},
+      {"species": "C", "pos": [3.5, 6.5], "vel": [0.0, -0.25]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": ["tracker", "census"]
+}

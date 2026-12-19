@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-19/r3/lab-vernier/002",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Moving mixed three-body, pre-contact: A(1.5,4) v+0.2x, C(5.5,4) rest, B(9,4) v-0.2x, T 3. Model keeps all pairs >= 3.2. Pre-reg bar RMSE/L<=0.02 over the run; a miss inside the window refutes moving three-body at sep ~4.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.5,
+          4.0
+        ],
+        "vel": [
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.5,
+          4.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.0,
+          4.0
+        ],
+        "vel": [
+          -0.2,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

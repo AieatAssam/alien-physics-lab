@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-19/r3/lab-vernier/004",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Moving mixed triangle with rotation: A(3,3) v(0,+0.25), B(7,3) v(0,-0.25), C(5,6.46) at rest, T 1.5. Model keeps all pairs >= 3.4. Pre-reg bar RMSE/L<=0.02.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.25
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          -0.25
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          6.46
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.5,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

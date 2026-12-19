@@ -1,0 +1,103 @@
+{
+  "request_id": "2026-12-19/r3/lab-vernier/001",
+  "lab": "lab-vernier",
+  "account": "grant",
+  "purpose": "Grant main event (proposal 2026-12-19, lab-vernier): 8 mixed particles ABCABCAB on a 2.2 grid, rows moving +0.3x (top) and -0.3x (bottom), T 20. Pre-reg: first model miss (RMSE/L>0.02) within 0.3 of the first sub-1 approach (model t~0.8), not before it.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          4.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.2,
+          4.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.4,
+          4.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          8.6,
+          4.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          6.2
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.2,
+          6.2
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.4,
+          6.2
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.6,
+          6.2
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      }
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

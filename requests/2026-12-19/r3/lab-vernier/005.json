@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-19/r3/lab-vernier/005",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "C-C same species at sep 5.0, both at rest, T 3. Tests whether the same-species domain reaches sep 5 (C-C sep 3 failed late, sep 4.5 early departure). Pre-reg bar RMSE/L<=0.02 over the run.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          3.0,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

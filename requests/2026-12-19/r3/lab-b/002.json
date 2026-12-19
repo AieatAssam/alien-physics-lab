@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-19/r3/lab-b/002",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Wall-free circular C-C orbit at separation 3.2 (centred 5,5). Flat law predicts sep 3.200, min wall 3.4. Tests whether bound-orbit drift is B-specific: A-A at this geometry holds at floor (2026-12-19/r2/lab-b/002). Pre-registered T30 final per-coord RMSE/L: <=0.010 C-C holds; >=0.050 drift is species-general.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          3.4,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.971001
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.6,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.971001
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

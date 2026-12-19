@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-19/r3/lab-keystone/017",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "B-C repulsive pair, moving, T 30. Predicted by predict_pair_BC_2026_12_19.py (sha256 7cb0dfd6bf6b5e69), predicted_error 0.01, replication if RMSE/L <= 0.03. Crossing paths, speed 0.4, r0 5.4.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.0,
+          7.0
+        ],
+        "vel": [
+          0.0,
+          -0.5
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

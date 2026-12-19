@@ -1,0 +1,13 @@
+orig setup: [{"species": "A", "pos": [3.0, 5.0], "vel": [0.25, 0.0]}, {"species": "B", "pos": [7.0, 5.3], "vel": [-0.25, 0.0]}]
+orig samples 1001 replay samples 2001 common 1001
+RMSE/L t<=10 replay vs orig: 0.11723 (worst sep dev 4.713 at t=9.27)
+  t<=1 RMSE/L 0.00719
+  t<=3 RMSE/L 0.00720
+  t<=5 RMSE/L 0.00716
+  t<=7 RMSE/L 0.01607
+  t<=9 RMSE/L 0.08402
+replay separation (every 0.5):
+t=0.0 sep=3.960; t=0.5 sep=3.692; t=1.0 sep=2.987; t=1.5 sep=2.274; t=2.0 sep=0.434; t=2.5 sep=0.427; t=3.0 sep=1.087; t=3.5 sep=0.150; t=4.0 sep=0.322; t=4.5 sep=0.285; t=5.0 sep=0.389; t=5.5 sep=0.268; t=6.0 sep=0.684; t=6.5 sep=1.091; t=7.0 sep=1.327; t=7.5 sep=3.261; t=8.0 sep=4.922; t=8.5 sep=6.530; t=9.0 sep=7.966; t=9.5 sep=8.681; t=10.0 sep=8.586; t=10.5 sep=8.156; t=11.0 sep=6.716; t=11.5 sep=5.556; t=12.0 sep=4.254; t=12.5 sep=3.310; t=13.0 sep=2.567; t=13.5 sep=2.848; t=14.0 sep=3.843; t=14.5 sep=4.816; t=15.0 sep=5.820; t=15.5 sep=5.524; t=16.0 sep=5.709; t=16.5 sep=5.647; t=17.0 sep=5.963; t=17.5 sep=6.022; t=18.0 sep=6.443; t=18.5 sep=6.791; t=19.0 sep=7.332; t=19.5 sep=7.696; t=20.0 sep=8.227
+orig: first contact 1.96, time with sep<0.6 after contact 4.61, max sep after contact 3.14 at t=10.00
+replay: first contact 1.97, time with sep<0.6 after contact 3.43, max sep after contact 8.89 at t=9.31
+replay end (t=20) sep: 8.227
