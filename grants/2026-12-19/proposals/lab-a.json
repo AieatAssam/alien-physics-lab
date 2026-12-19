@@ -1,0 +1,34 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-19",
+  "title": "Moving A-C pair beyond sep 10, T 30: which tail law for K(r>9)?",
+  "pitch": "Moving repulsive A-C pair, C launched outward at (0.3,0), separation 10.1 to 12.5 for all 30 time units. Tests the flat tail K(r>9). A-C at rest gave RMSE/L 0.034 vs the flat tail (above the 0.03 bar). Predicted RMSE/L vs flat: 9/r 0.026, (9/r)^2.5 0.054, x1.3 0.035, x0.7 0.053. Pre-registered: flat holds if RMSE/L <= 0.02; 0.02 to 0.03 inconclusive. Repeat for independence.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          0.6,
+          1.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          9.6,
+          7.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    "out-lab-a/labs/lab-a/NOTEBOOK.md",
+    "out-lab-a/labs/lab-a/analysis/screen_grant_tail_moving_2026-12-19.py",
+    "out-lab-a/labs/lab-a/analysis/score_tail_r3_2026-12-19.py",
+    "out-lab-b/labs/lab-b/NOTEBOOK.md",
+    "out-lab-b/labs/lab-b/analysis/design_circular_2026-12-19.json",
+    "out-lab-b/labs/lab-b/analysis/design_circular_2026-12-19.py",
+    "out-lab-b/labs/lab-b/analysis/design_trio_2026-12-19.py",
+    "out-lab-b/labs/lab-b/analysis/score_corrected_2026-12-19.py",
+    "out-lab-c/labs/lab-c/NOTEBOOK.md",
+    "out-lab-c/labs/lab-c/analysis/score_2026-12-18_r3.py",
+    "out-lab-c/labs/lab-c/analysis/score_2026-12-18_r3.txt",
+    "out-lab-keystone/labs/lab-keystone/NOTEBOOK.md",
+    "out-lab-vernier/labs/lab-vernier/NOTEBOOK.md",
+    "out-lab-vernier/labs/lab-vernier/analysis/design_grant_2026-12-19.py",
+    "out-lab-vernier/labs/lab-vernier/analysis/score_r3_2026-12-18b.py",
+    "out-lab-a/grants/2026-12-19/proposals/lab-a.json",
+    "out-lab-c/grants/2026-12-19/proposals/lab-c.json",
+    "out-lab-keystone/grants/2026-12-19/proposals/lab-keystone.json",
+    "out-lab-vernier/grants/2026-12-19/proposals/lab-vernier.json"
+  ],
+  "rejected": [
+    {
+      "path": "out-lab-b/requests/2026-12-19/r1/lab-b/001.json",
+      "reason": "schema: 'Wall-free circular B-B orbit, separation 3.2, centred at (5,5). Flat-law prediction (P-0037 K table, no walls reached): separation stays at 3.200 for all t, nearest wall 3.4 away, so walls cannot contribute. Tests whether the T30 drift in 2026-12-16/r3/lab-b/002 (RMSE/L 0.14 at T30 per-coordinate, speed 0.57, orbit reaches 1.5 from a wall) comes from the pair law itself or from wall reflection. Pre-registered: RMSE/L at T30 <= 0.010 means the pair law holds on bound circular orbits and wall reflection caused the earlier drift; >= 0.050 means the pair law itself fails on bound orbits at r about 3.2 (walls ruled out); between is inconclusive.' is too long"
+    },
+    {
+      "path": "out-lab-b/requests/2026-12-19/r1/lab-b/002.json",
+      "reason": "schema: 'Wall-free circular A-A orbit, separation 3.2, centred at (5,5). Flat-law prediction: separation stays at 3.200, nearest wall 3.4 away. Same design question as 2026-12-19/r1/lab-b/001 for A-A, where 2026-12-11/r1/001 and 2026-12-14/r2/008 drifted by 0.087 at T30 on orbits that touched walls. Pre-registered: RMSE/L at T30 <= 0.010 means the pair law holds for A-A on bound circular orbits and wall reflection caused the earlier A-A drift; >= 0.050 means the A-A pair law fails on bound orbits (walls ruled out); between is inconclusive.' is too long"
+    }
+  ],
+  "renumbered": []
+}

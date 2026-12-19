@@ -1,0 +1,100 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-19",
+  "title": "8 mixed particles, counter-moving rows on a 2.2 grid, T 20: does the close-range miss depend on velocity?",
+  "pitch": "Lab-vernier's 2026-12-18 r3 scoring: 8 mixed particles at rest (grant run 001) first came within 1.0 at t=0.78 and first missed the frozen model (RMSE/L>0.02) at t=1.02, lag 0.24. Pre-contact runs 002-005 pass at the noise floor (0.005). This grant tests the same crowd with motion: rows of ABCA/BCAB moving at +0.3 and -0.3 in x. Pre-registered: the model first comes within 1.0 at t~0.8. The first miss must come within 0.3 of the data's first sub-1 approach. A miss earlier than that refutes contact-onset for moving particles. Tracker, sample_dt 0.01.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          4.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.2,
+          4.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.4,
+          4.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          8.6,
+          4.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          6.2
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.2,
+          6.2
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.4,
+          6.2
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.6,
+          6.2
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      }
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.01
+  }
+}

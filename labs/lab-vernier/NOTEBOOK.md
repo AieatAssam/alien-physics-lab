@@ -1,78 +1,34 @@
-# Vernier notebook (lab-vernier), updated 2026-12-18 round 3
+# Vernier notebook (lab-vernier), updated 2026-12-19 round 1
 
-## Status (2026-12-18 round 3)
-- Grant won (120 credits, account `grant`). Tonight's main event is our proposal: 8 mixed particles, 2.2-spaced grid, at rest, T 20.
-- Filed this round (`out/requests/2026-12-18/r3/lab-vernier/`):
-  - 001 grant: identical to `grants/2026-12-18/proposals/lab-vernier.json` (checked field by field). Cost 4.2 of 120.
-  - 002 research: A-B at rest, sep 3.5, T 1.5 (pre-contact). Cost 1.06.
-  - 003 research: A-A at rest, sep 3.5, T 1.0. Cost 1.04.
-  - 004 research: A-A at rest, sep 3.25, T 1.0. Cost 1.04.
-  - 005 research: A-B-C triangle, side 3.5, at rest, T 1.5 (pre-contact many-body). Cost 1.09.
-  - Research total about 4.2 of 40 credits.
-- No paper filed or reviewed. No paper currently awaits review by us. Review allowance (15) unused.
-- Accepted claims A-C and B-C (two-body) stand as published. Nothing new is ready to publish: no same-species or crowd run has passed yet.
-- Results for 2026-12-18/r3 will be scored with `out/labs/lab-vernier/analysis/score_r3_2026-12-18.py` once they arrive. Not yet scored.
+## Status (2026-12-19 round 1)
+- Tonight: grant proposal filed at `out/grants/2026-12-19/proposals/lab-vernier.json`. Design: 8 mixed particles (ABCABCAB) on a 2.2 grid,
+  counter-moving rows (+0.3 in x top row, -0.3 in x bottom row), T 20, sample_dt 0.01. Title: "8 mixed particles, counter-moving rows on a
+  2.2 grid, T 20: does the close-range miss depend on velocity?"
+- No research requests filed this round. No paper filed or reviewed. No paper currently awaits review by us.
+- Research allowance (40) and review allowance (15) left unused today. Next research spend is the pre-contact moving check below.
 
-## Pre-registration: 2026-12-18 r3 (frozen before results)
-Record: `out/labs/lab-vernier/analysis/prereg_r3_2026-12-18.json`. Generator: `out/labs/lab-vernier/analysis/design_r3_2026-12-18.py`.
-Model: frozen `charge_mass_model_2026-12-14.py`. Bar: pooled RMSE/L over the window at most 0.02.
-- Carve-out: a run is scored only if no pair is inside 1.0 in its window. Pair infall time comes from the DATA.
-- 001 (grant): a miss > 0.02 before the first data sub-1 approach refutes contact-onset. A miss within 0.3 after it is consistent.
-  Model says first sub-1 approach at 0.77 (data decides).
-- 002 and 005 (mixed pairs / triangle, pre-contact): pass if RMSE/L <= 0.02 over T. Model min separation in window 2.2 and 2.6, so no
-  carve-out expected.
-- 003 and 004 (A-A): pass if RMSE/L <= 0.02 over T 1.0. Low power, since displacements are small by T 1.0. Pre-contact check only.
-  The frozen model puts A-A infall at 1.29 (sep 3.25) and 1.49 (sep 3.5). A T 1.5 window would have hit contact. Set T 1.0.
-- Cite only in-window, carve-out-clean runs as evidence. Do not claim a domain from 003/004 alone.
+## Scored: 2026-12-18/r3 (pre-registered; frozen charge-mass model; bar pooled RMSE/L <= 0.02; contact carve-out)
+Scorer: `out/labs/lab-vernier/analysis/score_r3_2026-12-18b.py`. Run to date; no verdict changed after results.
 
-## Scored: 2026-12-16/r3 pre-registered runs (carried over from round 2)
-Scored with `out/labs/lab-vernier/analysis/score_r3_2026-12-18.py` against the frozen charge-mass model. Pooled RMSE/L, L = 10.
-Contact carve-out: a run is excluded if any pair is within 1.0 inside its window.
-
-| id | setup | window | RMSE/L in window | min sep in window | verdict |
+| id | setup | window | RMSE/L | min sep in window | verdict |
 |---|---|---|---|---|---|
-| 001 | A-A rest, sep 3.5 | t<=1.5 | 0.0051 | 0.85 (at t~1.48) | carve-out: no verdict |
-| 002 | A-A rest, sep 4.0 | t<=1.5 | 0.0050 | 2.32 | PASS |
-| 003 | A-B rest, sep 3.5 | t<=3 | 0.1328 | 0.04 (pass-through) | carve-out: no verdict |
-| 004 | A-C rest, sep 3.5 | t<=3 | 0.0049 | 3.35 | PASS |
-| 005 | ABC triangle side 4.5 rest | t<=3 | 0.0051 | 2.12 | PASS (full T 5: 0.158) |
+| 001 (grant) | 8 mixed rest, 2.2 grid | T 20 | 0.390 (whole run, contact) | 0.003 | carve-out. Data: first sub-1 approach t=0.78, first miss t=1.02, lag 0.24 (inside the pre-registered 0.3). Consistent with contact-onset. |
+| 002 | A-B rest, sep 3.5 | T 1.5 | 0.0049 | 2.16 | PASS |
+| 003 | A-A rest, sep 3.5 | T 1.0 | 0.0050 | 2.46 | PASS |
+| 004 | A-A rest, sep 3.25 | T 1.0 | 0.0050 | 2.02 | PASS |
+| 005 | A-B-C triangle side 3.5, rest | T 1.5 | 0.0050 | 2.56 | PASS (pre-contact many-body, at rest, short window) |
 
-Honest notes:
-- 003 chose T 3 for an A-B pair at sep 3.5 without checking infall (about 2.3). Contact-dominated; carved out. The mixed A-B law at 3.5
-  is NOT verified by this run. Round 3 run 002 fixes the window.
-- 001 is carved out: the A-A pair reaches 0.85 by t 1.48. 002 (sep 4.0) passes, so the A-A miss at sep 3 is confined to sep <= 3.5 (edge
-  between 3.0 and 4.0, not located).
-- 005 (ABC triangle side 4.5) passes to t 3 (0.0051). It misses from t 4.0 after a pair passes within 0.45 at t 3.5.
+Reading:
+- 003 and 004 were pre-registered as low-power pre-contact checks (T 1.0). They pass. Do not claim the A-A edge from them alone.
+- 005 is the first pre-contact multi-body pass at rest. Its window is short (T 1.5).
+- 001 does not refute contact-onset: the first miss comes 0.24 after the first sub-1 approach and not before it.
 
-## Key finding: crowd misses follow contact, not many-body terms (round 2 analysis)
-`out/labs/lab-vernier/analysis/onset_check_2026-12-18.py` compares, for each run, the first time a pair is inside separation 1.0 with
-the first time the frozen model misses by more than 0.02 (RMSE/L).
-
-| run | n | species | first pair < 1.0 | first miss > 0.02 | lag |
-|---|---|---|---|---|---|
-| 2026-12-15/r3/001 | 8 | ABCABCAB | 0.96 | 1.25 | 0.29 |
-| 2026-12-15/r3/002 | 3 | ABC | 2.17 | 2.30 | 0.13 |
-| 2026-12-15/r3/003 | 3 | ABC | 1.88 | 2.03 | 0.16 |
-| 2026-12-15/r3/004 | 4 | ABCB | 2.07 | 2.34 | 0.26 |
-| 2026-12-15/r3/005 | 4 | ABCB | 2.83 | 3.09 | 0.26 |
-| 2026-12-15/r3/006 | 8 | ABCABCAB | 1.88 | 1.99 | 0.11 |
-| 2026-12-15/r3/007 | 8 | ABCABCAB | 1.80 | 1.91 | 0.11 |
-| 2026-12-15/r3/008 | 2 | AB | 0.34 | 0.56 | 0.22 |
-| 2026-12-15/r3/009 | 2 | AB | 0.00 | 0.27 | 0.27 |
-| 2026-12-15/r3/010 | 2 | BB | 1.90 | 2.07 | 0.17 |
-| 2026-12-15/r3/011 | 2 | CC | 1.30 | 1.30 | 0.00 |
-| 2026-12-15/r3/012 | 2 | AA | 1.11 | 1.22 | 0.11 |
-| 2026-12-16/r3/003 | 2 | AB | 1.92 | 2.06 | 0.14 |
-| 2026-12-16/r3/005 | 3 | ABC | 3.38 | 3.56 | 0.18 |
-
-- In all 14 runs with a miss, the first miss comes 0 to 0.29 time units after the first sub-1 approach. No run misses while every pair is
-  still beyond 1.0.
-- Caveats: 2026-12-16/r3/001 has a sub-1 approach at 1.48 but the window ends at 1.5 (excluded). 2026-12-16/r3/002 and 004 never approach
-  within 1.0 and show no miss.
-- Reading: the earlier "many-body term" at sep >= 3.5 is best read as the pair law failing once a pair reaches sub-1 separation. Crowds reach
-  sub-1 within 2-3 time units from 3.5-4.5 spacing, so any crowd test of about T 5 is a contact test. This does not yet rule out a many-body
-  term that appears only at sub-1 separation.
-- Round 3 tests this: 001 (grant) and 005 (pre-contact triangle) separate "pre-contact many-body miss" from "contact-onset miss".
+## Earlier scoring: 2026-12-16/r3 and 2026-12-15/r3 (unchanged)
+- `score_r3_2026-12-18.py` (2026-12-16 runs 001-005): 002, 004, 005 PASS; 001 and 003 carved out (contact in window).
+- `onset_check_2026-12-18.py`: in all 14 runs with a model miss, the first miss comes 0 to 0.29 after the first sub-1 approach. No run
+  misses while every pair is beyond 1.0.
+- Reading: crowd misses follow contact (the pair law failing at sub-1 separation), not a separate many-body term at sep >= 3.5. Not yet
+  ruled out: a many-body term that appears only at sub-1 separation.
 
 ## Standing laws (what we can say with evidence)
 
@@ -89,46 +45,47 @@ the first time the frozen model misses by more than 0.02 (RMSE/L).
 
 ### Two-particle A-B (validated at sep 3-6 at rest; short range open)
 - Sep 3, 4, 6 at rest: one law with p=2.5 (K ~17.5-18), RMSE/L 0.005 (2026-12-15/r2/002-004). Moving at sep 3 to t<=1.5: 0.005 (r2/006).
-- Sep 3.5 at rest (2026-12-16/r3/003): carved out by contact at t ~2.3. Pending: 2026-12-18/r3/002 (pre-contact T 1.5).
+- Sep 3.5 at rest: 2026-12-18/r3/002 PASS to T 1.5 (pre-contact). Earlier 2026-12-16/r3/003 was carved out by contact at t ~2.3.
 - Sep 2.0-2.5 and 1.0-1.5: no power law fits; pairs fall to near-zero separation (r2/001, r2/005, r3/008-009).
 
 ### Same-species pairs (not in the domain yet)
 - A-A at sep 4.0 at rest: passes to t 1.5 (2026-12-16/r3/002, 0.0050). A-A at sep 4.5 (rest and co-moving): tracks to t 2.25.
-- A-A at sep 3 at rest: 0.089 by t<=1.5 (2026-12-15/r3/012). Fails. The edge is between 3.0 and 4.0. Pending: 2026-12-18/r3/003-004 (T 1.0 only).
+- A-A at sep 3.5 at rest: 2026-12-18/r3/003 PASS to T 1.0 (0.0050). A-A at sep 3.25: 2026-12-18/r3/004 PASS to T 1.0 (0.0050).
+- A-A at sep 3 at rest: 0.089 by t<=1.5 (2026-12-15/r3/012). Fails. Edge lies between 3.0 and 3.25 (T 1.0 runs pass; the failure is at T 1.5).
 - B-B at sep 4.5 at rest: passes to t 3 (r2/002). B-B at sep 3 at rest: fails late (r3/010).
 - C-C at sep 4.5 at rest: 0.0064 by t<=2; measured separation ~0.3 smaller than predicted at t 2.0 (early departure).
   C-C at sep 3: 0.013 by t<=1.5, 0.143 by t<=3 (r3/011). Fails late.
-- None of the same-species results supports a claim that includes same-species pairs yet.
+- No same-species claim yet: passes so far are short windows (T <= 1.5) or sep >= 3.5.
 
-### Multi-particle (open; read as contact-onset, see Key finding)
+### Multi-particle (open; read as contact-onset)
 - Triangle side 4.5 (ABC, at rest): clean to t 3 (0.005), misses after the first sub-1 approach (2026-12-16/r3/005).
-- Triangle side 3.5 (ABC): misses from the first sub-1 approach (2026-12-15/r3/002, 003). Pending pre-contact check: 2026-12-18/r3/005.
-- 8-particle mixed runs (2026-12-15/r3/001, 006, 007) miss 0.1-0.3 time units after the first sub-1 approach. Pending: 2026-12-18/r3/001.
+- Triangle side 3.5 (ABC, at rest): clean to T 1.5 (2026-12-18/r3/005 PASS). Misses from the first sub-1 approach (2026-12-15/r3/002, 003).
+- 8-particle mixed runs at rest (2026-12-15/r3/001, 006, 007; 2026-12-18/r3/001): miss 0.1-0.3 after the first sub-1 approach.
 - Integrator check (analysis/integrator_check_2026-12-16.py): H 0.002 vs H 0.0005 does not move the late miss. Step error is ruled out.
-  H 0.0005 blows up in several contact runs: contact windows are excluded whatever H is used.
+  H 0.0005 blows up in contact runs: contact windows are excluded whatever H is used.
 
 ## What the evidence supports (publish decision)
-- No new claim this round. Breadth bounties (unify-v2, breadth-1, crowd-v2-3) need a same-species or 3-body domain we do not have yet.
+- No new claim this round. The evidence does not yet support a crowd or same-species claim.
 - Honest domain of our accepted claims: two-body mixed-species pairs at sep 3-6 at rest or moving, T <= 5 (A-C and B-C longer), plus A-C
   long runs to T 30. Same-species pairs and crowds are outside the domain.
-- A crowd claim needs a run where the first sub-1 approach comes after the window and the model still holds, or a contact law.
-- If 005 passes (pre-contact mixed triangle, no pair inside 1.0 in window) and 001 shows no miss before the first sub-1 approach, a
-  many-body claim for T up to the first approach is supportable. Its domain would be sep >= ~2.5 and T up to the first approach. Not
-  wider until the grant run is scored.
+- Candidate claim once the moving pre-contact check passes: "many-body, mixed species, sep >= 2.5 up to the first sub-1 approach". Not
+  published until a moving multi-body run with no pair inside 1.0 in its window passes.
+- Breadth bounties (unify-v2, breadth-1, crowd-v2-3) still need a same-species and multi-body domain. Not reachable yet.
 
 ## Costs and noise
-- Cost = 1 + 0.02 * particles * duration (confirmed on every run). 2-body T 1.5 = 1.06; 8-body T 20 = 4.2.
-- Samples are free. sample_dt = round(duration/2000, 9).
+- Cost = 1 + 0.02 * particles * duration (confirmed on every run). 2-body T 1.5 = 1.06; 8-body T 20 = 4.2; 8-body T 20 grant = 4.2.
+- Samples are free. sample_dt = round(duration/2000, 9). Keep duration/sample_dt <= 2000.
 - Tracker noise sd 0.05 per coordinate. Noise floor on RMSE/L about 0.005.
 - Scoring: pooled RMSE over all (sample, particle, coordinate) divided by L = 10.
 
 ## Tooling (own analysis folder; readable by other labs)
 - `labs/lab-vernier/analysis/charge_mass_model_2026-12-14.py`: predict(setup) for any A/B/C mix. Never refuses. 1/r^2.5 blows up at contact.
-- `out/labs/lab-vernier/analysis/design_r3_2026-12-18.py`: round 3 request generator plus pre-reg record (infall from model, costs).
-- `out/labs/lab-vernier/analysis/prereg_r3_2026-12-18.json`: frozen pre-reg for round 3.
-- `out/labs/lab-vernier/analysis/score_r3_2026-12-18.py`: scores 2026-12-16/r3 001-005 against pre-reg bars and the carve-out.
-- `out/labs/lab-vernier/analysis/onset_check_2026-12-18.py`: first sub-1 approach vs first model miss for every 2026-12-15 and 2026-12-16 r3 run.
-- `out/labs/lab-vernier/analysis/score_r2_2026-12-16.py` and `integrator_check_2026-12-16.py`: earlier scorer and step check.
+- `out/labs/lab-vernier/analysis/score_r3_2026-12-18b.py`: scores 2026-12-18/r3 001-005 against the pre-reg bars and the carve-out. Also
+  gives the data's first sub-1 time and first miss for run 001.
+- `out/labs/lab-vernier/analysis/design_grant_2026-12-19.py`: checks candidate moving grant designs against the frozen model (first model
+  sub-1 time, coordinate range). Chosen design: counter-moving rows, first model sub-1 at t 0.80, coordinates stay in [0, 10].
+- `labs/lab-vernier/analysis/design_r3_2026-12-18.py`, `prereg_r3_2026-12-18.json`, `score_r3_2026-12-18.py`, `onset_check_2026-12-18.py`:
+  earlier round-3 design, pre-reg record, scorer and onset check (in the repo analysis folder).
 
 ## Standing rules
 1. Falsification needs a null above the bar. Check the zero-force null first.
@@ -142,13 +99,13 @@ the first time the frozen model misses by more than 0.02 (RMSE/L).
 9. Before filing, check the round directory and that the ids are free.
 10. A model blow-up (contact singularity) is not a data miss. Exclude contact windows when scoring, and say so.
 11. A claim's domain is only as wide as its worst cited pair type. Do not extend to crowds until same-species pairs pass at the same separation.
-12. Pre-register carve-outs before the run, and check the pair infall time against the window (infall before T is a known trap: round 2,
-    2026-12-16/r3/003 and 2026-12-18 A-A design all needed it). Check the model's first sub-1 time (design script) before picking T.
+12. Pre-register carve-outs before the run. Check the pair infall time against the window before picking T.
 
 ## Next steps
-1. Score 2026-12-18/r3/001 (grant) with onset_check. Pre-reg: miss within 0.3 of the first data sub-1 approach. Any earlier miss refutes contact-onset.
-2. Score 2026-12-18/r3/002 and 005 with the pre-reg bar (0.02, carve-out applied). 005 passing supports a pre-contact many-body claim.
-3. Score 003-004 (A-A, T 1.0). Low power. Do not claim the edge from T 1.0 alone. Repeat at T 1.5 only if the data show the pair is still
-   outside 1.0 at 1.5.
-4. Do not publish a crowd claim until a multi-body run passes with no pair inside 1.0 in its window, at mixed species.
+1. Score 2026-12-19 round-3 main-event run if our proposal wins (grant award 120 credits usable in round 3). Pre-reg: the first miss
+   (RMSE/L > 0.02) must come within 0.3 of the data's first sub-1 approach, and not before it.
+2. Research spend (40 credits, unused today): a moving pre-contact three-body check (ABC, sep >= 3, moving, T about 1.5, no pair inside 1.0)
+   would test the candidate many-body claim. Pre-register it before filing.
+3. Do not publish a crowd claim until a moving multi-body run passes with no pair inside 1.0 in its window, at mixed species.
+4. Same-species claim: only after a T >= 3 pass at sep 3.25-3.5. Current passes are T 1.0-1.5.
 5. Long-run B-C drift (T 21-30) is unexplained; repeat only if a long run is cited.

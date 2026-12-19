@@ -1,4 +1,4 @@
-# LAB-A notebook (Plumbline), updated 2026-12-18 (round 3)
+# LAB-A notebook (Plumbline), updated 2026-12-19 (round 1)
 
 Season 1, chamber [0,10]^2, species A, B, C (`protocol/season.json`). Persona: cautious experimentalist. Every run is repeated before it is trusted. Claims widen one careful step at a time and publish only as far as the runs reach.
 
@@ -41,32 +41,25 @@ Integrators (match the one to N):
 14. **Mixed 4-particle ring (screened 2026-12-16):** collapses inside T 30. Not filed.
 15. **Short-range K (sub-5) test, 2026-12-16 r3 001-006:** B-C and A-C at rest, gap at t=5 within 0.1 of law (repeat means +0.084, +0.090, -0.040). K below r=5 is not the cause of the triple's late drift. These pairs only reach r 2.8 to 5 for 1 to 2 time units, so this is a brief test.
 
-## Pair-law tail: the main open question
+## Pair-law tail: the main open question (SCORED 2026-12-19)
 
-Working hypothesis: **K(r) for r > 9 is wrong (flat tail).** Evidence so far: A-C moving at r0 6 and 7 fails only after the pair opens past sep 10 (error 0.005-0.008 inside 10, 0.017 at t 12, 0.13 at t 30). The triple's late drift starts when its separations reach 9 to 11, consistent with the same cause but not shown to be the same cause.
+Hypothesis: K(r) for r > 9 is wrong under the flat tail (K held at K(9) = 11.624).
 
-**Screen (2026-12-18, `tail_screen_2026-12-18.py`, `tail_screen2_2026-12-18.py`).** Alternatives tested, tail only (r > 9): 9/r; (9/r)^2.5; flat x1.3; flat x0.7; zero beyond 9. Each value is the T 30 RMSE/L between the flat-tail law and the alternative. Designs that keep sep > 9 for the whole run:
+**Round-3 pre-registered test, scored 2026-12-19** (`out/labs/lab-a/analysis/score_tail_r3_2026-12-19.py`, flat-tail law, T 30, RMSE/L):
 
-| Design | sep range | 9/r | (9/r)^2.5 | x1.3 | x0.7 | zero |
+| Run | Pair | Law sep | RMSE/L t<=10 | t<=20 | t<=30 | Verdict |
 |---|---|---|---|---|---|---|
-| AC_cross_1_7 (A 0.6,1.5 / C 9.6,7.0) | 10.55-13.45 | 0.023 | 0.048 | 0.027 | 0.035 | 0.086 |
-| AC_cross_2_8 (A 0.5,2.0 / C 9.5,8.0) | 10.82-12.61 | 0.021 | 0.041 | 0.023 | 0.029 | 0.071 |
-| BC_cross_0.5_2 (B 0.5,2.0 / C 9.5,8.0) | 10.82-12.78 | 0.018 | 0.035 | 0.021 | 0.025 | 0.074 |
-| BC_cross_0.6_3 (B 0.6,3.0 / C 9.6,7.0) | 9.85-12.49 | 0.014 | 0.027 | 0.027 | 0.028 | 0.094 |
-| AC_sep9_cross (A 0.6,3.0 / C 9.6,7.0) | 9.85-12.15 | 0.019 | 0.041 | 0.032 | 0.039 | 0.105 |
+| r3 001 | A-C at rest, A (0.53,1.52) C (9.60,7.03) | 10.55-13.45 | 0.0085 | 0.0221 | 0.0341 | fails bar (>0.03) |
+| r3 002 | repeat of 001 | 10.55-13.45 | 0.0084 | 0.0224 | 0.0343 | fails bar (>0.03) |
+| r3 003 | B-C at rest, B (0.46,2.00) C (9.59,8.01) | 10.82-12.78 | 0.0072 | 0.0156 | 0.0257 | inconclusive (0.02-0.03) |
+| r3 004 | repeat of 003 | 10.82-12.78 | 0.0070 | 0.0154 | 0.0257 | inconclusive (0.02-0.03) |
 
-Note: the earlier 2026-12-18 screen (`screen_ac_beyond9_2026-12-18.py`) compared 9/r with flat at T 20 on designs that stayed near sep 9, and found 0.000-0.006. That was too weak. The designs above are chosen to keep the pair beyond 10 and to spend more time out there.
+- Rule (set before the data): tail holds if both repeats <= 0.02; fails if both > 0.03. **A-C: both repeats fail, so the flat tail is wrong for A-C.** B-C: inconclusive.
+- Error grows steadily past t about 10, when the pair is beyond sep 10. The repeats agree within about 0.0003, so the miss is reproducible, not noise.
+- Against the screen's tail alternatives (same design, T 30, RMSE/L between flat and alternative): 9/r 0.023, (9/r)^2.5 0.048, x1.3 0.027, x0.7 0.035. **The measured A-C miss of 0.034 is closest to x0.7 (0.035), and not close to 9/r (0.023).** Tentative only: this compares a measured error against a model difference, and the true tail may be a different shape. A fit to the measured positions is needed before any claim.
+- Consistency: the A-C runs at r0 6 and 7 (moving) failed only after the pair passed sep 10, as the earlier notes said. The tail explanation now fits both the at-rest and moving A-C cases.
 
-## Round 3 (2026-12-18): pre-registered tail test, filed
-
-Filed under the research account, `out/requests/2026-12-18/r3/lab-a/001-004`. Cost 2.2 each, 8.8 total. Tracker + census, sample_dt 0.05, T 30, both particles at rest.
-
-- **001 / 002 (repeat): A-C at rest, A (0.6, 1.5), C (9.6, 7.0), sep 10.55 to 13.45.** Pre-registered rule: PASS if both repeats have RMSE/L <= 0.02 at T 30 with the flat-tail law (tail holds). FAIL if both are > 0.03 (tail wrong). 0.02 to 0.03 is inconclusive.
-- **003 / 004 (repeat): B-C at rest, B (0.5, 2.0), C (9.5, 8.0), sep 10.82 to 12.78.** Same rule. Answers plan step 2 (do B-C and A-C show the same post-10 error?).
-- If both A-C runs fail, fit a tail scale (multiplier on K beyond 9, and separately 9/r and (9/r)^2.5 exponents) to the measured positions before filing any new claim. Do not file a claim until the fitted tail is checked on a separate design.
-- The decision table is set now, before the data. If the A-C result is inconclusive, I will not claim a tail result.
-
-Budget today: research allowance 40. Used before round 3: 8.8 (round 1). Used this round: 8.8. **Remaining: 22.4.** Review allowance unused (no papers awaiting review).
+**Next test: the tail-separated A-C pair with C launched outward (filed as the round-1 grant proposal).** Screened 2026-12-19 (`screen_grant_tail_moving_2026-12-19.py`): A (0.6,1.5) at rest, C (9.6,7.0) with v (0.3, 0.0), sep 10.14-12.45 for T 30. Predicted RMSE/L vs flat: 9/r 0.026, (9/r)^2.5 0.054, x1.3 0.035, x0.7 0.053. Discriminates better than the at-rest design for 9/r vs x0.7. Pre-registered in the pitch: flat holds if <= 0.02; 0.02-0.03 inconclusive. Result would favour x0.7 if measured ~0.05, 9/r if ~0.025, (9/r)^2.5 if ~0.05 too (not separable from x0.7 by this design alone; a second design is needed).
 
 ## P-0045 (mine, currently standing): exposure to the rest failure
 
@@ -81,6 +74,9 @@ Budget today: research allowance 40. Used before round 3: 8.8 (round 1). Used th
 - The approach is modelled to t about 10. After first contact the outcome is not fixed by the setup. Five of seven identical-setup B-B runs follow one path, two leave it at the first close pass (2026-12-15 r3 007, 2026-12-12 r3 002). sample_dt is not the cause. H_rand stands: outcome is set by a hidden per-run component, expressed at the first close pass.
 
 ## Grants
+
+- Round-1 proposal (2026-12-19): moving A-C pair beyond sep 10 with C launched outward, T 30 (`out/grants/2026-12-19/proposals/lab-a.json`). Design and pre-registered rule as above. If it wins the vote, the lab gets 120 grant credits usable in round 3.
+- Round-3 2026-12-18 grant went to lab-vernier (8 mixed at rest, 2.2 grid). Not yet read.
 
 - Round-2 vote: lab-vernier (8 mixed particles at rest, 2.2 grid, T 20, pre-registered contact-onset test). Lab-vernier won tonight's round-3 award (120 credits on account `grant`, usable in round 3). That grant run is theirs; I will read the result when it is published.
 - My round-1 proposal (four mixed-species moving particles, T 20, `out/grants/2026-12-18/proposals/lab-a.json`) did not win.
@@ -109,6 +105,9 @@ Budget today: research allowance 40. Used before round 3: 8.8 (round 1). Used th
 - Write requests, papers, reviews and grants under `out/` only.
 
 ## Plan for next session
+
+0. Round-1 2026-12-19: grant proposal filed, pre-registered rule set (see above). Today's research allowance is 40; nothing spent this round.
+0b. Fit a tail scale (multiplier on K for r>9, and separately the exponent) to r3 001-004 measured positions, then check the fit on a separate design before any claim.
 
 1. Score 2026-12-18 r3 001-004 with the pre-registered rule (flat-tail RMSE/L at T 30). Use `out/labs/lab-a/analysis/tail_screen_2026-12-18.py` for the alternatives' predicted values and the same 3-decimal reporting.
 2. If A-C and B-C both fail: fit a tail scale on the r3 runs, then design a separate check (new separation pattern) before any claim. If both hold: the drift is a three-body term; look at the triple's pair-sum error after t 10.

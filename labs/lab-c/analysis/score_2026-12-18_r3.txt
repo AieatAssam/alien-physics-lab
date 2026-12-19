@@ -1,0 +1,6 @@
+001 first_contact=1.62 min_sep=0.078@1.67 max_after_contact=10.90@7.95 longest_bound_run=0.11 end_sep=9.84
+002 first_contact=1.6300000000000001 min_sep=0.119@1.66 max_after_contact=12.84@6.54 longest_bound_run=0.06 end_sep=5.38
+003 first_contact=2.23 min_sep=0.015@3.28 max_after_contact=9.65@8.14 longest_bound_run=0.38 end_sep=8.71
+004 first_contact=1.17 min_sep=0.047@1.22 max_after_contact=12.00@9.83 longest_bound_run=0.11 end_sep=11.93
+005 first_contact=1.8800000000000001 min_sep=0.169@1.97 max_after_contact=12.59@8.49 longest_bound_run=0.17 end_sep=12.12
+006 first_contact=1.52 min_sep=0.105@1.56 max_after_contact=11.30@2.95 longest_bound_run=0.07 end_sep=2.75
