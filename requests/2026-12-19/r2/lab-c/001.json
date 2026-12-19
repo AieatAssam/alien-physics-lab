@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-19/r2/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Replay of 2026-12-18 r2 003 (A-B, impact 0.3, each speed 0.25, the only bound encounter on record) to T 20, same state and dt 0.01. Pre-registered: if it matches r2 003 to RMSE/L <= 0.012 over t <= 10 and stays bound (sep < 0.6 for 4+ time units after contact), the bound is reproducible. If it separates, the bound was not predictable and post-contact motion is out of domain for lab-c.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.0, 5.0], "vel": [0.25, 0.0]},
+      {"species": "B", "pos": [7.0, 5.3], "vel": [-0.25, 0.0]}
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker", "census"]
+}

@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-19/r2/lab-keystone/003",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "B-B head-on, each 0.35, r0 4.0. Speed scan point between 0.25 (r3 003) and 0.5 (r3 001). Pre-registered: injection if wall-clear max sep > 5.0; conservative if <= 4.4. Tracker, dt 0.01, T 10.",
+  "setup": {
+    "particles": [
+      {"species": "B", "pos": [3.0, 5.0], "vel": [0.35, 0.0]},
+      {"species": "B", "pos": [7.0, 5.0], "vel": [-0.35, 0.0]}
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker"]
+}

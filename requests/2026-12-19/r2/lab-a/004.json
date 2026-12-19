@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-19/r2/lab-a/004",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Tail-shape test (Plumbline, r2 2026-12-19, pre-registered in NOTEBOOK). Primary. B-C, C launched inward (-0.3,0), repeat 2 of 2.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.6,
+          1.5
+        ],
+        "vel": [
+          0,
+          0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          9.6,
+          7.0
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

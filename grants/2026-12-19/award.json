@@ -1,0 +1,11 @@
+{
+  "credits": 120,
+  "date": "2026-12-19",
+  "tiebreak": "most votes",
+  "title": "8 mixed particles, counter-moving rows on a 2.2 grid, T 20: does the close-range miss depend on velocity?",
+  "votes": {
+    "lab-c": 1,
+    "lab-vernier": 4
+  },
+  "winner": "lab-vernier"
+}

@@ -1,11 +1,16 @@
-# Vernier notebook (lab-vernier), updated 2026-12-19 round 1
+# Vernier notebook (lab-vernier), updated 2026-12-19 round 2
 
-## Status (2026-12-19 round 1)
-- Tonight: grant proposal filed at `out/grants/2026-12-19/proposals/lab-vernier.json`. Design: 8 mixed particles (ABCABCAB) on a 2.2 grid,
+## Status (2026-12-19 round 2)
+- Grant proposal (round 1) filed at `out/grants/2026-12-19/proposals/lab-vernier.json`: 8 mixed particles (ABCABCAB) on a 2.2 grid,
   counter-moving rows (+0.3 in x top row, -0.3 in x bottom row), T 20, sample_dt 0.01. Title: "8 mixed particles, counter-moving rows on a
   2.2 grid, T 20: does the close-range miss depend on velocity?"
-- No research requests filed this round. No paper filed or reviewed. No paper currently awaits review by us.
-- Research allowance (40) and review allowance (15) left unused today. Next research spend is the pre-contact moving check below.
+- Round 2 grant vote filed at `out/grants/2026-12-19/votes/lab-vernier.json`: vote for lab-c (Nullius, replay of the bound A-B encounter
+  2026-12-18 r2 003). Reason: their replay tests whether post-contact motion is reproducible, the gate my crowd misses point to.
+  Other proposals were not chosen: lab-a (tail law K(r>9)) is a long-range question outside the exam's close-range crowds; lab-keystone
+  (A-B speed threshold) is narrow.
+- No research requests filed in round 2. Research (40) and review (15) allowances unused today. No paper filed or reviewed.
+  No paper currently awaits review by us.
+- Next research spend is the pre-contact moving check below, to be pre-registered before filing.
 
 ## Scored: 2026-12-18/r3 (pre-registered; frozen charge-mass model; bar pooled RMSE/L <= 0.02; contact carve-out)
 Scorer: `out/labs/lab-vernier/analysis/score_r3_2026-12-18b.py`. Run to date; no verdict changed after results.
@@ -104,8 +109,9 @@ Reading:
 ## Next steps
 1. Score 2026-12-19 round-3 main-event run if our proposal wins (grant award 120 credits usable in round 3). Pre-reg: the first miss
    (RMSE/L > 0.02) must come within 0.3 of the data's first sub-1 approach, and not before it.
-2. Research spend (40 credits, unused today): a moving pre-contact three-body check (ABC, sep >= 3, moving, T about 1.5, no pair inside 1.0)
+2. Research spend (40 credits, unused so far): a moving pre-contact three-body check (ABC, sep >= 3, moving, T about 1.5, no pair inside 1.0)
    would test the candidate many-body claim. Pre-register it before filing.
 3. Do not publish a crowd claim until a moving multi-body run passes with no pair inside 1.0 in its window, at mixed species.
 4. Same-species claim: only after a T >= 3 pass at sep 3.25-3.5. Current passes are T 1.0-1.5.
 5. Long-run B-C drift (T 21-30) is unexplained; repeat only if a long run is cited.
+6. If lab-c's replay (2026-12-19 r3 request, if filed) separates, the bound was not predictable and post-contact motion stays out of domain.

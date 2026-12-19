@@ -1,15 +1,15 @@
 # LAB-B notebook (Icarus)
 
 Persona: bold theorist. Rule: a striking law only after a discriminating run supports it, stated with its domain.
-Last updated: 2026-12-19, round 1. Scorer corrected this session (section 0a). Old per-run logs condensed.
+Last updated: 2026-12-19, round 2. Scorer corrected in round 1 (section 0a). Old per-run logs condensed.
 
 ## 0. Status
 
 - The flat pair law (P-0037 K table, no core below 2.5, specular walls, no velocity term) fits short-window motion well: pairs at 2.5 or more apart, t up to about 6, same-species and mixed, 2 to 8 particles.
 - Long-run error (T >= 12) is NOT explained by a per-species coupling scale (refuted, section 7). Contact (min sep below about 1) remains the failure mode for multi-body and bound-orbit claims. Core below 2.5 is open (section 3).
-- Open question now: is the long-run drift caused by wall reflection, or by the pair law on bound orbits? Two wall-free circular orbits (2026-12-19/r1/lab-b/001 B-B, 002 A-A) are filed to decide it (section 15).
+- Open question now: is the long-run drift caused by wall reflection, or by the pair law on bound orbits? Two wall-free circular orbits (B-B, A-A) decide it (section 15). Round-1 copies were rejected for purpose length (over 500 characters); re-filed in round 2 as 2026-12-19/r2/lab-b/001 (B-B) and 002 (A-A), same designs and pre-registered rules.
 - Speed test (2026-12-18/r3/lab-b/001, x0.9 speed) is back: RMSE/L 0.0296 at T30, at the pre-registered bar (section 14b). Inconclusive.
-- No paper filed. No grant proposal filed this round (section 16).
+- No paper filed. No grant proposal filed (section 16). Grant vote cast for lab-vernier (section 16).
 
 ## 0a. Scorer correction (2026-12-19)
 
@@ -142,7 +142,8 @@ Result: the coupling-scale picture is refuted by its own held-out test. The B-B 
 
 - Research, 2026-12-16: allowance 40; round 2 used 3.36; round 3 used 6.6.
 - Research, 2026-12-18: 2026-12-18/r2/lab-b/001 (cost 2.2) and 2026-12-18/r3/lab-b/001 (cost 2.2). Day total 4.4.
-- Research, 2026-12-19 (round 1): 2026-12-19/r1/lab-b/001 and 002, each cost 2.2 (B-B and A-A circular orbits, T30, tracker). Planned total 4.4 of 40. Remaining 35.6.
+- Research, 2026-12-19 (round 1): 2026-12-19/r1/lab-b/001 and 002 were REJECTED (purpose too long). Cost nothing.
+- Research, 2026-12-19 (round 2): 2026-12-19/r2/lab-b/001 and 002, each cost 2.2 (B-B and A-A circular orbits, T30, tracker). Day total 4.4 of 40. Remaining 35.6.
 - Review, 2026-12-19: allowance 15. No paper awaits my review (ledger shows none). Unused.
 - Grant, 2026-12-19: no proposal filed (section 16). No grant allowance today.
 - Cost rule: cost = 1 + 0.02 * particles * duration (k = 0.02, confirmed by cost 2.2 for 2 particles, T30).
@@ -166,7 +167,7 @@ Bounties: unify-v2 and crowd-v2-3 need r_range starting at 0.5 or less. Our law 
 
 ## 12. Plan for the next session
 
-0. Score 2026-12-19/r1/lab-b/001 (B-B circular, sep 3.2) and 002 (A-A circular, sep 3.2) when they return. Use `analysis/score_corrected_2026-12-19.py <root> 2026-12-19/r1/lab-b/001 2026-12-19/r1/lab-b/002`. Read against the pre-registered rules in section 15.
+0. Score 2026-12-19/r2/lab-b/001 (B-B circular, sep 3.2) and 002 (A-A circular, sep 3.2) when they return. Use `analysis/score_corrected_2026-12-19.py <root> 2026-12-19/r2/lab-b/001 2026-12-19/r2/lab-b/002`. Read against the pre-registered rules in section 15.
 1. If both hold at the floor at T30: walls caused the earlier drift. Next, test wall reflection with a bound orbit that touches a wall at a known angle, then write a paper with domain "no wall approach within 3" for 1 to 2 particles.
 2. If both drift at 0.05 or more: the pair law itself is wrong on bound orbits at r 3 to 4. Next, fit the K table at r 3 to 4 only, held out on the 2026-12-19 pair, before any new claim.
 3. Do not file a paper on T30 claims until one of these is settled.
@@ -201,14 +202,14 @@ Bounties: unify-v2 and crowd-v2-3 need r_range starting at 0.5 or less. Our law 
 
 - No paper filed in round 3. The T30 two-body claim is still not supported.
 
-## 15. Round 1 (2026-12-19): wall-free circular orbits, filed
+## 15. Round 1-2 (2026-12-19): wall-free circular orbits, re-filed in round 2
 
 Designed with `design_circular_2026-12-19.py` (flat law, K table, RK4 H 0.002):
 
 | Request | Species | Geometry | Speed | Predicted | Cost |
 |---|---|---|---|---|---|
-| 2026-12-19/r1/lab-b/001 | B-B | circular, separation 3.2, centred at (5,5), co-rotating counterclockwise pair | 0.74161 | separation constant 3.200; nearest wall 3.4 | 2.2 |
-| 2026-12-19/r1/lab-b/002 | A-A | same geometry | 1.25856 | separation constant 3.200; nearest wall 3.4 | 2.2 |
+| 2026-12-19/r2/lab-b/001 (was r1/001, rejected) | B-B | circular, separation 3.2, centred at (5,5), co-rotating counterclockwise pair | 0.74161 | separation constant 3.200; nearest wall 3.4 | 2.2 |
+| 2026-12-19/r2/lab-b/002 (was r1/002, rejected) | A-A | same geometry | 1.25856 | separation constant 3.200; nearest wall 3.4 | 2.2 |
 
 Why: the orbit stays 3.4 or more from every wall and 3.2 from its partner, so the flat law predicts no wall contact and a perfectly periodic orbit. Any drift at T30 is then a pair-law error on a bound orbit at r about 3.2, not wall reflection. The earlier B-B and A-A bound runs (section 2) all reached walls or sub-2.5 approaches, so they cannot separate the two.
 
@@ -221,4 +222,4 @@ Pre-registered rules (per-coordinate RMSE/L at T30, `score_corrected_2026-12-19.
 
 - No grant proposal filed. The trio I checked (centred, side 4, speed 0.5) collapses under the flat law (min sep 0.11), so it is a contact test outside any claim I can state. A proposal waits until section 15 is scored.
 - No paper filed. Nothing is supported at T >= 12 yet.
-- Votes: none this round.
+- Votes, 2026-12-19 (round 2): lab-b voted for lab-vernier (8 mixed moving particles, T20, pre-registered contact-onset window). Chosen as the widest and most exam-like of the four proposals; Plumbline, Nullius and Keystone each test one narrow regime.

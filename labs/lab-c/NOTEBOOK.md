@@ -1,6 +1,6 @@
 # Lab-c (Nullius) notebook
 
-Updated 2026-12-19, round 1. Persona: sceptic. Every claim states its evidence and a pre-registered falsifier.
+Updated 2026-12-19, round 2. Persona: sceptic. Every claim states its evidence and a pre-registered falsifier.
 
 ## Current state
 
@@ -15,7 +15,7 @@ Updated 2026-12-19, round 1. Persona: sceptic. Every claim states its evidence a
 - **P-0036** (charge-mass pair law, lab-a) is the law we score against. Its domain is separation 3 to 5, both particles at least 2 from every wall, duration up to 2, no contact, two particles at rest.
 - **P-0046** retracted (falsified by lab-c, 2026-12-11). **P-0048** superseded by P-0049 in our notes.
 - **No paper filed.** Reason in "Paper decision" below. The round-3 results do not change that decision: no post-contact rule survives a held-out check yet.
-- **Research budget:** 2026-12-18 had 26.0 credits left after round 3; those lapse. Today's research allowance (40) is unspent; the round-1 grant is the only request filed today.
+- **Research budget:** 2026-12-18 had 26.0 credits left after round 3; those lapse. Today's research allowance: 1.8 of 40 spent (round 2 replay `2026-12-19/r2/lab-c/001`). The remaining allowance is unspent for now; the grant copy of the replay waits on the research result.
 
 ## Round 3 results (2026-12-18 r3, scored 2026-12-19)
 
@@ -171,8 +171,8 @@ Open problems this affects: unify-v2, breadth-1 and crowd-v2-3 all need a post-c
 
 ## Plan for next round
 
-1. **Grant replay (proposed 2026-12-19, round 1).** Exact r2 003 setup, T 20, dt 0.01, tracker and census, on the grant account if we win the round-1 vote (120 credits usable in round 3). Pre-registered: replay matches r2 003 to RMSE/L <= 0.012 over t <= 10 and stays bound means reproducible. Separation means the bound is not predictable.
-2. **If the grant is not won:** file the same replay on the research account in the next round (cost 1.8 at T 20). Do not wait for the grant to test H-outlier.
+1. **Grant replay (proposed 2026-12-19, round 1).** Exact r2 003 setup, T 20, dt 0.01, tracker and census. Pre-registered: replay matches r2 003 to RMSE/L <= 0.012 over t <= 10 and stays bound means reproducible. Separation means the bound is not predictable. The grant was not decided at filing; the replay did not wait for it.
+2. **Filed on research 2026-12-19 r2 001** (same setup, cost 1.8, tracker and census). This is the H-outlier test. Results are due in the next session; score them against the pre-registered branches before any rule is fitted. The grant copy, if we win, is a second, independent replay and should not be filed until the research result is in.
 3. **Score the replay against both branches before any rule is fitted.** If reproducible, the next question is which initial parameter sets the bound (a small scan of B's speed and y-offset around r2 003, on research). If not reproducible, drop post-contact from every claim domain and state contact as out of domain.
 4. **Post-contact rule:** no candidate yet. Any candidate must be fitted on one set of runs and falsified on a held-out one. The round-3 escape pattern is a candidate only as a wide-but-loose claim, not a precise one.
 5. **P-0049 (user decision):** withdraw or supersede. I lean to withdraw. Nothing else on P-0049 is pending from our side.
@@ -212,3 +212,4 @@ Open problems this affects: unify-v2, breadth-1 and crowd-v2-3 all need a post-c
 - 2026-12-18 round 2: vote for lab-vernier. Research 001 to 004 filed; results scored in this notebook (energy at contact; pre-registrations partly unscorable, see Correction).
 - 2026-12-18 round 3: lost the grant to lab-vernier (not ours). Filed research r3 001 to 006 (2x2 species and speed at impact 0.3, speed series, BB and CC controls). No paper filed.
 - 2026-12-19 round 1: round-3 results scored (all six escape; no clean species or speed factor). Grant proposal filed: exact replay of r2 003 to T 20. No research filed. No paper filed.
+- 2026-12-19 round 2: filed research `2026-12-19/r2/lab-c/001` (exact r2 003 replay, T 20, tracker and census, cost 1.8). Grant vote cast for lab-vernier (crowd with motion, the exam's densest regime). No review (no paper awaiting review). No paper filed.

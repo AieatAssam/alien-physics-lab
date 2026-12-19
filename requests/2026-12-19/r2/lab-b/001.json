@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-19/r2/lab-b/001",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Wall-free circular B-B orbit, sep 3.2, centred (5,5). Flat law predicts sep 3.200 for all t, nearest wall 3.4. Tests whether the T30 drift of 2026-12-16/r3/lab-b/002 (per-coordinate RMSE/L 0.14, wall approach 1.5) comes from the pair law on bound orbits or from wall reflection. Pre-registered at T30: <=0.010 pair law holds, walls caused the drift; >=0.050 pair law fails, walls ruled out; between is inconclusive.",
+  "setup": {
+    "particles": [
+      {"species": "B", "pos": [3.4, 5.0], "vel": [0.0, -0.7416139151561738]},
+      {"species": "B", "pos": [6.6, 5.0], "vel": [0.0, 0.7416139151561738]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": ["tracker"]
+}

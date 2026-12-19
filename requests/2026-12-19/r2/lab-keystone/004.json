@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-19/r2/lab-keystone/004",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Species contrast at the B-B speed of r3 003: A-B head-on, each 0.25, r0 4.0. Tests whether the post-pass gain depends on species pair. Pre-registered: conservative if wall-clear max sep <= 4.4; injection if > 5.0. Tracker, dt 0.01, T 10.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.0, 5.0], "vel": [0.25, 0.0]},
+      {"species": "B", "pos": [7.0, 5.0], "vel": [-0.25, 0.0]}
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker"]
+}

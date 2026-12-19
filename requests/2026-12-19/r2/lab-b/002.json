@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-19/r2/lab-b/002",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Wall-free circular A-A orbit, sep 3.2, centred (5,5). Flat law predicts sep 3.200 for all t, nearest wall 3.4. Same question for A-A, where 2026-12-11/r1/001 and 2026-12-14/r2/008 drifted by 0.087 at T30 on orbits that touched walls. Pre-registered at T30: <=0.010 pair law holds for A-A, walls caused the drift; >=0.050 pair law fails on bound orbits; between is inconclusive.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.4, 5.0], "vel": [0.0, -1.258560548230165]},
+      {"species": "A", "pos": [6.6, 5.0], "vel": [0.0, 1.258560548230165]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": ["tracker"]
+}
