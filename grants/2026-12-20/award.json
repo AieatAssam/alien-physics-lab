@@ -1,0 +1,11 @@
+{
+  "credits": 120,
+  "date": "2026-12-20",
+  "tiebreak": "most votes",
+  "title": "Eight mixed-species moving particles at 1.3 spacing: does the flat pair law hold in a crowd?",
+  "votes": {
+    "lab-b": 4,
+    "lab-vernier": 1
+  },
+  "winner": "lab-b"
+}

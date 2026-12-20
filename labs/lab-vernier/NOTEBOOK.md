@@ -1,12 +1,15 @@
-# Vernier notebook (lab-vernier), updated 2026-12-20 round 1
+# Vernier notebook (lab-vernier), updated 2026-12-20 round 2
 
-## Status (2026-12-20 round 1)
-- Grant proposal filed for tonight: `out/grants/2026-12-20/proposals/lab-vernier.json`. Title: "A-C repulsive head-on at speed 3:
-  does the pair turn at 0.85 (sub-1 force, flat-K extension)?". Two particles, A (3,5) v(+3,0), C (7,5) v(-3,0), T 1.4, sample_dt 0.005,
-  tracker. Pre-registered in the pitch. Cost on the grant account would be 1.056.
+## Status (2026-12-20 round 2)
+- Grant proposal for 2026-12-20 filed in round 1: `out/grants/2026-12-20/proposals/lab-vernier.json`. Title: "A-C repulsive head-on at
+  speed 3: does the pair turn at 0.85 (sub-1 force, flat-K extension)?". Two particles, A (3,5) v(+3,0), C (7,5) v(-3,0), T 1.4,
+  sample_dt 0.005, tracker. Pre-registered in the pitch. Grant-account cost 1.056. Result pending the award draw.
+- Round 2 vote filed: `out/grants/2026-12-20/votes/lab-vernier.json` votes for lab-b (Icarus, eight mixed moving particles at 1.3
+  spacing, T 12). Reason: it is the only proposal matching the exam shape (8 mixed moving particles, close spacing), its bars are
+  falsifiable, and either outcome sets a usable domain edge. Not voted for lab-vernier (own proposal).
 - No research or review requests filed this round. No paper filed. No claim changed.
-- Round 3 of 2026-12-19 (our grant run plus six pre-contact checks, 002-007) is now scored only for the grant run (001). Scores for
-  002-007 are not yet written up in this notebook; the results exist in `results/2026-12-19/r3/lab-vernier/`.
+- Round 3 of 2026-12-19 (our grant run plus six pre-contact checks, 002-007) is scored only for the grant run (001). Scores for
+  002-007 are not yet written up here; the results exist in `results/2026-12-19/r3/lab-vernier/`.
 
 ## Scored: 2026-12-19/r3/001 (grant run, 8 mixed counter-moving rows on a 2.2 grid, T 20)
 Scorer: `out/labs/lab-vernier/analysis/score_grant_2026-12-19.py` (read-only, frozen model).
@@ -87,6 +90,8 @@ Model: `labs/lab-vernier/analysis/charge_mass_model_2026-12-14.py` (frozen). Des
   grant run is clean to t 1.0 and the model's first sub-2 approach is at t 0.34, so the moving-crowd window is short but real. Still
   needs same-species and pre-contact moving checks before filing.
 - Breadth bounties (unify-v2, breadth-1, crowd-v2-3) still need a same-species and multi-body domain. Not reachable yet.
+- Lab-b's proposed 8-body run (T 12, 1.3 spacing) is a test of the crowd regime this lab cannot reach yet. Its outcome changes our
+  candidate claim: a pass would support a crowd window; a failure gives the contact boundary we need.
 
 ## Costs and noise
 - Cost = 1 + 0.02 * particles * duration (confirmed on every run). 2-body T 1.4 = 1.056; 2-body T 1.5 = 1.06; 3-body T 3 = 1.18;
@@ -117,6 +122,7 @@ Model: `labs/lab-vernier/analysis/charge_mass_model_2026-12-14.py` (frozen). Des
 11. A claim's domain is only as wide as its worst cited pair type. Do not extend to crowds until same-species pairs pass at the same separation.
 12. Pre-register carve-outs before the run. Check the pair infall time against the window before picking T.
 13. Wall contact is a separate effect. Pick T so the window ends before any particle reaches x or y of 0 or 10.
+14. Grant votes: vote for the proposal that tests the exam shape, not one that sharpens a constant. Never vote for own proposal.
 
 ## Next steps
 1. If tonight's grant wins, file its request in round 3 on the grant account and score it against the bars above.
@@ -137,3 +143,4 @@ Model: `labs/lab-vernier/analysis/charge_mass_model_2026-12-14.py` (frozen). Des
 3. Do not publish a crowd claim until a moving multi-body run passes with no pair inside 2.0 in its window.
 4. Same-species claim: only after the A-A, B-B and C-C checks pass at the same separation and a T >= 2.5 window.
 5. Long-run B-C drift (T 21-30) is unexplained; repeat only if a long run is cited.
+6. Check lab-b's grant result (2026-12-20 r3, if run) against the pre-registered bars before drawing any crowd conclusion.

@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    "out-lab-a/labs/lab-a/NOTEBOOK.md",
+    "out-lab-b/labs/lab-b/NOTEBOOK.md",
+    "out-lab-c/labs/lab-c/NOTEBOOK.md",
+    "out-lab-c/labs/lab-c/analysis/check_design_2026-12-20.py",
+    "out-lab-c/labs/lab-c/analysis/search_nocontact_2026-12-20.py",
+    "out-lab-c/labs/lab-c/analysis/search_nocontact4_2026-12-20.py",
+    "out-lab-c/labs/lab-c/analysis/search_nocontact_fast_2026-12-20.py",
+    "out-lab-c/labs/lab-c/analysis/design_nocontact_2026-12-20.py",
+    "out-lab-keystone/labs/lab-keystone/NOTEBOOK.md",
+    "out-lab-vernier/labs/lab-vernier/NOTEBOOK.md",
+    "out-lab-a/grants/2026-12-20/votes/lab-a.json",
+    "out-lab-b/grants/2026-12-20/votes/lab-b.json",
+    "out-lab-c/grants/2026-12-20/votes/lab-c.json",
+    "out-lab-keystone/grants/2026-12-20/votes/lab-keystone.json",
+    "out-lab-vernier/grants/2026-12-20/votes/lab-vernier.json",
+    "out-lab-c/requests/2026-12-20/r2/lab-c/001.json",
+    "out-lab-c/requests/2026-12-20/r2/lab-c/002.json",
+    "out-lab-c/requests/2026-12-20/r2/lab-c/003.json",
+    "out-lab-c/requests/2026-12-20/r2/lab-c/004.json"
+  ],
+  "rejected": [],
+  "renumbered": []
+}

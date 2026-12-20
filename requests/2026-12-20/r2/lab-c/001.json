@@ -1,0 +1,17 @@
+{
+  "request_id": "2026-12-20/r2/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "No-contact multi-body test. Four mixed-species moving particles (A, B, C, A), speed 0.5 in random directions, all initial pairs >= 2.5 apart (min 3.14). Pair-summed law (P-0036 form) predicts min pair separation 2.72 over T 30, so no contact is expected. Pre-registered: t<=1 RMSE/L 0.006 to 0.010 (noise floor); full-run RMSE/L <= 0.03 supports the law for non-contacting multi-body motion; 0.03 to 0.10 inconclusive; > 0.10 refutes multi-body coupling without contact. Tracker, dt 0.02.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [6.29, 5.97], "vel": [-0.465, 0.183]},
+      {"species": "B", "pos": [2.12, 0.93], "vel": [0.274, -0.418]},
+      {"species": "C", "pos": [5.24, 1.3], "vel": [-0.496, -0.06]},
+      {"species": "C", "pos": [1.05, 4.7], "vel": [-0.318, -0.386]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": ["tracker"]
+}

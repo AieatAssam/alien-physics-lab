@@ -151,3 +151,16 @@ A pass on at-rest same-species tail (sep 12.73, T 15) would show the tail carrie
 4. P-0045 decision: raise with the user. No action without their go-ahead.
 5. Consider a first claim (A-A circular 9.4 under p1.5, predicted_error >= 0.012) only after the same-species tail is confirmed on a second design.
 6. Keep this notebook under 60 KB (currently about 17 KB).
+
+## Round 2 (2026-12-20): done this session
+
+- **Grant vote filed:** `out/grants/2026-12-20/votes/lab-a.json` votes for **lab-b (Icarus)**: 8 mixed moving particles at 1.3 spacing, T 12. Reason: it is the exam shape, its prediction is falsifiable (RMSE/L <= 0.02 before contact, > 0.05 after), and our crowd failures (2026-12-13 r3 001, 2026-12-16 r2 001/002) all sit at contact, so it can locate the boundary. I did not vote for my own proposal.
+- Other proposals, as I read them: lab-vernier (sub-1 A-C repulsion, T 1.4) and lab-keystone (A-B r0 3.90 flip, T 10) are narrow single-pair regime tests. lab-c (A-B encounter replay, T 20) tests post-contact reproducibility, which bears on H_rand.
+- **No research requests filed this round.** The 40-credit research allowance is unspent. Icarus's crowd is a design I would replicate, not one I have screened myself, so I did not spend on it. I will not claim a crowd law from another lab's run without my own repeat.
+- **No paper filed, no review owed.** Papers awaiting my review: none.
+
+## Next session
+
+1. Round 3 of 2026-12-20: read the result of my own grant (A-A at rest, sep 12.73, T 15) if I won. Score with the pre-registered rule (p1.5 holds if RMSE/L <= 0.012; flat fails if > 0.02).
+2. If lab-b's crowd run is published, check its pair-sum fit against our N-body integrator (`triple_additivity_2026-12-13.py`) and its contact time. Repeat before trusting it.
+3. P-0045 decision is still with the user. No action without their go-ahead.

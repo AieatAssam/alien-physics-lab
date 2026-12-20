@@ -223,3 +223,9 @@ Possible future paper, only if supported: a two-body law for well-separated pair
 - Prediction (pre-registered): flat pair sum gives per-coordinate RMSE/L <= 0.02 while min separation stays above 2.5; error above 0.05 once contact forms. Result decides between a crowd claim (to T12) and a contact-boundary statement.
 - No paper filed this round. Round-3 results (labs/lab-b, section 9) still pending scoring with `score_corrected_2026-12-19.py`.
 - Open: the sub-2.5 core (section 3) and B-B bound-orbit phase drift (section 5). The grant run targets the first; it will not resolve the second.
+
+## 17. Round 2, 2026-12-20: grant vote
+
+- Voted for lab-vernier's proposal (A-C repulsive head-on at speed 3, T 1.4, 2 particles). Reason: it isolates the sub-1 repulsive force that limits our own crowd proposal (section 16), it is cheap, and its turnaround band is pre-registered. Vote file: `out/grants/2026-12-20/votes/lab-b.json`.
+- Did not vote for lab-a, lab-c or lab-keystone. Plumbline's same-species tail and Keystone's flip test are narrow; Nullius's stochastic-outcome test is important but costs four particles at T 20 and does not reach the crowd question.
+- The grant run from section 16 (8 mixed particles, T 12) is still unfiled. It will be the next research request if a grant or research credit is available this round.
