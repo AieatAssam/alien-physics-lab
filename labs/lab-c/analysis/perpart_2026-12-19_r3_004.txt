@@ -1,0 +1,38 @@
+window t<= 0.5
+  id0 A: rmse/L 0.0061
+  id1 B: rmse/L 0.0064
+  id2 C: rmse/L 0.0070
+  id3 A: rmse/L 0.0083
+  id4 B: rmse/L 0.0068
+  id5 C: rmse/L 0.0082
+  id6 A: rmse/L 0.0066
+  id7 B: rmse/L 0.0069
+window t<= 1.0
+  id0 A: rmse/L 0.0217
+  id1 B: rmse/L 0.0303
+  id2 C: rmse/L 0.0077
+  id3 A: rmse/L 0.0081
+  id4 B: rmse/L 0.0077
+  id5 C: rmse/L 0.0079
+  id6 A: rmse/L 0.0142
+  id7 B: rmse/L 0.0165
+window t<= 2.0
+  id0 A: rmse/L 0.0465
+  id1 B: rmse/L 0.0710
+  id2 C: rmse/L 0.0147
+  id3 A: rmse/L 0.0095
+  id4 B: rmse/L 0.0144
+  id5 C: rmse/L 0.0104
+  id6 A: rmse/L 0.0864
+  id7 B: rmse/L 0.1452
+t=0.00 obs sep01 2.015 model sep01 2.000
+t=0.20 obs sep01 1.844 model sep01 1.911
+t=0.40 obs sep01 1.613 model sep01 1.626
+t=0.60 obs sep01 1.191 model sep01 1.047
+t=0.80 obs sep01 0.327 model sep01 0.604
+t=1.00 obs sep01 0.169 model sep01 1.406
+t=1.20 obs sep01 0.134 model sep01 1.744
+t=1.40 obs sep01 0.081 model sep01 1.844
+t=1.60 obs sep01 0.031 model sep01 1.751
+t=1.80 obs sep01 0.434 model sep01 1.450
+t=2.00 obs sep01 0.032 model sep01 0.784

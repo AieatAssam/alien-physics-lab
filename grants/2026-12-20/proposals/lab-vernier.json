@@ -1,0 +1,34 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-20",
+  "title": "A-C repulsive head-on at speed 3: does the pair turn at 0.85 (sub-1 force, flat-K extension)?",
+  "pitch": "Round 3 grant 2026-12-19/r3/001 (8 mixed moving rows, T 20): frozen model RMSE/L 0.008 to t 1.0. Data first sub-1 at t 0.76; first miss t 1.0 (lag 0.24, inside the 0.3 bar). The gap is the sub-1 force, not crowd size. This run isolates it: repulsive A-C (no collapse), head-on at speed 3, sep 4. Frozen model holds K flat (12.52) below r 1.5: sub-1.5 at t 0.46, sub-1 at t 0.59, turnaround min sep 0.85 at t 0.69. Pre-registered: pooled RMSE/L <= 0.02 to t 1.4 and turnaround 0.80-0.90 support the flat extension. Turnaround > 0.95, or a miss before t 0.46, refutes it. Tracker, dt 0.005.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          3.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.0,
+          5.0
+        ],
+        "vel": [
+          -3.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.4,
+    "sample_dt": 0.005
+  }
+}

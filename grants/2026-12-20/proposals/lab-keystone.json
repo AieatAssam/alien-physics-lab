@@ -1,0 +1,22 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-20",
+  "title": "A-B head-on each 0.25 at r0 3.90 vs 4.00: is the bound-or-inject flip real?",
+  "pitch": "Our A-B 0.25 pair at r0 4.00 injected (wall-clear max 7.76). Lab-c's A-B 0.25 at r0 3.90 stayed bound (max 4.09). This run uses our exact template at r0 3.90, y-offset 0, to test whether the flip is an r0 effect or an uncontrolled detail. Pre-registered: conservative if wall-clear max sep <= 4.4 for t <= 10; injection if > 5.0 at a time when neither particle is within 0.5 of a wall. Anything between is inconclusive. If it injects, r0 is not the cause and lab-c's run differs in a detail not yet identified. Tracker, dt 0.01.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [3.0, 5.0],
+        "vel": [0.25, 0.0]
+      },
+      {
+        "species": "B",
+        "pos": [6.9, 5.0],
+        "vel": [-0.25, 0.0]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  }
+}

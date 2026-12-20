@@ -1,0 +1,14 @@
+r3_001 vs r3_002 t<=1:0.0102 t<=3:0.0102 t<=5:0.0101 t<=6:0.0101 t<=7:0.0101 t<=8:0.0101 t<=9:0.0116 t<=10:0.0501
+r3_001 vs r2_003_orig t<=1:0.0101 t<=3:0.0099 t<=5:0.0100 t<=6:0.0100 t<=7:0.0100 t<=8:0.0107 t<=9:0.0295 t<=10:0.0517
+r3_002 vs r2_003_orig t<=1:0.0101 t<=3:0.0099 t<=5:0.0099 t<=6:0.0099 t<=7:0.0099 t<=8:0.0105 t<=9:0.0293 t<=10:0.0861
+r3_001 vs r2_19_001_replay t<=1:0.0107 t<=3:0.0103 t<=5:0.0100 t<=6:0.0147 t<=7:0.0225 t<=8:0.0659 t<=9:0.1273 t<=10:0.1822
+r3_002 vs r2_19_001_replay t<=1:0.0105 t<=3:0.0102 t<=5:0.0099 t<=6:0.0145 t<=7:0.0224 t<=8:0.0658 t<=9:0.1263 t<=10:0.2135
+r2_003_orig vs r2_19_001_replay t<=1:0.0102 t<=3:0.0102 t<=5:0.0101 t<=6:0.0147 t<=7:0.0227 t<=8:0.0671 t<=9:0.1188 t<=10:0.1658
+r3_001 n 1001 first contact 1.99 max sep after contact 1.26 sep at t=10 0.256
+   escape(>5) first at None
+r3_002 n 1001 first contact 1.99 max sep after contact 5.5 sep at t=10 5.495
+   escape(>5) first at 9.94
+r2_003_orig n 1001 first contact 1.96 max sep after contact 3.14 sep at t=10 3.138
+   escape(>5) first at None
+r2_19_001_replay n 2001 first contact 1.97 max sep after contact 8.89 sep at t=10 8.586
+   escape(>5) first at 8.02

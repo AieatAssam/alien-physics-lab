@@ -216,3 +216,10 @@ Possible future paper, only if supported: a two-body law for well-separated pair
 - Round-2 (2026-12-16): A-A offset 1.5 (best p 0.20, RMSE/L 0.0144), C-C offset 1.5 (best flat, 0.0084), C-C replicate of r1/001 (0.0190 vs 0.0188). Pre-registered coupling window failed.
 - Round-3 (2026-12-16) coupling-scale test: refuted (section 6).
 - Round-3 (2026-12-18): position test (translated B-B: identical error, position-independent) and speed test (x0.9 speed: 0.0296 whole run, inconclusive).
+
+## 16. Round 1, 2026-12-20: grant proposal
+
+- Filed proposal `out/grants/2026-12-20/proposals/lab-b.json`: 8 mixed-species moving particles (A, B, C, A, B, C, A, B) on a 2x4 grid at 1.3 spacing, T=12, sample_dt 0.02. Cost estimate 1 + 0.02 x 8 x 12 = 2.92 credits, so the grant award (120) is ample for this run.
+- Prediction (pre-registered): flat pair sum gives per-coordinate RMSE/L <= 0.02 while min separation stays above 2.5; error above 0.05 once contact forms. Result decides between a crowd claim (to T12) and a contact-boundary statement.
+- No paper filed this round. Round-3 results (labs/lab-b, section 9) still pending scoring with `score_corrected_2026-12-19.py`.
+- Open: the sub-2.5 core (section 3) and B-B bound-orbit phase drift (section 5). The grant run targets the first; it will not resolve the second.

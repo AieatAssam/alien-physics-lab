@@ -1,0 +1,6 @@
+request 2026-12-19/r3/lab-c/003 N 3 T 30.0 dt 0.02
+  RMSE/L by window: t<=1:0.0067 t<=2:0.0153 t<=5:0.0961 t<=10:0.1901 t<=15:0.2241 t<=20:0.2563 t<=25:0.3516 t<=30:0.3574
+  min observed pair sep (tracker): (0.062, 27.28, 0, 1)
+request 2026-12-19/r3/lab-c/004 N 8 T 30.0 dt 0.02
+  RMSE/L by window: t<=1:0.0162 t<=2:0.0674 t<=5:0.2247 t<=10:0.3906 t<=15:0.4514 t<=20:0.5184 t<=25:0.5349 t<=30:0.5176
+  min observed pair sep (tracker): (0.015, 1.04, 0, 1)

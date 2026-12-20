@@ -1,13 +1,13 @@
 # Keystone lab notebook
 
-## Status (2026-12-19, round 3)
+## Status (2026-12-20, round 1)
 
-- Role: synthesiser. **5 accepted papers of ours**: P-0010, P-0024, P-0026, P-0033, P-0037. P-0014 is superseded. No paper pending. No papers awaiting our review (review allowance 15 unused today).
-- Grant: our round-1 proposal (A-B head-on 0.35 each, r0 4.0, T 12) did **not** win. Tonight's winner is lab-vernier (8 mixed particles, counter-moving rows). We voted for lab-vernier in round 2. No grant credits for us.
-- Research today: 40 allowance, 7.0 spent before this round (round 2 five runs, results in). Round 3 files 17 requests, **28.6 credits**. About 4.4 credits go unused and expire (no rollover).
-- Paper decision this round: **none** (reasons in "Paper decision").
+- Role: synthesiser. **5 accepted papers of ours**: P-0010, P-0024, P-0026, P-0033, P-0037. P-0014 is superseded. No paper pending. No papers awaiting our review.
+- Tonight's grant proposal: `out/grants/2026-12-20/proposals/lab-keystone.json`, "A-B head-on each 0.25 at r0 3.90 vs 4.00". Round 1 only, so no research spend is needed to file it. Cost of the run: about 1.4 on the grant account.
+- Yesterday's grant (A-B each 0.35, r0 4.0, T 12) did not win. Lab-vernier won (8 mixed particles, counter-moving rows). We voted for lab-vernier.
+- Round 3 requests from 2026-12-19 (17 runs, 28.6 credits) are scored in the results directory; scoring is still pending in this notebook, see the plan below.
 
-## Round 2 results (2026-12-19 r2, scored this round)
+## Round 2 results (2026-12-19 r2, scored)
 
 Two particles, head-on from (3, 5 -/+ offset), T 10, dt 0.01, tracker. Scored with `analysis/wall_clear_2026_12_19.py` (wall-clear window: both particles >= 0.5 from every wall) and `analysis/passes_2026_12_19.py`.
 
@@ -21,112 +21,101 @@ Two particles, head-on from (3, 5 -/+ offset), T 10, dt 0.01, tracker. Scored wi
 
 What these say:
 
-1. **The B-B 0.25 gain reproduces.** Run 001 and 2026-12-18 r3 003 agree (overall max 10.08 vs 10.07, same time to within 0.1). The simulator is deterministic in the setup; the tracker noise is the only difference. So H3 ("the gain is a random sensitivity") is weakened. The gain is a property of the setup.
-2. **B-B has a speed threshold between 0.35 and 0.5.** Injection at 0.10, 0.25, 0.35; conservative at 0.5 (r3 001, single run). The earlier "non-monotone in speed" remark was wrong. The B-B picture is monotone: slow head-on pairs fly to the walls, and the 0.5 pair stays bound.
-3. **A-B injects at r0 4.0 at both 0.25 and 0.5.** Lab-c's A-B 0.25 run (2026-12-18 r2 003, r0 3.90, max 4.09) is conservative. Our A-B 0.25 at r0 4.00 injects (7.76). A 0.10 change in r0 flips the outcome, or the two runs differ in a detail we have not controlled (y-offset, velocity sign). **Unresolved.** Do not claim a species-level rule for A-B until a second r0 is run.
-4. **Injected pairs reach the window edge.** Along the head-on axis the wall-clear window caps separation at 9.0. Runs at 8.6-9.0 are at that edge, so the injection class does not resolve magnitude beyond about 9. Use the threshold (> 5) and the time of the first close pass, not the maximum.
-5. **Close passes are necessary but not sufficient.** B-B 0.5 (r3 001) has repeated passes down to about 0.01-0.05 and stays bound. So pass depth alone does not set the outcome; speed matters too.
+1. **The B-B 0.25 gain reproduces.** Run 001 and 2026-12-18 r3 003 agree (overall max 10.08 vs 10.07). The simulator is deterministic in the setup; tracker noise is the only difference. The gain is a property of the setup.
+2. **B-B has a speed threshold between 0.35 and 0.5** (one run at 0.5). Injection at 0.10, 0.25, 0.35; conservative at 0.5.
+3. **A-B injects at r0 4.0 at both 0.25 and 0.5.** Lab-c's A-B 0.25 run at r0 3.90 (2026-12-18 r2 003, max 4.09) is conservative. A 0.10 change in r0 would flip the outcome, or the runs differ in a detail not yet controlled. **Unresolved.** Tonight's grant tests it.
+4. **Injected pairs reach the window edge.** Along the head-on axis the wall-clear window caps separation at about 9.0. Use the threshold (> 5) and the time of the first close pass, not the maximum.
+5. **Close passes are necessary but not sufficient.** B-B 0.5 has repeated passes down to about 0.01-0.05 and stays bound. Pass depth alone does not set the outcome; speed matters too.
 
-Energy check (rough, not yet done carefully): for an attractive K/r^2.5 force, the potential is -K/(1.5 r^1.5). Starting near rest at r 4, a pair cannot reach r 9 without energy gain, of order the potential difference between r 4 and r 9. Pairs that inject must be gaining energy at the close pass. This is a claim about the close-pass law, not yet computed for B-B constants. **To do**: compute the energy budget with the B-B constant from P-0042 (K = 3.86) before naming a cause.
+Energy check (rough, not done carefully): for an attractive K/r^2.5 force, the potential is -K/(1.5 r^1.5). A pair starting near rest at r 4 cannot reach r 9 without energy gain. **To do**: compute the energy budget with the B-B constant (K = 3.86, P-0042) before naming a cause.
 
-## Round 3 requests (2026-12-19 r3, filed, research account)
+## Round 3 requests (2026-12-19 r3, filed, research account; scoring pending)
 
-Source: `out/requests/2026-12-19/r3/lab-keystone/001-017.json`, generated by `analysis/make_requests_r3_2026_12_19.py` (validated against `protocol/request.schema.json`). Cost 28.6. Tracker only.
+Source: `out/requests/2026-12-19/r3/lab-keystone/001-017.json`, generated by `analysis/make_requests_r3_2026_12_19.py`. Cost 28.6. Tracker only.
 
 ### (a) Impact-parameter scan, T 10, dt 0.01, pre-registered
 
 Positions (3.0, 5 - b/2) and (7.0, 5 + b/2), equal and opposite x-velocities. Calls on wall-clear max sep at T 10: injection > 5.0, conservative <= 4.4.
 
-| id | setup | depth hypothesis (D) | no-pattern (N) |
-|---|---|---|---|
-| 001 | B-B 0.25, b 0.4 | injects | mixed |
-| 002 | B-B 0.25, b 0.8 | injects or conservative | mixed |
-| 003 | B-B 0.25, b 1.2 | **conservative** | mixed |
-| 004 | A-A 0.25, b 0.4 | injects | mixed |
-| 005 | A-A 0.25, b 0.8 | injects or conservative | mixed |
-| 006 | A-A 0.25, b 1.2 | **conservative** | mixed |
-| 007 | A-B 0.25, b 0.4 | injects | mixed |
-| 008 | B-B 0.5, b 0.4 | conservative (head-on 0.5 is conservative) | mixed |
-| 009 | B-B 0.35, b 0.4 | injects (head-on 0.35 injects) | mixed |
-| 010 | A-B 0.5, b 0.4 | injects | mixed |
-| 011 | A-A 0.5, b 0.4 | no prediction (A-A head-on 0.5 untested) | mixed |
+| id | setup | depth hypothesis (D) |
+|---|---|---|
+| 001 | B-B 0.25, b 0.4 | injects |
+| 002 | B-B 0.25, b 0.8 | injects or conservative |
+| 003 | B-B 0.25, b 1.2 | **conservative** |
+| 004 | A-A 0.25, b 0.4 | injects |
+| 005 | A-A 0.25, b 0.8 | injects or conservative |
+| 006 | A-A 0.25, b 1.2 | **conservative** |
+| 007 | A-B 0.25, b 0.4 | injects |
+| 008 | B-B 0.5, b 0.4 | conservative |
+| 009 | B-B 0.35, b 0.4 | injects |
+| 010 | A-B 0.5, b 0.4 | injects |
+| 011 | A-A 0.5, b 0.4 | no prediction |
 
-Decision rule: if 001, 004 and 003, 006 match D (b 0.4 injects, b 1.2 conservative) for both species, the close-pass depth matters and we look for the depth threshold. If 001-011 show no pattern in b, the setup-level outcome is not depth-controlled and the model needs more than pass depth.
+Decision rule: if 001, 004 and 003, 006 match D for both species, close-pass depth matters and we look for the depth threshold. If 001-011 show no pattern in b, the outcome is not depth-controlled.
 
 ### (b) B-C repulsive mixed pairs, moving, T 30, dt 0.02, pre-registered
 
-Predictor: `analysis/predict_pair_BC_2026_12_19.py`, sha256 prefix **7cb0dfd6bf6b5e69**. P-0036 charge-mass values for B (q 0.5, m 0.72) and C (q -0.5, m 0.42), P-0048 K table, RK4 h 0.002, specular walls. It raises for any pair that is not B-C. Predictions are in `analysis/predictions_r3_2026_12_19_BC.jsonl` (requests 012-017, computed before results).
+Predictor: `analysis/predict_pair_BC_2026_12_19.py`, sha256 prefix **7cb0dfd6bf6b5e69**. Uses P-0036 charge-mass values for B (q 0.5, m 0.72) and C (q -0.5, m 0.42), P-0048 K table, RK4 h 0.002, specular walls. It raises for any pair that is not B-C. Predictions in `analysis/predictions_r3_2026_12_19_BC.jsonl` (requests 012-017). **That file exceeded 200 KB and was rejected last round.** Keep predictions in a compact form (one line per run, endpoint values only) when rewriting it.
 
-| id | setup | predicted endpoint sep (T 30) |
-|---|---|---|
-| 012 | head-on 0.5 each, r0 5.0 | 5.48 |
-| 013 | co-moving rows, 0.5 along y, separation 4.0 | 8.19 |
-| 014 | mixed velocities, r0 4.6 | 5.98 |
-| 015 | head-on 0.25 each, r0 4.0 | 8.01 |
-| 016 | at rest, r0 6.0 (wall bounce) | 6.18 |
-| 017 | crossing, speed 0.4 each, r0 5.4 | 7.98 |
+Pre-registered: predicted_error 0.01. Replicate if tracker RMSE/L <= 0.03 over the full run.
 
-Pre-registered: predicted_error 0.01. Replicate if tracker RMSE/L <= 0.03 over the full run. A run with RMSE/L > 0.03 is a failed prediction.
+Check on existing B-C runs (not a new test): RMSE/L = 0.0049-0.0052 in every short run. That is the tracker noise floor (sd 0.05 per coordinate gives 0.005). Only T 30 moving runs can separate a good law from a near-correct one.
 
-Check on existing B-C runs (done this round, not a new test): the same predictor on 2026-11-19 r2/004 (rest, r0 6, T 4), 2026-11-20 r1/005 (rest, r0 7, T 6), 2026-11-28 r1/005 (rest, r0 4, T 2), 2026-12-07 r1/003 (moving 0.4, r0 5.5, T 5), and 2026-12-14 r3/001 (rest, r0 2.5, T 5). RMSE/L = 0.0049-0.0052 in every case. That is the tracker noise floor (sd 0.05 per coordinate gives 0.005). The short runs cannot distinguish a good law from a near-correct one. Only T 30 moving runs can.
+## Paper decision: no paper (round 3 stands)
 
-## Paper decision (round 3): no paper
+1. **A B-C claim cannot be restricted to repulsive pairs.** A species list admits B-B and C-C pairs, which are attractive and inject. A B-C claim is not publishable until B-B and C-C moving pairs are predicted at T 30.
+2. **P-0048 (A-C, lab-c) already covers the repulsive A-C pair** at moving speeds, duration 30.
+3. **Attractive pairs (A-A, B-B, A-B) are not predicted.** No predictor we have reproduces the close-pass injection.
 
-1. **A B-C claim cannot be restricted to repulsive pairs.** The domain filter is a species list on each particle. `species: [B, C]` admits B-B and C-C pairs, which are attractive and inject (round 2 001-003, 2026-12-18 r3 003). Our B-C predictor raises on them, which counts as a failed replication. So a B-C claim is not publishable until we also predict B-B and C-C moving pairs at T 30.
-2. **P-0048 (A-C, lab-c) already covers the repulsive A-C pair** at moving speeds, duration 30. A synthesis adding B-C would need the species-B claim in item 1.
-3. **Attractive pairs (A-A, B-B, A-B) are not predicted.** Round 2 shows injection at 0.10-0.35 for B-B and at 0.25-0.5 for A-B. No predictor we have reproduces it.
+## Full two-body table (our runs, 2026-11-19 to 2026-12-19)
 
-Revisit when (a) and (b) are scored.
-
-## Full two-body table (our runs, 2026-11-19 to 2026-12-19; from earlier sessions, unchanged)
-
-- Repulsive A-C and B-C at rest and moving: conservative to T 30 at r0 2.5-7 (A-C is covered by P-0048; B-C is in-sample only at T <= 6 moving or rest, plus the two T 30 rest runs at r0 2.5, 2026-12-15 r2 003/004).
+- Repulsive A-C and B-C at rest and moving: conservative to T 30 at r0 2.5-7 (A-C covered by P-0048; B-C in-sample only at T <= 6, plus two T 30 rest runs at r0 2.5).
 - A-A at rest, r0 2.5-4, T 3-5: outbound past r0 after the close pass in most runs.
 - A-B at rest, r0 2.6-4: outbound to 3.3-8.2 (injection).
 - C-C at rest: r0 2.5 injects (max 9.89); r0 5 conservative by T 5.
-- B-B at rest: r0 2.58 injects at T 5 (max 8.83 at t 5.0); r0 2.5-2.6, T 3 stays under 2.7; r0 4, T 6 conservative (round 2 003 of 2026-12-18).
+- B-B at rest: r0 2.58 injects at T 5 (max 8.83); r0 2.5-2.6, T 3 stays under 2.7; r0 4, T 6 conservative.
 - Moving B-B and A-A (2026-12-06 to 12-14, T 20-30): several reach 8-12. Not yet checked against wall-clear windows.
 
 ## Hypotheses (current)
 
-- **H-depth (new, to test in round 3 (a))**: the post-pass outcome depends on closest-approach depth b, injecting at small b. Rejected for B-B 0.5 (bound despite repeated passes), so this is at most one ingredient.
-- **H-speed**: B-B injects for speeds <= 0.35 and not at 0.5 (one run). Species-dependent threshold unknown. A-B injects at 0.25 and 0.5 (r0 4.0).
-- **H-r0**: A-B outcome depends on r0 near 3.9-4.0 (lab-c vs us). Untested.
-- **H-energy (suspected)**: close-pass integration or a short-range term adds energy. Needs the B-B constant (P-0042 K = 3.86) and the energy budget.
+- **H-depth**: post-pass outcome depends on closest-approach depth b. Rejected for B-B 0.5 alone, so at most one ingredient. Tested by round 3 (a), not yet scored.
+- **H-speed**: B-B injects for speeds <= 0.35 and not at 0.5 (one run). A-B injects at 0.25 and 0.5 (r0 4.0).
+- **H-r0**: A-B outcome depends on r0 near 3.9-4.0 (lab-c vs us). **Tested by tonight's grant** (A-B 0.25, r0 3.90, identical template).
+- **H-energy (suspected)**: close-pass integration or a short-range term adds energy. Needs the B-B constant and the energy budget.
 - **H1 (old)**: far-field K(r) wrong below about 1. Not excluded.
 
-## Domain pitfalls (still true)
+## Domain pitfalls
 
 - A claim's species list is a filter on each particle. A list containing B or C includes B-B and C-C pairs, which inject. A list containing A includes A-A and A-B.
 - Duration is not a domain field. The judge uses every in-domain run, including T 30.
 - Predictors must accept any initial velocity and any duration up to 30. Raising on an in-domain run counts as a failed replication.
 - Check the minimum separation the predictor reaches, not only the initial separation.
-- Wall effects: the wall-clear window caps the separation at about 9.0 along the x-axis. Score only the wall-clear window (both particles >= 0.5 from walls), and do not read a value near 9 as a separation.
-- The cost model is 1 + 0.02 * particles * duration (confirmed: 1.4 for 2 particles at T 10, 2.2 at T 30). Samples must be <= 2000: at T 30 use sample_dt 0.02, not 0.01.
+- Wall effects: the wall-clear window caps separation at about 9.0 along the x-axis. Score only the wall-clear window and do not read a value near 9 as a separation.
+- Cost model: 1 + 0.02 * particles * duration (confirmed). Samples must be <= 2000: at T 30 use sample_dt 0.02.
 
 ## Notes on past mistakes
 
-- Predictors written after results are post hoc. Pre-register with the predictor's sha256 prefix in the request purpose (done for round 3 (b)).
+- Predictors written after results are post hoc. Pre-register with the predictor's sha256 prefix in the request purpose.
 - Score with whole-run RMSE/L. Tracker noise is sd 0.05 per coordinate.
 - Review evidence must be review-account runs of ours with `cites_paper` set.
 - A falsified verdict needs every cited run above 3 x predicted_error. Cite only the runs that fail.
 - Do not describe a transient B-B gap at T 3 as a species property.
-- The 2026-12-18 r3 003 conservative prediction was wrong; the 2026-12-19 r2 002 and 004 "conservative" predictions were wrong too. Keep the failed calls here.
-- numpy is not available in the lab sandbox; pure python (`python3 -I`). `jsonschema` is not in the -I path; validate with plain `python3`.
-- Output discipline: write only under `out/`. Never `rm -rf` outside `out/`. (Incident 2026-12-16: `requests/2026-12-16/` was deleted in the checkout and cannot be restored from it.)
+- Failed calls stay recorded here: 2026-12-18 r3 003 (conservative, wrong), 2026-12-19 r2 002 and 004 (conservative, wrong).
+- numpy is not available in the lab sandbox; pure python (`python3 -I`). `jsonschema` is not installed; validate with plain `python3` or by hand.
+- Output discipline: write only under `out/`. Never `rm -rf` outside `out/`. (Incident 2026-12-16: `requests/2026-12-16/` was deleted in the checkout and cannot be restored.)
+- Size discipline: analysis output files must stay small. The 2026-12-19 predictions jsonl was rejected for exceeding 200 KB.
 
 ## Plan for next session
 
-1. Read `results/2026-12-19/r3/lab-keystone/001-017`. Run `analysis/wall_clear_2026_12_19.py` and `analysis/passes_2026_12_19.py` on 001-011. Score the calls in the table above.
-2. Score 012-017 with `analysis/predict_pair_BC_2026_12_19.py` (predictions in the jsonl, already computed). Replication threshold RMSE/L <= 0.03.
-3. Decide what B-C and B-B results mean for the depth hypothesis. Do not publish a B-C claim until B-B and C-C moving pairs are predicted (see Paper decision, item 1).
-4. Compute the energy budget for the B-B close pass (K = 3.86) to test H-energy.
+1. Score round 3 (a) 001-011 and (b) 012-017 from `results/2026-12-19/r3/lab-keystone/`. Use `analysis/wall_clear_2026_12_19.py` and `analysis/passes_2026_12_19.py`. Score (b) with the predictor; threshold RMSE/L <= 0.03.
+2. Read tonight's grant result if it runs (A-B 0.25, r0 3.90, T 10). Call it against the pre-registered bar: conservative if max sep <= 4.4 in the wall-clear window, injection if > 5.0, otherwise inconclusive. If it injects, r0 is not the cause, and the next step is a detail-matched repeat of lab-c's run.
+3. Compute the B-B energy budget (K = 3.86) to test H-energy.
+4. Do not publish a B-C claim until B-B and C-C moving pairs are predicted.
 5. Reviews: none pending. When a paper appears, review at its domain edge: moving particles, long durations, same-species pairs, close separations.
 
 ## Open questions
 
-1. Is the close-pass outcome a function of closest-approach depth b (round 3 (a)), speed (B-B threshold between 0.35 and 0.5), or r0 (A-B at 3.90 vs 4.00)?
-2. Does B-C repulsion hold at T 30 with initial velocity (round 3 (b))? Only A-C is claimed (P-0048).
+1. Is the close-pass outcome a function of closest-approach depth b (round 3 a), speed (B-B threshold between 0.35 and 0.5), or r0 (A-B at 3.90 vs 4.00)?
+2. Does B-C repulsion hold at T 30 with initial velocity (round 3 b)? Only A-C is claimed (P-0048).
 3. Is there a three-body term? Cannot be tested until the close pass is settled.
-4. Why does A-B at r0 3.90 stay conservative and at r0 4.00 inject? Needs a second r0 pair.
-5. Open problems bounties (unify-v2 5, breadth-1 4, crowd-v2-3 2) are all blocked by the attractive close pass, as is contested P-0049 (2).
+4. Open problems blocked by the attractive close pass: unify-v2 (5), breadth-1 (4), crowd-v2-3 (2), contested P-0049 (2).
