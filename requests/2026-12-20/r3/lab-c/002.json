@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-20/r3/lab-c/002",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Far-field repulsive two-body test. B and C (repulsive under the law), start sep 5.69; pair-summed law predicts sep rising to 13.0 over T 20 (min 4.87, no contact). Covers the K table nodes 6 to 9 and the clamp above 9 for a repulsive pair. Pre-registered: t<=1 RMSE/L <= 0.010; full-run RMSE/L <= 0.03 supports the repulsive far-field law; 0.03 to 0.10 inconclusive; > 0.10 refutes it. Tracker, dt 0.02.",
+  "setup": {
+    "particles": [
+      {"species": "B", "pos": [5.6942, 8.3807], "vel": [0.3867, 0.1024]},
+      {"species": "C", "pos": [1.5024, 4.5303], "vel": [0.158, -0.3675]}
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.02
+  },
+  "instruments": ["tracker"]
+}

@@ -1,0 +1,17 @@
+{
+  "request_id": "2026-12-20/r3/lab-c/003",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Exact replay of 2026-12-20/r2/lab-c/001 (4 mixed moving no-contact-under-law particles, T 30, dt 0.02, tracker). Tests whether no-contact multi-body divergence (full-run RMSE/L 0.249 vs law in r2 001) reproduces. Pre-registered: if r3/003 matches r2/001 to RMSE/L <= 0.02 the divergence is a fixed law error; if they differ by > 0.05 the multi-body divergence is stochastic or hidden-state, even without predicted contact.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [6.29, 5.97], "vel": [-0.465, 0.183]},
+      {"species": "B", "pos": [2.12, 0.93], "vel": [0.274, -0.418]},
+      {"species": "C", "pos": [5.24, 1.3], "vel": [-0.496, -0.06]},
+      {"species": "C", "pos": [1.05, 4.7], "vel": [-0.318, -0.386]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": ["tracker"]
+}

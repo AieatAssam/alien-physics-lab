@@ -1,0 +1,106 @@
+{
+  "paper": "P-0050 (Keystone synthesis, provisional id)",
+  "date": "2026-12-20",
+  "model_sha256": "f56832b54af65dff54b747f792cbe472a4b5d4aa0fb8304c3cdf5394c90cc666",
+  "n_runs": 11,
+  "expected_cost_total": 32.0,
+  "budget_research": 40,
+  "criteria": {
+    "claim_bound": 0.1,
+    "replicate_bar": 0.3,
+    "falsify_bar": 0.3,
+    "pass_if": "at most 3 of 11 runs above the 0.1 bound, and none above 0.3",
+    "expect": "about 75 percent of runs at or below 0.021 (noise floor), most collapse-prone runs between 0.02 and 0.3",
+    "revise_if": "four or more runs above 0.1, or any run above 0.3 whose pairs stayed at least 5 apart throughout"
+  },
+  "runs": [
+    {
+      "request_id": "2026-12-20/r3/lab-keystone/001",
+      "species": "ABCB",
+      "N": 4,
+      "min_initial_sep": 6.0,
+      "max_initial_sep": 8.48528137423857,
+      "initial_vel_max": 0.212132
+    },
+    {
+      "request_id": "2026-12-20/r3/lab-keystone/002",
+      "species": "CCAB",
+      "N": 4,
+      "min_initial_sep": 6.0,
+      "max_initial_sep": 8.48528137423857,
+      "initial_vel_max": 0.212132
+    },
+    {
+      "request_id": "2026-12-20/r3/lab-keystone/003",
+      "species": "BACA",
+      "N": 4,
+      "min_initial_sep": 5.5,
+      "max_initial_sep": 8.902246907382429,
+      "initial_vel_max": 0.3
+    },
+    {
+      "request_id": "2026-12-20/r3/lab-keystone/004",
+      "species": "ACAC",
+      "N": 4,
+      "min_initial_sep": 5.5,
+      "max_initial_sep": 8.902246907382429,
+      "initial_vel_max": 0.0
+    },
+    {
+      "request_id": "2026-12-20/r3/lab-keystone/005",
+      "species": "BBBB",
+      "N": 4,
+      "min_initial_sep": 6.0,
+      "max_initial_sep": 8.48528137423857,
+      "initial_vel_max": 0.141421
+    },
+    {
+      "request_id": "2026-12-20/r3/lab-keystone/006",
+      "species": "CBAB",
+      "N": 4,
+      "min_initial_sep": 5.5,
+      "max_initial_sep": 8.902246907382429,
+      "initial_vel_max": 0.314527
+    },
+    {
+      "request_id": "2026-12-20/r3/lab-keystone/007",
+      "species": "ABC",
+      "N": 3,
+      "min_initial_sep": 6.0,
+      "max_initial_sep": 6.00000049995073,
+      "initial_vel_max": 0.3
+    },
+    {
+      "request_id": "2026-12-20/r3/lab-keystone/008",
+      "species": "AAB",
+      "N": 3,
+      "min_initial_sep": 6.0,
+      "max_initial_sep": 6.00000049995073,
+      "initial_vel_max": 0.3
+    },
+    {
+      "request_id": "2026-12-20/r3/lab-keystone/009",
+      "species": "CCC",
+      "N": 3,
+      "min_initial_sep": 6.0,
+      "max_initial_sep": 6.00000049995073,
+      "initial_vel_max": 0.0
+    },
+    {
+      "request_id": "2026-12-20/r3/lab-keystone/010",
+      "species": "B",
+      "N": 1,
+      "min_initial_sep": null,
+      "max_initial_sep": null,
+      "initial_vel_max": 0.4
+    },
+    {
+      "request_id": "2026-12-20/r3/lab-keystone/011",
+      "species": "C",
+      "N": 1,
+      "min_initial_sep": null,
+      "max_initial_sep": null,
+      "initial_vel_max": 0.5
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "request_id": "2026-12-20/r3/lab-keystone/004",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "P-0050 held-out validation 04 (pre-registered 2026-12-20): species ACAC, N=4, duration 30. Out-of-sample test of the 0.1 bound; prediction from out/papers/P-0050/model.py. ",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.25,
+          1.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.75,
+          1.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.75,
+          8.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.25,
+          8.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

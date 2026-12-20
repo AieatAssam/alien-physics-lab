@@ -1,0 +1,26 @@
+{
+  "request_id": "2026-12-20/r3/lab-keystone/010",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "P-0050 held-out validation 10 (pre-registered 2026-12-20): species B, N=1, duration 30. Out-of-sample test of the 0.1 bound; prediction from out/papers/P-0050/model.py. ",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          3.0
+        ],
+        "vel": [
+          0.4,
+          0.3
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

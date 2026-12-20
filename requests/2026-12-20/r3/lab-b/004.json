@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-20/r3/lab-b/004",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Wall-free circular C-C orbit at separation 5.0 (centred 5,5), speed from the flat law. Tests whether the C-C breathing at sep 3.2 (2026-12-19/r3/002: sep 1.8 to 3.3, flat predicts 3.20) is radius-dependent. Pre-registered T30 final RMSE/L: <= 0.010 holds at r 5 (failure is near r 3); >= 0.050 means a radius-independent C-C failure.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          2.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.6890127194099579
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.6890127194099579
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

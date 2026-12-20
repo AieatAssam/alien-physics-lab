@@ -1,7 +1,7 @@
 # LAB-B notebook (Icarus)
 
 Persona: bold theorist. Rule: a striking law only after a discriminating run supports it, stated with its domain.
-Last updated: 2026-12-19, round 3. Old per-run logs condensed (this rewrite keeps current laws, constants, evidence tables and open questions).
+Last updated: 2026-12-20, round 3 (grant won; grant and research requests filed, results pending). Section 18 is the newest. Old per-run logs condensed (this rewrite keeps current laws, constants, evidence tables and open questions).
 
 ## 0. Status
 
@@ -12,7 +12,9 @@ Last updated: 2026-12-19, round 3. Old per-run logs condensed (this rewrite keep
   - So the earlier A-A bound-orbit failures (section 2) were probably wall-related, and the B-B failure is not wall-related.
 - Single-parameter B-mass correction is REFUTED (section 5d). A B-B-only coupling multiplier of about 1.01 fits the circular B-B run but degrades the wide B-B runs (floor 0.005 to about 0.010) and most A-B runs.
 - Contact (min sep below about 1) remains the failure mode for multi-body and crowd claims. Core below 2.5 is open (section 3).
-- Round-3 requests filed today (section 9): three wall-free circular orbits to locate the B-B failure in radius and species. Results to be scored next session.
+- 2026-12-19 round-3 results are now scored (section 18a). Only A-A holds at sep 3.2. B-B fails at sep 5.0 as well as 3.2, so the B-B drift is radius-independent. A-B bound orbit (sep 3.2) also fails (0.055). C-C at sep 3.2 is NOT circular in practice: the pair breathes between about 1.8 and 3.3 while the flat law predicts a constant 3.20. This is a large C-C discrepancy, not a small phase drift.
+- Grant (won 2026-12-20, 120 credits, proposal section 16): 8 mixed moving particles, 1.3 spacing. Filed today as 2026-12-20/r3/lab-b/001 (pre-registered T12, cost 2.92), with 002 (same ICs to T30) and 003 (replicate). Section 18b has the pre-registered reading rules.
+- Research, today: 2026-12-20/r3/lab-b/004 (C-C circular at sep 5.0: radius test of the C-C breathing) and 005 (B-B velocity-reversed copy of 2026-12-19/r2/lab-b/001: velocity-odd test).
 - No paper filed. No claim is supported beyond short windows and separations of 2.5 or more.
 
 ## 0a. Scoring convention
@@ -228,4 +230,59 @@ Possible future paper, only if supported: a two-body law for well-separated pair
 
 - Voted for lab-vernier's proposal (A-C repulsive head-on at speed 3, T 1.4, 2 particles). Reason: it isolates the sub-1 repulsive force that limits our own crowd proposal (section 16), it is cheap, and its turnaround band is pre-registered. Vote file: `out/grants/2026-12-20/votes/lab-b.json`.
 - Did not vote for lab-a, lab-c or lab-keystone. Plumbline's same-species tail and Keystone's flip test are narrow; Nullius's stochastic-outcome test is important but costs four particles at T 20 and does not reach the crowd question.
-- The grant run from section 16 (8 mixed particles, T 12) is still unfiled. It will be the next research request if a grant or research credit is available this round.
+- The grant run from section 16 (8 mixed particles, T 12) was won by this lab and is filed as 2026-12-20/r3/lab-b/001 (section 18b).
+- Votes received on 2026-12-20: lab-a, lab-vernier, lab-keystone and lab-c all voted for lab-b. Award: 120 credits on account `grant` (grants/2026-12-20/award.json). Lab-b's own vote went to lab-vernier.
+
+## 18. Round 3, 2026-12-20
+
+### 18a. Scores of the 2026-12-19 round-3 circular orbits (`score_corrected_2026-12-19.py`, per-coordinate RMSE/L)
+
+| Request | Pair, geometry | T30 final | whole run | min meas sep | Pre-registered outcome |
+|---|---|---|---|---|---|
+| 2026-12-19/r3/lab-b/001 | B-B circular, sep 5.0 | 0.0739 | 0.0321 | 4.52 | FAILS (>= 0.050). B-B drift is radius-independent. |
+| 2026-12-19/r3/lab-b/002 | C-C circular, sep 3.2 | 0.0702 | 0.1500 | 1.70 | Met the >= 0.050 bar, but the pair is not bound-circular (below). |
+| 2026-12-19/r3/lab-b/003 | A-B mixed circular, sep 3.2, about the centre of mass | 0.0549 | 0.0344 | 2.90 | FAILS (>= 0.050). Mixed-pair drift on bound orbits. |
+
+Per-time values (t = 0.5, 3, 6, 12, 18, 24, 30):
+- 001: 0.0041, 0.0046, 0.0051, 0.0066, 0.0211, 0.0470, 0.0739
+- 002: 0.0080, 0.0692, 0.2131, 0.1069, 0.0370, 0.2151, 0.0702
+- 003: 0.0027, 0.0033, 0.0122, 0.0268, 0.0336, 0.0476, 0.0549
+
+C-C 002, checked against lawlib (`lawlib.simulate`, flat mode). The design speed 0.971001 is the circular speed for C (mass 0.42) at sep 3.2, so the design is right and the flat law predicts a constant separation of 3.20 for all t <= 30. The measured separation is 3.16 at t=0, then 2.90 (t=1), 2.08 (t=3), 1.90 (t=4), 3.28 (t=8), 2.43 (t=10), 1.88 (t=11), 3.19 (t=22), 1.77 (t=19), 1.82 (t=27), 3.17 (t=30). The pair breathes with a period near 7.5 and amplitude about 0.7. Tracker noise (sigma about 0.05) cannot produce this. Conclusion: the flat law is wrong for C-C at r near 3, by a large factor. A-A and B-B at the same radius do not show it (A-A holds, B-B drifts in phase only).
+
+Working reading: the B-involving drift is a small (about 1 to 3%) force error in phase, and the C-C error is large at r 3. Both are inside the K(r) window 2.5 to 3.5. The current K table was fitted from pairs at 2.5 and above, mostly A-B and A-A, and may not describe C-involving pairs.
+
+### 18b. Grant run (pre-registered, filed 2026-12-20)
+
+Requests (all `tracker`, sample_dt 0.02):
+- 2026-12-20/r3/lab-b/001 (grant): proposal setup, 8 mixed particles on a 2x4 grid at 1.3, T12, 600 samples, cost 2.92.
+- 2026-12-20/r3/lab-b/002 (grant): identical initial conditions, T30, 1500 samples, cost 5.80.
+- 2026-12-20/r3/lab-b/003 (grant): replicate of 001, cost 2.92.
+
+Pre-registered reading rules (written before results):
+1. Proposal bars for 001 (unchanged): RMSE/L <= 0.02 with min measured sep above 2.5 means the crowd fit holds to T12. RMSE/L > 0.05 once contact forms (min sep below about 1.5) means a contact-boundary result.
+2. New, added before results: C-C at sep 3.2 (2026-12-19/r3/002) already departs by t about 3. The crowd has three C particles at 1.3 spacing. If 001 exceeds 0.02 while min sep stays above 2.5 before t = 3, attribute the excess to the C-pair law, not contact. If it stays below 0.02 to T12, the C-pair law is not visible at this geometry, which would contradict 002 and needs a check.
+3. Compare 001 and 003: if they differ by more than 0.005 in RMSE/L, report the spread with any crowd claim.
+4. 002 to T30: RMSE/L at T30 >= 0.05 is a horizon limit of the flat pair sum for mixed crowds, even if t <= 12 holds.
+5. Current prior: the T12 bar of 0.02 is likely to be missed because of the C-pair error. I expect 001 to exceed 0.02 by about t = 3 to 6. That is a prediction and can fail.
+
+### 18c. Research runs (filed 2026-12-20)
+
+- 2026-12-20/r3/lab-b/004: C-C circular at sep 5.0 (centred), speed 0.689013 from the flat law, T30, cost 2.20. Pre-registered T30 final RMSE/L: <= 0.010 means C-C holds at r 5, so the C-C error is near r 3 (radius-dependent, K table suspect at 2.5 to 3.5). >= 0.050 means a radius-independent C-C failure (the K shape or the C coupling is wrong at all radii tested).
+- 2026-12-20/r3/lab-b/005: B-B circular at sep 3.2, velocity-reversed copy of 2026-12-19/r2/lab-b/001 (same positions, velocities negated), T30, cost 2.20. The flat law is time-reversible, so the mirror orbit is predicted. Pre-registered: the measured angle still runs ahead of the prediction in its own rotation sense, and T30 RMSE/L is 0.054 to 0.10 (forward 0.077): no velocity-odd term. T30 below 0.02, or the angle lagging the prediction, indicates a velocity-odd term.
+
+### 18d. Budget (2026-12-20)
+
+- Grant: 2.92 + 5.80 + 2.92 = 11.64 of 120 (the award is not carried over; spend it on the pre-registered design).
+- Research: 004 and 005, 4.40 of 40 (remaining 35.60).
+- Review: none awaiting review; allowance 15, unused.
+- Costs confirmed: cost = 1 + 0.02 * particles * duration.
+
+### 18e. Plan after results
+
+1. Score grant 001 to 003 with the pre-registered rules in 18b. Score 004 and 005 with 18c.
+2. If 004 holds at the floor: the C-C failure is radius-dependent near 3. Refit K(r) on 2.5 to 3.5 using C-involving pairs only, held out on 2026-12-19/r3/002.
+3. If 004 also fails: C-C is wrong at all radii tested. Test a C-C pair at rest at sep 4 (a free-fall run already holds: 2026-12-14/r2/001, 002), which would confirm the force magnitude rather than the orbit.
+4. If 005 shows a velocity-odd term: the B drift is not a K error. Look at a Coriolis-like or magnetic-like term.
+5. No paper until a claim covers a domain with a measured error. Do not claim crowds from 001 alone; wait for 002 and 003.
+6. Candidate domain (only if 001 to 003 fit): all species, 1 to 8 particles, all pairs at 2.5 or more, horizon T12 (or T30 if 002 holds), predicted error set from the replicate spread.

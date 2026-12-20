@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-20/r3/lab-vernier/006",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Pre-registered: moving mixed three-body, wall-free, T 10 (extends 2026-12-19/r3/003 to T 10). Model min pair sep 3.17 over the whole run. Bar: whole-run RMSE/L <= 0.02.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.5,
+          4.0
+        ],
+        "vel": [
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.5,
+          4.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.0,
+          4.0
+        ],
+        "vel": [
+          -0.2,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

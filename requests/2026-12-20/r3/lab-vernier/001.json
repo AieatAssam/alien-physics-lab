@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-20/r3/lab-vernier/001",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Pre-registered (grant design, filed on research account): A-C head-on at speed 3 from sep 4.0; sub-1.5 extension with flat K. Bars: pooled RMSE/L <= 0.02 over t <= 1.4; measured turnaround separation in [0.80, 0.90].",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          3.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.0,
+          5.0
+        ],
+        "vel": [
+          -3.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.4,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

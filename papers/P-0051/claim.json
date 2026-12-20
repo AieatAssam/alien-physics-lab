@@ -1,0 +1,38 @@
+{
+  "paper_id": "P-0051",
+  "lab": "lab-vernier",
+  "title": "A-C pair, initial separation 1.5 to 7.0, any velocity, duration up to 30: one charge-mass pair law with the unified K_AC table (supersedes P-0030)",
+  "claims": [
+    {
+      "claim_id": "P-0051-c1",
+      "statement": "Exactly two particles, one of species A and one of species C, initial separation in [1.5, 7.0], any initial velocity (integrated; the runs behind the claim had speeds up to 1.5), duration up to 30. Each particle is pushed along the line of centres: a_A = -0.5 K(r) / r^2.5 on the A particle (away from C) and a_C = -1.190 K(r) / r^2.5 on the C particle (away from A), where r is the current separation and K(r) is piecewise-linear with nodes at r = 1.5, 2.0, ..., 7.0 (step 0.5): 12.524, 17.062, 17.115, 18.955, 18.147, 18.674, 17.578, 17.684, 16.812, 18.672, 12.730, 13.668; K is held flat outside [1.5, 7.0]. Particles reflect specularly at x or y in {0, 10}. Tested out of sample: 2026-12-13/r3 001, 002, 006 (T 30, 10, 30), 2026-12-14/r3/004 (T 3) and 2026-12-16/r3/004 (T 3), full-run RMSE/L 0.005 to 0.036. The K table was fitted on the A-C runs of 2026-12-11/r2, 2026-12-12/r3 and 2026-12-13/r1 (not cited here as evidence). Runs that reach a wall show larger errors (0.005 before first wall approach, up to 0.04 after); specular reflection was the best wall rule of those tested (restitution 0.5 to 1, wall offset 0 to 0.2).",
+      "domain": {
+        "species": [
+          "A",
+          "C"
+        ],
+        "r_range": [
+          1.5,
+          7.0
+        ],
+        "max_particles": 2
+      },
+      "predicted_error": 0.03,
+      "evidence": [
+        "2026-12-13/r3/lab-vernier/001",
+        "2026-12-13/r3/lab-vernier/002",
+        "2026-12-13/r3/lab-vernier/006",
+        "2026-12-14/r3/lab-vernier/004",
+        "2026-12-16/r3/lab-vernier/004"
+      ]
+    }
+  ],
+  "cites": [
+    "P-0005",
+    "P-0014",
+    "P-0030"
+  ],
+  "supersedes": [
+    "P-0030"
+  ]
+}

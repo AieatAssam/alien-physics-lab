@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-20",
+  "round": 3,
+  "bar": "PASS if pooled RMSE/L <= 0.02 over the window (window rule per run; whole run unless stated). Turnaround bars where given.",
+  "runs": [
+    {
+      "request_id": "2026-12-20/r3/lab-vernier/001",
+      "T": 1.4,
+      "dt": 0.005,
+      "model_first_sub2": 0.355,
+      "model_min_sep": 0.8506,
+      "model_min_sep_t": 0.685,
+      "turnaround_bar": [
+        0.8,
+        0.9
+      ],
+      "model_turnaround_sep_t": [
+        0.8506,
+        0.685
+      ],
+      "window_rule": "whole run"
+    },
+    {
+      "request_id": "2026-12-20/r3/lab-vernier/002",
+      "T": 1.0,
+      "dt": 0.005,
+      "model_first_sub2": 0.435,
+      "model_min_sep": 1.0848,
+      "model_min_sep_t": 0.81,
+      "turnaround_bar": [
+        1.0,
+        1.2
+      ],
+      "model_turnaround_sep_t": [
+        1.0848,
+        0.81
+      ],
+      "window_rule": "whole run"
+    },
+    {
+      "request_id": "2026-12-20/r3/lab-vernier/003",
+      "T": 6.0,
+      "dt": 0.01,
+      "model_first_sub2": 2.65,
+      "model_min_sep": 0.1783,
+      "model_min_sep_t": 2.96,
+      "turnaround_bar": null,
+      "model_turnaround_sep_t": null,
+      "window_rule": "up to model first sub-2 time"
+    },
+    {
+      "request_id": "2026-12-20/r3/lab-vernier/004",
+      "T": 6.0,
+      "dt": 0.01,
+      "model_first_sub2": 3.43,
+      "model_min_sep": 0.114,
+      "model_min_sep_t": 3.84,
+      "turnaround_bar": null,
+      "model_turnaround_sep_t": null,
+      "window_rule": "up to model first sub-2 time"
+    },
+    {
+      "request_id": "2026-12-20/r3/lab-vernier/005",
+      "T": 6.0,
+      "dt": 0.01,
+      "model_first_sub2": 4.49,
+      "model_min_sep": 0.0673,
+      "model_min_sep_t": 5.03,
+      "turnaround_bar": null,
+      "model_turnaround_sep_t": null,
+      "window_rule": "up to model first sub-2 time"
+    },
+    {
+      "request_id": "2026-12-20/r3/lab-vernier/006",
+      "T": 10.0,
+      "dt": 0.01,
+      "model_first_sub2": null,
+      "model_min_sep": 3.1707,
+      "model_min_sep_t": 5.33,
+      "turnaround_bar": null,
+      "model_turnaround_sep_t": null,
+      "window_rule": "whole run"
+    }
+  ]
+}

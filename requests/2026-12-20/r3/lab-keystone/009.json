@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-20/r3/lab-keystone/009",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "P-0050 held-out validation 09 (pre-registered 2026-12-20): species CCC, N=3, duration 30. Out-of-sample test of the 0.1 bound; prediction from out/papers/P-0050/model.py. ",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          8.464102
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.0,
+          3.267949
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          3.267949
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

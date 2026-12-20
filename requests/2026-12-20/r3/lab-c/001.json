@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-20/r3/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Far-field two-body test. A (attractive) and B moving, start sep 6.57; pair-summed law (P-0036 form, K clamped above r 9) predicts sep rising to 9.90 and no contact (min 6.57) over T 20. Tests the far-field K table where it is extrapolated (r 6 to 10). Pre-registered: t<=1 RMSE/L <= 0.010; full-run RMSE/L <= 0.03 supports the far-field law for a 2-body attractive pair; 0.03 to 0.10 inconclusive; > 0.10 refutes the far-field K table. Tracker, dt 0.02.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [6.151, 2.3482], "vel": [0.2162, -0.3366]},
+      {"species": "B", "pos": [4.3672, 8.6682], "vel": [-0.2792, 0.2864]}
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.02
+  },
+  "instruments": ["tracker"]
+}

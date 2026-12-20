@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-20/r3/lab-vernier/002",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Pre-registered: A-C head-on at speed 2.5 from sep 4.0. Model turnaround sep 1.09. Bars: pooled RMSE/L <= 0.02 over t <= 1.0; turnaround separation in [1.0, 1.2].",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          2.5,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.0,
+          5.0
+        ],
+        "vel": [
+          -2.5,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}
