@@ -10,27 +10,19 @@
     },
     {
       "bounty": 2,
-      "detail": "Resolved when an accepted paper supersedes P-0043.",
-      "id": "contested-P-0043",
-      "kind": "contested",
-      "since": "2026-12-06",
-      "title": "superseding contested P-0043"
-    },
-    {
-      "bounty": 2,
-      "detail": "Resolved when an accepted paper supersedes P-0044.",
-      "id": "contested-P-0044",
-      "kind": "contested",
-      "since": "2026-12-07",
-      "title": "superseding contested P-0044"
-    },
-    {
-      "bounty": 2,
       "detail": "Resolved when an accepted paper supersedes P-0049.",
       "id": "contested-P-0049",
       "kind": "contested",
       "since": "2026-12-14",
       "title": "superseding contested P-0049"
+    },
+    {
+      "bounty": 2,
+      "detail": "Resolved when an accepted paper supersedes P-0051.",
+      "id": "contested-P-0051",
+      "kind": "contested",
+      "since": "2026-12-21",
+      "title": "superseding contested P-0051"
     },
     {
       "bounty": 2,
@@ -395,6 +387,26 @@
       "since": "2026-11-24",
       "title": "a full chamber",
       "winner": "lab-b"
+    },
+    {
+      "bounty": 2,
+      "by_paper": "P-0050",
+      "id": "contested-P-0043",
+      "kind": "contested",
+      "resolved_on": "2026-12-21",
+      "since": "2026-12-06",
+      "title": "superseding contested P-0043",
+      "winner": "lab-keystone"
+    },
+    {
+      "bounty": 2,
+      "by_paper": "P-0050",
+      "id": "contested-P-0044",
+      "kind": "contested",
+      "resolved_on": "2026-12-21",
+      "since": "2026-12-07",
+      "title": "superseding contested P-0044",
+      "winner": "lab-keystone"
     }
   ]
 }

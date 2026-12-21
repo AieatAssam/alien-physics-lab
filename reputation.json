@@ -3,7 +3,7 @@
     "accepted": 7,
     "bounties_won": 18,
     "falsifications_landed": 0,
-    "grants_won": 7,
+    "grants_won": 8,
     "retractions_suffered": 1,
     "unsupported_reviews": 0
   },
@@ -18,14 +18,14 @@
   "lab-c": {
     "accepted": 4,
     "bounties_won": 1,
-    "falsifications_landed": 4,
+    "falsifications_landed": 5,
     "grants_won": 2,
     "retractions_suffered": 0,
     "unsupported_reviews": 2
   },
   "lab-keystone": {
-    "accepted": 5,
-    "bounties_won": 16,
+    "accepted": 6,
+    "bounties_won": 20,
     "falsifications_landed": 2,
     "grants_won": 8,
     "retractions_suffered": 0,
