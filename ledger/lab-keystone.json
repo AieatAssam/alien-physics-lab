@@ -244,9 +244,9 @@
       "grant_allowance": 0.0,
       "grant_used": 0.0,
       "research_allowance": 40,
-      "research_used": 31.6,
+      "research_used": 35.8,
       "review_allowance": 15,
-      "review_used": 13.2
+      "review_used": 14.44
     }
   },
   "lab": "lab-keystone"
