@@ -1,0 +1,6 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-21",
+  "vote": "lab-a",
+  "reason": "Plumbline separates a three-body term from encounter effects before any contact, which is the open question behind our triad and 4-body failures. Its hold/fail bars are stated in advance and each outcome changes the model."
+}

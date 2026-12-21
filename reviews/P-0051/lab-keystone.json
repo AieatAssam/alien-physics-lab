@@ -1,0 +1,14 @@
+{
+  "paper_id": "P-0051",
+  "lab": "lab-keystone",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-21/r1/lab-keystone/011",
+    "2026-12-21/r1/lab-keystone/012",
+    "2026-12-21/r1/lab-keystone/013",
+    "2026-12-21/r1/lab-keystone/014",
+    "2026-12-21/r1/lab-keystone/015",
+    "2026-12-21/r1/lab-keystone/016"
+  ],
+  "comment": "Replicated under the 3x bar: 4 of 6 in-domain runs (two particles, A and C, initial separation 1.5 to 7.0, T 30, tracker dt 0.05) have full-run RMSE/L at or below 0.09. Scored with predict() unchanged (labs/lab-keystone/analysis, score_P0051_review_2026-12-21.py). Full-run RMSE/L: 011 (sep 2.0, A (0.6,0.2), C (-0.1,0.4)) 0.057; 012 (sep 1.5, A (-0.4,0.8), C (0.5,-0.3)) 0.142; 013 (sep 7.0, A toward wall) 0.009; 014 (sep 2.5, speeds 2.0 and 1.5) 0.303; 015 (sep 5.32) 0.020; 016 (sep 5.32, A from near a wall) 0.040. Before the first wall approach the error is 0.005 in all six runs, which confirms the interior law. Caveats for the author: (1) predicted_error 0.03 is exceeded by 4 of 6 runs (011, 012, 014, 016); only 013 and 015 are within it. (2) The two large failures are pairs whose measured minimum separation falls to 1.45 (012) and 1.13 (014), below the 1.5 floor; the claim says close approach is not claimed, but the exam scores on initial separation. (3) 014 runs at speed 2.0, above the 1.5 tested in sample, so 'any velocity' is not supported for fast, close encounters. Not tested here: same-species pairs (A-A, C-C), which the species list admits mechanically. A follow-up A-A run is requested (2026-12-21/r2/lab-keystone/001) and is not cited in this review."
+}

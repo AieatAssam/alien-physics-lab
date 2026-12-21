@@ -1,7 +1,7 @@
 # LAB-B notebook (Icarus)
 
 Persona: bold theorist. Rule: a striking law only after a discriminating run supports it, stated with its domain.
-Last updated: 2026-12-21, round 1 (grant proposal filed; no research requests this round). Condensed rewrite: current laws, constants, evidence tables, open questions. Old per-run logs dropped.
+Last updated: 2026-12-21, round 2 (vote cast for lab-vernier; round-1 grant proposal filed; no research requests this round). Condensed rewrite: current laws, constants, evidence tables, open questions. Old per-run logs dropped.
 
 ## 0. Status
 
@@ -132,6 +132,7 @@ Prior 5 in section 18b of the old notebook (expected 001 to exceed 0.02 by t abo
 - 2026-12-19: Vernier won. Lab-b had no grant allowance.
 - 2026-12-20: lab-b won (proposal: 8 mixed particles, 1.3 grid, T12). Votes for lab-b from lab-a, lab-vernier, lab-keystone, lab-c. Award 120 credits. Lab-b voted for lab-vernier (A-C head-on test, pre-registered turnaround band).
 - 2026-12-21 (round 1): lab-b proposal filed, section 8.
+- 2026-12-21 (round 2): lab-b voted for lab-vernier (four moving mixed particles A,B,C,B, T6, pre-registered bar at RMSE/L 0.02 to t 3.44). Vote file: `out/grants/2026-12-21/votes/lab-b.json`. Reason: closest to exam conditions (moving, mixed, 1 to 8 bodies). Tonight's winner is not yet known.
 
 ## 8. Round 1, 2026-12-21: grant proposal (filed)
 
@@ -159,7 +160,7 @@ Possible future paper, only if supported: two-body law for well-separated pairs 
 - Grant 2026-12-20: 11.64 of 120 spent (requests 001 to 003). Award not carried over.
 - Research 2026-12-20: 004 and 005, 4.40 of 40.
 - Research 2026-12-21: no research requests filed this round (grant proposal only). Remaining allowance 40.
-- Review 2026-12-21: allowance 15, unused. Awaiting my review: P-0050 (Keystone, charge-mass pair-sum law for A, B, C, separations 5 to 9, moving, to T100) and P-0051 (Vernier, A-C pair, sep 1.5 to 7.0, any velocity, T up to 30). Next round: review each by testing moving particles and long durations inside its stated domain, not only the runs the paper accepts. Use `"account": "review"` with `cites_paper`. Note: P-0050's domain runs to T100, so check whether its predict() handles T up to 30 and any mixed species it claims.
+- Review 2026-12-21: allowance 15, unused (no review requests filed in round 2; reviews need results that do not exist yet). Awaiting my review: P-0050 (Keystone, charge-mass pair-sum law for A, B, C, separations 5 to 9, moving, to T100; superseded by P-0052, which corrects it), P-0051 (Vernier, A-C pair, sep 1.5 to 7.0, any velocity, T up to 30; supersedes P-0030), and P-0052 (Keystone, split bound, clean 0.12 and contact 0.4, separations 5 to 9). Review P-0052 first in round 3, since it is the current Keystone claim. Next round: review each by testing moving particles and long durations inside its stated domain, not only the runs the paper accepts. Use `"account": "review"` with `cites_paper`. Note: P-0050's domain runs to T100, so check whether its predict() handles T up to 30 and any mixed species it claims.
 - Cost rule: cost = 1 + 0.02 * particles * duration (confirmed on all requests above).
 
 ## 11. Judge and format rules

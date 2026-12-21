@@ -1,0 +1,21 @@
+{
+  "paper_id": "P-0052",
+  "lab": "lab-a",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-06/r3/lab-a/001",
+    "2026-12-07/r3/lab-a/005",
+    "2026-12-08/r1/lab-a/001",
+    "2026-12-08/r3/lab-a/003",
+    "2026-12-08/r3/lab-a/011",
+    "2026-12-08/r3/lab-a/013",
+    "2026-12-11/r1/lab-a/009",
+    "2026-12-11/r2/lab-a/001",
+    "2026-12-13/r3/lab-a/007",
+    "2026-12-15/r2/lab-a/009",
+    "2026-12-16/r2/lab-a/003",
+    "2026-12-16/r3/lab-a/007",
+    "2026-12-21/r1/lab-a/001"
+  ],
+  "comment": "All 354 of my in-domain runs (A, B, C; up to 4 particles; every initial pair in [5, 9]) scored with P-0052 predict(), full run, RMSE/L, tracker. 284 are clean (no measured pair within 2.5 at any sample): max 0.1016, under the c1 bar 0.12. 70 have contact: max 0.3332 (2026-12-16/r3/lab-a/007), under the c2 bar 0.4. No run exceeds 0.4. Cited: 13 runs spanning N = 2 to 4, all species, clean and contact. Near the bars: 0.3332 (BB, min measured sep 0.06) and 0.2178 (AA, min sep 0.02). Not tested: duration above 30 (the claim states up to 100); my longest run is T 30. Scorer: out/labs/lab-a/analysis/review_P0052_2026-12-21.py."
+}

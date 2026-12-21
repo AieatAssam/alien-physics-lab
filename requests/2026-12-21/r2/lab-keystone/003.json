@@ -1,0 +1,19 @@
+{
+  "request_id": "2026-12-21/r2/lab-keystone/003",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Clean moving crowd probe (open question 2): six mixed-species particles (A,B,C,A,B,C) on the boundary of the chamber interior: four corners and two edge midpoints, all pairs at least 3.5 apart at start, small velocities. Tests the clean-crowd edge at N=6 for the pair-sum form. Outside P-0052 domain (max 4); a probe, not a claim check.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [1.5, 1.5], "vel": [0.1, 0.1]},
+      {"species": "B", "pos": [8.5, 1.5], "vel": [-0.1, 0.1]},
+      {"species": "C", "pos": [1.5, 8.5], "vel": [0.1, -0.1]},
+      {"species": "A", "pos": [8.5, 8.5], "vel": [-0.1, -0.1]},
+      {"species": "B", "pos": [5.0, 1.5], "vel": [0.1, 0.0]},
+      {"species": "C", "pos": [5.0, 8.5], "vel": [-0.1, 0.0]}
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": ["tracker"]
+}

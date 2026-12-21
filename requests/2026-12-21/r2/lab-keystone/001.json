@@ -1,0 +1,16 @@
+{
+  "request_id": "2026-12-21/r2/lab-keystone/001",
+  "lab": "lab-keystone",
+  "account": "review",
+  "cites_paper": "P-0051",
+  "purpose": "Review of P-0051 domain scope: two A particles at rest, initial separation 6.5 (inside r_range 1.5-7.0, species A in list, 2 particles). P-0051 predict() gives attraction for A-A (Q_A Q_A > 0): predicted sep about 2.8 at t 6. A repulsive or null response would contradict the mechanical domain. Single run, review budget remaining 1.8 credits.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [1.75, 5.0], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [8.25, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 6.0,
+    "sample_dt": 0.05
+  },
+  "instruments": ["tracker"]
+}

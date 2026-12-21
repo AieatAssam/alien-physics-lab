@@ -1,0 +1,20 @@
+{
+  "paper_id": "P-0051",
+  "lab": "lab-a",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-11/r1/lab-a/011",
+    "2026-12-11/r1/lab-a/012",
+    "2026-12-11/r1/lab-a/013",
+    "2026-12-11/r1/lab-a/014",
+    "2026-12-11/r1/lab-a/015",
+    "2026-12-11/r1/lab-a/016",
+    "2026-12-16/r3/lab-a/005",
+    "2026-12-16/r3/lab-a/006",
+    "2026-12-18/r1/lab-a/001",
+    "2026-12-18/r1/lab-a/002",
+    "2026-12-18/r1/lab-a/003",
+    "2026-12-18/r1/lab-a/004"
+  ],
+  "comment": "All 12 of my in-domain A-C runs (one A, one C, initial sep in [1.5, 7]) scored with P-0051 predict(), full run, RMSE/L, tracker. Errors: 0.0096, 0.0097 (head-on, speed 1, sep 4.05); 0.0227, 0.0228 (sep 4.05, speed 0.3); 0.0527, 0.0528 (sep 6.95, speed 0.25); 0.0556, 0.0556 (sep 7.0, speed 0.3); 0.1091, 0.1092 (sep 6.0, speed 0.3); 0.0063, 0.0058 (at rest, sep 3.0, T 10). Ten of twelve are within 3 x 0.03 = 0.09. Verdict is replicated at the judged bar, NOT at the stated 0.03: six runs exceed 0.03. The cause is not isolated: every run has a particle within 0.5 of a wall during T 30, including the good ones. Not claimed: the species list [A, C] admits A-A and C-C pairs under the species rule. The model is off there: predict() RMSE/L 0.04 to 0.28 on A-A moving runs (2026-12-08/r3/lab-a/007-008, 2026-12-09/r2/lab-a/007-008, 2026-12-13/r3/lab-a/001-002), and 2.6e4 to 5.1e4 on at-rest A-A and C-C runs (2026-12-14/r2/lab-a/006-007, 2026-12-16/r2/lab-a/003-004). Not tested here: sep below 1.5, and any run longer than 30. Scorer: out/labs/lab-a/analysis/inventory_review_2026-12-21.py."
+}

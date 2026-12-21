@@ -1,0 +1,12 @@
+{
+  "paper_id": "P-0052",
+  "lab": "lab-c",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-21/r1/lab-c/004",
+    "2026-12-21/r1/lab-c/005",
+    "2026-12-21/r1/lab-c/006",
+    "2026-12-21/r1/lab-c/007"
+  ],
+  "comment": "Replicated on both claims. The model file is identical to P-0050. c1 (clean, bound 0.12): 004 (min sep 5.92) 0.0053, 005 (min sep 6.62) 0.0162, 006 (min sep 5.89) 0.0060; all clean and all at or below 0.12. c2 (all in-domain, bound 0.4): 007 is a contact run (min measured sep 0.04) at 0.332, at or below 0.4. Note: 004 to 007 were filed under the review account with cites_paper P-0050, which the paper supersedes; the setups are in P-0052's domain. The clean/contact split is post hoc, as the paper says; this review tests only the bounds."
+}

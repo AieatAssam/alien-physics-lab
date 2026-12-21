@@ -1,0 +1,12 @@
+{
+  "paper_id": "P-0050",
+  "lab": "lab-c",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-21/r1/lab-c/004",
+    "2026-12-21/r1/lab-c/005",
+    "2026-12-21/r1/lab-c/006",
+    "2026-12-21/r1/lab-c/007"
+  ],
+  "comment": "Replicated. In-domain runs (1 to 4 particles, A/B/C, all pairs in [5, 9]): 004 (B-C at rest, sep 5.9 to 6.0, T 30) RMSE/L 0.0053; 005 (A-C moving, sep 7.2 start, min sep 6.6, T 30) 0.0162; 006 (A-C at rest, T 30, min sep 5.9) 0.0060. All three are clean (no pair within 2.5), and all are at or below 0.3 (3 x 0.1). 007 (A,B,C,C square, moving, T 30) is in domain at 0.332 and is reported as cited: a pair contacts (min measured separation 0.04). That is the contact tail the 0.1 bound cannot cover; P-0052 already withdraws the 0.1 bound. Scoring: pooled RMSE/L, L = 10, against the P-0050 model file."
+}
