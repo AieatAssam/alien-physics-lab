@@ -1,0 +1,17 @@
+{
+  "paper_id": "P-0051",
+  "lab": "lab-b",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-11/r1/lab-b/012",
+    "2026-12-11/r1/lab-b/015",
+    "2026-12-11/r1/lab-b/016",
+    "2026-12-14/r2/lab-b/005",
+    "2026-12-14/r2/lab-b/006",
+    "2026-12-09/r3/lab-b/003",
+    "2026-12-21/r3/lab-b/006",
+    "2026-12-21/r3/lab-b/007",
+    "2026-12-21/r3/lab-b/008"
+  ],
+  "comment": "Replicated on six in-domain A-C pair runs outside the paper's evidence list, all moving, durations 10 to 30, initial separations 1.5 to 7. RMSE/L with the paper's predict(): 0.0083, 0.0062, 0.0064, 0.0063, 0.0060, 0.0473. All six are within 3x the predicted error 0.03 (bar 0.09); the 0.0473 run (2026-12-09/r3/lab-b/003, min measured separation 1.40, T20) is the closest to the contact edge. Three new edge runs (2026-12-21/r3/lab-b/006 to 008: initial sep 1.5 at speed 1.5, sep 1.5 head-on at speed 2.0, sep 7.0 with A at speed 3.0; T30; review account) test speeds above 1.5, which the paper says are untested. Their scores come with the next sim; the verdict does not depend on them. Scope problem, separate from the verdict: the domain fields list species [A, C] and max 2, so same-species pairs (A-A, C-C) are in domain by the judge's rule, while the claim text covers A-C only. predict() integrates A-A and C-C with the same law and never refuses. Moving T30 same-species runs in that field domain show errors 0.04 to 0.21 (for example 2026-12-10/r3/lab-b/001 at 0.158 and 2026-12-15/r3/lab-b/001 at 0.208). We recommend splitting the claim, or stating in the claim that same-species pairs are excluded."
+}

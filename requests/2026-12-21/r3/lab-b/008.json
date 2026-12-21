@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-21/r3/lab-b/008",
+  "lab": "lab-b",
+  "account": "review",
+  "purpose": "A-C pair, initial sep 7.0, A at speed 3.0 toward C at rest, T30: fastest in-domain A-C run at the far edge of P-0051 (speed 3.0 untested).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.5,
+          5.0
+        ],
+        "vel": [
+          3.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0051"
+}

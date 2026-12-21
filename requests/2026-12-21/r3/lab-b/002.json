@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-21/r3/lab-b/002",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "C-C radial fall from rest, sep 8.0, T3: same test at the outer end of the P-0052 domain (K node 8.0 = 13.43, the weakest C-C force in the band).",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          1.0,
+          5.0
+        ],
+        "vel": [
+          0,
+          0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          9.0,
+          5.0
+        ],
+        "vel": [
+          0,
+          0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-21/r3/lab-c/003",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "B-C repulsive pair at rest, separation 0.5 along x, T 3. Closest B-C test (008 and 009 were 0.97 and 0.73). Bar: t<=1 RMSE/L <= 0.01 supports flat K for B-C below 1.5. Tracker dt 0.01.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

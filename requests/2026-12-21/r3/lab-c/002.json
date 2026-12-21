@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-21/r3/lab-c/002",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "A-C repulsive pair at rest, separation 0.6 along x, T 3. Brackets the A-C floor below the 1.0 test. Bar as the 1.0 test: t<=1 RMSE/L <= 0.01 supports flat K at 0.6; > 0.05 means a node is needed below 1.0. Tracker dt 0.01.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.7,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.3,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

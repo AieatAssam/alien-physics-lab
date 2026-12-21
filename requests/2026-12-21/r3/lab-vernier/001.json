@@ -1,0 +1,17 @@
+{
+  "request_id": "2026-12-21/r3/lab-vernier/001",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Pre-registered four-body run (filed after the grant was not won; design in analysis/design_grant_2026-12-21.py, H1, frozen before results). Four moving mixed particles A, B, C, B; every pair 5.0 to 7.1 apart. Bars: pooled RMSE/L <= 0.02 over t <= 3.44 (model first pair below 2.0 at t 3.44). Run to T 6 so the post-window onset is recorded; no claim beyond 3.44.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.0, 2.0], "vel": [0.0, 0.1]},
+      {"species": "B", "pos": [7.0, 2.0], "vel": [0.0, 0.0]},
+      {"species": "C", "pos": [2.0, 7.0], "vel": [0.1, 0.0]},
+      {"species": "B", "pos": [7.0, 7.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 6.0,
+    "sample_dt": 0.02
+  },
+  "instruments": ["tracker"]
+}

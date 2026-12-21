@@ -1,0 +1,59 @@
+{
+  "request_id": "2026-12-21/r3/lab-c/004",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Clean in-domain 4-body, moving, mixed species A,B,C,B. Square of side 6, every pair in [6, 8.5]. Tests H-nocontact-multibody: if no pair comes within 2.5 the pair-sum law should hold at RMSE/L <= 0.12 (P-0052 clean bound). A clean run above 0.12 falsifies the multi-body pair-sum pre-contact. Tracker dt 0.05.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          8.0
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          8.0
+        ],
+        "vel": [
+          0.0,
+          -0.1
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

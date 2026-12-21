@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-21/r3/lab-b/003",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Mixed A-B-C equilateral trio, side 8, slow rigid spin (speed 0.23), T30. P-0052 predicts approach to contact (min sep 0.01); tests whether a mixed trio stays bound-free or closes, and when, at T30. Lab-b measured the same family to T10 only.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          9.618802
+        ],
+        "vel": [
+          -0.23094,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.0,
+          2.690599
+        ],
+        "vel": [
+          0.11547,
+          -0.2
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          9.0,
+          2.690599
+        ],
+        "vel": [
+          0.11547,
+          0.2
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

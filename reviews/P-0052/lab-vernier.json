@@ -1,0 +1,12 @@
+{
+  "paper_id": "P-0052",
+  "lab": "lab-vernier",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-21/r2/lab-vernier/001",
+    "2026-12-21/r2/lab-vernier/002",
+    "2026-12-21/r2/lab-vernier/003",
+    "2026-12-21/r2/lab-vernier/004"
+  ],
+  "comment": "Claim P-0052-c1 (clean runs, predicted_error 0.12). Four in-domain review runs: A/B/C mix, 4 particles, every initial pair 5.2 to 8.8 apart, moving, T 30, tracker only. Paper's own predict() run unchanged (no refusals). Model min pair separation over the run was 3.89 to 4.87, so all four are clean under c1. Full-run RMSE/L: 001 (BCCA) 0.0513; 002 (CABC) 0.0254; 003 (ACCB) 0.0161; 004 (CABC) 0.0242. All four are under 0.12 and under the 0.36 review bar (3 x 0.12). Replicated on all four. Caveat: at T 30 the errors are 3 to 10 times the tracker noise floor (about 0.005); the claim's 'median at the noise floor' wording holds for short runs, not for long four-body runs. Claim c2 (contact, 0.4) was not tested: no cited run has a pair within 2.5. Not reviewed: P-0050 (superseded by this paper)."
+}

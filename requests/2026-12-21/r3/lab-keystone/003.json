@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-21/r3/lab-keystone/003",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Out-of-sample clean check of P-0052 c1, N=2, repulsive B-C pair at initial separation 6.0 with counter-moving velocities (0.3). P-0052 predicts min pair sep 5.18 over T 9 (no contact). Clean status decided after the run. Pre-registered in analysis/prereg_c1_r3_2026-12-21.json.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          8.0
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 9.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

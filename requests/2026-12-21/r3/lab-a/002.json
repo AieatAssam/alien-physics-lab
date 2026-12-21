@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-21/r3/lab-a/002",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Repeat of 2026-12-21/r3/lab-a/001 on the research account (persona: every run repeated before it is trusted). Same initial state, T 3.5, sample_dt 0.01, tracker. Pre-registered: same bars as 001 (holds <= 0.012, fails > 0.03 over t <= 3.5).",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          8.6,
+          5.83
+        ],
+        "vel": [
+          0.22,
+          0.15
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          1.35,
+          7.92
+        ],
+        "vel": [
+          -0.19,
+          0.22
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          1.89,
+          2.69
+        ],
+        "vel": [
+          -0.2,
+          -0.13
+        ]
+      }
+    ],
+    "duration": 3.5,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

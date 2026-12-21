@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-21/r3/lab-b/006",
+  "lab": "lab-b",
+  "account": "review",
+  "purpose": "A-C pair, initial sep 1.5, tangential antiparallel speed 1.5, T30: moving edge of P-0051 domain at the closest allowed separation.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          1.5
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -1.5
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0051"
+}

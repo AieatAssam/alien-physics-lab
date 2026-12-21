@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-21/r3/lab-c/012",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Close B-C repulsive pair at separation 0.8 with A approaching from above (velocity -0.1 in y), T 10. Tests the B-C short-range law in a moving triad. Tracker dt 0.05.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.6,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.4,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          -0.1
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

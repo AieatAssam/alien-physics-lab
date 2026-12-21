@@ -1,0 +1,81 @@
+{
+  "request_id": "2026-12-21/r3/lab-c/011",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Hexagon of 6 particles, radius 2.5 about (5,5), species A,B,C,A,B,C, tangential 0.15, T 20. Mid-size crowd at exam-typical duration. Tracker dt 0.05.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          7.5,
+          5.0
+        ],
+        "vel": [
+          -0.0,
+          0.15
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.25,
+          7.165064
+        ],
+        "vel": [
+          -0.129904,
+          0.075
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.75,
+          7.165064
+        ],
+        "vel": [
+          -0.129904,
+          -0.075
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          2.5,
+          5.0
+        ],
+        "vel": [
+          -0.0,
+          -0.15
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.75,
+          2.834936
+        ],
+        "vel": [
+          0.129904,
+          -0.075
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.25,
+          2.834936
+        ],
+        "vel": [
+          0.129904,
+          0.075
+        ]
+      }
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

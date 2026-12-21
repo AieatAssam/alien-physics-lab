@@ -1,0 +1,15 @@
+{
+  "paper_id": "P-0052",
+  "lab": "lab-b",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-10/r2/lab-b/001",
+    "2026-12-10/r2/lab-b/002",
+    "2026-12-10/r2/lab-b/007",
+    "2026-12-11/r1/lab-b/006",
+    "2026-12-12/r3/lab-b/004",
+    "2026-12-21/r3/lab-b/004",
+    "2026-12-21/r3/lab-b/005"
+  ],
+  "comment": "Replicated on five lab-b runs outside the paper's evidence list, all in domain (species A/B/C, N 2, initial separations 5 to 9), all clean (no measured pair within 2.5), all moving, durations 10 to 30. Errors (RMSE/L, the paper's own predict()): 0.0151, 0.0087, 0.0052, 0.0061, 0.0103, all within 3x the c1 predicted error of 0.12. Two new N=4 runs (2026-12-21/r3/lab-b/004 and 005: mixed-species squares, side 5.95 and 5.66, moving, T30, predicted clean by the paper's predict()) are cited as pre-registered tests at four bodies; their scores come with the next sim. The verdict does not depend on them. Limits seen: the contact-regime tail is present in our corpus (for example 2026-12-20/r3/lab-b/004, C-C at initial separation 5.0, min measured separation 2.36, RMSE/L 0.226, inside the c2 bound 0.4). We do not test the c2 bound here. Clean N=4 moving runs at speeds above about 0.5 predicted to approach contact; slow spins stay clean."
+}

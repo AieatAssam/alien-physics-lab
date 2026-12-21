@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-21/r3/lab-b/001",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "C-C radial fall from rest, sep 5.0, T3: tests the C-C attraction magnitude at r 5 to 2.9 without orbit or tangential speed. Pre-registered in lab-b notebook section 8: RMSE/L over T3 <= 0.01 holds; >= 0.03 wrong; between is marginal.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          2.5,
+          5.0
+        ],
+        "vel": [
+          0,
+          0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.5,
+          5.0
+        ],
+        "vel": [
+          0,
+          0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

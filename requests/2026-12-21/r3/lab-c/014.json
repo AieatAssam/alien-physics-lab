@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-21/r3/lab-c/014",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Noise-floor replicate of round-1 run 009 (B-C repulsive pair at rest, separation 0.73, T 3, dt 0.01). Identical input; its RMSE/L against the model gives a second estimate of the tracker floor (earlier identical-input runs: 0.007 to 0.010). Tracker dt 0.01.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.635,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.365,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

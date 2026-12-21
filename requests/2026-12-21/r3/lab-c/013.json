@@ -1,0 +1,103 @@
+{
+  "request_id": "2026-12-21/r3/lab-c/013",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Ring of 8 particles, radius 2.5 about (5,5), species C,B,A,C,B,A,C,B, tangential 0.1, T 10. Species permutation of the T 30 crowd run; checks whether the crowd error depends on species order. Tracker dt 0.05.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          7.5,
+          5.0
+        ],
+        "vel": [
+          -0.0,
+          0.1
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.767767,
+          6.767767
+        ],
+        "vel": [
+          -0.070711,
+          0.070711
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          7.5
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.232233,
+          6.767767
+        ],
+        "vel": [
+          -0.070711,
+          -0.070711
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.5,
+          5.0
+        ],
+        "vel": [
+          -0.0,
+          -0.1
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.232233,
+          3.232233
+        ],
+        "vel": [
+          0.070711,
+          -0.070711
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          2.5
+        ],
+        "vel": [
+          0.1,
+          -0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.767767,
+          3.232233
+        ],
+        "vel": [
+          0.070711,
+          0.070711
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

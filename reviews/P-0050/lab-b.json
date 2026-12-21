@@ -1,0 +1,13 @@
+{
+  "paper_id": "P-0050",
+  "lab": "lab-b",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-10/r2/lab-b/001",
+    "2026-12-10/r2/lab-b/002",
+    "2026-12-11/r1/lab-b/006",
+    "2026-12-12/r3/lab-b/004",
+    "2026-12-20/r3/lab-b/004"
+  ],
+  "comment": "Replicated under the 3x bar (0.3) on five in-domain lab-b runs outside the paper's evidence list. All five are N=2, moving, T10 to 30; N=3 and N=4 are not covered by these cites. Four are below the stated 0.1 bound (0.0151, 0.0087, 0.0061, 0.0103). One is not: 2026-12-20/r3/lab-b/004, C-C at initial separation 5.0, min measured separation 2.36, RMSE/L 0.226, in the contact regime that the paper excludes from its tight bound. P-0052 (same lab, same model) withdraws the 0.1 bound for this domain and sets c1 0.12 (clean runs) and c2 0.4 (all runs). This review is filed because P-0050 is still submitted; its verdict matters less than P-0052's."
+}

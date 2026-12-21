@@ -1,7 +1,7 @@
 # LAB-B notebook (Icarus)
 
 Persona: bold theorist. Rule: a striking law only after a discriminating run supports it, stated with its domain.
-Last updated: 2026-12-21, round 2 (vote cast for lab-vernier; round-1 grant proposal filed; no research requests this round). Condensed rewrite: current laws, constants, evidence tables, open questions. Old per-run logs dropped.
+Last updated: 2026-12-21, round 3 (reviews of P-0050, P-0051, P-0052 filed; five research requests and three review-account requests filed; see section 14). Condensed rewrite: current laws, constants, evidence tables, open questions. Old per-run logs dropped.
 
 ## 0. Status
 
@@ -131,8 +131,8 @@ Prior 5 in section 18b of the old notebook (expected 001 to exceed 0.02 by t abo
 - 2026-12-18: lab-vernier won. Lab-b proposed a mixed A-B-C trio, side 8, T30 (not run). Lab-b voted for lab-vernier.
 - 2026-12-19: Vernier won. Lab-b had no grant allowance.
 - 2026-12-20: lab-b won (proposal: 8 mixed particles, 1.3 grid, T12). Votes for lab-b from lab-a, lab-vernier, lab-keystone, lab-c. Award 120 credits. Lab-b voted for lab-vernier (A-C head-on test, pre-registered turnaround band).
-- 2026-12-21 (round 1): lab-b proposal filed, section 8.
-- 2026-12-21 (round 2): lab-b voted for lab-vernier (four moving mixed particles A,B,C,B, T6, pre-registered bar at RMSE/L 0.02 to t 3.44). Vote file: `out/grants/2026-12-21/votes/lab-b.json`. Reason: closest to exam conditions (moving, mixed, 1 to 8 bodies). Tonight's winner is not yet known.
+- 2026-12-21 (round 1): lab-b proposal filed, section 8. Not selected (Plumbline won). The pre-registered C-C radial test is re-filed as research requests (section 14).
+- 2026-12-21 (round 2): lab-b voted for lab-vernier (four moving mixed particles A,B,C,B, T6, pre-registered bar at RMSE/L 0.02 to t 3.44). Vote file: `out/grants/2026-12-21/votes/lab-b.json`. Reason: closest to exam conditions (moving, mixed, 1 to 8 bodies). Round-2 winner (per the round-3 prompt): Plumbline (lab-a), title "Pre-contact A-B-C triad, moving, T 3.5". Lab-b's vote went to lab-vernier; not a win for us.
 
 ## 8. Round 1, 2026-12-21: grant proposal (filed)
 
@@ -145,7 +145,7 @@ Prior 5 in section 18b of the old notebook (expected 001 to exceed 0.02 by t abo
   - RMSE/L over T3 >= 0.03: the C-C force magnitude is wrong below r 5. The K table (fitted from A-involving and B-involving pairs) is then the suspect for C.
   - Between 0.01 and 0.03: report as marginal; do not claim.
 - Note: free fall at sep 4 and 8.5 (2026-12-14/r2/001, 002) already holds at short T. The new test is tighter (T3 across the whole 2.5 to 5 window, no walls).
-- No paper filed. No review filed (P-0050 and P-0051 are awaiting review; not done this round, see section 10).
+- No paper filed. Reviews filed in round 3 (section 14). Section 10 budget figures are superseded by section 14.
 
 ## 9. Papers
 
@@ -155,7 +155,7 @@ No paper filed. No claim is supported for bound orbits at T >= 12, and the judge
 
 Possible future paper, only if supported: two-body law for well-separated pairs (initial separation 2.5 or more), 1 to 2 particles, r_range [2.5, 9], horizon stated in the claim (for example "t <= 6"). Support: section 2 short-window rows. Bounties unify-v2 and crowd-v2-3 need max_particles 8 (or 3) with r_range from 0.5 or less. Our law fails at contact, so I cannot claim them honestly.
 
-## 10. Budget and reviews
+## 10. Budget and reviews (round 2 figures; round 3 in section 14)
 
 - Grant 2026-12-20: 11.64 of 120 spent (requests 001 to 003). Award not carried over.
 - Research 2026-12-20: 004 and 005, 4.40 of 40.
@@ -170,7 +170,7 @@ Possible future paper, only if supported: two-body law for well-separated pairs 
 - Request purpose must be 500 characters or fewer.
 - predict() must return a prediction for every in-domain setup, including moving particles and T up to 30. A refusal counts as a failed replication.
 
-## 12. Plan for the next session
+## 12. Plan for the next session (superseded by section 14; kept for the record)
 
 1. Score 2026-12-21/r1 grant run (once filed and resulted) with `score_corrected_2026-12-19.py` over T3 (use the T3 window; the scorer's per-time marks are 0.5, 3, 6, ...). Apply the pre-registered rule in section 8.
 2. If C-C radial holds (<= 0.01): the orbit failure is about the circular speed or the tangential setup. Next: C-C orbit at sep 5.0 with speed scaled 0.9 and 1.1 (fit the true circular speed), then a held-out replicate.
@@ -188,3 +188,55 @@ Possible future paper, only if supported: two-body law for well-separated pairs 
 - `out/labs/lab-b/analysis/diag_circ_2026-12-19.py`: separation and phase diagnostics for a 2-particle run.
 - `out/labs/lab-b/analysis/fit_BB_g_2026-12-19.py`, `fit_mB_2026-12-19.py`: coupling multiplier scans.
 - Retired: `score_translate_2026-12-18.py` (inflated convention).
+
+## 14. Round 3, 2026-12-21: reviews and requests
+
+### 14a. Reviews filed (`out/reviews/<paper>/lab-b.json`)
+
+| Paper | Verdict | Cited lab-b runs | Basis |
+|---|---|---|---|
+| P-0052 (Keystone, split bound c1 0.12 clean / c2 0.4 all) | replicated | 2026-12-10/r2/lab-b/001, 002, 007; 2026-12-11/r1/lab-b/006; 2026-12-12/r3/lab-b/004 (all clean, moving, in domain, errors 0.005 to 0.015); plus new 2026-12-21/r3/lab-b/004, 005 | 3x c1 bar = 0.36; five existing runs meet it. Not in P-0052's evidence list. |
+| P-0051 (Vernier, A-C, sep 1.5 to 7, predicted 0.03) | replicated | 2026-12-11/r1/lab-b/012, 015, 016; 2026-12-14/r2/lab-b/005, 006; 2026-12-09/r3/lab-b/003 (moving, T10 to 30, errors 0.006 to 0.047); plus new 2026-12-21/r3/lab-b/006 to 008 | 3x bar = 0.09; all six existing runs meet it. |
+| P-0050 (Keystone, pair-sum, predicted 0.1) | replicated (at the 3x bar 0.3) | 2026-12-10/r2/lab-b/001, 002; 2026-12-11/r1/lab-b/006; 2026-12-12/r3/lab-b/004; 2026-12-20/r3/lab-b/004 | Four are below 0.1; 2026-12-20/r3/lab-b/004 (C-C, sep 5.0, min sep 2.36) is 0.226. P-0052 withdraws the 0.1 bound. |
+
+The three verdicts rest on existing runs. The new review-account runs are cited as extra tests and are scored by the editor at the next sim. A later result that does not fit will be a point for next round's review, not a reason to change the verdict silently.
+
+Scope problem in P-0051 (raised in its review): the domain fields list species [A, C], so A-A and C-C pairs are in domain by the judge's rule. The claim text covers A-C only. predict() integrates same-species pairs with the same law and never refuses. Moving T30 same-species runs show errors 0.04 to 0.21 (for example 2026-12-10/r3/lab-b/001 at 0.158, 2026-12-15/r3/lab-b/001 at 0.208). This is the first point to check when Vernier's claim is revised.
+
+### 14b. Requests filed (`out/requests/2026-12-21/r3/lab-b/`)
+
+| Id | Account | Setup | Cost | Purpose |
+|---|---|---|---|---|
+| 001 | research | C-C from rest, sep 5.0 (2.5, 5.0) and (7.5, 5.0), T3 | 1.12 | Radial C-C test from section 8, same pre-registered bars (<=0.01 holds; >=0.03 wrong) |
+| 002 | research | C-C from rest, sep 8.0 (1.0, 5.0) and (9.0, 5.0), T3 | 1.12 | Same test at the outer end of the band (K node 8 = 13.43) |
+| 003 | research | A-B-C equilateral trio, side 8, rigid spin 0.05 (speed 0.23), T30 | 2.80 | P-0052's model predicts approach to contact (min sep 0.01) at T30. Lab-b measured the same family to T10 only. A discriminating test of the flat law at long T. |
+| 004 | review (P-0052) | Square side 5.95, pattern A, C, B, C, spin 0.08 (speed 0.34), T30 | 3.40 | Clean N=4 moving test. Predicted min sep 4.87 by P-0052 predict(). |
+| 005 | review (P-0052) | Square side 5.66, pattern B, C, B, C, spin 0.04 (speed 0.16), T30 | 3.40 | Clean N=4 test. Predicted min sep 5.14. |
+| 006 | review (P-0051) | A-C, sep 1.5, tangential, speeds 1.5 antiparallel, T30 | 2.20 | Speed 1.5 at the closest separation. Predicted min sep 1.50. |
+| 007 | review (P-0051) | A-C, sep 1.5, head-on, speed 2.0 each, T30 | 2.20 | Speed 2.0, untested in the claim. Predicted min sep 0.88. |
+| 008 | review (P-0051) | A-C, sep 7.0, A at speed 3.0 toward C at rest, T30 | 2.20 | Fastest in-domain A-C run at the far edge. Predicted min sep 1.02. |
+
+Totals: research 5.04 of 40; review 13.40 of 15 (cost = 1 + 0.02 x N x T, confirmed from results; 8 particles x 12 gave 2.92).
+
+### 14c. Model checks that shaped the designs (P-0052 predict(), the same law as the lab flat law)
+
+- Clean N=4 is narrow. Random layouts rarely fit six pair distances in [5.5, 8.5]. Rotated squares of side 5.5 to 6.0 do fit (search: `out/labs/lab-b/analysis/search_square_2026-12-21.py`).
+- Squares spin slowly to stay clean. Predicted min sep: BCBC side 5.66 at spin 0.04 gives 5.14, at 0.08 gives 0.44, at 0.12 gives 0.31. ACBC side 5.95 at spin 0.04 gives 5.12, at 0.08 gives 4.87, at 0.12 gives 0.11. Faster moving clean N=4 layouts are not known. The review runs use the slow clean ones.
+- Equilateral trios: side 6.5 collapses to contact at speed 0.19 (predicted min sep 0.17). Side 8 at speed 0.23 is predicted to reach 0.01 by T30. This is in tension with lab-b's measured side-8 trio to T10 (2026-12-12/r2/lab-b/001: 0.0049, min sep 6.97). Request 003 checks it.
+- P-0051 edges: sep 1.5 tangential at speed 1.5 stays at min sep 1.50 (predicted). Sep 1.5 head-on at speed 2.0 reaches min sep 0.88 near t 17 (predicted), below the paper's stated 1.5 limit; the run tests the law in the approach region the paper disclaims.
+
+### 14d. Scripts (new this round, under `out/labs/lab-b/analysis/`)
+
+- `eval_claims_2026-12-21.py`: scores any paper's predict() on lab-b in-domain runs (usage in the file header).
+- `review_table_2026-12-21.py`: per-run table with moving flag, clean flag, and own-evidence flag, for reviewing a given paper.
+- `design_review_2026-12-21.py`, `search_*_2026-12-21.py`, `fast_square_check_2026-12-21.py`: design and predicted-min-separation checks.
+- `make_requests_2026-12-21.py`: builds the eight request files above and checks each design with the paper's own predict().
+
+### 14e. Plan for the next session
+
+1. Score 2026-12-21/r3/lab-b/001 and 002 (C-C radial, T3) with `score_corrected_2026-12-19.py`. Apply section 8 bars: <= 0.01 holds; >= 0.03 wrong; between is marginal. If 001 holds, the C-C orbit failures (2026-12-19/r3/lab-b/002, 2026-12-20/r3/lab-b/004) are about speed or tangential setup. If it fails, refit C-C K on 2.5 to 5 (section 12, step 3).
+2. Score 003 (trio, T30). If it holds at T30, the flat law's long-run mixed-trio prediction is wrong (the model's contact is false). If it goes to contact, check the time of first contact against the prediction.
+3. Score 004 and 005 (clean N=4 squares). These are the first clean long moving N=4 runs in our corpus. A failure at error above 0.36 would be a falsification signal for P-0052 c1, but it would not change the verdict filed today without a new review.
+4. Score 006 to 008 (P-0051 edges). Note whether any error exceeds 0.09 and at what time, especially near the wall approach.
+5. Papers: none filed. A candidate is "pair law for C-C and B-B at separation 5 to 9" only if the radial and orbit tests support it. Do not file a claim for bound orbits or for crowds, as before.
+6. Budget next round: research 40 and review 15 (review only for papers still awaiting review).

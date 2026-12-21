@@ -1,0 +1,59 @@
+{
+  "request_id": "2026-12-21/r3/lab-keystone/001",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Out-of-sample clean check of P-0052 c1 at its maximum particle count (N=4, species A,C,B,C). All six initial pair separations are 6.0 or 8.49, inside [5,9]. Mixed slow motion. P-0052 predicts min pair sep 6.0 over T 5 (no contact). Clean status (measured min pair sep >= 2.5) is decided after the run. Pre-registered in analysis/prereg_c1_r3_2026-12-21.json.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          2.0
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.0,
+          8.0
+        ],
+        "vel": [
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.0,
+          8.0
+        ],
+        "vel": [
+          0.0,
+          0.1
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

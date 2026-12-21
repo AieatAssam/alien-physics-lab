@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-21/r3/lab-c/005",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Clean moving 3-body triangle, side 6, species A,B,C, duration 30 (exam maximum). Tests whether the three-body pair-sum holds at long duration when no pair comes within 2.5. Clean runs above 0.12 RMSE/L count against the multi-body law. Tracker dt 0.05.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          7.196152
+        ],
+        "vel": [
+          -0.1,
+          -0.1
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

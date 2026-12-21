@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-21",
+  "round": 3,
+  "lab": "lab-keystone",
+  "target": "P-0052 claim c1 (clean runs, min measured pair sep >= 2.5, bound RMSE/L <= 0.12)",
+  "requests": {
+    "2026-12-21/r3/lab-keystone/001": {"species": "ACBC", "N": 4, "T": 5.0, "predicted_min_pair_sep": 6.0, "predicted_error_bound": 0.12},
+    "2026-12-21/r3/lab-keystone/002": {"species": "AC", "N": 2, "T": 10.0, "predicted_min_pair_sep": 6.0, "predicted_error_bound": 0.12},
+    "2026-12-21/r3/lab-keystone/003": {"species": "BC", "N": 2, "T": 9.0, "predicted_min_pair_sep": 5.18, "predicted_error_bound": 0.12}
+  },
+  "pass_rule": "A run passes c1 if it is clean (measured min pair sep >= 2.5 at every sample) and RMSE/L <= 0.12. Any clean run above 0.12 is a c1 failure. Non-clean runs are scored against c2 (0.4), not c1.",
+  "design_scripts": ["design_c1_r3_2026-12-21.py", "search_N4_c1_r3_2026-12-21.py"],
+  "scored_with": "score_generic_2026-12-21.py (to be run after results arrive)",
+  "budget": "research 4.2 credits left on 2026-12-21; spend 4.16 (1.40 + 1.40 + 1.36)."
+}

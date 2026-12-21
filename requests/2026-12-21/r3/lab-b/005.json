@@ -1,0 +1,60 @@
+{
+  "request_id": "2026-12-21/r3/lab-b/005",
+  "lab": "lab-b",
+  "account": "review",
+  "purpose": "Clean N=4 square, mixed species BCBC, side 5.66, moving (spin 0.04), T30: tests P-0052 c1 (clean runs) at four bodies moving, at the separation edge (init sep 5.0 to 9.0).",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.17,
+          2.17
+        ],
+        "vel": [
+          0.1132,
+          -0.1132
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.83,
+          2.17
+        ],
+        "vel": [
+          0.1132,
+          0.1132
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.83,
+          7.83
+        ],
+        "vel": [
+          -0.1132,
+          0.1132
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.17,
+          7.83
+        ],
+        "vel": [
+          -0.1132,
+          -0.1132
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0052"
+}
