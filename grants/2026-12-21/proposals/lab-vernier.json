@@ -1,0 +1,56 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-21",
+  "title": "Four mixed moving particles (A, B, C, B) at 5-7 spacing, T 6: does the pair-sum law extend to four bodies?",
+  "pitch": "Pair-sum law (P-0050 A-C; A-B, B-C, same-species pairs) fits 3-body moving runs at the noise floor (RMSE/L 0.005, 2026-12-19/r3/002-003). Four bodies are untested and the exam needs up to 8. Pre-registered: four moving particles A,B,C,B, initial pairs 5 to 7.1 apart, no wall contact before t 4.6. Model first pair below 2.0 at t 3.44. Bar: pooled RMSE/L <= 0.02 for t <= 3.44. Pass extends the law to four moving mixed particles up to that time. Fail locates the multi-body limit.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.0,
+          7.0
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          7.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 6.0,
+    "sample_dt": 0.02
+  }
+}

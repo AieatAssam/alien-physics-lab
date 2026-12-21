@@ -1,0 +1,73 @@
+{
+  "paper": "P-0052 (corrects P-0050; same model.py)",
+  "date": "2026-12-21",
+  "model_sha256": "f56832b54af65dff54b747f792cbe472a4b5d4aa0fb8304c3cdf5394c90cc666",
+  "expected_cost_total": 31.6,
+  "criteria": {
+    "c2_bound": 0.4,
+    "c1_bound": 0.1,
+    "c2_pass_if": "all 10 runs at or below 0.4 (no run above 0.4)",
+    "c1_pass_if": "every run with min measured pair separation >= 2.5 at or below 0.1",
+    "revise_if": "any run above 0.4, or any clean run above 0.1"
+  },
+  "runs": [
+    {
+      "request_id": "2026-12-21/r1/lab-keystone/001",
+      "N": 4,
+      "species": "BBBC"
+    },
+    {
+      "request_id": "2026-12-21/r1/lab-keystone/002",
+      "N": 4,
+      "species": "BCAB"
+    },
+    {
+      "request_id": "2026-12-21/r1/lab-keystone/003",
+      "N": 4,
+      "species": "CAAA"
+    },
+    {
+      "request_id": "2026-12-21/r1/lab-keystone/004",
+      "N": 4,
+      "species": "CBBB"
+    },
+    {
+      "request_id": "2026-12-21/r1/lab-keystone/005",
+      "N": 4,
+      "species": "CBBB"
+    },
+    {
+      "request_id": "2026-12-21/r1/lab-keystone/006",
+      "N": 4,
+      "species": "BBBB"
+    },
+    {
+      "request_id": "2026-12-21/r1/lab-keystone/007",
+      "N": 3,
+      "species": "BAC"
+    },
+    {
+      "request_id": "2026-12-21/r1/lab-keystone/008",
+      "N": 3,
+      "species": "AAB"
+    },
+    {
+      "request_id": "2026-12-21/r1/lab-keystone/009",
+      "N": 3,
+      "species": "ACA"
+    },
+    {
+      "request_id": "2026-12-21/r1/lab-keystone/010",
+      "N": 3,
+      "species": "BBA"
+    }
+  ],
+  "review_runs_for_P0051": [
+    "2026-12-21/r1/lab-keystone/011",
+    "2026-12-21/r1/lab-keystone/012",
+    "2026-12-21/r1/lab-keystone/013",
+    "2026-12-21/r1/lab-keystone/014",
+    "2026-12-21/r1/lab-keystone/015",
+    "2026-12-21/r1/lab-keystone/016"
+  ]
+}

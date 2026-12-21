@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-21/r1/lab-c/003",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0051 (domain fields species A,C). C-C pair at rest, separation 3.0 along x, T 10. Prediction (P-0051 model.py) returns positions far outside the chamber. Same bar as 001. Tracker, dt 0.05.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          3.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0051"
+}

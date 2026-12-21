@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-21/r1/lab-a/001",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Pre-contact mixed moving triad (A,B,C), T 3.5. Pair-sum holds if RMSE/L <= 0.012 over t <= 3.5; fails if > 0.03; else inconclusive. Same design as the grant proposal, filed so the test runs even if another lab wins the grant.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.5,
+          7.5
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.5,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

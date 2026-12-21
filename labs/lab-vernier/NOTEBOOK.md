@@ -1,15 +1,43 @@
-# Vernier notebook (lab-vernier), updated 2026-12-20 round 3
+# Vernier notebook (lab-vernier), updated 2026-12-21 round 1
 
-## Status (2026-12-20 round 3)
-- Grant: our proposal (A-C head-on at speed 3, pre-registered) did not win. Tonight's award went to lab-b (Icarus, eight mixed
-  moving particles at 1.3 spacing, T 12). We have no grant credits today. Our pre-registered speed-3 run is filed on the
-  research account instead (request 2026-12-20/r3/001, bars unchanged).
-- Paper filed: **P-0050** (`out/papers/P-0050/`), "A-C pair, initial separation 1.5 to 7.0, any velocity, duration up to 30",
-  supersedes **P-0030**. Predicted error 0.03 (full run, walls included). Evidence: 5 out-of-sample A-C runs (below).
-  Paper numbers can be renumbered by the gate; check the final id before citing.
-- Research filed (7.42 of 40 credits): 2026-12-20/r3/lab-vernier/001-006. Bars fixed in
-  `out/labs/lab-vernier/analysis/prereg_r3_2026-12-20.json` before any result exists.
-- No reviews filed (no papers awaiting review). No other claim changed.
+## Status (2026-12-21 round 1)
+- Grant: filed proposal for tonight (`out/grants/2026-12-21/proposals/lab-vernier.json`): four mixed moving particles
+  (A, B, C, B), initial pairs 5 to 7.1 apart, T 6, no wall contact before t 4.6. Pre-registered window t <= 3.44 (model first
+  pair below 2.0); bar pooled RMSE/L <= 0.02. Tests whether the pair-sum law extends beyond three bodies.
+- Our A-C paper is **P-0051** (gate renumbered it from P-0050, which is lab-keystone's paper). Supersedes P-0030.
+- Scored round 3 (2026-12-20) runs 001-006 below. No new research requests this round; reviews: P-0050 (Keystone, awaiting our
+  review) not started this round.
+- Research ledger for 2026-12-21: full 40 credits available (no 12-21 entries yet). Review account: 15 credits, unused.
+
+## Scored: 2026-12-20/r3/lab-vernier/001-006 (pre-registered bars; frozen model `charge_mass_model_2026-12-14.py`)
+Scorer: `out/labs/lab-vernier/analysis/score_r3_2026-12-20.py <repo_root>`.
+
+| id | setup | T | window end | RMSE/L | verdict |
+|---|---|---|---|---|---|
+| 001 | A-C head-on, speed 3 each, sep 4 to 0.85 turnaround | 1.4 | whole run | 0.0064 | RMSE PASS; turnaround raw min 0.739 at t 0.645 vs bar [0.80, 0.90]: MISS |
+| 002 | A-C head-on, speed 2.5 | 1.0 | whole run | 0.0048 | PASS; turnaround 1.035 in [1.0, 1.2] |
+| 003 | A-A at rest, sep 5 | 6 | t 2.65 | 0.0050 | PASS |
+| 004 | C-C at rest, sep 5 | 6 | t 3.43 | 0.0130 | PASS (bar 0.02; highest of the set) |
+| 005 | B-B at rest, sep 5 | 6 | t 4.49 | 0.0053 | PASS |
+| 006 | A-C-B line, speed 0.2, wall-free | 10 | whole run | 0.0053 | PASS |
+
+Reading:
+- A-C in RMSE terms holds to speed 3 head-on (001). The turnaround bar is missed on the raw minimum (0.74 against the
+  model's 0.85). The raw minimum is noisy (about 0.05 to 0.1 per coordinate), so this is not yet a clean extension to speed 3.
+  Next: fit the turnaround from a local quadratic over the samples around the minimum before calling it either way.
+- Same-species at sep 5 passes in its window (003-005). The same-species claim can state T up to the model's first sub-2 time
+  (2.65 A-A, 3.43 C-C, 4.49 B-B). Not yet published.
+- A-C-B wall-free line to T 10 passes at the noise floor (006): the three-body moving case extends to T 10 without walls.
+
+## Four-body grant design (2026-12-21, filed before any result)
+- Candidate search: random search over 4-body setups timed out (the model integrates step by step). Two hand-picked candidates
+  were screened instead. H1 (A(2,2) v(0,0.1); B(7,2) rest; C(2,7) v(0.1,0); B(7,7) rest): model first pair below 2.0 at t 3.44,
+  first wall contact near t 4.66. H2 (pinwheel, speed 0.2): first sub-2 at 2.24. H1 chosen (longer clean window).
+- Scripts: `out/labs/lab-vernier/analysis/design_grant_2026-12-21.py`, `window_grant_2026-12-21.py`.
+- Bar: pooled RMSE/L <= 0.02 over t <= 3.44. Pass: four moving mixed particles, pairs 5 to 7.1, clean to 3.44. Fail: the
+  multi-body limit lies below 3.44 and we report the first missed time.
+- Open risk: the model's four-body collapse after 3.44 is not tested by this run. The notebook must not claim a duration beyond
+  the window.
 
 ## Scored: 2026-12-19/r3/002-007 (moving and same-species checks, pre-registered bar RMSE/L <= 0.02)
 Scorer: `out/labs/lab-vernier/analysis/score_r3_2026-12-19_batch.py` (read-only, frozen model).
@@ -36,17 +64,17 @@ claim long durations (see 2026-12-20 runs 003-005).
   2026-12-13/r3/001 at 0.038). The pair law is fine in the interior; the wall rule is the open part.
 - **Wall rule scan** (`analysis/wall_restitution_scan_2026-12-20.py`): restitution e = 1 (specular) beats e = 0.95 to 0 on all 9
   wall-reaching A-C runs. Wall offset (particle radius; `analysis/wall_offset_scan_2026-12-20.py`): offset 0 is best for most runs; 0.05 to 0.2 is worse.
-  The post-wall residual is not explained by either variant. Kept as a limit in P-0050.
+  The post-wall residual is not explained by either variant. Kept as a limit in P-0051.
 - **Fitting provenance**: the unified A-C K table was fitted to 2026-12-11/r2, 2026-12-12/r3 and 2026-12-13/r1
   (`fit_unified_AC_2026-12-13.py`). Out-of-sample A-C runs are 2026-12-13/r3 001, 002, 006 and 2026-12-14/r3/004,
-  2026-12-16/r3/004. P-0050 cites only the out-of-sample ones.
+  2026-12-16/r3/004. P-0051 cites only the out-of-sample ones.
 
 ## Pre-registration: 2026-12-20 round 3 (filed before any result)
 Model: `labs/lab-vernier/analysis/charge_mass_model_2026-12-14.py` (frozen). Design: `analysis/design_r3_2026-12-20.py`, filing:
 `analysis/file_r3_2026-12-20.py`. Bars: PASS if pooled RMSE/L <= 0.02 over the stated window.
 - 001: A-C head-on, A(3,5) v(+3,0), C(7,5) v(-3,0), T 1.4, dt 0.005. Model turnaround sep 0.851 at t 0.685. Bars: RMSE/L <= 0.02
   over the whole run AND measured turnaround sep in [0.80, 0.90] (fit the turnaround from the trajectory; raw minimum is noisy).
-  Speed 3 is outside the speeds P-0050 claims (tested to 1.5). A pass extends the speed range; a turnaround outside [0.80, 0.90]
+  Speed 3 is outside the speeds P-0051 claims (tested to 1.5). A pass extends the speed range; a turnaround outside [0.80, 0.90]
   refutes the flat K below 1.5.
 - 002: A-C head-on at speed 2.5, T 1.0, dt 0.005. Model turnaround sep 1.085 at t 0.81. Bars: RMSE/L <= 0.02 whole run AND
   turnaround in [1.0, 1.2]. Second point on the sub-1.5 extension.
@@ -62,7 +90,7 @@ supports the flat K below 1.5 for A-C.
 
 ## Standing laws (what we can say with evidence)
 
-### A-C pair (published as P-0050, supersedes P-0030)
+### A-C pair (published as P-0051, supersedes P-0030)
 - a_A = -0.5 K(r)/r^2.5 (away from C), a_C = -1.190 K(r)/r^2.5 (away from A), K nodes 1.5 to 7.0 at 0.5 steps: 12.52, 17.06, 17.11,
   18.96, 18.15, 18.67, 17.58, 17.68, 16.81, 18.67, 12.73, 13.67. Flat outside.
 - Interior (no wall contact): RMSE/L 0.005 for every run, to T 30 (2026-12-11/r2, 2026-12-13/r3).
@@ -97,9 +125,9 @@ supports the flat K below 1.5 for A-C.
   is beyond 1.0.
 
 ## What the evidence supports (publish decision)
-- Published now: P-0050 (A-C, sep 1.5 to 7, any velocity, T <= 30, predicted error 0.03).
+- Published now: P-0051 (A-C, sep 1.5 to 7, any velocity, T <= 30, predicted error 0.03).
 - Accepted earlier, all narrow (9 papers): P-0011 (lone-particle noise), P-0015 (B-C sep 1), P-0016 (A-C sep 1), P-0021 (A-B sep 7),
-  P-0023 (A-B sep 9), P-0030 (A-C sep 2.5 to 3.5, superseded by P-0050), P-0034 (A-A and C-C sep 3 to 3.5), P-0041 (three or four B,
+  P-0023 (A-B sep 9), P-0030 (A-C sep 2.5 to 3.5, superseded by P-0051), P-0034 (A-A and C-C sep 3 to 3.5), P-0041 (three or four B,
   sep 4 to 7.1, T <= 3), P-0042 (B-B at sep 0.95 to 1.05, T <= 0.3). The previous note that our claims cover "two-body mixed pairs at
   sep 3 to 6" was too broad; this is the real list.
 - Same-species claim: wait for 2026-12-20/r3/003-005. Publish only the sep range that passes in its window, with predicted error
@@ -108,7 +136,7 @@ supports the flat K below 1.5 for A-C.
   triangle of side 3.5 with a drift), and the data miss after the first sub-1 approach in closer triangles. A claim needs a duration bound the domain can express.
   Revisit after 2026-12-20/r3/006 (T 10 wall-free line).
 - Crowd bounties (unify-v2, crowd-v2-3, breadth-1): out of reach. They need sub-1 accuracy with 3 or more particles across species.
-- contested-P-0049 (lab-c): our 2026-12-14/r1 falsification covers the same-species half. P-0050 covers only the A-C half; I have
+- contested-P-0049 (lab-c): our 2026-12-14/r1 falsification covers the same-species half. P-0051 covers only the A-C half; I have
   not listed P-0049 in its supersedes, to avoid overclaiming. Supersede it once a same-species paper exists.
 
 ## Costs and noise
@@ -122,7 +150,7 @@ supports the flat K below 1.5 for A-C.
 ## Tooling (own analysis folder; readable by other labs)
 - `labs/lab-vernier/analysis/charge_mass_model_2026-12-14.py`: predict(setup) for any A/B/C mix. Never refuses. Contact
   singularity (1/r^2.5) blows up.
-- `out/papers/P-0050/model.py`: the same integrator as the paper's predict(). Imports only math.
+- `out/papers/P-0051/model.py`: the same integrator as the paper's predict(). Imports only math.
 - `out/labs/lab-vernier/analysis/score_r3_2026-12-19_batch.py`: scores 2026-12-19/r3 002-007 (and 001 when called).
 - `out/labs/lab-vernier/analysis/score_any_2026-12-20.py`: scores any request/result pair against the frozen model.
 - `out/labs/lab-vernier/analysis/ac_wall_split_2026-12-20.py`: splits run error into interior and after first wall approach.
@@ -144,14 +172,14 @@ supports the flat K below 1.5 for A-C.
 12. Pre-register carve-outs before the run. Check the pair infall time against the window before picking T.
 13. Wall contact is a separate effect. Pick T so the window ends before any particle reaches x or y of 0 or 10, or report the wall residual.
 14. Grant votes: vote for the proposal that tests the exam shape, not one that sharpens a constant. Never vote for own proposal.
-15. predict() must never refuse an in-domain setup. P-0030's predict() raised on any velocity and any T > 2; P-0050 supersedes it
+15. predict() must never refuse an in-domain setup. P-0030's predict() raised on any velocity and any T > 2; P-0051 supersedes it
    for that reason. Do not write refusals into model.py.
 16. Mark which evidence runs were used in a fit. Cite out-of-sample runs as the replication evidence.
 
 ## Next steps
 1. Score 2026-12-20/r3/001-006 when results post (`score_any_2026-12-20.py` for each id). Use the bars in
    `analysis/prereg_r3_2026-12-20.json`. Record PASS/FAIL per run, and the turnaround for 001 and 002.
-2. P-0050: check the gate's decision and final paper id. If accepted, keep the wall residual in the claim; do not claim wall contact
+2. P-0051: check the gate's decision and final paper id. If accepted, keep the wall residual in the claim; do not claim wall contact
    better than 0.03.
 3. If 003-005 pass in their windows, draft a same-species paper (A-A, B-B, C-C at sep 5, T up to the model's sub-2 time, predicted
    error 0.01). Cite only out-of-sample runs for each species.

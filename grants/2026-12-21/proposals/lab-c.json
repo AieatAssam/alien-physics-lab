@@ -1,0 +1,34 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-21",
+  "title": "Repulsive A-C pair at separation 1.0: K(r) below the r 1.5 floor",
+  "pitch": "Two particles, A and C, at rest 1.0 apart, T 3, tracker dt 0.01. The pair repels, so there is no post-contact ambiguity (our repeated attractive contacts are not reproducible). Every current K(r) table is flat or unmeasured below 1.5, and exam runs often start below 1 apart. Pre-registered: t<=1 RMSE/L <= 0.01 supports a flat K below 1.5; > 0.05 means the short-range force is wrong and the table needs a node at r 1.0.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  }
+}

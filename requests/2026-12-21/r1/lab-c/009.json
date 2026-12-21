@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-21/r1/lab-c/009",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Short-range repulsive B-C pair at rest, separation 0.7, T 3 (closer than 008). Same bar as 008. Tracker, dt 0.01.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.65,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.35,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

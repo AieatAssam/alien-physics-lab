@@ -1,0 +1,45 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-21",
+  "title": "Pre-contact A-B-C triad, moving, T 3.5: does the pair-sum law hold before any encounter?",
+  "pitch": "Our pair-sum law (K table, p2.5) fails for mixed triads at T 30 (2026-12-16 r2 001/002), but every such run reaches pair contact early, so the failure may be an encounter effect or a missing three-body term. This run has three moving, mixed-species particles (A, B, C) at separations 5.0 to 5.6 that stay above separation 2 until t about 4.1. Pre-registered: pair-sum holds if RMSE/L <= 0.012 over t <= 3.5; fails if > 0.03; otherwise inconclusive. A hold means the triad failure is encounter-driven; a failure before contact points to a three-body term.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.5,
+          7.5
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.5,
+    "sample_dt": 0.01
+  }
+}

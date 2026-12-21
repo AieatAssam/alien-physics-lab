@@ -1,0 +1,59 @@
+{
+  "request_id": "2026-12-21/r1/lab-keystone/006",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "P-0052 out-of-sample check (pre-registered 2026-12-21, prereg_P0052_2026-12-21.json): random mixed-species N=4, all pairs 5-9 apart, speeds <= 0.2 per component, T 30. Scored against P-0052 c2 (bound 0.4) and c1 on clean runs (min sep >= 2.5).",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.8966,
+          3.0184
+        ],
+        "vel": [
+          0.0558,
+          -0.1845
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.3136,
+          1.0129
+        ],
+        "vel": [
+          0.0806,
+          0.1137
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.5474,
+          5.8603
+        ],
+        "vel": [
+          -0.0052,
+          0.1785
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.7455,
+          8.0535
+        ],
+        "vel": [
+          0.1562,
+          -0.0401
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

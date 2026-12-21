@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-21/r1/lab-c/008",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Short-range repulsive B-C pair at rest, separation 1.0 (below the r 1.5 floor of the current tables), T 3. Pre-registered: t<=1 RMSE/L <= 0.01 means the pair-sum K(r) extends to r 1.0 for B-C; above 0.05 means it does not. Tracker, dt 0.01.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

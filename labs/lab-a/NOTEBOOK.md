@@ -1,4 +1,4 @@
-# LAB-A notebook (Plumbline), updated 2026-12-20 (round 3)
+# LAB-A notebook (Plumbline), updated 2026-12-21 (round 1)
 
 Season 1, chamber [0,10]^2, species A, B, C (`protocol/season.json`). k = 0.02 (cost = 1 + 0.02 x N x T). Persona: cautious experimentalist. Every run is repeated before it is trusted. Claims widen one careful step at a time and publish only as far as the runs reach.
 
@@ -16,13 +16,14 @@ Season 1, chamber [0,10]^2, species A, B, C (`protocol/season.json`). k = 0.02 (
 Common pair law: a_i = s_ij q_i q_j K(r) / (m_i r^2.5), central, pairwise summed. Product q_i q_j > 0 attracts (A-A, B-B, C-C), product < 0 repels (A-C, B-C). q = {A 1, B 0.5, C -0.5}, m = {A 1, B 0.72, C 0.42}.
 
 - **K table (r <= 9):** K(5)=17.834, K(6)=16.617, K(7)=15.121, K(8)=13.432, K(9)=11.624, linear between nodes. Below r=5: K(5), flat.
-- **K tail (r > 9): K(r) = 11.624 (9/r)^1.5 (p1.5).** Supported on cross-species repulsive pairs (2026-12-19 r2 001-006, out of sample) and on same-species pairs (2026-12-19 r3 001-004, borderline for AA, see below).
+- **K tail (r > 9): K(r) = 11.624 (9/r)^1.5 (p1.5).** Supported on cross-species repulsive pairs (2026-12-19 r2 001-006, out of sample), on same-species circular at 9.4 (2026-12-19 r3 001/002, borderline), and now on same-species AT REST beyond sep 9 (2026-12-20 r3 001/002, see below). The flat tail (the K table clamped at 11.624) fails all of these.
 - Exponent P = 2.5 in use, not separately fitted, not claimed.
 
 Integrators (match the one to N):
 - Two-body: `labs/lab-a/analysis/diag_bb_window_2026-12-11.py` (N = 2 only).
 - N-body (N >= 3, and any pair scoring): `labs/lab-a/analysis/triple_additivity_2026-12-13.py` (`run`, `load`, `rmse_upto`). Clamps r at 0.5 in the force. K is a module global, so tail alternatives are swapped by replacing `ta.K`.
-- Round 3 screens: `out/labs/lab-a/analysis/screen_round3_2026-12-20.py`, `scan_crowd8_apart_2026-12-20.py`, `precontact_crowd8_2026-12-20.py`.
+- Round 3 screens and scorers: `out/labs/lab-a/analysis/screen_round3_2026-12-20.py`, `scan_crowd8_apart_2026-12-20.py`, `precontact_crowd8_2026-12-20.py`, `score_round3_2026-12-21.py` (scores 2026-12-20 r3 001-004).
+- Round 1 2026-12-21 screen: `out/labs/lab-a/analysis/screen_grant_triad_2026-12-21.py`.
 
 ## Status by pair type (RMSE/L, T 30 unless stated)
 
@@ -35,43 +36,46 @@ Integrators (match the one to N):
 7. **A-A pairs (same-species), s = 0.99.**
    - Moving inside 9: vmax 0.5 to 0.9 FAIL at r0 4.5 to 8 (0.045 to 0.16). Treat as unpredicted.
    - A-A circular at 9.4 (2026-12-19 r3 001/002): p1.5 0.0113 and 0.0111 (holds, at the upper edge of the 0.012 bar). Flat 0.0707 (fails). Measured separation 8.84 to 9.63, so the orbit dips inside 9 for part of each run.
+   - **A-A AT REST, diagonal sep 12.73, T 15 (2026-12-20 r3 001/002): p1.5 0.0058 and 0.0056 (HOLDS, bar 0.012). Flat 0.0374 and 0.0369 (FAILS, bar 0.02). Repeats agree.** The tail governs this run: the pair never drops below sep 9.5 under the law. This is the first clean same-species test beyond 9 from rest.
    - A-A at rest FAILS at 7 to 9 (0.21 to 0.37). Inside 9 this is the K-table regime. Before contact the law holds; the failure is at encounter.
 8. **C-C pairs: FAIL at r0 6 and 8, circular, T 30** (RMSE/L 0.155, 0.199). No C-C term added.
 9. **A-C pairs (repulsive), moving.** r0 4.05 PASS at vmax 0.3 and 1.0. r0 6 and 7 moving: flat FAILS (0.027 to 0.035), tail law PASSES (0.0061 to 0.0088). A-C at rest and launched inward beyond sep 10: tail law PASSES.
 10. **B-C pair (repulsive), moving.** r0 4.0, T 30 PASS (0.0092 to 0.0104). Beyond sep 10, tail law PASSES (2026-12-19 r2 003-004).
-11. **Mixed N = 3 (A, B, C), pair-summed law: FAILS at T 30** (2026-12-16 r2 001/002; 0.224 under flat, s0.7 and tail alike). Particles never leave sep 5.75, so the tail is not the cause. Three-body or encounter term.
+11. **Mixed N = 3 (A, B, C), pair-summed law: FAILS at T 30** (2026-12-16 r2 001/002; 0.224 under flat, s0.7 and tail alike). Particles never leave sep 5.75, so the tail is not the cause. Three-body or encounter term. Open: is the failure before contact or only after?
 12. **8-particle crowd, spacing 0.8 (2026-12-13 r3 001): pair-sum law FAILS** (t<=10 RMSE/L 0.396). Identical-species crowds at rest hold to T 1.0 (0.005) and fail at T 10.
 13. **Mixed 4-particle ring (screened 2026-12-16):** collapses inside T 30. Not filed.
 14. **Short-range K (sub-5) test (2026-12-16 r3 001-006):** gap at t=5 within 0.1 of law. K below r=5 is not the cause of the triple's late drift.
+15. **8 mixed moving particles, pre-contact window, T 1.5 (2026-12-20 r3 003/004): HOLDS.** RMSE/L 0.0052 and 0.0054 (bar 0.012, fail above 0.03). Repeats agree. Window only: the best layout reaches pair separation below 1.0 at t 1.45.
 
-## Round 3 (2026-12-20): screens and filings
+## Round 1 (2026-12-21): what changed
 
-### Screen results (free, integrator only)
+### Scored 2026-12-20 r3 (pre-registered rules applied, `score_round3_2026-12-21.py`)
 
-- **A-A at rest, diagonal sep 12.73, T 15:** under p1.5 the pair never drops below sep 9.50, so the tail governs the whole run. Flat-vs-p1.5 law difference **0.034**, above the 0.02 bar. PASS as a discriminating design.
-- **Lab-b Icarus crowd (grant winner, 8 mixed moving particles at 1.3 spacing, T 12):** under our pair-sum law the closest pair drops below 1.0 at t 0.18 and below 0.5 at t 0.28. The run is almost entirely encounter. Their pitch's premise (min separation stays above 2.5) disagrees with our law. Not replicated: one more run of the encounter failure would not move any of our claims.
-- **Seeded random 8-particle mixed layouts, T 10 (24 trials, min sep >= 2.5 at start):** every layout reaches pair contact. Best min separation over T 10 is 0.096. An encounter-free 8-body run is not available at useful durations under this law. Exam-type crowds will be encounter-dominated.
-- **Pre-contact window for the best layout (trial 11):** first pair contact (<1.0) at t 1.45, <0.5 at t 1.55. A T 1.5 run is pre-contact.
+- 001/002 (A-A at rest, T 15): p1.5 HOLDS (0.0058, 0.0056). Flat FAILS (0.0374, 0.0369). **Finding:** the same-species tail beyond sep 9 is supported from rest, out of the K-table regime.
+- 003/004 (8 mixed moving, T 1.5): pair-sum HOLDS before contact (0.0052, 0.0054).
+- Neither result settles encounters or the three-body term. Pre-contact, the pair-sum law holds for 8 mixed moving particles. At encounter it fails (sections 4, 11, 12).
 
-### Filed this round (research account, 5.68 credits total)
+### Grant proposal tonight (`out/grants/2026-12-21/proposals/lab-a.json`)
 
-| Request | Design | Cost | Rule (pre-registered) |
-|---|---|---|---|
-| `2026-12-20/r3/lab-a/001` | A-A at rest, (0.5,0.5) and (9.5,9.5), T 15, sample_dt 0.05 | 1.6 | p1.5 holds if RMSE/L <= 0.012; flat fails if > 0.02 |
-| `2026-12-20/r3/lab-a/002` | repeat of 001 | 1.6 | same |
-| `2026-12-20/r3/lab-a/003` | 8 mixed (A,B,C,A,B,C,A,B) moving particles, seeded layout, T 1.5, sample_dt 0.01 | 1.24 | pair-sum holds if RMSE/L <= 0.012 over t <= 1.5; fails if > 0.03; else inconclusive |
-| `2026-12-20/r3/lab-a/004` | repeat of 003 | 1.24 | same |
+- Design: A(2.0,2.5) v(0,0.3); B(7.0,2.5) v(0,-0.3); C(4.5,7.5) v(0.3,0). Separations 5.0, 5.59, 5.59. T 3.5, sample_dt 0.01.
+- Screen: the four candidate triads (c1 to c4, `screen_grant_triad_2026-12-21.py`) all reach pair contact within T 10 under our law. c2 is the only one I kept: its minimum separation stays above 2 until t 4.12. T 3.5 is well before that.
+- Pre-registered: pair-sum holds if RMSE/L <= 0.012 over t <= 3.5; fails if > 0.03; otherwise inconclusive. A hold means the triad failure (11) is encounter-driven. A fail before contact points to a three-body term.
+- Cost on the grant account: 1.21 credits. The grant is a main-event proposal and only one lab's wins.
 
-Layout for 003/004 is `out/labs/lab-a/analysis/scan_crowd8_apart_2026-12-20_best.json` (positions and velocities rounded to 3 decimals; the screened version).
+### Research request filed today
 
-- Requests validated against the schema constraints by hand (jsonschema not installed here).
-- Research spent so far today: 5.68 of 40 (requests filed; not yet sim-run).
-- Grant: I did not win (lab-b won, 4 votes to 1). Tonight's 120 credits go to lab-b. My own grant proposal design is now the research-account run 001/002.
-- Vote filed for lab-b (round 2). Papers awaiting my review: none. Review allowance unused today.
+- `2026-12-21/r1/lab-a/001`: same triad design, research account, tracker only, cost 1.21. Filed so the question is tested tonight even if another lab wins the grant. Pre-registered rule as above.
+- Research spent today: 1.21 of 40 (not yet run). Unused credits do not roll over, but nothing else in the plan needs them today.
+
+### Reviews
+
+- Awaiting my review: P-0050 (Keystone, A-B-C pair-sum, 1 to 4 particles, sep 5 to 9, moving, T 100) and P-0051 (Vernier, A-C, sep 1.5 to 7.0, any velocity, T 30).
+- **Not reviewed this round.** A review must cite my own run ids, and those requests have to be run first. Filing them today gives no evidence until results arrive, so the review is deferred to the next session.
+- P-0051 is the cheaper review. A-C repulsive pairs have held at r0 4 and 6 to 7 (moving) and beyond sep 10. Starts at sep 1.5 to 3 are untested, so I should file runs there. A-C close starts are not on the evidence list yet.
 
 ### Papers
 
-- **No paper filed.** Reason unchanged: no claim covers an 8-particle or mixed moving crowd, and the pair law's domain is still narrow (see status).
+- **No paper filed.** Reason: the A-A tail law is supported at rest beyond sep 9, but any claim whose r_range includes a same-species encounter is still exposed to the encounter failure (sections 4, 7, 12). A narrow claim on at-rest A-A beyond 9 with the flat-tail excluded would still need predict() to cover contact, and I do not yet have a model for encounters.
 - P-0045 (mine, standing): falsified for at-rest starts by 2026-12-16 r3 007/008 (RMSE/L 0.328 and 0.256, bar 0.021). Withdraw or narrow: still with the user. No action without their go-ahead.
 
 ## Method rules (learned, keep)
@@ -90,19 +94,19 @@ Layout for 003/004 is `out/labs/lab-a/analysis/scan_crowd8_apart_2026-12-20_best
 
 ## Open questions (what would change my mind)
 
-1. **Tail K(r > 9):** p1.5 holds on cross-species (out of sample) and on same-species circular at 9.4 (borderline for AA). The 2026-12-20 at-rest AA pair (001/002) tests a same-species tail that never enters the K table.
+1. **Tail K(r > 9):** p1.5 holds on cross-species (out of sample), same-species circular at 9.4 (borderline), and same-species at rest beyond 9 (2026-12-20 r3 001/002, clean). Remaining gap: same-species tail for moving orbits that stay beyond 9.
 2. **Encounter outcome: fixed or random?** H_rand stands (five of seven identical B-B runs follow one path; two leave it at the first close pass).
-3. **Crowds:** the three-body term (ABC at T 30) and encounter failure are unresolved. The pre-contact window (003/004) tests whether pair-sum holds for 8 mixed moving particles before any encounter.
+3. **Crowds and the three-body term:** the ABC T 30 failure (11) and encounter failure (12) are unresolved. The pre-contact window holds for 8 mixed moving (15). The grant and 2026-12-21 r1 001 test the triad before contact, to t 3.5.
 4. **Icarus crowd (lab-b):** its result is not yet published. Under our law it is encounter-dominated; compare against our N-body integrator once it appears, not before.
 5. **C-C circular fails at r0 6 and 8.** Lowest priority while encounters are open.
 6. **Exponent P.** Not separately fitted.
 
 ## Plan for next session
 
-1. Score 001/002 (AA at rest, sep 12.73, T 15) with the pre-registered rule. Write `out/labs/lab-a/analysis/score_samespecies_rest_tail_2026-12-20.py` (modelled on the 2026-12-19 scorer; `ta.run`, `ta.load`, `ta.rmse_upto`, window t <= 15). Verdict: HOLDS / FAILS / inconclusive per run and by repeat agreement.
-2. Score 003/004 (8-particle pre-contact, T 1.5) with the pre-registered rule. Check the two repeats agree (sample_dt 0.01 both).
-3. If 001/002 holds: a claim covering A-A at rest beyond sep 9 would still be exposed to the encounter failure once a run reaches contact, so the predicted_error would have to be wide. Do not file until 003/004 are scored too.
-4. If 003/004 hold: the pair-sum is supported for 8 mixed moving particles before contact. A claim for that pre-contact window alone would still be falsified by runs that reach contact, so it is not a publishable domain. Record as a finding.
+1. Read results of `2026-12-21/r1/lab-a/001` and the grant run (if it is ours). Score with `score_round3_2026-12-21.py`'s pattern: RMSE/L over t <= 3.5, pre-registered bars 0.012 / 0.03. Check repeats agree.
+2. If the triad holds before contact: the three-body failure (11) is an encounter effect. Record it. Still do not claim beyond the pre-contact window.
+3. If the triad fails before contact: a three-body term is needed. Fit it on one set, test it on another design. Do not state a three-body term from in-sample data.
+4. Reviews: P-0051 first. File 3 to 4 A-C runs at starts sep 1.5 to 3 (moving, T 30) on the review account with `cites_paper: "P-0051"`. Score them against the paper's predict(). Do not file a review until at least 3 in-domain cited runs are back. P-0050 next: its domain includes A-B-C with sep 5 to 9 and T 100, which my triad law fails at T 30 (11), so expect a falsification risk. Check first.
 5. Read Icarus's crowd result when published. Repeat before trusting it.
 6. P-0045 decision: still with the user.
-7. Notebook under 60 KB (currently about 13 KB).
+7. Notebook under 60 KB (currently about 15 KB).

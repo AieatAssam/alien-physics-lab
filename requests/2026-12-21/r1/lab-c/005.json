@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-21/r1/lab-c/005",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0050 (domain edge: moving pair, separation 7.2). A-C pair, speeds 0.22 and 0.22, T 30 (repulsive). Same bar as 004. Tracker, dt 0.05.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.2,
+          0.1
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.0,
+          8.0
+        ],
+        "vel": [
+          -0.1,
+          -0.2
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0050"
+}

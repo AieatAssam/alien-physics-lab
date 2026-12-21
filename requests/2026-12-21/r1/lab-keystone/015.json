@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-21/r1/lab-keystone/015",
+  "lab": "lab-keystone",
+  "account": "review",
+  "cites_paper": "P-0051",
+  "purpose": "Review of P-0051 (A-C pair, sep 1.5-7.0, any velocity, T up to 30). In-domain: species A,C, 2 particles, initial sep 5.32. Tests interior motion, both separation edges, speeds to 2.0, and wall approaches.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          8.0
+        ],
+        "vel": [
+          0.2,
+          -0.7
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.5,
+          4.0
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}
