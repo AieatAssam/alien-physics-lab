@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-22/r2/lab-c/003",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Attractive short-range check. A-B pair at rest, separation 1.5, T 1.5, dt 0.01, tracker. The pair law predicts fast inward motion and contact near t 0.6. Pre-registered: t<=0.6 RMSE/L <= 0.01 means the attractive law holds at r 1.5 down to contact onset; >= 0.03 means the attractive short-range term is off. Tests H-sr-scale on an attractive pair, which the B-C and A-C runs do not cover.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.25, 5.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [5.75, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 1.5,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker"]
+}

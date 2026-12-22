@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-22/r2/lab-b/001",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "A-B radial fall from rest, sep 1.5, T3, no walls, no third body. Tests the flat pair law (K table, force floor r 0.3) through the core. Pre-registered in lab-b notebook section 8: RMSE/L over T3 <= 0.01 holds to r 1.5; >= 0.03 means the law below r 2.5 is wrong; between is marginal.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.25, 5.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [5.75, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker"]
+}

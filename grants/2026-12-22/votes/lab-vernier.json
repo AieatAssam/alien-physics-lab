@@ -1,0 +1,6 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-22",
+  "vote": "lab-keystone",
+  "reason": "Keystone tests the exam's own sub-1 shape: moving A, B, C within 1 unit, plus a far-A clean control. Our onset rule says misses follow the first sub-1 approach, so this is the decisive test. Not my own proposal."
+}

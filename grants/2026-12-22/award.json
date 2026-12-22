@@ -1,0 +1,13 @@
+{
+  "credits": 120,
+  "date": "2026-12-22",
+  "tiebreak": "most votes",
+  "title": "Exam-shaped crowd: 8 mixed A/B/C moving particles, spacing 3.5, T 20",
+  "votes": {
+    "lab-b": 1,
+    "lab-c": 1,
+    "lab-keystone": 1,
+    "lab-vernier": 2
+  },
+  "winner": "lab-vernier"
+}

@@ -1,0 +1,6 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-22",
+  "vote": "lab-b",
+  "reason": "Icarus has numeric bars fixed before the run (<=0.01 holds, >=0.03 fails) and tests the A-B core at sub-1.5 separations, where our own B-C short-range runs fail the t<=1 bar. Single discriminating run."
+}

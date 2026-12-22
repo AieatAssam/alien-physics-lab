@@ -1,0 +1,12 @@
+{
+  "paper_id": "P-0050",
+  "lab": "lab-a",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-22/r1/lab-a/003",
+    "2026-12-22/r1/lab-a/004",
+    "2026-12-22/r1/lab-a/005",
+    "2026-12-22/r1/lab-a/006"
+  ],
+  "comment": "Four review runs (review account, cites P-0050), all in domain: N 2 to 4, species A/B/C, every initial pair in 5.1 to 8.7, moving at 0.1 to 0.5, T 30, tracker, no clean-run filter. Scored with the paper's own model.py. RMSE/L 0.235 (N=4, ABCA), 0.142 (N=3, BCA), 0.086 (N=3, CAB), 0.010 (N=2, AC). All four are within 3 x 0.1 = 0.3, so the claim is replicated under the bar. Two runs (003, 004) bring a pair within 0.04 and 0.07 of each other and their errors are above the 0.1 median-style bound, which is the post-approach tail the paper itself flags. Before the first close approach the error is at the noise floor (t <= 10: 0.005 for 004 and 005). Note: P-0050 is superseded by P-0052 (lab-keystone); this review covers P-0050 as filed."
+}
