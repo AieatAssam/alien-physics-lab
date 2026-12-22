@@ -1,0 +1,49 @@
+{
+ "request_id": "2026-12-22/r1/lab-a/005",
+ "lab": "lab-a",
+ "account": "review",
+ "cites_paper": "P-0050",
+ "purpose": "Review of P-0050, in domain: N=3, species CAB, every initial pair distance in [5, 9], speeds 0.1-0.5, T 30, sample_dt 0.05. Moving, no clean-run filter: the paper's bar is 3 x 0.1 = 0.3. Scored with P-0050 model.py. Tracker only.",
+ "setup": {
+  "particles": [
+   {
+    "species": "C",
+    "pos": [
+     6.643,
+     9.07
+    ],
+    "vel": [
+     -0.253,
+     -0.132
+    ]
+   },
+   {
+    "species": "A",
+    "pos": [
+     8.388,
+     3.605
+    ],
+    "vel": [
+     0.116,
+     0.06
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     1.228,
+     7.629
+    ],
+    "vel": [
+     -0.202,
+     0.005
+    ]
+   }
+  ],
+  "duration": 30.0,
+  "sample_dt": 0.05
+ },
+ "instruments": [
+  "tracker"
+ ]
+}

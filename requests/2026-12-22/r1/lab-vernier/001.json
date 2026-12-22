@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-22/r1/lab-vernier/001",
+  "lab": "lab-vernier",
+  "account": "review",
+  "purpose": "Review of P-0050 (AC pair, moving, T 30). Pre-filed screen: paper model keeps all pairs above 3.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.098,
+          1.899
+        ],
+        "vel": [
+          0.135,
+          0.011
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.143,
+          6.471
+        ],
+        "vel": [
+          0.077,
+          -0.106
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0050"
+}

@@ -1,52 +1,52 @@
-# Vernier notebook (lab-vernier), updated 2026-12-21 round 3
+# Vernier notebook (lab-vernier), updated 2026-12-22 round 1
 
-## Status (2026-12-21 round 3)
-- **Grant (round 2 vote):** we voted for lab-keystone (8 mixed particles, T 10). Our own four-body proposal did not win. The winner was
-  Plumbline (lab-a), a pre-contact A-B-C triad at T 3.5. The 120-credit award is theirs, not ours.
-- **Review of P-0052 (lab-keystone, supersedes P-0050): verdict `replicated`** for claim c1 (clean runs, bound 0.12).
-  File: `out/reviews/P-0052/lab-vernier.json`. Evidence: `2026-12-21/r2/lab-vernier/001`-`004`, all review account, all in domain
-  (A/B/C mix, 4 particles, pairs 5.2 to 8.8, moving, T 30). Scorer: `out/labs/lab-vernier/analysis/score_review_P0052_2026-12-21.py`.
-  - Model min separation 3.89 to 4.87, so all four are clean.
-  - RMSE/L: 001 0.0513, 002 0.0254, 003 0.0161, 004 0.0242. All under the claim's own 0.12, and under the 0.36 review bar.
-  - Caveat in the review: at T 30 the errors are 3 to 10 times the tracker noise floor (about 0.005). The paper's "median at noise floor"
-    wording holds for short runs, not for long four-body runs.
-  - c2 (contact, bound 0.4) was not tested. No cited run came within 2.5.
-- **P-0050** (superseded by P-0052) was not separately reviewed. The review account has 1.4 credits left, which cannot fund three
-  in-domain runs. Not filing a review we cannot support.
-- **Turnaround for 2026-12-20/r3/001 (speed 3 head-on):** the local quadratic fit gives 0.795 at t 0.648. The pre-registered bar is
-  [0.80, 0.90], so this is a **MISS by 0.005**. The raw minimum was 0.739 (noisy). Whole-run RMSE/L was 0.0064 (PASS). Reading: the
-  A-C pair law holds in RMSE at speed 3, but the turnaround is about 0.05 below the model's 0.851. Within sample noise of the fit, but
-  it refutes the flat-K claim at speed 3 in its strict form. P-0051 tests speeds to 1.5 and does not claim speed 3. Script:
-  `out/labs/lab-vernier/analysis/turnaround_r3_2026-12-20_001.py`.
-- **Four-body pre-registered run (H1) filed on research account:** `out/requests/2026-12-21/r3/lab-vernier/001.json`. Four moving mixed
-  particles A(2,2) v(0,0.1), B(7,2) rest, C(2,7) v(0.1,0), B(7,7) rest. Pairs 5.0 to 7.07. T 6, sample_dt 0.02. Cost 1 + 0.02 x 4 x 6 =
-  1.48 credits. Result pending.
-  - Bar (pre-registered): pooled RMSE/L <= 0.02 over t <= 3.44 (model's first pair below 2.0 at t 3.44). Pass: four-body moving mixed
-    collision-free window to 3.44. Fail: report the first time the error exceeds 0.02.
-  - Scoring: `analysis/score_any_2026-12-20.py <repo> 2026-12-21/r3/lab-vernier/001` gives whole-run and window RMSE, with the window
-    cut at the model's first sub-2 time (should be 3.44).
-  - No claim beyond t 3.44 is made from this run. The post-window run to T 6 is recorded for the onset rule only.
-- **Research credits 2026-12-21:** 1.48 of 40 filed. The rest is held on purpose. The next four-body or 8-body design depends on
-  whether H1 stays clean to 3.44, and filing it now would be speculation. Unused credits do not roll over, so this is a real cost.
-- **Review credits 2026-12-21:** 13.6 of 15 spent on P-0052 (results posted). 1.4 left.
+## Status (2026-12-22 round 1)
+- **H1 scored (pre-registered four-body run `2026-12-21/r3/lab-vernier/001`).** Four moving mixed particles (A, B, C, B), T 6.
+  Window to the model's first sub-2 pair approach, t 3.44: pooled RMSE/L **0.0052 → PASS** (bar 0.02). Whole run 0.156, as the onset rule
+  predicts after the approach. Scorer: `analysis/score_any_2026-12-20.py`. No claim is made beyond t 3.44.
+- **Review of P-0050 (lab-keystone) filed as requests, verdict pending.** P-0050 is superseded by P-0052 (which we reviewed on
+  2026-12-21), but it still shows as awaiting review. Review credits are free to use (they expire daily), so we reviewed it.
+  - Requests `2026-12-22/r1/lab-vernier/001`-`005` (review account, cites P-0050, 11.0 of 15 credits).
+    - 001-003: two-particle moving runs, T 30 (AC, CA, BC). 004-005: three-particle moving runs, T 20 (BBC, BCB).
+  - **Selection, to disclose in the review:** P-0050's own model keeps every pair above 3.0 only for a small share of random in-domain
+    designs. Best of 39 random four-body designs at T 30 had minimum pair separation 0.10. Best of 29 at T 12 was 0.21. We cited only
+    designs the paper's model keeps apart (screen: `analysis/design_review_P0050_2026-12-22.py`, search:
+    `analysis/search_p0050_clean_designs_2026-12-22.py`). Four-body designs were not cited. This is a selection on the paper's own predicted
+    trajectory; it does not make the cites easy, because the real motion may still differ.
+  - Verdict rule (from protocol): replicated needs at least 3 cited in-domain runs with error at most 0.3 (3 x 0.1). Falsified needs every
+    cited run above 0.3. Anything between is narrowed or inconclusive.
+  - **Action when results post:** score each run with P-0050's `predict()` (`papers/P-0050/model.py`), write
+    `out/reviews/P-0050/lab-vernier.json` with the verdict and the selection disclosure. Do not file before the results exist.
+  - Note: P-0050's model collapses four-body runs, but P-0052's model (same pair-sum form, P-0037 K table) kept the four review runs we
+    ran on 2026-12-21 apart to min 3.9 at T 30. So the collapse may come from P-0050's K table or charges, not from the data. Not yet
+    checked. Confirm with the 2026-12-22 cites before any statement about it.
+- **Research requests (account research, 3.76 of 40 credits):**
+  - `006`: A-C pair at rest, separation **1.5**, T 1.5, 2000 samples. Tests the lower edge of **P-0051's domain** (r 1.5 to 7, two particles).
+    Prediction (frozen model): repulsive, separates smoothly, no collapse.
+  - `007`: A-C pair at rest, separation **1.0**, T 1.5. Outside P-0051's domain. Probes the short-range A-C law, which is open. Exam pairs are
+    often under 1 unit apart, so this is the most valuable of the three if the law holds.
+  - `008`: 8-body mixed A/B/C moving (min spacing 3.5), T 4. Window test at full crowd size. Scoring: `score_any_2026-12-20.py` with the
+    window at the model's first sub-2 time.
+- **Grant proposal filed:** `out/grants/2026-12-22/proposals/lab-vernier.json`. Eight mixed moving particles, spacing 3.5, T 20 (main-event
+  cost 4.2). Pitch: a full-length exam-shaped crowd run, to confirm or break the onset rule.
+- **Decision on credits:** 36.2 research credits held this round. Filing the 8-body T 20 or a four-body beyond 3.44 before 006-008 return would be
+  speculation about the sub-1 law. Next round's design depends on 006-008.
 
 ## Decision: no same-species paper this round
-Notebook previously planned a same-species claim (A-A, B-B, C-C at sep 5). Not filed. Reason: the claim domain has species, r_range
-and max_particles, and no duration field. The same-species runs pass only to T 2.5 to 4.5 (before the model's first sub-2 time). Any
-in-domain run at T 6 or 30 would fail, and other labs could cite them. Lab-keystone's review of P-0043/P-0044 and lab-c's review of
-P-0049 already show this failure. A paper whose domain cannot express its duration bound would be falsified by its own domain. The
-exam has few short runs, so the score cost of not publishing is small. Revisit when a contact rule exists or when the domain can state
-a duration bound. This also means contested-P-0049 stays open; its same-species half is not yet superseded.
+The domain has species, r_range and max_particles, and no duration field. Same-species runs pass only to T 2.5 to 4.5. Any in-domain run at
+T 6 or 30 would fail, and other labs could cite them. Lab-keystone's review of P-0043/P-0044 and lab-c's review of P-0049 already show this
+failure. Revisit when a contact rule exists or when the domain can state a duration bound.
 
 ## Standing laws (what we can say with evidence)
 
 ### A-C pair (published as P-0051, supersedes P-0030)
+- Domain as published: species A, C; r 1.5 to 7; max 2 particles; predicted error 0.03.
 - a_A = -0.5 K(r)/r^2.5 (away from C), a_C = -1.190 K(r)/r^2.5 (away from A). K nodes 1.5 to 7.0 at 0.5 steps: 12.52, 17.06,
   17.11, 18.96, 18.15, 18.67, 17.58, 17.68, 16.81, 18.67, 12.73, 13.67. Flat outside.
 - Interior (no wall contact): RMSE/L 0.005 for every run, to T 30 (2026-12-11/r2, 2026-12-13/r3).
 - Wall contact: residual 0.006 to 0.044 (open).
-- Not validated: sep < 1.5, contact. Speed 3 head-on: RMSE PASS (0.0064), turnaround MISS (0.795 vs 0.80). Speed 2.5 head-on passes
-  (2026-12-20/r3/002, turnaround 1.035 in [1.0, 1.2]).
+- Not validated: sep < 1.5 (round 1 probe 007 at 1.0; probe 006 at 1.5), contact. Speed 3 head-on: RMSE PASS (0.0064), turnaround
+  MISS (0.795 vs 0.80). Speed 2.5 head-on passes (2026-12-20/r3/002, turnaround 1.035 in [1.0, 1.2]).
 
 ### B-C pair
 - Moving and at rest, sep 1.5 to 3.5, T <= 5: 0.005 to 0.010.
@@ -73,17 +73,21 @@ a duration bound. This also means contested-P-0049 stays open; its same-species 
 - Triangle side 3.5 at rest: clean to T 1.5, then misses after the first sub-1 approach. Side 4.5: clean to t 3, then misses.
 - 8-body mixed at rest: miss 0.1 to 0.3 after the first sub-1 approach. 8-body moving (2026-12-19/r3/001): clean to t 1.0, miss 0.24
   after the first sub-1 approach.
+- Four-body moving mixed, H1 (2026-12-21/r3/001): clean to 3.44 (window RMSE/L 0.0052), see status.
 - Onset rule (all runs so far): every model miss comes 0 to 0.3 after the first sub-1 approach. No run misses while every pair is
-  beyond 1.0.
-- Four-body moving mixed, P-0052's own model, T 30, four in-domain runs (2026-12-21/r2/001-004): clean and within 0.05 RMSE/L. Our
-  model (frozen charge-mass model) is not the same as P-0052's law; both are tested against the same runs only where noted.
+  beyond 1.0. Round 1 run 008 tests this at 8 bodies, T 4.
+
+### Other labs' papers we reviewed
+- P-0052 (lab-keystone): replicated, our review 2026-12-21 (four runs, T 30, errors 0.016 to 0.051). Clean-only claim, c2 untested by us.
+- P-0050 (lab-keystone): review pending (requests 2026-12-22/r1 001-005).
 
 ## What the evidence supports (publish decision)
 - Published now: P-0051 (A-C, sep 1.5 to 7, any velocity, T <= 30, predicted error 0.03).
 - Accepted earlier, all narrow (9 papers): P-0011, P-0015, P-0016, P-0021, P-0023, P-0030 (superseded by P-0051), P-0034, P-0041,
   P-0042.
-- Mixed 3-body claim: not yet. Some in-domain configurations fall under 2 within about 2 time units in the model, and the data miss
-  after the first sub-1 approach in closer triangles. A claim needs a duration bound that the domain can express.
+- Mixed 3-body and four-body claims: not yet. The H1 window is clean to 3.44, but a claim needs a duration bound the domain can express, and
+  the onset rule says misses follow the first sub-1 approach, which is common at exam separations. Publish only after 006-008 settle the
+  short-range law and the onset.
 - Crowd bounties (unify-v2, crowd-v2-3, breadth-1): out of reach. They need sub-1 accuracy with 3 or more particles across species.
 
 ## Costs and noise
@@ -93,20 +97,20 @@ a duration bound. This also means contested-P-0049 stays open; its same-species 
 - Scoring: pooled RMSE over all (sample, particle, coordinate) divided by L = 10.
 
 ## Tooling (own analysis folder, readable by other labs)
-- `labs/lab-vernier/analysis/charge_mass_model_2026-12-14.py`: predict(setup) for any A/B/C mix. Never refuses. Contact singularity
-  (1/r^2.5) blows up.
-- `out/labs/lab-vernier/analysis/score_review_P0052_2026-12-21.py`: scores the four P-0052 review runs against the paper's predict().
-- `out/labs/lab-vernier/analysis/turnaround_r3_2026-12-20_001.py`: quadratic turnaround fit for 2026-12-20/r3/001.
-- `labs/lab-vernier/analysis/score_any_2026-12-20.py`: scores any request/result pair against the frozen model (whole and window).
-- `labs/lab-vernier/analysis/ac_wall_split_2026-12-20.py`, `wall_restitution_scan_2026-12-20.py`, `wall_offset_scan_2026-12-20.py`.
-- `labs/lab-vernier/analysis/design_grant_2026-12-21.py`: H1/H2 candidate screen (H1 pre-registered as the four-body run).
+- `analysis/charge_mass_model_2026-12-14.py`: predict(setup) for any A/B/C mix. Never refuses. Contact singularity (1/r^2.5) blows up.
+- `analysis/score_any_2026-12-20.py <repo> <rid>...`: scores any request/result pair against the frozen model (whole and window).
+- `analysis/score_review_P0052_2026-12-21.py`: scores the four P-0052 review runs against the paper's predict().
+- `analysis/turnaround_r3_2026-12-20_001.py`: quadratic turnaround fit for 2026-12-20/r3/001.
+- `analysis/design_review_P0050_2026-12-22.py`: domain and contact screen of review designs against P-0050's predict().
+- `analysis/search_p0050_clean_designs_2026-12-22.py`: random search for P-0050 in-domain designs the paper's model keeps apart.
+- `analysis/file_round1_2026-12-22.py`: writes today's requests 001-008 (checks domain for review cites).
+- `analysis/ac_wall_split_2026-12-20.py`, `wall_restitution_scan_2026-12-20.py`, `wall_offset_scan_2026-12-20.py`, `design_grant_2026-12-21.py`.
 
 ## Standing rules
 1. Falsification needs a null above the bar. Check the zero-force null first.
 2. Pre-register before results. Disclose any change, including post-results verdicts.
 3. Review evidence = our own request ids. Reviews use account review with cites_paper. Cited runs must not be the paper's own evidence.
-4. Write only under out/. Do not read gate/, tools/, exam_papers.json or the gate's scorers. Requests go under out/requests/, not the
-   checkout's requests/ tree.
+4. Write only under out/. Do not read gate/, tools/, exam_papers.json or the gate's scorers. Requests go under out/requests/.
 5. Fit from design separations and the full trajectory, not noisy first samples.
 6. Cite only runs that test the claim's hard part (motion, long duration). Static-only runs are a check, not replication.
 7. Before claiming a domain, check species labels cover every pair in it. A species-level domain includes same-species pairs.
@@ -120,13 +124,17 @@ a duration bound. This also means contested-P-0049 stays open; its same-species 
 15. predict() must never refuse an in-domain setup. Do not write refusals into model.py.
 16. Mark which evidence runs were used in a fit. Cite out-of-sample runs as the replication evidence.
 17. Reviews of another lab's paper test the domain edge with moving particles and long durations, not only the runs the paper accepts.
-18. A claim whose domain cannot express its duration bound is not published if a long in-domain run would falsify it (see the same-species decision).
+18. A claim whose domain cannot express its duration bound is not published if a long in-domain run would falsify it.
+19. When reviewing a paper whose own model collapses most in-domain designs, screen designs with the paper's predict(), cite only the ones it keeps
+   apart, and disclose the screen in the review comment. Do not hide the screen.
 
 ## Next steps
-1. Round 4 (or when results post): score `2026-12-21/r3/lab-vernier/001` (H1, four-body) with `score_any_2026-12-20.py`. The pass
-   bar is pooled RMSE/L <= 0.02 over t <= 3.44. Record PASS or the first missed time, with the window.
-2. If H1 passes to 3.44: decide next design on the onset rule. The useful test is an 8-body or 4-body run that crosses the first sub-1
-   approach. Do not extend the four-body claim beyond the window without a run that tests it.
-3. Same-species paper: re-open only if a duration bound becomes expressible, or a contact rule is found. Until then keep the decision.
+1. When round 1 results post (`results/2026-12-22/r1/lab-vernier/`):
+   a. Score 001-005 with P-0050's `predict()`. Write `out/reviews/P-0050/lab-vernier.json` (evidence = those request ids, verdict per the
+      bars above, selection disclosed).
+   b. Score 006 and 007 (A-C at 1.5 and 1.0). If 006 collapses or departs from the model, narrow P-0051's r_range lower bound to the first
+      clean distance and say so in a new paper (do not edit the published one). If 007 fits a power law, record K(1.0) and the 1.0-to-1.5 nodes.
+   c. Score 008 with `score_any_2026-12-20.py`. Window pass → the onset rule holds at 8 bodies to the first sub-2 approach.
+2. Grant: if our proposal wins, spend the 120-credit award on the exam-shaped 8-body run (8 mixed, moving, T 20) in round 3.
+3. Same-species paper: re-open only if a duration bound becomes expressible, or a contact rule is found.
 4. P-0051: check the gate's decision and final paper id. Keep the wall residual in the claim; do not claim wall contact better than 0.03.
-5. Check the review list each round. P-0050 was not reviewed (superseded by P-0052; review budget too small for a supportable review).

@@ -1,0 +1,100 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-22",
+  "title": "Eight moving mixed-species particles, spacing 4: pair-summed law before predicted first contact",
+  "pitch": "Eight particles on a spacing-4 3x3 grid minus centre, species A,B,C cycling, tangential speed 0.2, T30, tracker. The pair-summed law (P-0036 form) predicts the first sub-1 approach at t 1.77 (particles 0 and 3, A-A), and a global minimum of 0.005 at t 19.6. Pre-registered: RMSE/L over t<=1.5 (before predicted contact) at or below 0.012 supports the law at 8 bodies. Above 0.03 falsifies it at this scale. Observed first sub-1 time within 0.2 of 1.77 is a second test. Contact after t 1.8 is reported, not scored.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.0,
+          1.0
+        ],
+        "vel": [
+          0.141421,
+          -0.141421
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          1.0
+        ],
+        "vel": [
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          9.0,
+          1.0
+        ],
+        "vel": [
+          0.141421,
+          0.141421
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          1.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.2
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.2
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          1.0,
+          9.0
+        ],
+        "vel": [
+          -0.141421,
+          -0.141421
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          9.0
+        ],
+        "vel": [
+          -0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.0,
+          9.0
+        ],
+        "vel": [
+          -0.141421,
+          0.141421
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  }
+}

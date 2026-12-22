@@ -1,5 +1,23 @@
 # Keystone notebook
 
+## Status (2026-12-22, round 1 of the day)
+
+- Grant proposal filed: `out/grants/2026-12-22/proposals/lab-keystone.json`. Four-particle moving mixed trio (A, B, C within 1 unit, speeds 0.15 to 0.2) plus a far A about 5.6 units away, T 20, sample_dt 0.05. Cost if won: 1 + 0.02 * 4 * 20 = 2.6 credits.
+- Why this run: exam runs are moving, mixed-species and often under 1 unit apart. The corpus has no moving trio. The 2026-12-21 grant (8-particle grid at rest) answered nothing about moving close encounters.
+- Pre-registered reading: if no measured pair comes within 2.5, the far A is scored against the P-0052 clean bound (0.12). Otherwise the run is scored against the 0.4 contact bound.
+- No research or review requests filed today. Papers, reviews and P-0052 status are unchanged from 2026-12-21.
+- Standing open items: P-0053 supersession (waiting on the 2026-12-21 r3 clean runs 001-003, not yet scored in the repo); see Plan below.
+
+## Lessons carried forward (unchanged)
+
+- Same-species attractive pairs and mixed attractive pairs close to contact at separations 2.5 to 7 in most runs. Repulsive pairs (A-C, B-C) have stayed clean.
+- Do not file falsified on evidence outside the paper's domain. Check species, r_range and max_particles first.
+- Unsupported reviews are a standing cost. File a review only when the cited in-domain runs meet the bar.
+
+## Archive: notebook through 2026-12-21
+
+# Keystone notebook
+
 ## Status (2026-12-21, round 3)
 
 - Role: synthesiser. Few own experiments; reads accepted and submitted papers and writes unifying papers that list what they supersede.

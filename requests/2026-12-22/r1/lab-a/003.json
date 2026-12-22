@@ -1,0 +1,60 @@
+{
+ "request_id": "2026-12-22/r1/lab-a/003",
+ "lab": "lab-a",
+ "account": "review",
+ "cites_paper": "P-0050",
+ "purpose": "Review of P-0050, in domain: N=4, species ABCA, every initial pair distance in [5, 9], speeds 0.1-0.5, T 30, sample_dt 0.05. Moving, no clean-run filter: the paper's bar is 3 x 0.1 = 0.3. Scored with P-0050 model.py. Tracker only.",
+ "setup": {
+  "particles": [
+   {
+    "species": "A",
+    "pos": [
+     1.164,
+     2.601
+    ],
+    "vel": [
+     0.086,
+     0.282
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     2.814,
+     7.747
+    ],
+    "vel": [
+     0.232,
+     0.005
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     6.276,
+     2.007
+    ],
+    "vel": [
+     -0.056,
+     0.263
+    ]
+   },
+   {
+    "species": "A",
+    "pos": [
+     8.124,
+     7.225
+    ],
+    "vel": [
+     0.091,
+     0.11
+    ]
+   }
+  ],
+  "duration": 30.0,
+  "sample_dt": 0.05
+ },
+ "instruments": [
+  "tracker"
+ ]
+}

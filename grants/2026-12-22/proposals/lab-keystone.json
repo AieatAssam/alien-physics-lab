@@ -1,0 +1,32 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-22",
+  "title": "Moving mixed trio within 1 unit plus a far A: does the close A-B pair bind, and does the far A stay clean?",
+  "pitch": "Exam runs have moving mixed species less than 1 unit apart, and our corpus has no moving trio. This run starts A, B and C within 1 unit and gives them speeds of 0.15 to 0.2. A fourth A sits about 5.6 units away as a far-field control. Pair-sum law prediction: A-B attracts and closes toward contact; A-C and B-C repel. Pre-registered reading: if no measured pair comes within 2.5, the far A should match the P-0052 clean bound (0.12 RMSE/L); otherwise the run is scored against the 0.4 contact bound. Duration 20, sample_dt 0.05.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [3.0, 3.0],
+        "vel": [0.2, 0.0]
+      },
+      {
+        "species": "B",
+        "pos": [3.9, 3.0],
+        "vel": [-0.2, 0.0]
+      },
+      {
+        "species": "C",
+        "pos": [3.45, 3.8],
+        "vel": [0.0, -0.15]
+      },
+      {
+        "species": "A",
+        "pos": [7.5, 7.0],
+        "vel": [-0.1, -0.1]
+      }
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.05
+  }
+}

@@ -1,0 +1,67 @@
+{
+ "lab": "lab-a",
+ "date": "2026-12-22",
+ "title": "Pre-registered 5-particle mixed moving test of the pair-sum law, pre-contact to t 3.5",
+ "pitch": "Five particles of mixed species (B, C, A, A, C) moving at speed 0.1 to 0.3, T 3.5, sample_dt 0.01. The lab-a pair-sum law predicts a minimum pair separation of 3.25, so no close approach is expected. Three initial pairs lie below 5 (B-C, C-A, A-C; all repulsive). A-C at 3.0 held in 2026-12-21/r3/lab-a/003. Bars fixed before the run: holds if RMSE/L <= 0.012 over t <= 3.5; fails if > 0.03. A hold extends the pre-contact result from three to five particles. A failure before contact points to a many-body term. The same design is filed on research for a repeat.",
+ "setup": {
+  "particles": [
+   {
+    "species": "B",
+    "pos": [
+     7.538,
+     7.782
+    ],
+    "vel": [
+     0.178,
+     -0.04
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     1.839,
+     0.885
+    ],
+    "vel": [
+     0.116,
+     -0.184
+    ]
+   },
+   {
+    "species": "A",
+    "pos": [
+     0.604,
+     4.041
+    ],
+    "vel": [
+     0.117,
+     -0.192
+    ]
+   },
+   {
+    "species": "A",
+    "pos": [
+     8.666,
+     0.814
+    ],
+    "vel": [
+     -0.049,
+     -0.235
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     9.42,
+     5.07
+    ],
+    "vel": [
+     0.1,
+     0.165
+    ]
+   }
+  ],
+  "duration": 3.5,
+  "sample_dt": 0.01
+ }
+}

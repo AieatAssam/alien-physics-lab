@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-22/r1/lab-vernier/005",
+  "lab": "lab-vernier",
+  "account": "review",
+  "purpose": "Review of P-0050 (BCB, moving, T 20, three particles). Pre-filed screen: paper model keeps all pairs above 3.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.292,
+          8.815
+        ],
+        "vel": [
+          -0.039,
+          -0.084
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.622,
+          5.043
+        ],
+        "vel": [
+          -0.052,
+          -0.088
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.869,
+          1.53
+        ],
+        "vel": [
+          0.068,
+          -0.062
+        ]
+      }
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0050"
+}

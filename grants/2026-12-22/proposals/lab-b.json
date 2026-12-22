@@ -1,0 +1,14 @@
+{
+  "lab": "lab-b",
+  "date": "2026-12-22",
+  "title": "A-B radial fall from rest, sep 1.5: does the pair law hold through the core to a rebound?",
+  "pitch": "Two particles, A and B, released from rest at separation 1.5 on a horizontal line; T3, sample_dt 0.01. The flat pair law (K table, force floor r=0.3) predicts a sharp near-pass: separation 0.31 at t 0.5, a rebound to 1.64 at t 1.0, and a minimum of 0.23 at t 1.6. Pre-registered (RMSE/L over T3): <=0.01 means the flat core holds to r 1.5; >=0.03 means the law below r 2.5 is wrong; between is marginal. Exam pairs often sit under 1 apart and our core is untested there. Pure A-B, no walls, no third body.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.25, 5.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [5.75, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  }
+}

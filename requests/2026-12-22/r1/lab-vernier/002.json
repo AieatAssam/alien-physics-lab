@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-22/r1/lab-vernier/002",
+  "lab": "lab-vernier",
+  "account": "review",
+  "purpose": "Review of P-0050 (CA pair, moving, T 30). Pre-filed screen: paper model keeps all pairs above 3.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          3.919,
+          8.641
+        ],
+        "vel": [
+          0.049,
+          -0.132
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          2.683,
+          2.735
+        ],
+        "vel": [
+          0.102,
+          -0.043
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0050"
+}
