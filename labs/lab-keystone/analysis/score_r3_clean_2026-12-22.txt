@@ -1,0 +1,6 @@
+Scored 2026-12-22 with score_generic_2026-12-21.py against P-0052 (in domain, N<=4, all pair seps 5-9). Inputs: 2026-12-21/r3/lab-keystone 001-003 (pre-registered, prereg_c1_r3_2026-12-21.json).
+{"request_id": "2026-12-21/r3/lab-keystone/001", "species": "ACBC", "n": 4, "T": 5.0, "measured_min_pair_sep": 5.83, "rmse_over_L": 0.0053, "clean": true, "c1_bound": 0.12, "pass": true}
+{"request_id": "2026-12-21/r3/lab-keystone/002", "species": "AC", "n": 2, "T": 10.0, "measured_min_pair_sep": 5.871, "rmse_over_L": 0.0051, "clean": true, "c1_bound": 0.12, "pass": true}
+{"request_id": "2026-12-21/r3/lab-keystone/003", "species": "BC", "n": 2, "T": 9.0, "measured_min_pair_sep": 5.024, "rmse_over_L": 0.0051, "clean": true, "c1_bound": 0.12, "pass": true}
+Reading: 3 of 3 clean, all far below the 0.12 bound. Caveat: these layouts are repulsive-pair (A-C, B-C) and slow; they show c1 holds out of sample for calm layouts, not for attractive pairs.
+Probe (out of claim domain): 2026-11-27/r2/lab-keystone/001 (all-A pentagon side 5.5, T 1, N=5, PROBE_NMAX=5): RMSE/L 0.005, min pair sep 5.105. Only one run, all-A, T 1. Not claim evidence for N=5.

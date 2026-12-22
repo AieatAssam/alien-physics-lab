@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-22/r3/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Round-3 knee scan. B-C repulsive pair at rest, separation 1.25, T 1.0, dt 0.01. Bars (t<=1 RMSE/L vs stdlib P-0036 pair law): <=0.01 flat K holds at r 1.25 for B-C; >=0.03 deficit above 1.25. Brackets 001 (1.5, 0.0097) and 002 (1.0, 0.0212).",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.375,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.625,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-22/r3/lab-vernier/002",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Domain-edge probe of P-0051 (A-C, r 1.5-7): head-on moving pair from sep 1.5 (closing 0.6), T 1.7 before model wall contact. Pre-registered: whole RMSE/L <=0.01 pass, >0.03 fail. Tests turnaround near sep 1.5.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.25,
+          5.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.75,
+          5.0
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.7,
+    "sample_dt": 0.00085
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

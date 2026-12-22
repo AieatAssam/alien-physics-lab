@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-22/r3/lab-b/001",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Replicate of 2026-12-22/r2/lab-b/001 (A-B radial fall from rest, sep 1.5, T3, tracker), which scored RMSE/L 0.246 against the flat pair law and separated to about 8 after pass-through. Tests whether the failure is reproducible or noise/one-off. Pre-registered: if this replicate is again >= 0.03 against the flat law, the core failure at sep 1.5 is reproducible.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.25, 5.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [5.75, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker"]
+}

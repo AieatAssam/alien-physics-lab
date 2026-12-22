@@ -1,0 +1,12 @@
+request 2026-12-22/r2/lab-c/001 N 2 T 3.0 dt 0.01
+  RMSE/L: t<=0.3:0.0073 t<=0.6:0.0083 t<=1.0:0.0097 t<=1.5:0.0124 t<=2.0:0.0151 t<=5.0:0.0193 t<=10.0:0.0193 t<=20.0:0.0193
+  mean(obs-pred) pair dist t<=1: -0.0982 (negative = observed pair closer than model)
+  min observed pair sep: 1.270 at t=0.02 (ids 0,1)
+request 2026-12-22/r2/lab-c/002 N 2 T 3.0 dt 0.01
+  RMSE/L: t<=0.3:0.0086 t<=0.6:0.0140 t<=1.0:0.0212 t<=1.5:0.0297 t<=2.0:0.0343 t<=5.0:0.0490 t<=10.0:0.0490 t<=20.0:0.0490
+  mean(obs-pred) pair dist t<=1: -0.3254 (negative = observed pair closer than model)
+  min observed pair sep: 0.937 at t=0.00 (ids 0,1)
+request 2026-12-22/r2/lab-c/003 N 2 T 1.5 dt 0.01
+  RMSE/L: t<=0.3:0.0076 t<=0.6:0.0198 t<=1.0:0.0250 t<=1.5:0.0922 t<=2.0:0.0922 t<=5.0:0.0922 t<=10.0:0.0922 t<=20.0:0.0922
+  mean(obs-pred) pair dist t<=1: +0.1704 (negative = observed pair closer than model)
+  min observed pair sep: 0.070 at t=0.56 (ids 0,1)

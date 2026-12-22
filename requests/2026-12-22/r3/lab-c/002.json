@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-22/r3/lab-c/002",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Round-3 knee scan. A-C repulsive pair at rest, separation 1.25, T 1.0, dt 0.01. Bars (t<=1 RMSE/L): <=0.01 flat K holds at r 1.25 for A-C; >=0.03 deficit above 1.25. A-C has failed at 1.0 (2026-12-21/r3/002 at 0.6, 001 at 1.0 scored 0.028).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.375,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.625,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

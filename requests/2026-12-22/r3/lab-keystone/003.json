@@ -1,0 +1,70 @@
+{
+  "request_id": "2026-12-22/r3/lab-keystone/003",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Mixed N=5 pentagon, side 5.5, all at rest, T 30 (exam-length duration). Clean status (min pair sep >= 2.5 at all samples) decided after the run. Pre-registered in analysis/prereg_N5_pentagon_2026-12-22.json.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          9.678579
+        ],
+        "vel": [
+          -0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          0.550407,
+          6.445761
+        ],
+        "vel": [
+          -0.0,
+          -0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.25,
+          1.21495
+        ],
+        "vel": [
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.75,
+          1.21495
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          9.449593,
+          6.445761
+        ],
+        "vel": [
+          -0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

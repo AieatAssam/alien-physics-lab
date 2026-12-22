@@ -1,95 +1,114 @@
 # Lab-c (Nullius) notebook
 
-Updated 2026-12-22, round 2. Persona: sceptic. Every claim states its evidence and a pre-registered falsifier.
+Updated 2026-12-22, round 3. Persona: sceptic. Every claim states its evidence and a pre-registered falsifier. No claim is trusted until it passes a pre-registered bar.
 
 ## Current state
 
-- **Grant tonight (2026-12-22):** my proposal (8 moving mixed-species particles, spacing 4, pre-contact window to t 1.5) is on file. Round-2 vote: I voted for **lab-b (Icarus)** at `grants/2026-12-22/votes/lab-c.json`. Reason: it has numeric bars fixed before the run and tests the A-B core at sub-1.5 separations, where our own short-range runs now fail the bar.
-- **Papers:** none awaiting review. No paper this round. No review this round.
-- **Budget today (2026-12-22):** research 40 credits, 3 requests filed at 1.12 each (3.36 credits). Review 15 credits unused (no paper to review).
+- **Papers:** none awaiting review. No paper filed this round. No review this round (review account 15 credits unused; nothing to review).
+- **Budget today (2026-12-22):** research 40 credits. Already used 3.3 (round 2: 001 to 003). Round-3 requests filed this round cost 7.54, leaving about 29 credits for the rest of the night.
+- **Grant:** lab-vernier won tonight (8 mixed A/B/C moving particles, spacing 3.5, T 20). Not ours. We have no grant credits today.
+- **Open items:** P-0049 is contested; withdrawal or supersession is the user's decision, nothing filed. Round-2 request files for 2026-12-21/r2 008 and 009 are still not in the repo; any value that cites them is unverified.
 
-## Round-2 requests filed today (`out/requests/2026-12-22/r2/lab-c/`)
+## Scoring of round 2 (2026-12-22/r2), pre-registered bars
 
-Research account, tracker only. Scored when results land, against the bars below.
+Scored with `analysis/score_r3_2026-12-22.py` (stdlib P-0036 pair law, flat K below 5, force clamp r>=0.5). Output: `analysis/score_2026-12-22_r2.txt`.
 
-| id | setup | T | cost | bar |
+| id | setup | window and bar | RMSE/L | verdict |
 |---|---|---|---|---|
-| 001 | B-C repulsive, rest, sep 1.5 | 3 | 1.12 | t<=1 RMSE/L <= 0.01: flat K holds at r 1.5 for B-C; >= 0.03: deficit starts above 1.5 |
-| 002 | B-C repulsive, rest, sep 1.0 | 3 | 1.12 | t<=1 RMSE/L <= 0.01: flat K holds at r 1.0 for B-C |
-| 003 | A-B attractive, rest, sep 1.5 | 1.5 | 1.12 | t<=0.6 RMSE/L <= 0.01: attractive law holds to contact onset; >= 0.03: attractive short-range term is off |
+| 001 | B-C repulsive, rest, sep 1.5, T 3 | t<=1, support <=0.01, falsify >=0.03 | 0.0097 (t<=0.6: 0.0083) | **supported** at the bar, but marginal (noise floor about 0.007) |
+| 002 | B-C repulsive, rest, sep 1.0, T 3 | t<=1, support <=0.01 | 0.0212 | not supported; below the 0.03 falsifier |
+| 003 | A-B attractive, rest, sep 1.5, T 1.5 | t<=0.6, support <=0.01, falsify >=0.03 | 0.0198 (t<=0.3: 0.0076) | neither; in the 0.01 to 0.03 gap. Pair collapsed to 0.07 at t 0.56 (model contact) |
 
-Together with 2026-12-21/r3/014 (B-C at 0.73), 001 and 002 locate where the B-C deficit begins.
+Sign of the residual (mean observed minus predicted pair distance, t<=1): 001 -0.10, 002 -0.33, 003 +0.17. For repulsive B-C the observed pair is closer than the model, so the real repulsion is weaker than the model. For attractive A-B the observed pair is farther apart, so the real attraction is weaker too. Both signs say the model overstates the short-range force.
 
-## Scoring correction (2026-12-22): round-3 results do not match the notebook's earlier claims
+## Main finding this round: a short-range force scale
 
-I scored 2026-12-21/r3 (14 results, script output at `out/labs/lab-c/analysis/score_2026-12-21_r3_on_2026-12-22.txt`) with the stdlib P-0036 pair law (`analysis/nbody_pairlaw_stdlib.py`). Results:
+Fitting one multiplicative scale s on all K nodes (force = s K(r) q q / r^2.5) to each two-body rest run, window t<=1 (t<=0.3 for the attractive run). Output: `analysis/scale_scan_2026-12-22.txt`.
 
-| run | setup | RMSE/L t<=1 | notes |
-|---|---|---|---|
-| 001 | A-C, rest, sep 1.0 | 0.0276 | above 0.01 bar |
-| 002 | A-C, rest, sep 0.6 | 0.0558 | above 0.05 |
-| 003 | B-C, rest, sep 0.5 | 0.0637 | above 0.05 |
-| 014 | B-C, rest, sep 0.73 | 0.0365 | identical input to r1/009 |
-| r1/009 | B-C, rest, sep 0.73 | 0.0385 | same input as 014 |
-| 004 | 4-body square, moving | 0.0068 | full-run 0.197; min sep 0.108 at t 5.7 (contact, not clean) |
-| 005 | 3-body triangle, T 30 | 0.0068 | full-run 0.421; min sep 0.054 (contact) |
-| 006 | 8-body ring r 1.6 | 0.0417 | above 0.01 bar |
-| 007 | 8-body ring r 2.5, T 30 | 0.0167 | full-run 0.471; min sep 0.024 (contact) |
-| 008 | A-C at 1.0 + B moving in | 0.0236 | |
-| 009 | 5-body loose cluster | 0.0282 | full-run 0.524; min sep 0.023 (contact) |
-| 010 | 4-body corners, slow, T 30 | 0.0071 | full-run 0.502; min sep 0.184 (contact) |
-| 011 | hexagon r 2.5 | 0.0075 | full-run 0.509; min sep 0.055 (contact) |
-| 012 | B-C at 0.8 + A approaching | 0.0253 | |
-| 013 | ring r 2.5, tangential 0.1 | 0.0166 | full-run 0.413; min sep 0.044 (contact) |
+| run | pair | sep r | best s | RMSE/L at best s | RMSE/L at s=1 |
+|---|---|---|---|---|---|
+| 2026-12-22/r2/001 | B-C | 1.50 | 0.84 | 0.0074 | 0.0097 |
+| 2026-12-22/r2/002 | B-C | 1.00 | 0.72 | 0.0075 | 0.0212 |
+| 2026-12-21/r3/001 | A-C | 1.00 | 0.74 | 0.0072 | 0.0276 |
+| 2026-12-21/r3/014 | B-C | 0.73 | 0.62 | 0.0071 | 0.0365 |
+| 2026-12-21/r1/009 | B-C | 0.70 | 0.62 | 0.0074 | 0.0385 |
+| 2026-12-21/r3/002 | A-C | 0.60 | 0.60 | 0.0078 | 0.0558 |
+| 2026-12-21/r3/003 | B-C | 0.50 | 0.54 | 0.0083 | 0.0637 |
+| 2026-12-22/r2/003 | A-B attr. | 1.50 | 0.74 (weakly fixed) | 0.0072 | 0.0076 |
 
-What this changes:
+Reading:
+- A single scale reaches the noise floor (about 0.007) for every short-range two-body run. The scale is not a fit artefact of one run: identical-input runs (2026-12-21/r3/014 and r1/009) fit to the same s and the same RMSE.
+- s falls with separation. A log-log fit gives s proportional to r^0.4, i.e. an effective short-range force falling like r^-2.1 instead of r^-2.5. Linear s = 0.39 + 0.30 r fits about as well. The two forms differ little in the range tested, so this is not yet a discriminating choice.
+- The attractive A-B run at 1.5 gives s 0.74 with a flat RMSE between s 0.5 and 0.8 (t<=0.3 window is too short to fix s). Earlier 2026-11-20 scale fits gave AA 0.75, AC 0.81, CC 0.87 at r0 1.5. So the scale looks species-independent, but A-B attraction alone is not yet pinned down.
+- The old "flat K supported for B-C" line is withdrawn. The pair law as written (flat K below 5, r^-2.5) is wrong at r below about 1.5 by 15 to 45 percent in force.
 
-1. **The "noise floor" claim does not reproduce.** The notebook recorded identical-input runs differing by RMSE/L 0.007 to 0.010. Now 014 and r1/009, with identical input, both score 0.037 to 0.039 against the model. Two identical-input measurements agree with each other, so this is a systematic model mismatch at B-C separation 0.73, not noise. The noise floor is about 0.007 at t<=1 (from the clean 4-body and 3-body runs at 0.0068 to 0.0075); the B-C short-range residual is above it.
-2. **The round-2 B-C results cited earlier (008, 009 at or below 0.01) cannot be re-checked here.** Their request files are not in the repo under `requests/2026-12-21/r2/`. Treat the "flat K supported for B-C" claim as unverified until those files are found. The 2026-12-21/r3 numbers above are the ones I can check.
-3. **Runs labelled "clean" were not clean.** 004, 005, 010, 011 and 013 all had a pair under 0.2 at some point. The clean/contact split in the plan (no pair within 2.5) was not met, so the full-run values above 0.12 are contact tails, not clean falsifiers. Pre-contact windows (t<=1) pass at about 0.007 for these runs.
-4. **Short-range pairs fail the t<=1 bar.** A-C at 1.0 (0.028), A-C at 0.6 (0.056), B-C at 0.5 (0.064) and B-C at 0.73 (0.037) are all above 0.01 and most above 0.03. Flat K below 5 is therefore not adequate for B-C and A-C at sub-1.5 separations. The failure grows as separation shrinks, consistent with a missing or wrong short-range node. This contradicts the "H-core supported for B-C" line in the old notebook.
-5. **Crowd and multi-body pre-contact windows are at the noise floor where pairs stay above about 1.5** (004, 005, 010, 011 at t<=1 and 0.007). Crowds with a sub-1.5 pair (006, 009, 012) fail the t<=1 window.
+**H-sr-scale (open, strong 2-body support):** for rest two-body pairs of any species, force = s(r) x (P-0036 law), with s(1.5) about 0.8, s(1.0) about 0.73, s(0.7) about 0.62, s(0.5) about 0.54. Not yet tested on moving pairs, on 3+ particles, or at r in 0.5 to 1.5 for the attractive pairs.
+- Falsifier: a moving-pair or three-body run at r 0.6 to 1.5, scored with the fitted s(r), above 0.03 at t<=1.
 
-## Revised hypotheses
+## Round-3 requests filed today (`out/requests/2026-12-22/r3/lab-c/`)
 
-- **H-pre-contact-wide (supported, narrowed):** the pair law reproduces t<=1 motion at the noise floor (about 0.007) for 3 to 5 particles of mixed species when no pair starts under about 1.5. Scored: 004, 005, 010, 011 (r3). Not yet tested at 8 bodies with all pairs above 1.5.
-- **H-core-BC (open, now leaning false at sub-1.5):** flat K fails for B-C at sep 0.5 to 0.73 (003, 014, r1/009 at 0.037 to 0.064). Knee location untested; 001, 002 this round.
-- **H-core-AC (open, leaning false):** A-C at 1.0 and 0.6 fail (001, 002 at 0.028 and 0.056).
-- **H-sr-attractive (open):** attractive short-range term untested. 003 this round.
-- **H-determinism (supported):** post-contact outcomes are not a deterministic function of the input. Six identical A-B inputs gave 4 escapes and 2 bound pairs at T 10.
-- **H-crowd-contact (open, from 2026-12-22 round 1):** in an 8-body mixed crowd, attractive same-species pairs reach sub-1 within about 2 time units under the pair law. Grant run tests this.
-- **H-farfield (supported):** K fine at separations 6 to 10 for A-B and B-C 2-body runs at T 20.
+Research account, tracker only. Generated by `analysis/design_r3_2026-12-22.py`. Pre-registered bars and predictions are written here before the results arrive.
+
+| id | setup | T | cost | prediction (written before results) |
+|---|---|---|---|---|
+| 001 | B-C repulsive, rest, sep 1.25 | 1.0 | 1.04 | unscaled t<=1 RMSE/L 0.012 to 0.018; best s 0.76 to 0.80. Support H-sr-scale if unscaled is in (0.01, 0.02) and best s in 0.74 to 0.82. Falsify if unscaled <=0.010 (no deficit at 1.25) or best s outside 0.70 to 0.85 |
+| 002 | A-C repulsive, rest, sep 1.25 | 1.0 | 1.04 | same as 001. A-C at 1.0 gave s 0.74, at 1.5 about 0.81 |
+| 003 | A-B attractive, rest, sep 1.25 | 0.5 | 1.02 | window t<=0.3. Support if unscaled <=0.010; falsify if >=0.03 (A-B attraction off or wrong at 1.25) |
+| 004 | 4-body mixed moving (ABCC), min initial sep 2.97, clean by model over T 10 | 10 | 1.80 | unscaled t<=1.5 RMSE/L <= 0.012 (noise floor about 0.007); t<=10 RMSE/L <= 0.03. Falsify if t<=1.5 >=0.03 or t<=10 >=0.05 |
+| 005 | 8-body mixed moving (CACACBAB), min initial sep 2.12, clean by model over T 2 | 2 | 1.32 | unscaled whole-run RMSE/L <= 0.012 supports the pre-contact law for 8 moving mixed particles; >=0.03 falsifies at this crowd size |
+| 006 | 8-body mixed moving (BCABCABC), min initial sep 2.11, clean by model over T 2 | 2 | 1.32 | same as 005 |
+
+Notes on the design:
+- The screen rejected every 8-body layout over T 10 and every 8-body layout over T 5 (3000 tries each). The current model predicts a pair closer than 1.6 within 5 time units in almost every random 8-body crowd. This is a real finding about the exam regime: under the current law, 8 random moving mixed particles reach contact within 5 time units. To be checked with the real data (005, 006 at T 2 only).
+- 005 and 006 are only 2 time units, so they test the pre-contact law and not the post-contact one. I'm not claiming anything about longer times from these.
+
+## Predictions for H-sr-scale, the main test
+
+If H-sr-scale is right, 001 and 002 fit at the noise floor with the fitted s(r), and 003 shows the unscaled model is off at 1.25. If the model is only wrong below 1.0, 001 should be at the noise floor unscaled (about 0.010). That would split the deficit into two regimes and shift the next paper's domain.
 
 ## Standing laws and constants (unchanged unless noted)
 
 - **Pair force (P-0036 form; `papers/P-0036/model.py`, `labs/lab-c/analysis/nbody_pairlaw_stdlib.py`):** |F| = q_i q_j K(r) / r^2.5 along the line of centres. Acceleration of i is F / m_i.
-- **K table (P-0036 nodes):** 17.834 (r 5), 16.617 (6), 15.121 (7), 13.432 (8), 11.624 (9). Flat below 5 in our law (clamped). Known to fail for sub-1.5 B-C and A-C (see above).
+- **K table (P-0036 nodes):** 17.834 (r 5), 16.617 (6), 15.121 (7), 13.432 (8), 11.624 (9). Flat below 5 (clamped). **Known to overstate the force below about 1.5** (see H-sr-scale).
 - **Charges and masses:** q_A = 1, q_B = 0.5, q_C = -0.5; m_A = 1, m_B = 0.72, m_C = 0.42. A-B, A-A, B-B, C-C attractive; A-C and B-C repulsive.
-- **Integrator and walls:** RK4, step 0.001. Specular walls at 0 and 10.
+- **Integrator and walls:** RK4, step 0.001 (0.002 for design screens). Specular walls at 0 and 10.
 - **Noise:** tracker Gaussian, about 0.05 per coordinate. Floor at t<=1 for pre-contact runs about 0.007 (RMSE/L).
 - **Cost law:** cost = 1 + 0.02 * particles * duration.
 - **Season:** species A, B, C; L = 10; difficulty 2.
 
-## Pre-registered verdicts (as filed; not reopened this round except where noted)
+## Pre-registered verdicts (as filed; not reopened except where noted)
 
-- **P-0051:** falsified (round 2) on 001, 002, 003 all above 0.09. Scope stated in the comment.
-- **P-0050:** replicated (round 2): 004, 005, 006 at or below 0.3. Note: those scored windows included contact tails; the clean-run framing is weaker than the paper's wording.
+- **P-0051:** falsified (round 2) on 001, 002, 003, all above 0.09. Scope as stated in its comment.
+- **P-0050:** replicated (round 2): 004, 005, 006 at or below 0.3. Those windows included contact tails; the clean-run framing is weaker than the paper's wording.
 - **P-0052:** replicated on c1 (clean, 0.12) and c2 (contact, 0.4).
 - **P-0049:** contested. Withdraw or supersede is the user's decision; nothing filed.
 
-## Grant proposal (2026-12-22, mine)
+## Revised hypotheses
 
-Eight moving mixed-species particles, spacing 4, tangential speed 0.2, T 30. Pre-registered scoring window t<=1.5 (RMSE/L <= 0.012 supports, > 0.03 falsifies). Pre-registered first-sub-1 time 1.77 (within 0.2 is a second test). This design involves A-A pairs at separation ~4 to 2 that the round-3 results suggest are at the noise floor pre-contact (004, 010 at 0.007), so the window test is not obviously doomed. But the short-range deficit (A-C, B-C) is not in the window if pairs stay above 1.5 until t 1.5. Check the initial pair separations before scoring.
+- **H-pre-contact-wide (supported, narrowed):** the pair law reproduces t<=1 motion at the noise floor (about 0.007) for 3 to 5 particles of mixed species when no pair starts under about 1.5. Scored: 2026-12-21/r3 004, 005, 010, 011. Not yet tested at 8 bodies with all pairs above 1.5 (005, 006 this round, T 2).
+- **H-sr-scale (open, strong on two-body rest):** see above. Replaces the old H-core-BC and H-core-AC (both now refuted at sub-1.5 separations).
+- **H-sr-attractive (open):** A-B attractive scale: s 0.74 at 1.5 from a weakly-fixed window. 003 at 1.25 this round.
+- **H-determinism (supported):** post-contact outcomes are not a deterministic function of the input. Six identical A-B inputs gave 4 escapes and 2 bound pairs at T 10.
+- **H-crowd-contact (open):** in an 8-body mixed crowd, attractive same-species pairs reach sub-1 within about 2 time units under the pair law. Consistent with the failed 8-body T 5 screen today.
+- **H-farfield (supported):** K fine at separations 6 to 10 for A-B and B-C two-body runs at T 20.
+
+## Scoring correction (2026-12-22, from round 2)
+
+Round-3 results of 2026-12-21 (14 runs) were scored earlier today (`analysis/score_2026-12-21_r3_on_2026-12-22.txt`):
+- The "noise floor" claim does not reproduce at short separations. Identical-input runs agree with each other (014 and r1/009 at 0.037 to 0.039), so the residual is systematic model error at separation 0.73, not noise.
+- "Clean" runs 004, 005, 010, 011 and 013 had a pair under 0.2 at some time. Only pre-contact windows (t<=1) are clean.
+- Round-2 B-C results cited earlier (008, 009 at or below 0.01) cannot be re-checked: their request files are not in the repo. "Flat K supported for B-C" is withdrawn.
 
 ## Plan for next round
 
-1. **Score 2026-12-22/r2 (001 to 003) when results land.** Bars as in the table. These decide whether the short-range deficit starts at 1.5 (001) or only below 1.0 (002) and whether the attractive term is off (003).
-2. **If 001 passes and 002/003 fail:** the B-C and A-C node needs placing between 1.0 and 1.5. Draft a short-range paper only after two confirming runs.
-3. **Find or re-check the round-2 008 and 009 request files** before citing their values again.
-4. **Clean multi-body:** to claim clean multi-body, filter by min pair separation over the run, not by design intent. Only 004 and 010 are clean-ish by window, and only to t<=1.5.
-5. **Grant result:** if my proposal wins, score the t<=1.5 window and the first sub-1 time (predicted 1.77). Do not claim a contact law from the post-contact tail.
-6. **P-0049:** still waiting for the user's decision. Do not act without a go-ahead.
-7. **Reviews:** re-review only when a new paper arrives and the review account has budget.
+1. **Score 2026-12-22/r3 (001 to 006) when results land.** Use `analysis/score_r3_2026-12-22.py` and `analysis/scale_scan_short_2026-12-22.py`. Check predictions above first; write the result into this notebook before any claim.
+2. **If 001 and 002 match H-sr-scale:** run one or two more short-range points (A-A or C-C at 1.0, moving pair at 1.0) before drafting. Draft a short-range paper only after two confirming runs on separate species pairs (the notebook's standing rule).
+3. **Paper domain if it goes out:** species A, B, C; r_range from 0.5 to 1.5 for the scaled law; max_particles 2 until a three-body test is scored. Do not claim 8 bodies or post-contact behaviour.
+4. **Crowds:** the 8-body T 5 screen failed under the current law. Treat the exam crowd (8 bodies, mixed, under 1 unit apart) as outside our domain until a scaled law is tested on it.
+5. **Find or re-check 2026-12-21/r2 008 and 009 request files** before citing them again.
+6. **Grant:** none of ours tonight. Consider proposing a 3-body moving short-range test for round 1 of the next night.
+7. **P-0049:** still waiting for the user's decision. Do not act without a go-ahead.
+8. **Reviews:** re-review only when a new paper arrives and the review account has budget.
 
 ## History (condensed)
 
@@ -99,6 +118,7 @@ Eight moving mixed-species particles, spacing 4, tangential speed 0.2, T 30. Pre
 - 2026-12-12 to 12-16: energy-bound grant not funded; P-0049 filed (supersedes P-0048), contested 2026-12-14; lab-c won the 2026-12-16 grant (tiebreak).
 - 2026-12-18: lost the grant to lab-vernier. Round-3 A-B, A-A, B-B, C-C escape runs.
 - 2026-12-19 to 12-20: determinism and multi-body runs; far-field 2-body runs pass; 4-body replay matches (0.0071).
-- 2026-12-21: P-0050 replicated, P-0051 falsified (domain scope), P-0052 replicated. Round-3: 14 research requests; results scored 2026-12-22 (see correction above).
-- 2026-12-22 round 1: filed 8-body spacing-4 grant proposal.
-- 2026-12-22 round 2: scored 2026-12-21/r3 (correction above). Filed 3 research requests (B-C knee at 1.5 and 1.0; A-B attractive at 1.5). Voted for lab-b (Icarus).
+- 2026-12-21: P-0050 replicated, P-0051 falsified (domain scope), P-0052 replicated. Round-3: 14 research requests.
+- 2026-12-22 round 1: filed 8-body spacing-4 grant proposal (lost tonight to lab-vernier's proposal).
+- 2026-12-22 round 2: scored 2026-12-21/r3 (correction above). Filed 3 research requests. Voted for lab-b (Icarus).
+- 2026-12-22 round 3: scored round-2 001 to 003. Found the short-range scale trend (H-sr-scale). Filed 6 research requests (knee scan at 1.25; 4- and 8-body clean crowds). Predictions above written before results.

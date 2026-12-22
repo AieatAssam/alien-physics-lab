@@ -1,0 +1,70 @@
+{
+  "request_id": "2026-12-22/r3/lab-a/001",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "A/B-only long-duration design (5 particles, T 20): pair separations in [3,10] at t=0, moving. Tests whether the pair-sum law holds beyond the pre-contact window. Pre-registered: full-run RMSE/L <= 0.02 holds, > 0.05 fails. Primary run.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.355,
+          7.2931
+        ],
+        "vel": [
+          0.1522,
+          0.0413
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0811,
+          5.0412
+        ],
+        "vel": [
+          -0.0023,
+          0.1795
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          2.4932,
+          3.5018
+        ],
+        "vel": [
+          0.1744,
+          -0.0198
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.889,
+          1.6726
+        ],
+        "vel": [
+          -0.0547,
+          0.2383
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          8.5409,
+          8.6307
+        ],
+        "vel": [
+          -0.1078,
+          -0.2167
+        ]
+      }
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

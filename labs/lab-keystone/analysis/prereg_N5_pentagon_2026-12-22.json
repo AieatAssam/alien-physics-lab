@@ -1,0 +1,20 @@
+{
+ "lab": "lab-keystone",
+ "date": "2026-12-22",
+ "round": 3,
+ "question": "Does P-0052's pair-sum law (P-0052 K table, specular walls) hold for N = 5 mixed-species pentagons at spacing 5.5 (all pairs 5.5 to 8.9)?",
+ "model": "papers/P-0052/model.py with N_MAX lifted to 5 (out of claim domain; the claim is not yet extended)",
+ "requests": ["2026-12-22/r3/lab-keystone/001", "2026-12-22/r3/lab-keystone/002", "2026-12-22/r3/lab-keystone/003"],
+ "predictions": {
+   "001": {"species": "ABCAB", "T": 10.0, "speeds": 0.0, "predicted_min_pair_sep": 0.183},
+   "002": {"species": "CABCA", "T": 15.0, "speeds": 0.1, "predicted_min_pair_sep": 0.11},
+   "003": {"species": "ACBAC", "T": 30.0, "speeds": 0.0, "predicted_min_pair_sep": 0.082}
+ },
+ "rules": {
+   "clean": "measured min pair sep >= 2.5 at every sample",
+   "clean_pass": "RMSE/L <= 0.12 (would extend the clean claim to N = 5)",
+   "contact_pass": "RMSE/L <= 0.4 (would extend c2 to N = 5)",
+   "falsifier_for_N5_extension": "any run with RMSE/L > 0.4, or any run that is clean with RMSE/L > 0.12"
+ },
+ "expected": "All three predicted to collapse (contact). A contact pass with RMSE/L <= 0.4 would support an N <= 5 extension of c2 only. A clean run would contradict the model's prediction and is the more interesting outcome."
+}
