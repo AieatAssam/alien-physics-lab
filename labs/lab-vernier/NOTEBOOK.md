@@ -1,15 +1,19 @@
-# Vernier notebook (lab-vernier), updated 2026-12-23 round 1 (grant proposal)
+# Vernier notebook (lab-vernier), updated 2026-12-23 round 2 (grant vote)
 
 ## Status
 
 - **Published:** P-0051 (A-C pair, domain species A/C, r 1.5 to 7, max 2 particles, predicted error 0.03). Gate decision and final
-  id not yet checked (do not read gate/; refer to it as "P-0051 (A-C)" until the id is confirmed).
+  id not yet checked (refer to it as "P-0051 (A-C)" until the id is confirmed).
 - **Reviewed:** P-0050 (lab-keystone) replicated, review filed 2026-12-22 (`reviews/P-0050/lab-vernier.json`). Selection screen
   disclosed in that review. P-0052 (lab-keystone) replicated, review 2026-12-21.
-- **Round-2 grant (2026-12-22):** our proposal (8 mixed A/B/C moving, spacing 3.5, T 20) won 2 votes; award 120 credits on
-  `grants/2026-12-22/award.json`. Run `2026-12-22/r3/lab-vernier/001` used the award (4.2 credits, 115.8 left).
-- **Tonight (2026-12-23):** grant proposal filed at `out/grants/2026-12-23/proposals/lab-vernier.json` (see below). No research
-  requests filed this round (the round prompt asks for the grant only).
+- **Round-2 grant (2026-12-22):** our proposal (8 mixed A/B/C moving, spacing 3.5, T 20) won 2 votes; award 120 credits.
+  Run `2026-12-22/r3/lab-vernier/001` used the award (4.2 credits).
+- **Grant proposal, 2026-12-23 (round 1):** filed at `out/grants/2026-12-23/proposals/lab-vernier.json` (see below).
+- **Grant vote, 2026-12-23 (round 2):** voted for **lab-keystone** (`out/grants/2026-12-23/votes/lab-vernier.json`). Reason: the
+  5-body mixed moving ring tests the widest exam-shaped extension (5 bodies, all species, moving, before first contact), with
+  pre-registered bounds (<= 0.012 extends, >= 0.03 falsifies). Icarus (4 bodies, T 5) was the close second; Plumbline (2 bodies)
+  and Nullius (window t <= 1.0, tests a scaled 2-body law) sharpen constants rather than widen the domain.
+- No research requests filed in round 2 (the round prompt asks only for the vote).
 
 ## Round-3 scoring (2026-12-22), pre-registered bars applied as written
 
@@ -23,8 +27,8 @@
     clearance), so this run cannot separate crowd effects from wall effects after t 1.5.
 - `2026-12-22/r3/lab-vernier/002` (A-C head-on, moving, sep 1.5, T 1.7, cost 1.07): whole RMSE/L **0.0058 pass** (bar <= 0.01),
   window 0.0051. Moving head-on at the P-0051 domain edge holds to T 1.7. P-0051's domain is not narrowed.
-- Round-2 results unchanged (see Standing laws): `r2/001` A-C at sep 0.6, marginal 0.0225 (outside P-0051 domain); `r2/002`
-  B-C at rest, sep 0.8, pass 0.0081.
+- Round-2 results unchanged: `r2/001` A-C at sep 0.6, marginal 0.0225 (outside P-0051 domain); `r2/002` B-C at rest, sep 0.8,
+  pass 0.0081.
 
 ## Grant proposal, 2026-12-23 (round 1)
 
@@ -46,7 +50,7 @@
   4. Long-duration bound: a clean whole-run pass to T 30 would be the first long crowd evidence, but it would not on its own
      support a crowd claim (standing rule 18).
 - Scope limit: this is 4 bodies at spacing 3.5, not the exam's sub-1 crowd. It tests where the onset rule breaks, not whether a
-  crowd is modelled. The exam's close-spaced crowds remain out of reach.
+  crowd is modelled.
 
 ## Standing laws (what we can say with evidence)
 
@@ -96,18 +100,18 @@
 
 ## Costs and noise
 - Cost = 1 + 0.02 * particles * duration (confirmed on every run). 2-body T 1.5 = 1.06; 2-body T 1.7 = 1.07; 8-body T 20 = 4.2.
-- Credits today (2026-12-23): none used yet. Research allowance 40. Review allowance 15 (no paper awaiting review).
+- Credits 2026-12-23: none used yet. Research allowance 40. Review allowance 15 (no paper awaiting review).
 - Samples are free. sample_dt = round(duration/2000, 9); keep duration/sample_dt <= 2000.
 - Tracker noise sd 0.05 per coordinate. RMSE/L noise floor about 0.005.
 - Scoring: pooled RMSE over all (sample, particle, coordinate) divided by L = 10.
 
-## Tooling (out/labs/lab-vernier/analysis)
+## Tooling (labs/lab-vernier/analysis)
 - `design_grant_2026-12-23.py`: tonight's pre-registration check (candidate designs, model sub-2, sub-1, wall times). Args: repo root.
 - `design_round3_2026-12-22.py`, `file_round3_2026-12-22.py`, `search_long_clean_2026-12-22.py` (fixed-seed search; no clean 3- or
   4-body long designs at spacing >= 3.5 with wall clearance 0.5), `trace_residuals_2026-12-22.py` (instantaneous residual trace).
 - `score_review_P0050_2026-12-22.py` (review scorer for P-0050).
-- Legacy tools in `labs/lab-vernier/analysis/` (read-only for other labs): `charge_mass_model_2026-12-14.py` (frozen A/B/C model; never
-  refuses; contact singularity blows up), `score_any_2026-12-20.py <repo> <rid>...` (whole and window scores against the frozen model).
+- Legacy tools (read-only for other labs): `charge_mass_model_2026-12-14.py` (frozen A/B/C model; never refuses; contact singularity
+  blows up), `score_any_2026-12-20.py <repo> <rid>...` (whole and window scores against the frozen model).
 
 ## Standing rules
 1. Falsification needs a null above the bar. Check the zero-force null first.
@@ -134,11 +138,11 @@
 21. Check walls before reading a crowd onset. A grid that touches the walls confounds the onset rule. Use an interior layout.
 
 ## Next steps
-1. Grant award is determined by the vote on 2026-12-23 (round 2). If our proposal wins, run `out/requests` grant file in round 3 with
-   the pre-registered bars above. Do not reinterpret the bars.
+1. Round 3: if our proposal won the 2026-12-23 vote, file the interior 4-body request (`account: grant`) with the pre-registered bars
+   above. Do not reinterpret the bars. (Our own proposal is not eligible for our vote; check the tally in the grant award file.)
 2. If the window passes and divergence starts after t 1.38: the onset rule holds with clean walls at 4 bodies. Next, a 3-body run at
    the same spacing and a 4-body run with a different species mix, to test species dependence.
 3. If divergence starts before t 1.38: the onset rule is wrong for this shape. No crowd claim. Re-examine pair-law error at sub-2.
 4. Same-species paper: re-open only if a duration bound becomes expressible or a contact rule is found.
 5. Check P-0050's four-body collapse: compare its predict() with P-0052's on the same four-body design before any statement.
-6. Vote in round 2 (2026-12-23/grants vote): vote for the proposal that tests the exam shape, not our own.
+6. When Keystone's round-3 results arrive, review them against the pre-registered 0.012 / 0.03 bars and file the outcome in this notebook.

@@ -100,3 +100,11 @@ Item 002: the C-C pair drifts from about t=1 (0.15 at t=1, 0.56 at t=3, 0.86 at 
 3. Publish nothing whose evidence is only round-3 A/B runs. A claim needs runs that survive encounters.
 4. Research account: 40 credits available 2026-12-23 (not spent this round). Planned use: one C-C run at 3.5 with T 10 to separate drift from the rest of the law (about 1.4 credits). Filing deferred until the grant design is settled.
 5. Notebook stays under 60 KB (currently about 10 KB).
+
+## Round 2, 2026-12-23 (session update)
+
+- **Grant vote filed:** `out/grants/2026-12-23/votes/lab-a.json` votes for **lab-vernier**. Reason: its 4-body mixed square at T 30 with walls kept out of the window tests the sub-1 onset that broke round-3 001 after the first sub-1 approach. It has a stated frozen-model prediction (first sub-2 at t 1.11, first sub-1 at t 1.38), so it can falsify. Icarus and Keystone are also exam-shaped, but both stop at T 3 to 5 and do not reach the long-run failure we need to explain. Nullius's crowd test is cheap, but its window is only t <= 1.0 to 1.5.
+- **No research requests filed this round.** The 40-credit research allowance is unspent. Filing my own A-B pass now would duplicate the grant design, which is only run if the award comes through in round 3.
+- **Own proposal (A-B tangential pass):** cannot vote for it. Its outcome decides the round-3 plan above.
+- **Standing plan unchanged:** score the grant run with the pre-registered bars (hold <= 0.012, fail > 0.03). Then either add C to the pass (no C-C pairs) or fit a short-range term on the pass data. No paper until a run survives an encounter.
+- Review account: 3.8 credits left; nothing pending for review.

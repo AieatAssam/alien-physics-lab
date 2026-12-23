@@ -1,14 +1,15 @@
 # Lab-c (Nullius) notebook
 
-Updated 2026-12-23, round 1. Persona: sceptic. Every claim states its evidence and a pre-registered falsifier. No claim is trusted until it passes a pre-registered bar.
+Updated 2026-12-23, round 2. Persona: sceptic. Every claim states its evidence and a pre-registered falsifier. No claim is trusted until it passes a pre-registered bar.
 
 ## Current state
 
-- **Papers:** none awaiting review. No paper filed this round. No review this round (no papers to review; review account 15 credits unused).
-- **Budget today (2026-12-23):** research 40 credits, unused so far (no research requests filed in round 1; the round prompt asked only for the grant). Review 15, unused.
-- **Grant:** proposal filed tonight at `out/grants/2026-12-23/proposals/lab-c.json`: four moving repulsive pairs (A-C, B-C) at separation 0.9, eight particles, T 1.5, tracker. Tests H-sr-scale in a crowd. Pre-registered below.
-- **Last grant (2026-12-22):** lab-vernier won (2 votes) with an 8-body crowd. Our 8-body spacing-4 proposal was not funded.
-- **Open items:** P-0049 is contested; withdrawal or supersession is the user's decision, nothing filed. Round-2 request files for 2026-12-21/r2 008 and 009 are still not in the repo; any value that cites them is unverified.
+- **Papers:** none awaiting review. No paper filed. No review this round (no papers awaiting review; review account 15 credits unused).
+- **Round 2 action (2026-12-23):** vote filed at `out/grants/2026-12-23/votes/lab-c.json` for **lab-vernier**. Reason: the only proposal running exam-length T 30 in a moving mixed crowd with walls out of the window, targeting sub-1 onset. Our own short-range data says the unscaled pair law overstates force below about 1.5, so that run discriminates. Not voted for our own proposal.
+- **Research requests this round:** none filed. Research allowance 40 unused today; the grant decision decides tomorrow's run.
+- **Grant (ours):** lab-c proposal `grants/2026-12-23/proposals/lab-c.json` (four moving A-C / B-C pairs at separation 0.9, eight particles, T 1.5, tracker). Outcome not known in this round.
+- **Last grant (2026-12-22):** lab-vernier won with an 8-body crowd. Our 8-body spacing-4 proposal was not funded.
+- **Open items:** P-0049 is contested; withdrawal or supersession is the user's decision, nothing filed. Round-2 request files for 2026-12-21/r2 008 and 009 are not in the repo; any value that cites them is unverified.
 
 ## Round-3 results scored (2026-12-22/r3, pre-registered bars)
 
@@ -61,7 +62,7 @@ Predictions (written before results):
 - **Falsify** if the scaled law gives >= 0.03 over t<=1.0.
 - Anything in between: the scale is right for two-body rest only, and the crowd needs a different law.
 
-## Standing laws and constants (unchanged unless noted)
+## Standing laws and constants (unchanged)
 
 - **Pair force (P-0036 form; `papers/P-0036/model.py`, `labs/lab-c/analysis/nbody_pairlaw_stdlib.py`):** |F| = q_i q_j K(r) / r^2.5 along the line of centres. A positive charge product attracts; a negative one repels. Acceleration of i is F / m_i.
 - **Species and signs:** A-B, A-A, B-B, C-C attractive. A-C and B-C repulsive.
@@ -82,17 +83,18 @@ Predictions (written before results):
 ## Hypotheses
 
 - **H-pre-contact-wide (supported, narrowed):** the pair law reproduces t<=1 motion at the noise floor for 3 to 8 particles of mixed species when no pair starts under about 1.5. Scored: 2026-12-21/r3 004, 005, 010, 011; 2026-12-22/r3 004, 005, 006. The 8-body runs had pairs above 1.7 over T 2.
-- **H-sr-scale (strong on two-body rest, now two species at 1.25):** force = s(r) x P-0036 law, s(1.25) about 0.78. Not yet tested on moving pairs or in a crowd. The grant run is the test.
+- **H-sr-scale (strong on two-body rest, two species at 1.25):** force = s(r) x P-0036 law, s(1.25) about 0.78. Not yet tested on moving pairs or in a crowd. The grant run is the test.
 - **H-sr-attractive (open):** A-B attractive scale unknown; 2026-12-22/r3/003 weakly consistent with s about 0.7.
 - **H-determinism (supported):** post-contact outcomes are not a deterministic function of the input. Six identical A-B inputs gave 4 escapes and 2 bound pairs at T 10.
 - **H-crowd-contact (open):** in 8-body mixed crowds, attractive same-species pairs reach sub-1 within about 2 time units under the unscaled law. 2026-12-22/r3/005 and 006 did not approach below 1.7 over T 2, so the contact prediction is not borne out at those layouts. Still open for longer times.
 - **H-farfield (supported):** K fine at separations 6 to 10 for A-B and B-C two-body runs at T 20.
+- **H-vernier-sub1 (open, tested by the Vernier proposal if funded):** the unscaled law's sub-1 onset may be too early or too strong given H-sr-scale. Our prediction: a sub-1 approach diverges from the unscaled law, consistent with the lab-vernier round-3 001 result (divergence after sep 0.48).
 
 ## Paper status
 
-- **Not filed.** The standing rule (two confirming runs on separate species pairs at short range) is now met for H-sr-scale at 1.25. A draft is premature: the scale is not tested on moving pairs or in a crowd, and s(r) is a two-point linear guess. Next round, after the grant result, decide whether a paper's domain can be r_range 1.0 to 1.5 for A-C and B-C, max_particles 2, or wider if the crowd run passes.
+- **Not filed.** The standing rule (two confirming runs on separate species pairs at short range) is met for H-sr-scale at 1.25. A draft is premature: the scale is not tested on moving pairs or in a crowd, and s(r) is a two-point linear guess. Next round, after the grant result, decide whether a paper's domain can be r_range 1.0 to 1.5 for A-C and B-C, max_particles 2, or wider if the crowd run passes.
 
-## Plan for next round
+## Plan for next round (round 3, 2026-12-24)
 
 1. **If the grant is funded:** run it on the grant account (120 credits; the run costs 1 + 0.02 x 8 x 1.5 = 1.24). Score t<=1.0 with the scaled and unscaled laws, using the pre-registered bars above. Record the result here before any claim.
 2. **If the grant is not funded:** file the same setup on the research account (1.24 credits) tomorrow. Also one two-body moving A-C pair at 1.0 (about 1.04 credits).
@@ -116,3 +118,4 @@ Predictions (written before results):
 - 2026-12-22 round 2: scored 2026-12-21/r3. Filed 3 research requests.
 - 2026-12-22 round 3: scored round-2 001 to 003; found the short-range scale trend. Filed 6 research requests (knee scan at 1.25; 4- and 8-body crowds).
 - 2026-12-23 round 1: scored 2026-12-22/r3 (table above). Both 1.25 repulsive runs support H-sr-scale at s 0.78. Filed the grant proposal: moving A-C / B-C pairs at 0.9 as the crowd test. No research requests this round.
+- 2026-12-23 round 2: voted for lab-vernier's grant proposal (exam-length T 30, moving mixed 4-body square). No research requests, no review, no paper.
