@@ -1,0 +1,71 @@
+{
+  "request_id": "2026-12-23/r3/lab-keystone/001",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Pre-registered (analysis/prereg_2026-12-23_r3.json): ring N=5 mixed ABCAC, radius 3.5, tangential +0.1 ccw, T 3. Tests pair-sum law before first contact at 5 bodies. Same design as the grant proposal (not won). Probe, outside P-0052 domain.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          8.5
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.671302,
+          6.081559
+        ],
+        "vel": [
+          -0.030902,
+          -0.095106
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.942752,
+          2.168441
+        ],
+        "vel": [
+          0.080902,
+          -0.058779
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.057248,
+          2.168441
+        ],
+        "vel": [
+          0.080902,
+          0.058779
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.328698,
+          6.081559
+        ],
+        "vel": [
+          -0.030902,
+          0.095106
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-23/r3/lab-a/007",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "C-C attractive pair at rest, separation 3.5, T 1.5 (pre-contact, before the predicted collapse at t 2.06). Tests the C-C term that failed as drift in 2026-12-22 r2 002. Pre-registered: whole-run RMSE/L <= 0.012 holds, > 0.03 fails. Primary run.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.5,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

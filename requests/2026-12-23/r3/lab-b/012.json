@@ -1,0 +1,103 @@
+{
+  "request_id": "2026-12-23/r3/lab-b/012",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Eight mixed moving particles, 2 rows of 4 at x spacing 2.2 and y spacing 2.2, T5, tracker. Exam-shaped dense mixed crowd, species A B C A B C A B, rows moving at +/-0.2 in x. Pre-registered: <= 0.03 to t 2 means the pair sum holds in an 8-body crowd at spacing 2.2; >= 0.05 by t 2 means failure in dense crowds at this spacing.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          4.0
+        ],
+        "vel": [
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.2,
+          4.0
+        ],
+        "vel": [
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.4,
+          4.0
+        ],
+        "vel": [
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          8.6,
+          4.0
+        ],
+        "vel": [
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          6.2
+        ],
+        "vel": [
+          -0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.2,
+          6.2
+        ],
+        "vel": [
+          -0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.4,
+          6.2
+        ],
+        "vel": [
+          -0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.6,
+          6.2
+        ],
+        "vel": [
+          -0.2,
+          0.0
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

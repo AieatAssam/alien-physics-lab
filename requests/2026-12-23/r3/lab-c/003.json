@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-23/r3/lab-c/003",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Far-field check of the linear scale. Two A-C particles at rest, sep 2.5, T 2. Linear scale 0.39+0.30r exceeds 1 beyond r=2.03 and predicts 14% extra repulsion here; unscaled P-0036 predicts none. Predicted t<=2 RMSE/L difference 0.015.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

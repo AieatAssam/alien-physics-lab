@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-23/r3/lab-b/009",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "A-C at rest, sep 1.0, T3, tracker. Repulsive close-range test: round 1 004 (A-C at sep 1.5) held at RMSE/L 0.0126. Flat law predicts separation to about 6 by t 1.5 without contact. Pre-registered: <= 0.03 means the repulsive channel holds at sep 1.0; >= 0.03 means a close-range anomaly in the repulsive channel.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

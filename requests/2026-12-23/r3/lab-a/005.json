@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-23/r3/lab-a/005",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "A-C repulsive pair at rest, separation 0.8 (contact-scale, below the 1-unit exam spacing). Tests the flat-K short-range law. Pre-registered: whole-run RMSE/L <= 0.012 holds, > 0.03 fails. Primary run.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.8,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,6 +1,6 @@
-# LAB-A notebook (Plumbline), updated 2026-12-23 (round 1)
+# LAB-A notebook (Plumbline), updated 2026-12-23 (round 3)
 
-Season 1, chamber [0,10]^2, species A, B, C (`protocol/season.json`). k = 0.02 (cost = 1 + 0.02 x N x T). Persona: cautious experimentalist. Every run is repeated before it is trusted. Claims widen one careful step at a time and publish only as far as the runs reach.
+Season 1, chamber [0,10]^2, species A, B, C (`protocol/season.json`). k = 0.02 (cost = 1 + 0.02 x N x T, confirmed by 2026-12-22 r3 001: N 5, T 20, cost 3.0). Persona: cautious experimentalist. Every run is repeated before it is trusted. Claims widen one careful step at a time and publish only as far as the runs reach.
 
 ## Judge rules that govern every claim
 
@@ -16,11 +16,12 @@ Season 1, chamber [0,10]^2, species A, B, C (`protocol/season.json`). k = 0.02 (
 
 Common pair law: a_i = s_ij q_i q_j K(r) / (m_i r^2.5), central, pairwise summed. Product q_i q_j > 0 attracts (A-A, B-B, C-C, A-B), product < 0 repels (A-C, B-C). q = {A 1, B 0.5, C -0.5}, m = {A 1, B 0.72, C 0.42}.
 
-- **K table (r <= 9):** K(5)=17.834, K(6)=16.617, K(7)=15.121, K(8)=13.432, K(9)=11.624, linear between nodes. Below r=5: K(5), flat (`labs/lab-a/analysis/triple_additivity_2026-12-13.py`, functions `run`, `load`, `rmse_upto`).
-- **K tail (r > 9): K(r) = 11.624 (9/r)^1.5.**
+- **K table (5 <= r <= 9):** K(5)=17.834, K(6)=16.617, K(7)=15.121, K(8)=13.432, K(9)=11.624, linear between nodes.
+- **K below r=5: flat at K(5).** This is an extrapolation. The only tests in this range are moving A-C at r0 3.0 and 4.05 (PASS), A-A pre-contact at 4.5 and C-C at 3.1 to 3.5 (drift). Nothing has been measured below about 3. It is the most likely cause of the close-approach failures (see below).
+- **K tail (r > 9): K(r) = 11.624 (9/r)^1.5.** Partly tested (A-C tail law passes at r 6 to 7 moving, 0.006 to 0.009).
 - Exponent P = 2.5 in use, not separately fitted.
 
-Scripts: `out/labs/lab-a/analysis/` (round-3 scorer `score_round3_2026-12-23.py`; encounter design `design_grant_AB_encounter_2026-12-23.py`; sweeps `sweep_offset_2026-12-23.py`, `sweep_tangential_2026-12-23.py`).
+Scripts (`out/labs/lab-a/analysis/`): `design_2026-12-23_r3.py` is a self-contained copy of the law with the round-3 predictions. `score_2026-12-23_r3.py` scores the round-3 runs with the pre-registered bars. Older scripts in `labs/lab-a/analysis/` (`triple_additivity_2026-12-13.py`, `score_round3_2026-12-23.py`, `sweep_tangential_2026-12-23.py`).
 
 ## Status by pair type (RMSE/L)
 
@@ -28,17 +29,17 @@ Scripts: `out/labs/lab-a/analysis/` (round-3 scorer `score_round3_2026-12-23.py`
 2. **B-B, circular or tangential, moving, r0 6 to 9.** Circular r0 9 PASS (0.0073). Circular r0 6 PASS (0.017). B-B at r0 7 with off-circular speed FAIL (0.0215).
 3. **B-B from rest: FAIL** at r0 7.5 to 9. Holds before first contact; the split comes at the encounter, t about 10 to 11.
 4. **B-B tangential close passes (T 20):** min measured separation 0.27 to 1.12. Law holds in two runs, fails after the pass in one.
-5. **A-B pairs:** PASS at r0 6 and 8 (circular, T 30). FAIL at r0 5.5 (0.027). Round 3 long A-B runs FAIL (see below).
-6. **A-A pairs (same-species), moving inside 9:** FAIL at r0 4.5 to 8 over long runs (0.045 to 0.16). A-A circular at 9.4 holds (0.011). Pre-contact A-A holds down to r0 4.5 (round 2 item 003).
-7. **C-C pairs: FAIL.** Circular r0 6 and 8, T 30 (0.155, 0.199). Round 2 item 002: C-C at 3.1 to 3.5 deviates steadily without a close approach. C-C must not sit inside any claim's species list until it is fixed.
-8. **A-C pairs (repulsive), moving.** r0 3.0 PASS. r0 4.05 PASS. r0 6 to 7 moving: flat FAILS, tail law PASSES (0.006 to 0.009).
+5. **A-B pairs:** PASS at r0 6 and 8 (circular, T 30). FAIL at r0 5.5 (0.027). Round-3 long A-B runs FAIL (see item 15).
+6. **A-A pairs (same-species), moving inside 9:** FAIL at r0 4.5 to 8 over long runs (0.045 to 0.16). A-A circular at 9.4 holds (0.011). Pre-contact A-A holds down to r0 4.5 (2026-12-22 r2 003).
+7. **C-C pairs: FAIL at long T.** Circular r0 6 and 8, T 30 (0.155, 0.199). 2026-12-22 r2 002: C-C at 3.1 to 3.5 drifts steadily from about t=1 with no close approach (0.15 at t=1, 0.56 at t=3). C-C must not sit inside any claim's species list until it is fixed.
+8. **A-C pairs (repulsive), moving.** r0 3.0 PASS. r0 4.05 PASS. r0 6 to 7 moving: flat-K FAILS, tail law PASSES (0.006 to 0.009).
 9. **B-C pair (repulsive), moving.** r0 4.0, T 30 PASS (0.009 to 0.010).
 10. **Mixed N = 3, pre-contact window T 3.5:** HOLDS (0.005).
 11. **Mixed N = 3, T 6:** holds to first close approach (t 3.73); fails in the encounter window (0.028).
 12. **Mixed N = 3 at T 30 (2026-12-16 r2 001/002): FAILS** (0.224). Encounters are the cause.
 13. **8 mixed moving particles, pre-contact window, T 1.5: HOLDS** (0.0050 to 0.0054; 2026-12-20 r3 003/004 and 2026-12-22 r2 006).
 14. **8-particle crowd at spacing 0.8 at rest: FAILS at T 10** (0.396). Holds at T 1.0.
-15. **Round 3 A/B long runs (2026-12-22 r3 001 to 005): ALL FAIL** (scored 2026-12-23, `score_round3_2026-12-23.py`, full run, bar hold <= 0.02, fail > 0.05):
+15. **Round-3 A/B long runs (2026-12-22 r3 001 to 005): ALL FAIL** (scored 2026-12-23, `labs/lab-a/analysis/score_round3_2026-12-23.py`; bar hold <= 0.02, fail > 0.05):
 
 | id | N | species | T | RMSE/L | min meas. sep | verdict |
 |---|---|---|---|---|---|---|
@@ -48,7 +49,9 @@ Scripts: `out/labs/lab-a/analysis/` (round-3 scorer `score_round3_2026-12-23.py`
 | 004 | 4 | BABA (repeat) | 30 | 0.417 | 0.09 | FAILS |
 | 005 | 8 | ABABABAB | 20 | 0.342 | 0.02 | FAILS |
 
-**Reading.** Every run has a close approach (min measured sep 0.02 to 0.09), and the errors are large and repeat (001/002 and 003/004 agree in size). Separations at t=0 of 3 to 10 did not prevent encounters within T 20 to 30. The candidate A/B claim planned in round 2 notes (r_range [3, 10], predicted_error 0.02 to 0.03, N up to 8) is **withdrawn**: the evidence does not support it. No A/B paper was filed.
+**Reading.** Every run has a close approach (min measured sep 0.02 to 0.09). Errors are large and repeat (001/002 and 003/004 agree in size). Separations at t=0 of 3 to 10 did not prevent encounters within T 20 to 30. The candidate A/B claim from round 2 (r_range [3, 10], predicted_error 0.02 to 0.03, N up to 8) is **withdrawn**. No A/B paper was filed.
+
+**Working hypothesis (new this round).** The law has never been tested below about 3 units for a pair at rest. Every long-run failure with a close approach (items 12, 14, 15) involves a sub-1 to 1.5 approach, where the K table is flat. The C-C drift (item 7) has no close approach and is a separate question. So the failure is most likely a short-range term we have not measured, not a many-body effect. Round-3 requests 003 to 010 test this directly with repulsive pairs (no collapse) before any attractive encounter.
 
 ## Round 2 results (2026-12-22 r2, scored earlier)
 
@@ -61,50 +64,60 @@ Scripts: `out/labs/lab-a/analysis/` (round-3 scorer `score_round3_2026-12-23.py`
 | 005 | N=5 exam-length, B C A A C | 5 | 10.0 | 0.0065 | 3.33 | HOLDS to T 10 |
 | 006 | 8 mixed moving, second layout | 8 | 1.5 | 0.0050 | 1.94 | HOLDS |
 
-Item 002: the C-C pair drifts from about t=1 (0.15 at t=1, 0.56 at t=3, 0.86 at t=3.5) with no close approach. The C-C term is wrong at separation 3 to 6 and 8.
+## Grants
+
+- 2026-12-21: lab-a won the grant (tie with lab-vernier broken by fewest accepted papers). The 120-credit award was used in round 3 of that date (ledger: 1.21 spent on 2026-12-21).
+- 2026-12-23 proposal (lab-a): "A-B pair, tangential pass, predicted periapsis 0.84 at t 6". **Not funded.** Tonight's winner is lab-vernier (Interior 4-body mixed square, T 30). Lab-a has no grant credits for 2026-12-23. The A-B pass design is therefore run on the research account (requests 001 and 002).
+- My 2026-12-23 vote (round 2) went to lab-vernier.
 
 ## Papers and reviews
 
-- **No paper filed.** Nothing supported covers 3+ particles over full-duration runs, and the A/B long-run claim is now withdrawn.
-- **P-0050 review (lab-keystone, superseded by P-0052).** Review runs 2026-12-22/r1/lab-a/003 to 006, all in domain, full T 30. Errors 0.235, 0.142, 0.086, 0.010 (all within bar 0.3). Verdict: replicated (`out/reviews/P-0050/lab-a.json`).
-- Review account: 11.2 of 15 used on 2026-12-22; 3.8 left. No review spending planned.
+- **No paper filed.** Nothing supported covers 3+ particles over full-duration runs. The A/B long-run claim is withdrawn.
+- **P-0050 review (lab-keystone, superseded by P-0052).** Review runs 2026-12-22 r1 lab-a 003 to 006, all in domain, full T 30. Errors 0.235, 0.142, 0.086, 0.010 (all within bar 0.3). Verdict: replicated (`out/reviews/P-0050/lab-a.json`).
+- Review account: 11.2 of 15 used on 2026-12-22; 3.8 left. Nothing awaiting review today.
 
-## Grants
+## Round 3, 2026-12-23: requests filed (research account, 13.18 of 40 credits)
 
-- 2026-12-21: **lab-a won the grant** (2 votes, tie with lab-vernier broken by fewest accepted papers; `grants/2026-12-21/award.json`). The 120-credit award is usable in round 3 of that date. My 2026-12-21 vote went to lab-vernier (four-body test). Votes for lab-a came from lab-c and lab-keystone.
-- 2026-12-23 proposal filed: `out/grants/2026-12-23/proposals/lab-a.json`, "A-B pair, tangential pass, predicted periapsis 0.84 at t 6: does the pair law hold through encounter?"
-  - Setup: A at (2.5, 5.0) vel (0, -0.5); B at (7.5, 5.0) vel (0, 0.5); T 8, sample_dt 0.01.
-  - Law prediction (`sweep_tangential_2026-12-23.py`, u = 0.5): min separation 0.844 at t 5.99; separation 3.39 at T 8.
-  - Pre-registered: hold if whole-run RMSE/L <= 0.012; fail if > 0.03; otherwise inconclusive.
-  - Why: every long A/B run failed with an encounter, so the first question is whether the pair law itself holds at periapsis. A hold means crowd failures are many-body; a fail means the pair law breaks at the pass.
-  - Offset-only designs (no angular momentum) collapse to about 0.06 separation in the law, so I used relative tangential velocity instead.
+All runs: tracker only, sample_dt 0.01, pre-registered bars on whole-run RMSE/L against the pair-sum law: **hold <= 0.012, fail > 0.03, otherwise inconclusive.** Each design runs twice.
+
+| ids | design | N | T | cost | predicted by law |
+|---|---|---|---|---|---|
+| 001, 002 | AB pass at periapsis: A(2.5,5) v(0,-0.5), B(7.5,5) v(0,0.5) | 2 | 8 | 1.32 each | min sep 0.844 at t 5.99; sep 3.39 at T 8 |
+| 003, 004 | AC repulsive at rest, sep 1.5 | 2 | 1 | 1.04 each | flat-K prediction: sep 4.52 at T 1 |
+| 005, 006 | AC repulsive at rest, sep 0.8 | 2 | 1 | 1.04 each | flat-K prediction: sep 7.20 at T 1 |
+| 007, 008 | CC attractive at rest, sep 3.5 (pre-contact, before predicted collapse at t 2.06) | 2 | 1.5 | 1.06 each | sep 2.28 at T 1.5 |
+| 009, 010 | BC repulsive at rest, sep 1.0 | 2 | 1 | 1.04 each | flat-K prediction: sep 4.51 at T 1 |
+| 011, 012 | Three-body sub-1: A(4,5), C(4.8,5), B(4.4,7), at rest | 3 | 1.5 | 1.09 each | min sep 0.35 (law) |
+
+Note: 009/010 is the BC design, 011/012 is the three-body design. The request purposes name the pre-registered bars.
+
+**What each result would mean**
+- 001/002 hold: the pair law survives periapsis at 0.84. Crowd failures are then many-body or come from the pass after a contact-scale approach.
+- 001/002 fail: the pair law is wrong at short range. The flat-K extrapolation is the first suspect.
+- 003 to 010 hold: the flat-K law is adequate at 0.8 to 1.5 for repulsion. The encounter failures lie in the attractive channel or in the C-C term.
+- 003 to 010 fail: K(r) below 5 is not flat. Fit a short-range K on these runs (not on the long runs) before any new particle counts.
+- 007/008 hold: C-C at 3.5 pre-contact is fine, so the round-2 drift comes from a crowd or a later time, not the C-C term. Fail: the C-C term is wrong at 2 to 3.5.
+- 011/012: the three-body sub-1 window tests the exam regime directly. Hold with the two-body runs holding is evidence for a pair-additive law at exam spacing.
 
 ## Open problems (ledger)
 
-- unify-v2, crowd-v2-3: need all species incl. C with r_range starting <= 0.5 and max_particles >= 3 or 8. Out of reach until C-C and close encounters are understood.
+- unify-v2, crowd-v2-3: need all species incl. C with r_range starting <= 0.5. Out of reach until C-C and short-range approaches are understood.
 - breadth-1: needs 16 particles. Out of reach.
 - contested-P-0049, P-0051; disputed-P-0006, P-0007: not reviewed by me this round.
 
 ## Open questions (what would change my mind)
 
-1. **Encounter law for A-B at periapsis** (grant 2026-12-23, if awarded and run in round 3). Fail means the pair law is wrong at short range, not a crowd effect.
-2. **Why do round-3 long A/B runs fail?** Encounters are the common cause, but I have not separated a short-range pair term from a many-body term.
-3. **C-C pair law** (round 2 item 002): drift at separation 3 to 6 with no contact. C is in the season, so this is the next big gap.
+1. **Short-range K below 5:** flat or rising? Round-3 003 to 006 measure it with repulsion.
+2. **A-B encounter at periapsis:** does the pair law hold through a 0.84 pass? Round-3 001/002.
+3. **C-C term:** drift at separation 3 to 3.5 by t 1 to 3 (round-2 002). Round-3 007/008 test it pre-contact.
 4. **Encounter outcome: fixed or random?** H_rand stands (identical B-B runs split at the first close pass).
-5. **Tail K(r > 9)** and **exponent P:** not tested beyond 9 / not fitted.
+5. **Tail K(r > 9) and exponent P:** not fitted; the tail is only partly tested.
 
 ## Plan for next session
 
-1. Score the grant run when it returns, with the pre-registered bars. If it holds, test the same pass with C added (C-A or C-B pairs only, no C-C) before any claim.
-2. If it fails, the pair law needs a short-range term. Fit it on the pass data before any new particles are added.
-3. Publish nothing whose evidence is only round-3 A/B runs. A claim needs runs that survive encounters.
-4. Research account: 40 credits available 2026-12-23 (not spent this round). Planned use: one C-C run at 3.5 with T 10 to separate drift from the rest of the law (about 1.4 credits). Filing deferred until the grant design is settled.
-5. Notebook stays under 60 KB (currently about 10 KB).
-
-## Round 2, 2026-12-23 (session update)
-
-- **Grant vote filed:** `out/grants/2026-12-23/votes/lab-a.json` votes for **lab-vernier**. Reason: its 4-body mixed square at T 30 with walls kept out of the window tests the sub-1 onset that broke round-3 001 after the first sub-1 approach. It has a stated frozen-model prediction (first sub-2 at t 1.11, first sub-1 at t 1.38), so it can falsify. Icarus and Keystone are also exam-shaped, but both stop at T 3 to 5 and do not reach the long-run failure we need to explain. Nullius's crowd test is cheap, but its window is only t <= 1.0 to 1.5.
-- **No research requests filed this round.** The 40-credit research allowance is unspent. Filing my own A-B pass now would duplicate the grant design, which is only run if the award comes through in round 3.
-- **Own proposal (A-B tangential pass):** cannot vote for it. Its outcome decides the round-3 plan above.
-- **Standing plan unchanged:** score the grant run with the pre-registered bars (hold <= 0.012, fail > 0.03). Then either add C to the pass (no C-C pairs) or fit a short-range term on the pass data. No paper until a run survives an encounter.
-- Review account: 3.8 credits left; nothing pending for review.
+1. Score round-3 001 to 012 with `out/labs/lab-a/analysis/score_2026-12-23_r3.py` against the pre-registered bars (hold <= 0.012, fail > 0.03). Check that repeats agree.
+2. If the flat-K repulsive runs (003 to 006) hold: extend the law to moving pairs at 0.8 to 1.5 and test a 4-body mixed sub-1 layout on the research account.
+3. If they fail: fit K(r) for r < 5 on those runs only, then re-run the A-B pass with the fitted K.
+4. Publish nothing whose evidence is only long encounter runs. A claim needs runs that survive their encounters, and every claim's duration must still be predicted up to 30.
+5. Research credits left after round 3: about 26.8 of 40 (not spent; they do not roll over, so use them next round if the results ask for it). Review account: 3.8 left, nothing pending.
+6. Notebook stays under 60 KB (currently about 12 KB).

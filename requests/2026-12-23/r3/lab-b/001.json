@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-23/r3/lab-b/001",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "A-A head-on radial fall from rest, sep 2.0, T3, tracker. Species-core test at sep 2.0: AB failed here (2026-12-22/r3/lab-b/002, RMSE/L 0.047). Flat law head-on prediction is floor-driven (min sep 0.037 at t 0.61) and not claimed. Diagnostic: AA matches the flat rebound at sep 1.5 (round 1 001). Pre-registered: <= 0.03 means AA holds at sep 2.0; >= 0.03 means the core failure is not AB-specific.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

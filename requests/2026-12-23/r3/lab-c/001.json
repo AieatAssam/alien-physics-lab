@@ -1,0 +1,103 @@
+{
+  "request_id": "2026-12-23/r3/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Pre-registered grant design, run on research account (grant lost to lab-vernier). Eight particles, four moving A-C/B-C pairs at sep 0.9, T 1.5. Bars (t<=1 RMSE/L, vs unscaled P-0036 and vs linear scale s=0.39+0.30r): support H-sr-scale if scaled <=0.012 and beats unscaled; falsify if >=0.03.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.05,
+          2.5
+        ],
+        "vel": [
+          0.0928,
+          0.0371
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.95,
+          2.5
+        ],
+        "vel": [
+          0.0928,
+          0.0371
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.05,
+          2.5
+        ],
+        "vel": [
+          -0.0514,
+          0.0857
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.95,
+          2.5
+        ],
+        "vel": [
+          -0.0514,
+          0.0857
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          2.05,
+          7.5
+        ],
+        "vel": [
+          0.0707,
+          -0.0707
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.95,
+          7.5
+        ],
+        "vel": [
+          0.0707,
+          -0.0707
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.05,
+          7.5
+        ],
+        "vel": [
+          -0.0894,
+          -0.0447
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.95,
+          7.5
+        ],
+        "vel": [
+          -0.0894,
+          -0.0447
+        ]
+      }
+    ],
+    "duration": 1.5,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

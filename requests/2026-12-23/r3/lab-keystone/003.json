@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-23/r3/lab-keystone/003",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Pre-registered (analysis/prereg_2026-12-23_r3.json): in-domain check of P-0052 c1 on moving particles. Triangle side 6, species A,B,C, tangential 0.5 ccw, T 10. Inside P-0052 domain (N 3, species A,B,C, initial separations 6). Predicted first sub-2.5 approach at t 8.3 (contact after that is c2 territory, bound 0.4). Scored only for t < 8.3 against c1 bound 0.12.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          8.464102
+        ],
+        "vel": [
+          -0.5,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          3.267949
+        ],
+        "vel": [
+          0.25,
+          -0.433013
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          3.267949
+        ],
+        "vel": [
+          0.25,
+          0.433013
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

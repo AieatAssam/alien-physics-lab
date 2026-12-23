@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-23/r3/lab-b/008",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "A-B head-on radial fall from rest, sep 1.5, T3, tracker, with B on the LEFT (x 4.25) and A on the right (x 5.75). Orientation check on 2026-12-22 r2/001 (A left, RMSE/L 0.246). A head-on law must be symmetric under swapping sides. Pre-registered: 0.246 +/- 0.03 (same failure) means the sim is orientation-symmetric and the AB failure is real; a clearly different error means an orientation or wall asymmetry.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

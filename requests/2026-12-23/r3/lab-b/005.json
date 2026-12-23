@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-23/r3/lab-b/005",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "A-A head-on radial fall from rest, sep 2.5, T3, tracker. Edge test: AA at sep 2.5 through the core, to see whether the AA match at 1.5 (round 1 001) holds at the flat-law edge. Flat head-on prediction is floor-driven and not claimed. Pre-registered: <= 0.03 means AA holds at 2.5 through the crossing; >= 0.03 means AA also fails at 2.5 through contact.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-23/r3/lab-b/004",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "A-B head-on radial approach from rest, sep 2.5, T3, tracker. Extends 2026-12-23/r1/lab-b/005 (T1, RMSE/L 0.005) to T3 through first contact at about t 1.0 and the core. Flat law predicts sep 2.23 at t 0.5 and 1.18 at t 1.0, then a floor-driven pass. Pre-registered: <= 0.03 means the A-B core holds from sep 2.5; >= 0.03 means the A-B edge is above 2.5 for T3.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-23/r3/lab-a/011",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Three-body sub-1 crowd at rest: A(4,5), C(4.8,5), B(4.4,7), T 1.5 (pre-contact window, law min sep 0.35). Tests whether the pair sum holds at exam-like spacing with three species. Pre-registered: whole-run RMSE/L <= 0.012 holds, > 0.03 fails. Primary run.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.8,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.4,
+          7.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.5,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

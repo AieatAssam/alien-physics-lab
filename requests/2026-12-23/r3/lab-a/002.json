@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-23/r3/lab-a/002",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "AB pass at periapsis (lab-a grant proposal, not funded; run on research): A(2.5,5) v(0,-0.5), B(7.5,5) v(0,0.5), T 8. Pair law predicts min sep 0.844 at t 5.99. Pre-registered: whole-run RMSE/L <= 0.012 holds, > 0.03 fails. Repeat of run 1.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.5,
+          5.0
+        ],
+        "vel": [
+          0,
+          -0.5
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.5,
+          5.0
+        ],
+        "vel": [
+          0,
+          0.5
+        ]
+      }
+    ],
+    "duration": 8.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

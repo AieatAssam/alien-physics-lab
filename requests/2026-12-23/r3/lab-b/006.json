@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-23/r3/lab-b/006",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "B-B head-on radial fall from rest, sep 2.5, T3, tracker. Species edge test for BB (round 1 002 failed at sep 1.5, RMSE/L 0.064). Pre-registered: <= 0.03 means BB holds at 2.5; >= 0.03 means the BB failure extends to 2.5 and the edge is above 2.5.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

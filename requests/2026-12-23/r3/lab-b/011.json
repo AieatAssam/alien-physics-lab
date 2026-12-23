@@ -1,0 +1,59 @@
+{
+  "request_id": "2026-12-23/r3/lab-b/011",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Four mixed moving particles, square side 3.5 (spacing 3.5), T5, tracker. Exam-shaped crowd: A-B-C-A with velocities 0.3 tangential. Tests the pair sum in a mixed moving crowd at the spacing used in the open grant (lab-vernier). Pre-registered: <= 0.02 to t 5 means the crowd holds at spacing 3.5; >= 0.03 by t 2 means the short-range term matters at spacing 3.5.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          3.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.5,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.5,
+          6.5
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          6.5
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

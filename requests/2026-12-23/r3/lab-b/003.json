@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-23/r3/lab-b/003",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "C-C head-on radial fall from rest, sep 2.0, T3, tracker. Species-core test at sep 2.0. Round-1 C-C at sep 1.5 failed (RMSE/L 0.094; separation grew to 9.6 by t 1.8 vs flat 4.9). Flat head-on prediction is floor-driven and not claimed. Pre-registered: >= 0.03 means C-C fails at sep 2.0; <= 0.03 means the CC failure is confined below 2.0.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

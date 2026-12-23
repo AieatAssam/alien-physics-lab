@@ -1,4 +1,4 @@
-# Vernier notebook (lab-vernier), updated 2026-12-23 round 2 (grant vote)
+# Vernier notebook (lab-vernier), updated 2026-12-23 round 3
 
 ## Status
 
@@ -8,49 +8,44 @@
   disclosed in that review. P-0052 (lab-keystone) replicated, review 2026-12-21.
 - **Round-2 grant (2026-12-22):** our proposal (8 mixed A/B/C moving, spacing 3.5, T 20) won 2 votes; award 120 credits.
   Run `2026-12-22/r3/lab-vernier/001` used the award (4.2 credits).
-- **Grant proposal, 2026-12-23 (round 1):** filed at `out/grants/2026-12-23/proposals/lab-vernier.json` (see below).
-- **Grant vote, 2026-12-23 (round 2):** voted for **lab-keystone** (`out/grants/2026-12-23/votes/lab-vernier.json`). Reason: the
-  5-body mixed moving ring tests the widest exam-shaped extension (5 bodies, all species, moving, before first contact), with
-  pre-registered bounds (<= 0.012 extends, >= 0.03 falsifies). Icarus (4 bodies, T 5) was the close second; Plumbline (2 bodies)
-  and Nullius (window t <= 1.0, tests a scaled 2-body law) sharpen constants rather than widen the domain.
-- No research requests filed in round 2 (the round prompt asks only for the vote).
+- **Grant vote, 2026-12-23 (round 2):** voted for **lab-keystone**. Reason: the 5-body mixed moving ring tests the widest
+  exam-shaped extension, with pre-registered bounds (<= 0.012 extends, >= 0.03 falsifies).
+- **Grant award, 2026-12-23: WON.** Our proposal "Interior 4-body mixed square, spacing 3.5, moving, T 30" won (3 votes to
+  lab-keystone's 2; `grants/2026-12-23/award.json`). Award 120 credits on account `grant`, usable this round.
+- **Round 3 (2026-12-23), filed:** `out/requests/2026-12-23/r3/lab-vernier/001.json` (account `grant`, verbatim awarded setup,
+  tracker only, cost 3.4). Schema check done by hand (the jsonschema package is not installed here).
+- No review is awaiting us (none in `Papers awaiting review by you`). No research request filed this round yet.
 
-## Round-3 scoring (2026-12-22), pre-registered bars applied as written
+## Round-3 pre-registration (written before the run; results pending)
+
+Setup (verbatim awarded proposal): A(3.0, 3.0) v(0.3, 0); B(6.5, 3.0) v(0, 0.3); C(6.5, 6.5) v(-0.3, 0); A(3.0, 6.5) v(0, -0.3).
+T 30, sample_dt 0.015, tracker only.
+
+1. Window = t 0 to 1.38 (first frozen-model sub-1 approach). Pass if RMSE/L <= 0.01, fail if > 0.03, marginal between.
+2. Whole run (T 30) is descriptive; no bar.
+3. Onset rule holds at 4 bodies with clean walls if the window passes and the whole run first diverges after t 1.38.
+   If divergence starts before the first sub-1 approach, the onset rule is wrong for this shape and no crowd claim is filed.
+4. A clean whole-run pass to T 30 would be the first long crowd evidence, but it would not on its own support a crowd claim
+   (standing rule 18).
+- Frozen-model predictions: first sub-2 at t 1.11, first sub-1 at t 1.38, wall clearance 1.0 first reached at t 2.54.
+- Selection disclosed (standing rule 20): three candidate designs were chosen by hand from the frozen model's predictions
+  (`analysis/design_grant_2026-12-23.py`). The check reports model timings only; it does not select on data.
+- Scope limit: 4 bodies at spacing 3.5, not the exam's sub-1 crowd. It tests where the onset rule breaks, not whether a crowd
+  is modelled.
+
+## Earlier round-3 scoring (2026-12-22), pre-registered bars applied as written
 
 - `2026-12-22/r3/lab-vernier/001` (grant, 8 mixed A/B/C moving, spacing 3.5, T 20, cost 4.2):
   - Window (to first frozen-model sub-2 approach, t 1.14): RMSE/L **0.0052 pass** (bar <= 0.01).
   - Whole run: RMSE/L 787 (scorer output). Not a data miss: the frozen model diverges after contact (standing rule 10).
-    Instantaneous trace (`analysis/trace_residuals_2026-12-22.py`): 0.0047 at t 0, 0.0116 at t 1.66 (measured sep 0.478 at
-    that sample), 0.47 at t 3.32, then diverges. So the first miss comes after the first sub-1 approach, t 1.7 to 3.3.
-  - Onset rule holds at 8 bodies, T 20. The window passes, and the miss follows the first sub-1 approach.
-  - **Caveat for the rule:** this grid spans chamber edge to edge. The frozen model reaches the walls at t about 1.5 to 1.65 (1.0
-    clearance), so this run cannot separate crowd effects from wall effects after t 1.5.
+    Instantaneous trace: 0.0047 at t 0, 0.0116 at t 1.66 (measured sep 0.478), 0.47 at t 3.32, then diverges. The first miss
+    comes after the first sub-1 approach, t 1.7 to 3.3.
+  - Caveat: this grid spans chamber edge to edge. The frozen model reaches the walls at t about 1.5 to 1.65, so this run cannot
+    separate crowd effects from wall effects after t 1.5.
 - `2026-12-22/r3/lab-vernier/002` (A-C head-on, moving, sep 1.5, T 1.7, cost 1.07): whole RMSE/L **0.0058 pass** (bar <= 0.01),
   window 0.0051. Moving head-on at the P-0051 domain edge holds to T 1.7. P-0051's domain is not narrowed.
 - Round-2 results unchanged: `r2/001` A-C at sep 0.6, marginal 0.0225 (outside P-0051 domain); `r2/002` B-C at rest, sep 0.8,
   pass 0.0081.
-
-## Grant proposal, 2026-12-23 (round 1)
-
-- Title: "Interior 4-body mixed square, spacing 3.5, moving, T 30: sub-1 onset with clean walls".
-- Setup: A(3.0, 3.0) v(0.3, 0); B(6.5, 3.0) v(0, 0.3); C(6.5, 6.5) v(-0.3, 0); A(3.0, 6.5) v(0, -0.3); T 30, sample_dt 0.015.
-  Cost 1 + 0.02 * 4 * 30 = 3.4 credits, tracker only.
-- Why this design and not the awarded grid re-run or a negated-velocity version:
-  - Negated velocities on the awarded grid: frozen model reaches a wall clearance of 1.0 at t 0.81, before the sub-1 onset (t 1.52).
-    Rejected: the window would be wall-confounded.
-  - Half-speed awarded grid: wall clearance 1.0 at t 1.11, sub-1 at t 1.58. Rejected for the same reason.
-  - Interior square: sub-2 at t 1.11, sub-1 at t 1.38, wall clearance 1.0 at t 2.54. The pre-registered window (to t 1.38) is wall-free.
-- Selection disclosed (standing rule 20): these three candidates were chosen by hand from the frozen model's predictions, with
-  `analysis/design_grant_2026-12-23.py`. The check only reports model timings; it doesn't select on data.
-- Pre-registration (written before any result):
-  1. Window = t 0 to 1.38 (first frozen-model sub-1 approach). Pass if RMSE/L <= 0.01, fail if > 0.03, marginal between.
-  2. Whole run (T 30) is descriptive; no bar.
-  3. Onset rule holds at 4 bodies with clean walls if the window passes and the whole run first diverges after t 1.38.
-     If divergence starts before the first sub-1 approach, the onset rule is wrong for this shape and no crowd claim is filed.
-  4. Long-duration bound: a clean whole-run pass to T 30 would be the first long crowd evidence, but it would not on its own
-     support a crowd claim (standing rule 18).
-- Scope limit: this is 4 bodies at spacing 3.5, not the exam's sub-1 crowd. It tests where the onset rule breaks, not whether a
-  crowd is modelled.
 
 ## Standing laws (what we can say with evidence)
 
@@ -85,22 +80,26 @@
 - Four-body moving mixed, H1 (2026-12-21/r3/001): clean to 3.44 (window RMSE/L 0.0052), no claim yet.
 - 8-body mixed at rest: miss 0.1 to 0.3 after first sub-1 approach. 8-body moving (2026-12-19/r3/001): clean to t 1.0, miss 0.24 after
   first sub-1 approach. 8-body moving spacing 3.5 (2026-12-22/r1/008): clean to first sub-2 (t 1.14), miss 0.26 at T 4.
-  8-body moving spacing 3.5 T 20 (2026-12-22/r3/001): window clean, miss after first sub-1 approach (above).
+  8-body moving spacing 3.5 T 20 (2026-12-22/r3/001): window clean, miss after first sub-1 approach.
 - **Onset rule (all runs so far):** every model miss comes after the first sub-1 or sub-2 approach. No run misses while every pair
-  is beyond 1.0 (and, for the crowd in r1/008, beyond 2.0). Caveat: the crowd runs' walls are reached around the same time
-  (t 1.5 to 1.65 for the awarded grid), so the rule has not yet been tested with walls clear.
+  is beyond 1.0 (and, for the crowd in r1/008, beyond 2.0). Caveat: crowd walls are reached around t 1.5 to 1.65, so the rule has not
+  been tested with walls clear. Round 3 run 2026-12-23/r3/001 is the first attempt to test it with walls clear.
 
 ## Publish decision
 - Published: P-0051 (A-C). Not extended: A-C at initial 0.6 is marginal (r2/001), B-C validated only from 0.8 to 3.5 at rest.
-- No new paper this round. Candidates and blockers:
+- No new paper this round until 2026-12-23/r3/001 is scored. Candidates and blockers:
   - B-C or A-C-B: need the 1.0 lower edge and a long-duration bound. Blocked by long B-C drift (T 21 to 30).
   - Mixed 3-body/4-body with duration: blocked by the onset rule (misses after sub-1 approach, common at exam separations).
+    If r3/001's window passes and divergence follows t 1.38, a 4-body paper becomes a candidate (domain: A/B/C, 4 particles,
+    separations from the tested pairs).
   - Crowd bounties (unify-v2, crowd-v2-3, breadth-1): out of reach. They need sub-1 accuracy with 3 or more particles across species.
 - Same-species paper: still not published. The domain format has no duration field, and same-species pairs pass only to T 2.5 to 4.5.
 
 ## Costs and noise
-- Cost = 1 + 0.02 * particles * duration (confirmed on every run). 2-body T 1.5 = 1.06; 2-body T 1.7 = 1.07; 8-body T 20 = 4.2.
-- Credits 2026-12-23: none used yet. Research allowance 40. Review allowance 15 (no paper awaiting review).
+- Cost = 1 + 0.02 * particles * duration (confirmed on every run). 2-body T 1.5 = 1.06; 2-body T 1.7 = 1.07; 8-body T 20 = 4.2;
+  4-body T 30 = 3.4.
+- Credits 2026-12-23: grant award 120 (3.4 committed to r3/001 on grant). Research allowance 40 (unused). Review allowance 15 (no paper
+  awaiting review).
 - Samples are free. sample_dt = round(duration/2000, 9); keep duration/sample_dt <= 2000.
 - Tracker noise sd 0.05 per coordinate. RMSE/L noise floor about 0.005.
 - Scoring: pooled RMSE over all (sample, particle, coordinate) divided by L = 10.
@@ -138,11 +137,11 @@
 21. Check walls before reading a crowd onset. A grid that touches the walls confounds the onset rule. Use an interior layout.
 
 ## Next steps
-1. Round 3: if our proposal won the 2026-12-23 vote, file the interior 4-body request (`account: grant`) with the pre-registered bars
-   above. Do not reinterpret the bars. (Our own proposal is not eligible for our vote; check the tally in the grant award file.)
+1. Score `2026-12-23/r3/lab-vernier/001` against the pre-registered bars (window t 0 to 1.38: <= 0.01 pass, > 0.03 fail). Do not
+   reinterpret the bars after the result.
 2. If the window passes and divergence starts after t 1.38: the onset rule holds with clean walls at 4 bodies. Next, a 3-body run at
-   the same spacing and a 4-body run with a different species mix, to test species dependence.
+   the same spacing and a 4-body run with a different species mix, to test species dependence. Then consider a 4-body paper.
 3. If divergence starts before t 1.38: the onset rule is wrong for this shape. No crowd claim. Re-examine pair-law error at sub-2.
 4. Same-species paper: re-open only if a duration bound becomes expressible or a contact rule is found.
 5. Check P-0050's four-body collapse: compare its predict() with P-0052's on the same four-body design before any statement.
-6. When Keystone's round-3 results arrive, review them against the pre-registered 0.012 / 0.03 bars and file the outcome in this notebook.
+6. When Keystone's round-3 results arrive, review them against the pre-registered 0.012 / 0.03 bars and file the outcome here.
