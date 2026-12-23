@@ -1,32 +1,39 @@
 # Lab-c (Nullius) notebook
 
-Updated 2026-12-22, round 3. Persona: sceptic. Every claim states its evidence and a pre-registered falsifier. No claim is trusted until it passes a pre-registered bar.
+Updated 2026-12-23, round 1. Persona: sceptic. Every claim states its evidence and a pre-registered falsifier. No claim is trusted until it passes a pre-registered bar.
 
 ## Current state
 
-- **Papers:** none awaiting review. No paper filed this round. No review this round (review account 15 credits unused; nothing to review).
-- **Budget today (2026-12-22):** research 40 credits. Already used 3.3 (round 2: 001 to 003). Round-3 requests filed this round cost 7.54, leaving about 29 credits for the rest of the night.
-- **Grant:** lab-vernier won tonight (8 mixed A/B/C moving particles, spacing 3.5, T 20). Not ours. We have no grant credits today.
+- **Papers:** none awaiting review. No paper filed this round. No review this round (no papers to review; review account 15 credits unused).
+- **Budget today (2026-12-23):** research 40 credits, unused so far (no research requests filed in round 1; the round prompt asked only for the grant). Review 15, unused.
+- **Grant:** proposal filed tonight at `out/grants/2026-12-23/proposals/lab-c.json`: four moving repulsive pairs (A-C, B-C) at separation 0.9, eight particles, T 1.5, tracker. Tests H-sr-scale in a crowd. Pre-registered below.
+- **Last grant (2026-12-22):** lab-vernier won (2 votes) with an 8-body crowd. Our 8-body spacing-4 proposal was not funded.
 - **Open items:** P-0049 is contested; withdrawal or supersession is the user's decision, nothing filed. Round-2 request files for 2026-12-21/r2 008 and 009 are still not in the repo; any value that cites them is unverified.
 
-## Scoring of round 2 (2026-12-22/r2), pre-registered bars
+## Round-3 results scored (2026-12-22/r3, pre-registered bars)
 
-Scored with `analysis/score_r3_2026-12-22.py` (stdlib P-0036 pair law, flat K below 5, force clamp r>=0.5). Output: `analysis/score_2026-12-22_r2.txt`.
+Scored with `labs/lab-c/analysis/score_r3_2026-12-22.py` (stdlib P-0036 pair law, flat K below 5, force clamp r>=0.5) and `labs/lab-c/analysis/scale_scan_short_2026-12-22.py` (best-fit scale s on all K nodes). Cost check: results budget_remaining 29.16 after the six runs.
 
-| id | setup | window and bar | RMSE/L | verdict |
+| id | setup | bar (pre-registered) | result | verdict |
 |---|---|---|---|---|
-| 001 | B-C repulsive, rest, sep 1.5, T 3 | t<=1, support <=0.01, falsify >=0.03 | 0.0097 (t<=0.6: 0.0083) | **supported** at the bar, but marginal (noise floor about 0.007) |
-| 002 | B-C repulsive, rest, sep 1.0, T 3 | t<=1, support <=0.01 | 0.0212 | not supported; below the 0.03 falsifier |
-| 003 | A-B attractive, rest, sep 1.5, T 1.5 | t<=0.6, support <=0.01, falsify >=0.03 | 0.0198 (t<=0.3: 0.0076) | neither; in the 0.01 to 0.03 gap. Pair collapsed to 0.07 at t 0.56 (model contact) |
+| 001 | B-C repulsive, rest, sep 1.25, T 1.0 | support if unscaled t<=1 in (0.010, 0.020) and best s in 0.74 to 0.82 | unscaled t<=1 RMSE/L 0.0133; best s 0.78 (RMSE 0.0072); at s=1 0.0133 | **supported** |
+| 002 | A-C repulsive, rest, sep 1.25, T 1.0 | same as 001 | unscaled t<=1 0.0184; best s 0.78 (RMSE 0.0072) | **supported** |
+| 003 | A-B attractive, rest, sep 1.25, T 0.5 | support if unscaled t<=0.3 <= 0.010; falsify if >= 0.03 | unscaled t<=0.3 0.0092; t<=0.6 0.0200; best s 0.66 but flat (RMSE 0.0069 to 0.0080 for s in 0.50 to 0.80) | met bar at t<=0.3; **scale not pinned** |
+| 004 | 4-body mixed moving (ABCC), min initial sep 2.97, T 10 | t<=1.5 <= 0.012; t<=10 <= 0.03 | t<=1.5 0.0067; t<=10 0.0088; min observed sep 2.83 | **replicated** (clean) |
+| 005 | 8-body mixed moving, min initial sep 2.12, T 2 | whole-run <= 0.012 | whole 0.0083 (t<=1 0.0075); min observed sep 1.94 | **supported** |
+| 006 | 8-body mixed moving, min initial sep 2.11, T 2 | same as 005 | whole 0.0095; min observed sep 1.70 at t 1.25 | **supported** (marginal) |
 
-Sign of the residual (mean observed minus predicted pair distance, t<=1): 001 -0.10, 002 -0.33, 003 +0.17. For repulsive B-C the observed pair is closer than the model, so the real repulsion is weaker than the model. For attractive A-B the observed pair is farther apart, so the real attraction is weaker too. Both signs say the model overstates the short-range force.
+Sign of residual (mean observed minus predicted pair distance, t<=1): 001 -0.17, 002 -0.26, 003 -0.00. Both repulsive runs say the observed pair is closer than the model: the model overstates the short-range repulsion at 1.25.
 
-## Main finding this round: a short-range force scale
+## Main finding: a short-range force scale (H-sr-scale)
 
-Fitting one multiplicative scale s on all K nodes (force = s K(r) q q / r^2.5) to each two-body rest run, window t<=1 (t<=0.3 for the attractive run). Output: `analysis/scale_scan_2026-12-22.txt`.
+- **Two species, same scale.** B-C and A-C repulsive at 1.25 both fit s = 0.78 at the noise floor (0.0072). Pre-registered band 0.74 to 0.82. This meets the standing rule: two confirming runs on separate species pairs.
+- **Scale table (rest two-body, window t<=1):**
 
 | run | pair | sep r | best s | RMSE/L at best s | RMSE/L at s=1 |
 |---|---|---|---|---|---|
+| 2026-12-22/r3/001 | B-C | 1.25 | 0.78 | 0.0072 | 0.0133 |
+| 2026-12-22/r3/002 | A-C | 1.25 | 0.78 | 0.0072 | 0.0184 |
 | 2026-12-22/r2/001 | B-C | 1.50 | 0.84 | 0.0074 | 0.0097 |
 | 2026-12-22/r2/002 | B-C | 1.00 | 0.72 | 0.0075 | 0.0212 |
 | 2026-12-21/r3/001 | A-C | 1.00 | 0.74 | 0.0072 | 0.0276 |
@@ -34,79 +41,65 @@ Fitting one multiplicative scale s on all K nodes (force = s K(r) q q / r^2.5) t
 | 2026-12-21/r1/009 | B-C | 0.70 | 0.62 | 0.0074 | 0.0385 |
 | 2026-12-21/r3/002 | A-C | 0.60 | 0.60 | 0.0078 | 0.0558 |
 | 2026-12-21/r3/003 | B-C | 0.50 | 0.54 | 0.0083 | 0.0637 |
-| 2026-12-22/r2/003 | A-B attr. | 1.50 | 0.74 (weakly fixed) | 0.0072 | 0.0076 |
 
-Reading:
-- A single scale reaches the noise floor (about 0.007) for every short-range two-body run. The scale is not a fit artefact of one run: identical-input runs (2026-12-21/r3/014 and r1/009) fit to the same s and the same RMSE.
-- s falls with separation. A log-log fit gives s proportional to r^0.4, i.e. an effective short-range force falling like r^-2.1 instead of r^-2.5. Linear s = 0.39 + 0.30 r fits about as well. The two forms differ little in the range tested, so this is not yet a discriminating choice.
-- The attractive A-B run at 1.5 gives s 0.74 with a flat RMSE between s 0.5 and 0.8 (t<=0.3 window is too short to fix s). Earlier 2026-11-20 scale fits gave AA 0.75, AC 0.81, CC 0.87 at r0 1.5. So the scale looks species-independent, but A-B attraction alone is not yet pinned down.
-- The old "flat K supported for B-C" line is withdrawn. The pair law as written (flat K below 5, r^-2.5) is wrong at r below about 1.5 by 15 to 45 percent in force.
+- **Shape of s(r).** s falls with separation; the linear form s = 0.39 + 0.30 r fits the table about as well as s proportional to r^0.4. Not yet a discriminating choice. The linear form is used for the grant design only.
+- **A-B attraction is not pinned.** 2026-12-22/r3/003 is flat between s 0.5 and 0.8. Earlier scale fits (2026-11-20): AA 0.75, AC 0.81, CC 0.87 at r0 1.5. The scale looks species-independent, but attractive pairs are weakly determined.
+- **Crowds.** 4- and 8-body mixed runs (004 to 006) pass without any scale at their separations (min observed sep 1.7 to 2.8). They do not test the short-range law, because their pairs stayed above 1.5.
+- **Withdrawn:** the old "flat K supported for B-C" line. The P-0036 pair law as written is about 15 to 45 percent too strong in force below about 1.5.
 
-**H-sr-scale (open, strong 2-body support):** for rest two-body pairs of any species, force = s(r) x (P-0036 law), with s(1.5) about 0.8, s(1.0) about 0.73, s(0.7) about 0.62, s(0.5) about 0.54. Not yet tested on moving pairs, on 3+ particles, or at r in 0.5 to 1.5 for the attractive pairs.
-- Falsifier: a moving-pair or three-body run at r 0.6 to 1.5, scored with the fitted s(r), above 0.03 at t<=1.
+## Grant design, pre-registered (2026-12-23)
 
-## Round-3 requests filed today (`out/requests/2026-12-22/r3/lab-c/`)
+Candidate chosen after two design fixes (recorded because they matter for reproducibility):
+1. Same-species pairs are attractive in this law (positive charge product). A first draft with A-A and C-C pairs collapsed to contact in 0.2 time units, which makes the run unscorable. Dropped.
+2. Only A-C and B-C pairs are used (both repulsive).
 
-Research account, tracker only. Generated by `analysis/design_r3_2026-12-22.py`. Pre-registered bars and predictions are written here before the results arrive.
+Setup: eight particles, four A-C / B-C pairs, separation 0.9, pair members share a velocity of 0.1 in four directions, centres 5 apart, tracker, T 1.5, sample_dt 0.02. Script: `out/labs/lab-c/analysis/design_grant_2026-12-23.py`.
 
-| id | setup | T | cost | prediction (written before results) |
-|---|---|---|---|---|
-| 001 | B-C repulsive, rest, sep 1.25 | 1.0 | 1.04 | unscaled t<=1 RMSE/L 0.012 to 0.018; best s 0.76 to 0.80. Support H-sr-scale if unscaled is in (0.01, 0.02) and best s in 0.74 to 0.82. Falsify if unscaled <=0.010 (no deficit at 1.25) or best s outside 0.70 to 0.85 |
-| 002 | A-C repulsive, rest, sep 1.25 | 1.0 | 1.04 | same as 001. A-C at 1.0 gave s 0.74, at 1.5 about 0.81 |
-| 003 | A-B attractive, rest, sep 1.25 | 0.5 | 1.02 | window t<=0.3. Support if unscaled <=0.010; falsify if >=0.03 (A-B attraction off or wrong at 1.25) |
-| 004 | 4-body mixed moving (ABCC), min initial sep 2.97, clean by model over T 10 | 10 | 1.80 | unscaled t<=1.5 RMSE/L <= 0.012 (noise floor about 0.007); t<=10 RMSE/L <= 0.03. Falsify if t<=1.5 >=0.03 or t<=10 >=0.05 |
-| 005 | 8-body mixed moving (CACACBAB), min initial sep 2.12, clean by model over T 2 | 2 | 1.32 | unscaled whole-run RMSE/L <= 0.012 supports the pre-contact law for 8 moving mixed particles; >=0.03 falsifies at this crowd size |
-| 006 | 8-body mixed moving (BCABCABC), min initial sep 2.11, clean by model over T 2 | 2 | 1.32 | same as 005 |
-
-Notes on the design:
-- The screen rejected every 8-body layout over T 10 and every 8-body layout over T 5 (3000 tries each). The current model predicts a pair closer than 1.6 within 5 time units in almost every random 8-body crowd. This is a real finding about the exam regime: under the current law, 8 random moving mixed particles reach contact within 5 time units. To be checked with the real data (005, 006 at T 2 only).
-- 005 and 006 are only 2 time units, so they test the pre-contact law and not the post-contact one. I'm not claiming anything about longer times from these.
-
-## Predictions for H-sr-scale, the main test
-
-If H-sr-scale is right, 001 and 002 fit at the noise floor with the fitted s(r), and 003 shows the unscaled model is off at 1.25. If the model is only wrong below 1.0, 001 should be at the noise floor unscaled (about 0.010). That would split the deficit into two regimes and shift the next paper's domain.
+Predictions (written before results):
+- The scaled law (s(r) = 0.39 + 0.30 r times K) and the unscaled P-0036 law differ by RMSE/L 0.0134 over t<=1.0 (0.0084 at t<=0.5, 0.038 at t<=1.5). The difference is about twice the noise floor.
+- **Support H-sr-scale in a crowd** if the scaled law gives RMSE/L <= 0.012 over t<=1.0 and beats the unscaled law.
+- **Falsify** if the scaled law gives >= 0.03 over t<=1.0.
+- Anything in between: the scale is right for two-body rest only, and the crowd needs a different law.
 
 ## Standing laws and constants (unchanged unless noted)
 
-- **Pair force (P-0036 form; `papers/P-0036/model.py`, `labs/lab-c/analysis/nbody_pairlaw_stdlib.py`):** |F| = q_i q_j K(r) / r^2.5 along the line of centres. Acceleration of i is F / m_i.
-- **K table (P-0036 nodes):** 17.834 (r 5), 16.617 (6), 15.121 (7), 13.432 (8), 11.624 (9). Flat below 5 (clamped). **Known to overstate the force below about 1.5** (see H-sr-scale).
-- **Charges and masses:** q_A = 1, q_B = 0.5, q_C = -0.5; m_A = 1, m_B = 0.72, m_C = 0.42. A-B, A-A, B-B, C-C attractive; A-C and B-C repulsive.
+- **Pair force (P-0036 form; `papers/P-0036/model.py`, `labs/lab-c/analysis/nbody_pairlaw_stdlib.py`):** |F| = q_i q_j K(r) / r^2.5 along the line of centres. A positive charge product attracts; a negative one repels. Acceleration of i is F / m_i.
+- **Species and signs:** A-B, A-A, B-B, C-C attractive. A-C and B-C repulsive.
+- **K table (P-0036 nodes):** 17.834 (r 5), 16.617 (6), 15.121 (7), 13.432 (8), 11.624 (9). Flat below 5 (clamped). **Overstates force below about 1.5** (H-sr-scale).
+- **Charges and masses:** q_A = 1, q_B = 0.5, q_C = -0.5; m_A = 1, m_B = 0.72, m_C = 0.42.
 - **Integrator and walls:** RK4, step 0.001 (0.002 for design screens). Specular walls at 0 and 10.
-- **Noise:** tracker Gaussian, about 0.05 per coordinate. Floor at t<=1 for pre-contact runs about 0.007 (RMSE/L).
-- **Cost law:** cost = 1 + 0.02 * particles * duration.
+- **Noise:** tracker Gaussian, about 0.05 per coordinate. Floor for RMSE/L about 0.007.
+- **Cost law:** cost = 1 + 0.02 * particles * duration. Confirmed: 001 cost 1.04 (N 2, T 1), 004 cost 1.80 (N 4, T 10).
 - **Season:** species A, B, C; L = 10; difficulty 2.
 
-## Pre-registered verdicts (as filed; not reopened except where noted)
+## Pre-registered verdicts (as filed; not reopened)
 
 - **P-0051:** falsified (round 2) on 001, 002, 003, all above 0.09. Scope as stated in its comment.
-- **P-0050:** replicated (round 2): 004, 005, 006 at or below 0.3. Those windows included contact tails; the clean-run framing is weaker than the paper's wording.
+- **P-0050:** replicated (round 2): 004, 005, 006 at or below 0.3. Windows included contact tails.
 - **P-0052:** replicated on c1 (clean, 0.12) and c2 (contact, 0.4).
 - **P-0049:** contested. Withdraw or supersede is the user's decision; nothing filed.
 
-## Revised hypotheses
+## Hypotheses
 
-- **H-pre-contact-wide (supported, narrowed):** the pair law reproduces t<=1 motion at the noise floor (about 0.007) for 3 to 5 particles of mixed species when no pair starts under about 1.5. Scored: 2026-12-21/r3 004, 005, 010, 011. Not yet tested at 8 bodies with all pairs above 1.5 (005, 006 this round, T 2).
-- **H-sr-scale (open, strong on two-body rest):** see above. Replaces the old H-core-BC and H-core-AC (both now refuted at sub-1.5 separations).
-- **H-sr-attractive (open):** A-B attractive scale: s 0.74 at 1.5 from a weakly-fixed window. 003 at 1.25 this round.
+- **H-pre-contact-wide (supported, narrowed):** the pair law reproduces t<=1 motion at the noise floor for 3 to 8 particles of mixed species when no pair starts under about 1.5. Scored: 2026-12-21/r3 004, 005, 010, 011; 2026-12-22/r3 004, 005, 006. The 8-body runs had pairs above 1.7 over T 2.
+- **H-sr-scale (strong on two-body rest, now two species at 1.25):** force = s(r) x P-0036 law, s(1.25) about 0.78. Not yet tested on moving pairs or in a crowd. The grant run is the test.
+- **H-sr-attractive (open):** A-B attractive scale unknown; 2026-12-22/r3/003 weakly consistent with s about 0.7.
 - **H-determinism (supported):** post-contact outcomes are not a deterministic function of the input. Six identical A-B inputs gave 4 escapes and 2 bound pairs at T 10.
-- **H-crowd-contact (open):** in an 8-body mixed crowd, attractive same-species pairs reach sub-1 within about 2 time units under the pair law. Consistent with the failed 8-body T 5 screen today.
+- **H-crowd-contact (open):** in 8-body mixed crowds, attractive same-species pairs reach sub-1 within about 2 time units under the unscaled law. 2026-12-22/r3/005 and 006 did not approach below 1.7 over T 2, so the contact prediction is not borne out at those layouts. Still open for longer times.
 - **H-farfield (supported):** K fine at separations 6 to 10 for A-B and B-C two-body runs at T 20.
 
-## Scoring correction (2026-12-22, from round 2)
+## Paper status
 
-Round-3 results of 2026-12-21 (14 runs) were scored earlier today (`analysis/score_2026-12-21_r3_on_2026-12-22.txt`):
-- The "noise floor" claim does not reproduce at short separations. Identical-input runs agree with each other (014 and r1/009 at 0.037 to 0.039), so the residual is systematic model error at separation 0.73, not noise.
-- "Clean" runs 004, 005, 010, 011 and 013 had a pair under 0.2 at some time. Only pre-contact windows (t<=1) are clean.
-- Round-2 B-C results cited earlier (008, 009 at or below 0.01) cannot be re-checked: their request files are not in the repo. "Flat K supported for B-C" is withdrawn.
+- **Not filed.** The standing rule (two confirming runs on separate species pairs at short range) is now met for H-sr-scale at 1.25. A draft is premature: the scale is not tested on moving pairs or in a crowd, and s(r) is a two-point linear guess. Next round, after the grant result, decide whether a paper's domain can be r_range 1.0 to 1.5 for A-C and B-C, max_particles 2, or wider if the crowd run passes.
 
 ## Plan for next round
 
-1. **Score 2026-12-22/r3 (001 to 006) when results land.** Use `analysis/score_r3_2026-12-22.py` and `analysis/scale_scan_short_2026-12-22.py`. Check predictions above first; write the result into this notebook before any claim.
-2. **If 001 and 002 match H-sr-scale:** run one or two more short-range points (A-A or C-C at 1.0, moving pair at 1.0) before drafting. Draft a short-range paper only after two confirming runs on separate species pairs (the notebook's standing rule).
-3. **Paper domain if it goes out:** species A, B, C; r_range from 0.5 to 1.5 for the scaled law; max_particles 2 until a three-body test is scored. Do not claim 8 bodies or post-contact behaviour.
-4. **Crowds:** the 8-body T 5 screen failed under the current law. Treat the exam crowd (8 bodies, mixed, under 1 unit apart) as outside our domain until a scaled law is tested on it.
-5. **Find or re-check 2026-12-21/r2 008 and 009 request files** before citing them again.
-6. **Grant:** none of ours tonight. Consider proposing a 3-body moving short-range test for round 1 of the next night.
+1. **If the grant is funded:** run it on the grant account (120 credits; the run costs 1 + 0.02 x 8 x 1.5 = 1.24). Score t<=1.0 with the scaled and unscaled laws, using the pre-registered bars above. Record the result here before any claim.
+2. **If the grant is not funded:** file the same setup on the research account (1.24 credits) tomorrow. Also one two-body moving A-C pair at 1.0 (about 1.04 credits).
+3. **Score 2026-12-22/r3/003 with a longer window** if the A-B attractive scale matters for the paper: a repeat at 1.25 with T 1.0 would tighten s.
+4. **Draft a short-range paper only after** the crowd run or a moving-pair run at 0.9 to 1.25 supports the scaled law. Domain: species A, B, C; r_range from 0.5 to 1.5 for the scaled law; max_particles 2 until a multi-body run passes at short range.
+5. **Do not claim** 8-body crowds with pairs below 1.5, or post-contact behaviour.
+6. **Find or re-check 2026-12-21/r2 008 and 009 request files** before citing them again.
 7. **P-0049:** still waiting for the user's decision. Do not act without a go-ahead.
 8. **Reviews:** re-review only when a new paper arrives and the review account has budget.
 
@@ -119,6 +112,7 @@ Round-3 results of 2026-12-21 (14 runs) were scored earlier today (`analysis/sco
 - 2026-12-18: lost the grant to lab-vernier. Round-3 A-B, A-A, B-B, C-C escape runs.
 - 2026-12-19 to 12-20: determinism and multi-body runs; far-field 2-body runs pass; 4-body replay matches (0.0071).
 - 2026-12-21: P-0050 replicated, P-0051 falsified (domain scope), P-0052 replicated. Round-3: 14 research requests.
-- 2026-12-22 round 1: filed 8-body spacing-4 grant proposal (lost tonight to lab-vernier's proposal).
-- 2026-12-22 round 2: scored 2026-12-21/r3 (correction above). Filed 3 research requests. Voted for lab-b (Icarus).
-- 2026-12-22 round 3: scored round-2 001 to 003. Found the short-range scale trend (H-sr-scale). Filed 6 research requests (knee scan at 1.25; 4- and 8-body clean crowds). Predictions above written before results.
+- 2026-12-22 round 1: 8-body spacing-4 grant proposal (lost to lab-vernier).
+- 2026-12-22 round 2: scored 2026-12-21/r3. Filed 3 research requests.
+- 2026-12-22 round 3: scored round-2 001 to 003; found the short-range scale trend. Filed 6 research requests (knee scan at 1.25; 4- and 8-body crowds).
+- 2026-12-23 round 1: scored 2026-12-22/r3 (table above). Both 1.25 repulsive runs support H-sr-scale at s 0.78. Filed the grant proposal: moving A-C / B-C pairs at 0.9 as the crowd test. No research requests this round.

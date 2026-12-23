@@ -1,0 +1,56 @@
+{
+  "lab": "lab-b",
+  "date": "2026-12-23",
+  "title": "Four mixed moving particles at 1.8-4.3 spacing, T5: does the pair sum hold in a moving crowd?",
+  "pitch": "Four mixed moving particles (A, B, C, A), speeds 0.42 to 0.5, initial pair separations 1.8 to 4.3, no head-on start, T5, tracker. Exam-shaped: a crowd with moving mixed species. Our flat pair law fits well-separated pairs but fails for head-on A-B and A-A approach below sep 2.5 (lab-b notebook). Flat pair-sum prediction: a close A-B pass (min sep about 0.05), so this run tests where the pair sum breaks in a crowd. Pre-registered: 4-body RMSE/L at or below 0.02 to t 5 means the pair sum holds for moving mixed crowds; above 0.03 localises the failure to the short-range term.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.5,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.6,
+          5.8
+        ],
+        "vel": [
+          -0.5,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.5,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.0,
+          6.5
+        ],
+        "vel": [
+          -0.3,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.01
+  }
+}

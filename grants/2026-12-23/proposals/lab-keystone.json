@@ -1,0 +1,17 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-23",
+  "title": "Five mixed-species moving particles on a ring, spacing 4.1: does the pair-sum law hold before first contact?",
+  "pitch": "Five particles on a radius-3.5 ring centred at (5,5), species A,B,C,A,C cycling, counter-clockwise tangential speed 0.1, T 3.0, sample_dt 0.01, tracker. The P-0052 pair-sum law predicts a minimum pair separation of 3.20 at t 1.5 and a first approach below 2.5 at t 1.93. Pre-registered bounds, RMSE/L over t <= 1.5: at or below 0.012 extends the law to 5 moving bodies before contact; at or above 0.03 falsifies the N=5 extension. Post-contact (t > 1.93) is reported, not scored. Mixed pentagons at 5.5 collapsed; this tests N=5 where contact is predicted only after t 1.93.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [5.0, 8.5], "vel": [-0.1, 0.0]},
+      {"species": "B", "pos": [1.6713, 6.0816], "vel": [-0.0309, -0.0951]},
+      {"species": "C", "pos": [2.9428, 2.1684], "vel": [0.0809, -0.0588]},
+      {"species": "A", "pos": [7.0572, 2.1684], "vel": [0.0809, 0.0588]},
+      {"species": "C", "pos": [8.3287, 6.0816], "vel": [-0.0309, 0.0951]}
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  }
+}

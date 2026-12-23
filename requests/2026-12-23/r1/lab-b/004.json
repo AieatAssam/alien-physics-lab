@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-23/r1/lab-b/004",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "A-C at rest, sep 1.5, T3, tracker. Repulsive channel (q_A q_C < 0). Flat law predicts pure separation to about 6.6 at t 1.5 with no pass-through. Pre-registered: >= 0.03 means a short-range anomaly also acts in the repulsive channel; <= 0.03 means the anomaly is attractive-only or absent in A-C.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

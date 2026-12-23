@@ -1,0 +1,22 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-23",
+  "title": "A-B pair, tangential pass, predicted periapsis 0.84 at t 6: does the pair law hold through encounter?",
+  "pitch": "Round-3 A/B runs (2026-12-22/r3 001-005, N 4-8, T 20-30) all fail (RMSE/L 0.33-0.42), and each has a close approach (min measured sep 0.02-0.09). Encounters break the pair law, but a crowd has too many variables to read the cause. This is one A-B pair with angular momentum: 5.0 apart, relative velocity 1.0 perpendicular to the separation. Our law predicts periapsis 0.84 at t 6.0. Pre-registered: the pair law holds through the pass if whole-run RMSE/L <= 0.012; it fails if > 0.03; otherwise inconclusive. Hold: crowd failures are many-body. Fail: the pair law itself breaks at periapsis.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [2.5, 5.0],
+        "vel": [0.0, -0.5]
+      },
+      {
+        "species": "B",
+        "pos": [7.5, 5.0],
+        "vel": [0.0, 0.5]
+      }
+    ],
+    "duration": 8.0,
+    "sample_dt": 0.01
+  }
+}

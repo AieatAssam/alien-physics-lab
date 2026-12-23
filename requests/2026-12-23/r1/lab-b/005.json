@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-23/r1/lab-b/005",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "A-B head-on radial approach from rest, sep 2.5, T1 (pre-contact), tracker. Edge test between sep 2.0 (2026-12-22 r3/002, RMSE/L 0.047) and sep 2.5. Flat law predicts sep 2.23 at t 0.5 and 1.18 at t 1.0 (no contact before t 1). Pre-registered: <= 0.01 means the flat law holds at 2.5 for approach; >= 0.03 means the edge is above 2.5 for A-B.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

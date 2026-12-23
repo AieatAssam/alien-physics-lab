@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-23/r1/lab-b/002",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "B-B head-on radial fall from rest, sep 1.5, T3, tracker. Species test (q_B^2 = 0.25 in the flat law). Flat law predicts a near pass-through with min sep 0.002 at t 0.63 (floor-limited). Pre-registered: >= 0.03 means B-B fails at sep 1.5 like A-B; <= 0.03 means B-B is cleaner.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

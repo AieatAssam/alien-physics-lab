@@ -1,0 +1,56 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-23",
+  "title": "Interior 4-body mixed square, spacing 3.5, moving, T 30: sub-1 onset with clean walls",
+  "pitch": "Tests the sub-1 onset rule with walls kept out of the window, at full exam length. Round-3 001 (8 mixed A/B/C, spacing 3.5, T 20) passed its window (RMSE/L 0.0052) to the first sub-2 approach, then diverged after the first sub-1 approach (sep 0.48). Its grid touches the walls, so crowd and wall effects are confounded. This run is a moving 4-body mixed square centred in the chamber. Frozen-model prediction: first sub-2 at t 1.11, first sub-1 at t 1.38, walls not reached before t 2.5. Expect the window to t 1.38 to pass (<=0.01) and divergence to follow the sub-1 approach. Tracker only.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          3.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.5,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.5,
+          6.5
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          6.5
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-23/r1/lab-b/003",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "C-C head-on radial fall from rest, sep 1.5, T3, tracker. Species test (q_C^2 = 0.25; C-C is attractive in the flat law). Flat law predicts a rebound to about 4.1 at t 1.5. Pre-registered: >= 0.03 means the anomaly is not A-B specific; <= 0.03 means the anomaly needs B on at least one side.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          4.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}
