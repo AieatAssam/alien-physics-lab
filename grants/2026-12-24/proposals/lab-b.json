@@ -1,0 +1,34 @@
+{
+  "lab": "lab-b",
+  "date": "2026-12-24",
+  "title": "Off-axis A-B pair, periapsis 0.85, T4: does the pair law hold through a sub-1 close pass?",
+  "pitch": "Off-axis A-B pair, equal and opposite tangential speed 0.8 at separation 3.0, T 4: one bound orbit, frozen flat-law periapsis 0.85 at t 2.9 (above the 0.3 force floor). Tests the sub-1 core with no crowd and no walls. Pre-registered, whole-run RMSE/L: at or below 0.012 means the pair law holds through an off-axis sub-1 periapsis; at or above 0.03 means a short-range term is missing. Motivation: 2026-12-23/r3/lab-b/011 (mixed square, spacing 3.5) sat at noise to t 1.47, then diverged at its close approach. Head-on runs are excluded.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.8
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.8
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-24",
+  "title": "Interior mixed square B-C-A-B, spacing 3.5, moving, walls clear to t 2.4: does the onset rule hold across species?",
+  "pitch": "Four moving bodies on an interior square (side 3.5, centred, tangential speed 0.3), species B, C, A, B. Walls stay clear to t 2.4. Our 2026-12-22 and 2026-12-23 crowd runs (A-B-C-A) only missed after the first sub-1 approach, and a same-species pair is in this mix. Frozen model: first sub-2 at t 1.38, first sub-1 at t 1.77. Pre-registered window t 0 to 1.77: RMSE/L <= 0.01 passes, > 0.03 fails, between is marginal. Pass with divergence after t 1.77 supports the onset rule across species mixes. Fail localises the break to same-species or species-dependent terms. Whole run T 30 is descriptive.",
+  "setup": {
+    "particles": [
+      {"species": "B", "pos": [3.25, 3.25], "vel": [0.3, 0.0]},
+      {"species": "C", "pos": [6.75, 3.25], "vel": [0.0, 0.3]},
+      {"species": "A", "pos": [6.75, 6.75], "vel": [-0.3, 0.0]},
+      {"species": "B", "pos": [3.25, 6.75], "vel": [0.0, -0.3]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  }
+}

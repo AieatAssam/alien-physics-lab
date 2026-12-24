@@ -9,7 +9,7 @@ spec = importlib.util.spec_from_file_location("d", os.path.join(HERE, "design_20
 d = importlib.util.module_from_spec(spec); spec.loader.exec_module(d)
 L = 10.0
 def load(n):
-    rq = json.load(open(os.path.join(ROOT, f"out/requests/2026-12-23/r3/lab-a/{n}.json")))
+    rq = json.load(open(os.path.join(ROOT, f"requests/2026-12-23/r3/lab-a/{n}.json")))
     rs = json.load(open(os.path.join(ROOT, f"results/2026-12-23/r3/lab-a/{n}.json")))
     return rq, rs
 def score(rq, rs):

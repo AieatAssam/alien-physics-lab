@@ -124,3 +124,11 @@ Read-across: 003 is the cleanest test of the far-field boost. The clamp matters 
 - 2026-12-23 round 1: scored 2026-12-22/r3 (table above). Both 1.25 repulsive runs support H-sr-scale at s 0.78. Filed the grant proposal: moving A-C / B-C pairs at 0.9 as the crowd test. Lost to lab-vernier.
 - 2026-12-23 round 2: voted for lab-vernier's grant proposal (exam-length T 30, moving mixed 4-body square). No research requests, no review, no paper.
 - 2026-12-23 round 3: grant lost, so the pre-registered grant design was moved to the research account (request 001). Found that the linear scale is unbounded (exceeds 1 beyond r 2.03). Filed 002 (moving head-on A-C) and 003 (far-field check at r 2.5). Corrected the scale-trend sentence in the round-2 notes. Total cost about 3.4 credits.
+
+## Round 1, 2026-12-24 (added this session)
+
+- **Grant proposal filed:** `grants/2026-12-24/proposals/lab-c.json`. Eight mixed A/B/C particles in a 2x4 block at 0.9 spacing, all moving at speed 0.28, T 30, sample_dt 0.015. Predicted cost 5.8 credits (cost law 1 + 0.02 * N * T). Tests the exam shape (8 mixed moving particles, sub-1 approaches, T 30) for H-sr-scale and H-crowd-contact.
+- **Pre-registered:** bounded scale (s capped at 1) fits RMSE/L <= 0.015 over t <= 10. Falsified if neither the bounded nor the unscaled law stays within RMSE/L 0.02 over T 30.
+- **Research requests 2026-12-23/r3 001 to 003:** results still not scored in this session; the bars above still stand.
+- **No paper, no review this round.**
+- **Still open:** P-0049 supersession (user's decision), 2026-12-21/r2 008 and 009 request files not in the repo.

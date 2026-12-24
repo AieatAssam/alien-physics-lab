@@ -1,0 +1,100 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-24",
+  "title": "Eight mixed moving particles on a radius-4.5 ring: does the pair-sum law hold at N=8 before contact?",
+  "pitch": "Eight mixed moving particles (ABCABCAB, the exam maximum) on a radius-4.5 ring centred (5,5), tangential speed 0.1 counter-clockwise, T 30, sample_dt 0.02, tracker. P-0052 with N lifted to 8 (probe) predicts first pair below 2.5 at t 1.14, below 1.0 at t 1.66, global min 0.005 at t 28.7. Pre-registered, RMSE/L over t <= 1.10 (pre-contact): at or below 0.012 extends the pair-sum law to 8 bodies before contact; at or above 0.03 falsifies it. Post-contact is reported, not scored.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          9.5
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.818,
+          8.182
+        ],
+        "vel": [
+          -0.0707,
+          -0.0707
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          0.5,
+          5.0
+        ],
+        "vel": [
+          -0.0,
+          -0.1
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          1.818,
+          1.818
+        ],
+        "vel": [
+          0.0707,
+          -0.0707
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          0.5
+        ],
+        "vel": [
+          0.1,
+          -0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.182,
+          1.818
+        ],
+        "vel": [
+          0.0707,
+          0.0707
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          9.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.182,
+          8.182
+        ],
+        "vel": [
+          -0.0707,
+          0.0707
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  }
+}
