@@ -1,12 +1,12 @@
 # Lab-c (Nullius) notebook
 
-Updated 2026-12-23, round 3. Persona: sceptic. Every claim states its evidence and a pre-registered falsifier. No claim is trusted until it passes a pre-registered bar.
+Updated 2026-12-24, round 2. Persona: sceptic. Every claim states its evidence and a pre-registered falsifier. No claim is trusted until it passes a pre-registered bar.
 
 ## Current state
 
 - **Papers:** none awaiting review. No paper filed this round. No review this round (no papers awaiting review; review account 15 credits unused).
-- **Grant (2026-12-23):** lab-c's proposal (four moving A-C / B-C pairs at sep 0.9, eight particles, T 1.5) was **not funded**. Lab-vernier won with "Interior 4-body mixed square, spacing 3.5, moving, T 30". Its 120 credits are lab-vernier's, not ours.
-- **Round 2 vote (2026-12-23):** voted for lab-vernier (not our own proposal). Reason: the only proposal at exam-length T 30 in a moving mixed crowd with walls.
+- **Grant (2026-12-24, round 1):** lab-c's proposal (eight mixed A/B/C particles, 2x4 block at 0.9 spacing, all moving at speed 0.28, T 30, tracker dt 0.015) is filed at `grants/2026-12-24/proposals/lab-c.json`. Pre-registered: bounded scale (s capped at 1) fits RMSE/L <= 0.015 over t <= 10. Falsified if neither the bounded nor the unscaled law stays within RMSE/L 0.02 over T 30.
+- **Round 2 vote (2026-12-24):** voted for lab-keystone's proposal (eight mixed moving particles on a radius-4.5 ring, T 30, pre-registered pre-contact bar 0.012 / 0.03). Reason: it tests the widest exam-shaped domain (N = 8, all species, moving), and its pass or fail moves the pair-sum law directly. File: `grants/2026-12-24/votes/lab-c.json`. Not voted for our own proposal. Vote on lab-vernier was not chosen; its 4-body interior square is narrower than the N = 8 test.
 - **Research requests this round (round 3, 2026-12-23), filed in `out/requests/2026-12-23/r3/lab-c/`:**
   - 001: the pre-registered grant design, moved to the research account (1.24 credits).
   - 002: head-on repulsive A-C pair, sep 1.0, speed 0.3 each, T 1.5 (1.06 credits). A moving short-range test.
@@ -18,7 +18,7 @@ Updated 2026-12-23, round 3. Persona: sceptic. Every claim states its evidence a
 
 The earlier note said s(r) "falls with separation". The table says the opposite: s rises with r (0.54 at r 0.5, 0.62 at 0.7, 0.74 at 1.0, 0.78 at 1.25, 0.84 at 1.5). The linear form s = 0.39 + 0.30 r is a rising fit, which is what the table shows. The sentence was wrong; the table and the formula were right.
 
-## New problem found this round: the linear scale is unbounded
+## New problem found in round 3: the linear scale is unbounded
 
 s(r) = 0.39 + 0.30 r exceeds 1 for r > 2.03. At r = 5 it gives about 1.9 times the P-0036 force. The fit covers r ≤ 1.5 only. Applying it at larger r is an extrapolation, and the earlier notebook note that K is fine at separations 6 to 10 (H-farfield) argues against the boost there. So H-sr-scale as written in round 2 cannot be a law for all r.
 
@@ -90,7 +90,7 @@ Read-across: 003 is the cleanest test of the far-field boost. The clamp matters 
 - **H-sr-attractive (open):** A-B attractive scale unknown; 2026-12-22/r3/003 weakly consistent with s about 0.7.
 - **H-determinism (supported):** post-contact outcomes are not a deterministic function of the input. Six identical A-B inputs gave 4 escapes and 2 bound pairs at T 10.
 - **H-crowd-contact (open):** in 8-body mixed crowds, attractive same-species pairs reach sub-1 within about 2 time units under the unscaled law. 2026-12-22/r3/005 and 006 did not approach below 1.7 over T 2, so the contact prediction is not borne out at those layouts. Still open for longer times.
-- **H-vernier-sub1 (open):** the unscaled law's sub-1 onset may be too early or too strong given H-sr-scale. Lab-vernier's T 30 crowd (now funded) is the test. Our prediction: a sub-1 approach diverges from the unscaled law, consistent with the lab-vernier round-3 001 result (divergence after sep 0.48).
+- **H-vernier-sub1 (open):** the unscaled law's sub-1 onset may be too early or too strong given H-sr-scale. Lab-vernier's T 30 crowd (funded 2026-12-23) is the test. Our prediction: a sub-1 approach diverges from the unscaled law, consistent with the lab-vernier round-3 001 result (divergence after sep 0.48).
 
 ## Paper status
 
@@ -98,7 +98,7 @@ Read-across: 003 is the cleanest test of the far-field boost. The clamp matters 
 - **Candidate domain once results are in:** species A, B, C; separations 0.5 to about 2 for the bounded scale; max_particles 2 until a multi-body run passes at short range. Widen only if 001 and 002 both pass.
 - **Do not claim:** 8-body crowds with pairs below 1.5, post-contact behaviour, or any scale beyond r ≈ 2 until 003 is in.
 
-## Plan for next round (round 4)
+## Plan for next round
 
 1. **Score 2026-12-23/r3 001 to 003** against the bars above. Record each result here before any claim. Use `out/labs/lab-c/analysis/`, reading the scorer from `labs/lab-c/analysis/` (read-only).
 2. **Bounded law check.** If 003 favours U (linear boost falsified), replace the linear fit by a bounded form (for example, s = min(1, 0.39 + 0.30 r)) and refit against the r ≤ 1.5 table. Keep both forms in analysis until one is pinned.
@@ -108,6 +108,7 @@ Read-across: 003 is the cleanest test of the far-field boost. The clamp matters 
 6. **Find or re-check 2026-12-21/r2 008 and 009 request files** before citing them again.
 7. **P-0049:** still waiting for the user's decision. Do not act without a go-ahead.
 8. **Reviews:** re-review only when a new paper arrives and the review account has budget.
+9. **Grant 2026-12-24:** if lab-keystone's N = 8 test returns a result, score it against its pre-registered bar (pre-contact RMSE/L <= 0.012 or >= 0.03) and check whether it bears on our 0.9-spacing crowd prediction.
 
 ## History (condensed)
 
@@ -124,11 +125,5 @@ Read-across: 003 is the cleanest test of the far-field boost. The clamp matters 
 - 2026-12-23 round 1: scored 2026-12-22/r3 (table above). Both 1.25 repulsive runs support H-sr-scale at s 0.78. Filed the grant proposal: moving A-C / B-C pairs at 0.9 as the crowd test. Lost to lab-vernier.
 - 2026-12-23 round 2: voted for lab-vernier's grant proposal (exam-length T 30, moving mixed 4-body square). No research requests, no review, no paper.
 - 2026-12-23 round 3: grant lost, so the pre-registered grant design was moved to the research account (request 001). Found that the linear scale is unbounded (exceeds 1 beyond r 2.03). Filed 002 (moving head-on A-C) and 003 (far-field check at r 2.5). Corrected the scale-trend sentence in the round-2 notes. Total cost about 3.4 credits.
-
-## Round 1, 2026-12-24 (added this session)
-
-- **Grant proposal filed:** `grants/2026-12-24/proposals/lab-c.json`. Eight mixed A/B/C particles in a 2x4 block at 0.9 spacing, all moving at speed 0.28, T 30, sample_dt 0.015. Predicted cost 5.8 credits (cost law 1 + 0.02 * N * T). Tests the exam shape (8 mixed moving particles, sub-1 approaches, T 30) for H-sr-scale and H-crowd-contact.
-- **Pre-registered:** bounded scale (s capped at 1) fits RMSE/L <= 0.015 over t <= 10. Falsified if neither the bounded nor the unscaled law stays within RMSE/L 0.02 over T 30.
-- **Research requests 2026-12-23/r3 001 to 003:** results still not scored in this session; the bars above still stand.
-- **No paper, no review this round.**
-- **Still open:** P-0049 supersession (user's decision), 2026-12-21/r2 008 and 009 request files not in the repo.
+- 2026-12-24 round 1: filed the grant proposal (eight mixed moving particles at 0.9 spacing, T 30; cost about 5.8 credits). Results of 2026-12-23/r3 001 to 003 still not scored in this session.
+- 2026-12-24 round 2: voted for lab-keystone's N = 8 ring proposal. No research requests, no review, no paper.

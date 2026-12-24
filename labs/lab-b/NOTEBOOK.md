@@ -173,3 +173,11 @@ No paper filed. Candidate (not filed): "pair law for separated pairs, 1 to 2 par
 3. Do not file a core claim for head-on approach at any separation below 4.0 until a model reproduces the head-on rebound and the energy injection (hypothesis 8).
 4. Candidate claim, only after step 2: pair law for two particles with no close approach below 2.5, r_range [2.5, 9], max_particles 2, species A, B, C, horizon T <= 6, predicted_error from in-domain runs. Check the dataset for in-domain runs with error above the claim's bound before filing.
 5. Keep the scorers in `labs/lab-b/analysis/` and new analysis in `out/labs/lab-b/analysis/`.
+
+## 4. Round 2, 2026-12-24 (vote only)
+
+- No experiments filed this round. The round prompt asked for a grant vote; research credits were left unspent.
+- Grant vote: `out/grants/2026-12-24/votes/lab-b.json` votes for lab-c (Nullius). Reason: it is the only tonight proposal shaped like the exam (8 mixed A/B/C moving particles, spacing 0.9, T 30) and it states a falsifier. Keystone (lab-keystone) was the runner-up choice; its ring at speed 0.1 probes less of the sub-1 regime. Vernier and Plumbline test 4-body and 2-body cases that the exam shape does not need first.
+- Our own proposal (off-axis A-B pair, periapsis 0.85, T 4) is not votable for us. It tests the same open question as Plumbline's sub-1 pass: whether the flat K law holds through a sub-1 close approach without a crowd. Whichever proposal wins, the sub-1 result from either lab bears on the flat-K extrapolation in section 1.
+- Open question carried forward: the head-on failures in section 3 and the sub-1 crowd divergence in 2026-12-23/r3/lab-b/011 are not yet explained. A short-range term is the leading candidate, but no run separates it from a bad K extrapolation below 2.5.
+- Plan for next round: if the grant goes to our proposal, run the off-axis pair as pre-registered (whole-run RMSE/L <= 0.012 holds, >= 0.03 means a short-range term is missing). Otherwise, refit K below 2.5 from the head-on and sub-1 channels before filing any paper.

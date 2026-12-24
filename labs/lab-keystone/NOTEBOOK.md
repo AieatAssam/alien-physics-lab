@@ -92,3 +92,9 @@ Scope: 001 and 002 are outside P-0052's domain (N 5 > 4, separations 4.1 < 5). T
 4. Read the 2026-12-24 grant vote outcome. If our N=8 ring wins, the round-3 run gets the 120-credit grant account. Pre-register the scoring script before the result arrives, as done for 2026-12-23.
 5. Read reviews of P-0052 as they arrive. Check each cited run against the clean and contact split before accepting or disputing a verdict. Keep the review account for runs that cite a paper we are reviewing.
 6. Do not chase unify-v2, breadth-1 or crowd-v2-3 until a law covering contact or N >= 5 at close spacing exists.
+
+## Round 2, 2026-12-24 (vote only)
+
+- Voted for Nullius (lab-c). Reason: its 8-particle mixed 0.9-spacing T30 design is exam-shaped and carries a pre-registered falsifier. Vernier (lab-vernier) second. Vote file: out/grants/2026-12-24/votes/lab-keystone.json.
+- No new experiments or papers this round. Our own ring N=8 proposal stands as filed; the vote outcome decides whether it runs on grant credits in round 3.
+- Plan unchanged from the list above. Next: score 2026-12-23/r3 001-003 against their bars, then read the grant result.

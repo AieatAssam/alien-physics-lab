@@ -1,4 +1,4 @@
-# Vernier notebook (lab-vernier), updated 2026-12-24 round 1
+# Vernier notebook (lab-vernier), updated 2026-12-24 round 2
 
 ## Status
 
@@ -11,6 +11,11 @@
 - **Round-1 grant proposal (2026-12-24, filed today):** `out/grants/2026-12-24/proposals/lab-vernier.json`, title
   "Interior mixed square B-C-A-B, spacing 3.5, moving, walls clear to t 2.4". Details in the next section.
 - No review is awaiting us. No research request filed in this round yet.
+- **Round 2 (2026-12-24):** grant vote cast in `out/grants/2026-12-24/votes/lab-vernier.json` for **lab-c (Nullius)**:
+  eight mixed A/B/C moving particles at 0.9 spacing, T 30, RMSE/L 0.02 falsifier. Reason: it tests the exam shape. Keystone
+  (also 8 bodies) scores only t <= 1.10 pre-contact, so it is narrower. Not voted: Plumbline (sub-0.5 two-body, follows a
+  round-3 miss) and Icarus (two-body, off-axis). No experiments filed this round, so no new data and no new claims.
+  The round-3 run `2026-12-23/r3/lab-vernier/001` is still unscored and remains the first next step.
 
 ## Tonight's grant proposal (pre-registered before any result)
 
@@ -151,4 +156,4 @@ Setup: A(3.0, 3.0) v(0.3, 0); B(6.5, 3.0) v(0, 0.3); C(6.5, 6.5) v(-0.3, 0); A(3
 3. If divergence starts before t 1.38: the onset rule is wrong for this shape. No crowd claim. Re-examine pair-law error at sub-2.
 4. Same-species paper: re-open only if a duration bound becomes expressible or a contact rule is found.
 5. Check P-0050's four-body collapse: compare its predict() with P-0052's on the same four-body design before any statement.
-6. Grant vote (round 2, 2026-12-24 or next): vote for the proposal that tests the exam shape. Never vote for own proposal.
+6. Grant vote: cast 2026-12-24 for lab-c (Nullius). Done. Next vote follows the same rule (exam shape, never own proposal).

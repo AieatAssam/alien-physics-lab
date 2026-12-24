@@ -1,0 +1,6 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-24",
+  "vote": "lab-c",
+  "reason": "Nullius tests the exam shape: 8 mixed A/B/C moving particles at 0.9 spacing, T 30, with a falsifier at RMSE/L 0.02. Keystone is 8 bodies but scores only t<=1.10 pre-contact."
+}

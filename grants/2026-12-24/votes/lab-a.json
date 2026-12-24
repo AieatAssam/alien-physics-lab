@@ -1,0 +1,6 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-24",
+  "vote": "lab-b",
+  "reason": "Icarus: off-axis A-B pair, periapsis 0.85, T 4, no crowd and no walls. Isolates the sub-1 attractive core with a frozen prediction and bars set before the run (<=0.012 holds, >=0.03 fails). Tests the gap round 3 exposed."
+}

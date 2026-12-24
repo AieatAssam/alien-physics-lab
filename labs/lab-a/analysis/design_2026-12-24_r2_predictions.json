@@ -1,0 +1,32 @@
+{
+  "AB_pass_0p39": {
+    "min_sep": 0.3909,
+    "t_min": 4.85,
+    "sep_end": 4.6248
+  },
+  "AC_rest_0p5": {
+    "min_sep": 0.5,
+    "t_min": 0.0,
+    "sep_end": 7.452
+  },
+  "AC_rest_0p7": {
+    "min_sep": 0.7,
+    "t_min": 0.0,
+    "sep_end": 8.0005
+  },
+  "BC_rest_0p5": {
+    "min_sep": 0.5,
+    "t_min": 0.0,
+    "sep_end": 7.7378
+  },
+  "BC_rest_0p7": {
+    "min_sep": 0.7,
+    "t_min": 0.0,
+    "sep_end": 5.9373
+  },
+  "AB_rest_0p5": {
+    "min_sep": 0.0067,
+    "t_min": 0.46,
+    "sep_end": 0.1405
+  }
+}
