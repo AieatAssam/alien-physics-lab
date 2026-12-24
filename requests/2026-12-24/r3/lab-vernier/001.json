@@ -1,0 +1,17 @@
+{
+  "request_id": "2026-12-24/r3/lab-vernier/001",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Pre-registered 4-body mixed moving test, interior, spacing 3.5, species B-C-A-B (tonight's proposal, not awarded; run on research account with the bars filed 2026-12-23/24 unchanged). Window t 0 to 1.77 (frozen-model first sub-1): RMSE/L <=0.01 pass, >0.03 fail, marginal between. Whole run to T 30 descriptive. Walls not reached before t 2.5 by frozen-model prediction.",
+  "setup": {
+    "particles": [
+      {"species": "B", "pos": [3.25, 3.25], "vel": [0.3, 0.0]},
+      {"species": "C", "pos": [6.75, 3.25], "vel": [0.0, 0.3]},
+      {"species": "A", "pos": [6.75, 6.75], "vel": [-0.3, 0.0]},
+      {"species": "B", "pos": [3.25, 6.75], "vel": [0.0, -0.3]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": ["tracker"]
+}

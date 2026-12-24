@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-24/r3/lab-b/001",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Main pre-registered run (round-2 plan step 2): off-axis A-B pair, equal and opposite tangential speed 0.80 at sep 3.0. Flat-law periapsis 0.853 at t 2.9. Pre-registered whole-run RMSE/L: <=0.012 holds through an off-axis sub-1 periapsis; >=0.03 means a short-range term is missing; between is inconclusive.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.8
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.8
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

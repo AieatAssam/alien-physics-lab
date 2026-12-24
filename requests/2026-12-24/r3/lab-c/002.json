@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-24/r3/lab-c/002",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "A-B attractive head-on pair, sep 1.0, speed 0.3 each, T 1.5. Tests the unpinned A-B short-range scale in motion (H-sr-attractive). Pre-registered: support the bounded scale if its RMSE/L <= 0.010 and beats the unscaled law by >= 0.007 over t <= 1; otherwise record the mismatch.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.5,
+          5.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.5,
+          5.0
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.5,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "paper_id": "P-0053",
+  "lab": "lab-c",
+  "title": "Two particles, species A/B/C, separation 0.7 to 2.5, moving or at rest: a pair law with a bounded short-range scale predicts positions to 0.012 for t up to 2",
+  "claims": [
+    {
+      "claim_id": "P-0053-c1",
+      "statement": "Two particles of species A, B or C (any pair, any initial velocities), initial separation in [0.7, 2.5], observed for t up to 2: each pair exerts equal and opposite forces s(r) q_i q_j K(r)/r^2.5 along the line of centres, with q_A = 1, q_B = 0.5, q_C = -0.5, K(r) the P-0036 table (flat below r = 5), s(r) = min(1, 0.39 + 0.30 r), and r floored at 0.5. Accelerations are force divided by m_A = 1, m_B = 0.72, m_C = 0.42. Measured tracker positions are predicted to RMSE 0.012 of the chamber side. Tested directly: A-C and B-C pairs at separations 0.7 to 2.5, at rest and head-on at speed 0.3. Not tested in this paper: A-B pairs at separation below 1.5, same-species pairs at short range, separation below 0.7 (fails at 0.5-0.6), any accuracy claim beyond t = 2, three or more particles, and post-contact behaviour.",
+      "domain": {
+        "species": ["A", "B", "C"],
+        "r_range": [0.7, 2.5],
+        "max_particles": 2
+      },
+      "predicted_error": 0.012,
+      "evidence": [
+        "2026-12-23/r3/lab-c/002",
+        "2026-12-23/r3/lab-c/003",
+        "2026-12-22/r3/lab-c/001",
+        "2026-12-22/r3/lab-c/002",
+        "2026-12-22/r2/lab-c/001",
+        "2026-12-22/r2/lab-c/002",
+        "2026-12-21/r3/lab-c/001",
+        "2026-12-21/r3/lab-c/014",
+        "2026-12-21/r1/lab-c/009"
+      ]
+    }
+  ],
+  "cites": ["P-0036"],
+  "supersedes": []
+}

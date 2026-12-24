@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-24/r3/lab-a/001",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Rest pair AA_rest_0p5 (sep 0.5, T 1), repeat 1 of 2. Same-species and A-B short-range test of the frozen law (sub-5 K extrapolation). Pre-registered law predictions in make_requests_2026-12-24_r3.py. Bars: RMSE/L hold <= 0.012, fail > 0.03.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          4.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

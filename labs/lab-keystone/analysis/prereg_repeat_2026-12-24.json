@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-24",
+  "lab": "lab-keystone",
+  "round": 3,
+  "purpose": "Repeat-identical test: is the post-contact error of the P-0052 pair law reproducible run to run (a systematic law error that a claim can bound), or driven by run-to-run divergence (sensitivity or stochasticity that no point predictor can match after contact)?",
+  "pairs": [
+    {"request": "2026-12-24/r3/lab-keystone/001", "repeat_of": "2026-12-22/r3/lab-keystone/001", "design": "mixed N=5 pentagon, side 5.5, at rest, T 10, sample_dt 0.05", "law_rmse_over_L_original": 0.14071},
+    {"request": "2026-12-24/r3/lab-keystone/002", "repeat_of": "2026-12-22/r3/lab-keystone/003", "design": "mixed N=5 pentagon, side 5.5, at rest, T 30, sample_dt 0.05", "law_rmse_over_L_original": 0.17016},
+    {"request": "2026-12-24/r3/lab-keystone/003", "repeat_of": "2026-12-20/r3/lab-keystone/007", "design": "mixed N=3 triangle ABC, side 6, moving at 0.3, T 30, sample_dt 0.05", "law_rmse_over_L_original": 0.16118}
+  ],
+  "metric": "D = RMSE/L between the measured positions of the original run and the repeat, over all shared samples and particles (particle ids matched), L = 10. Full run, no window.",
+  "bars": {
+    "reproducible": "D <= 0.01 for each pair. Post-contact motion is set by the setup. The law error (0.14 to 0.17) is then systematic and a claim can bound it.",
+    "not_reproducible": "D >= 0.05 for any pair. Run-to-run divergence after contact is comparable to or larger than the law error. Post-contact accuracy has a floor no law meets, and the claim bound must be set by the spread, not by the law.",
+    "marginal": "0.01 < D < 0.05 for any pair, and none at or above 0.05. Report D and do not classify."
+  },
+  "notes": [
+    "Noise floor: the tracker noise is unknown. Pre-contact law error is about 0.005, which bounds noise plus law error together in the clean window.",
+    "Reading the D values against the law error: if D is far below 0.14, the disagreement with the law is systematic, not noise."
+  ],
+  "scorer": "analysis/score_repeat_2026-12-24.py (to be written when results land)"
+}

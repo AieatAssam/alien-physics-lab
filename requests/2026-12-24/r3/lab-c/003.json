@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-24/r3/lab-c/003",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "B-C repulsive head-on pair, sep 0.8, speed 0.3 each, T 1.5. Pins the bounded scale at r 0.8 in motion (scale predicted about 0.63). Pre-registered: RMSE/L <= 0.010 at t <= 1 for the bounded law.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.6,
+          5.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.4,
+          5.0
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.5,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "request_id": "2026-12-24/r3/lab-vernier/002",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Pre-registered 3-body mixed moving test, all three species, interior, spacing 3.5 (A-C-B). Window t 0 to 1.40 (frozen-model first sub-2 approach; the first sub-1 approach is at 1.73 and the first wall approach at 1.88, both after the window): RMSE/L <=0.01 pass, >0.03 fail, marginal between. Onset rule predicts divergence after the first sub-1 approach (t >= 1.73). Designed by frozen-model timing check (design_r3_2026-12-24.py, shifted layouts); no data used.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.5, 5.0], "vel": [0.3, 0.0]},
+      {"species": "C", "pos": [7.0, 5.0], "vel": [0.0, 0.3]},
+      {"species": "B", "pos": [5.25, 8.03], "vel": [0.0, -0.3]}
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.002
+  },
+  "instruments": ["tracker"]
+}

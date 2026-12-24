@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-24/r3/lab-vernier/004",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Exploratory A-B pair at rest, separation 0.8 (sub-1 approach, mixed species, the exam regime). No bar; measures the A-B close-approach law where the frozen A/B model is unfitted. Tracker, 2000 samples over T 1.0.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.0, 5.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [4.8, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.0005
+  },
+  "instruments": ["tracker"]
+}

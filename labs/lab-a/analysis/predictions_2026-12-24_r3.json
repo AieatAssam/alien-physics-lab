@@ -1,0 +1,122 @@
+{
+ "AA_rest_0p5": {
+  "H1_frozen_law": {
+   "min_sep": 0.0057,
+   "t_min": 0.63,
+   "sep_end": 0.455
+  },
+  "H2_repulsive_x0.6": {
+   "min_sep": 0.0057,
+   "t_min": 0.63,
+   "sep_end": 0.455
+  }
+ },
+ "AA_rest_0p8": {
+  "H1_frozen_law": {
+   "min_sep": 0.0088,
+   "t_min": 0.13,
+   "sep_end": 0.5987
+  },
+  "H2_repulsive_x0.6": {
+   "min_sep": 0.0088,
+   "t_min": 0.13,
+   "sep_end": 0.5987
+  }
+ },
+ "BB_rest_0p5": {
+  "H1_frozen_law": {
+   "min_sep": 0.0044,
+   "t_min": 0.12,
+   "sep_end": 0.4467
+  },
+  "H2_repulsive_x0.6": {
+   "min_sep": 0.0044,
+   "t_min": 0.12,
+   "sep_end": 0.4467
+  }
+ },
+ "BB_rest_0p8": {
+  "H1_frozen_law": {
+   "min_sep": 0.0147,
+   "t_min": 0.22,
+   "sep_end": 0.7119
+  },
+  "H2_repulsive_x0.6": {
+   "min_sep": 0.0147,
+   "t_min": 0.22,
+   "sep_end": 0.7119
+  }
+ },
+ "CC_rest_0p5": {
+  "H1_frozen_law": {
+   "min_sep": 0.0034,
+   "t_min": 0.65,
+   "sep_end": 0.2837
+  },
+  "H2_repulsive_x0.6": {
+   "min_sep": 0.0034,
+   "t_min": 0.65,
+   "sep_end": 0.2837
+  }
+ },
+ "CC_rest_0p8": {
+  "H1_frozen_law": {
+   "min_sep": 0.0102,
+   "t_min": 0.17,
+   "sep_end": 0.6371
+  },
+  "H2_repulsive_x0.6": {
+   "min_sep": 0.0102,
+   "t_min": 0.17,
+   "sep_end": 0.6371
+  }
+ },
+ "AB_rest_0p5": {
+  "H1_frozen_law": {
+   "min_sep": 0.0067,
+   "t_min": 0.46,
+   "sep_end": 0.1405
+  },
+  "H2_repulsive_x0.6": {
+   "min_sep": 0.0067,
+   "t_min": 0.46,
+   "sep_end": 0.1405
+  }
+ },
+ "AB_rest_0p8": {
+  "H1_frozen_law": {
+   "min_sep": 0.004,
+   "t_min": 0.79,
+   "sep_end": 0.6989
+  },
+  "H2_repulsive_x0.6": {
+   "min_sep": 0.004,
+   "t_min": 0.79,
+   "sep_end": 0.6989
+  }
+ },
+ "AC_rest_0p6": {
+  "H1_frozen_law": {
+   "min_sep": 0.6,
+   "t_min": 0.0,
+   "sep_end": 7.9564
+  },
+  "H2_repulsive_x0.6": {
+   "min_sep": 0.6,
+   "t_min": 0.0,
+   "sep_end": 6.9657
+  }
+ },
+ "BC_rest_0p6": {
+  "H1_frozen_law": {
+   "min_sep": 0.6,
+   "t_min": 0.0,
+   "sep_end": 6.7035
+  },
+  "H2_repulsive_x0.6": {
+   "min_sep": 0.6,
+   "t_min": 0.0,
+   "sep_end": 5.1643
+  }
+ }
+}

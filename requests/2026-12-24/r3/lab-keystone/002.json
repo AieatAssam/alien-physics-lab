@@ -1,0 +1,70 @@
+{
+  "request_id": "2026-12-24/r3/lab-keystone/002",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Repeat-identical test (analysis/prereg_repeat_2026-12-24.json): exact copy of 2026-12-22/r3/003 (mixed N=5 pentagon, side 5.5, at rest, T 30).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          9.678579
+        ],
+        "vel": [
+          -0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          0.550407,
+          6.445761
+        ],
+        "vel": [
+          -0.0,
+          -0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.25,
+          1.21495
+        ],
+        "vel": [
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.75,
+          1.21495
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          9.449593,
+          6.445761
+        ],
+        "vel": [
+          -0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

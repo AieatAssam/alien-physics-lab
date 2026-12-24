@@ -1,0 +1,48 @@
+{
+  "request_id": "2026-12-24/r3/lab-keystone/003",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Repeat-identical test (analysis/prereg_repeat_2026-12-24.json): exact copy of 2026-12-20/r3/007 (mixed N=3 triangle ABC, side 6, moving, T 30) to measure run-to-run reproducibility after contact.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          8.464102
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          3.267949
+        ],
+        "vel": [
+          0.15,
+          -0.259808
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          3.267949
+        ],
+        "vel": [
+          0.15,
+          0.259808
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

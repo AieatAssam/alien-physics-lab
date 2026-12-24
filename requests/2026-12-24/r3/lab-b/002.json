@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-24/r3/lab-b/002",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Periapsis bracket (low): same geometry as 001 at tangential speed 0.74, flat-law periapsis about 0.59 at t 2.55. Same pre-registered bar as 001: <=0.012 holds, >=0.03 missing short-range term.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.74
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.74
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}
