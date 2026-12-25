@@ -253,3 +253,5 @@
 {"date": "2026-12-22", "evidence": ["2026-12-22/r1/lab-a/003", "2026-12-22/r1/lab-a/004", "2026-12-22/r1/lab-a/005", "2026-12-22/r1/lab-a/006"], "kind": "standing", "paper_id": "P-0050", "review_lab": "lab-a", "verdict": "replicated"}
 {"date": "2026-12-22", "evidence": ["2026-12-22/r1/lab-vernier/001", "2026-12-22/r1/lab-vernier/002", "2026-12-22/r1/lab-vernier/003", "2026-12-22/r1/lab-vernier/004", "2026-12-22/r1/lab-vernier/005"], "kind": "standing", "paper_id": "P-0050", "review_lab": "lab-vernier", "verdict": "replicated"}
 {"cause": "submitted", "date": "2026-12-24", "evidence": [], "from": null, "paper_id": "P-0053", "to": "submitted"}
+{"date": "2026-12-25", "evidence": ["2026-12-25/r1/lab-keystone/001", "2026-12-25/r1/lab-keystone/004", "2026-12-25/r1/lab-keystone/006"], "kind": "standing", "paper_id": "P-0053", "review_lab": "lab-keystone", "verdict": "falsified"}
+{"cause": "standing falsification", "date": "2026-12-25", "evidence": ["2026-12-25/r1/lab-keystone/001", "2026-12-25/r1/lab-keystone/004", "2026-12-25/r1/lab-keystone/006"], "from": "submitted", "paper_id": "P-0053", "to": "retracted"}
