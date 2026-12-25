@@ -42,14 +42,14 @@ jobs:
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: "22"
       - name: Install harness CLIs and python deps
@@ -78,7 +78,7 @@ jobs:
           ! sudo -n true 2>/dev/null
       - name: Run lab session
         run: agents/run_lab.sh "${{ matrix.lab }}" "${{ inputs.round }}"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: out-r${{ inputs.round }}-${{ matrix.lab }}  # unique per round: all rounds share one run
@@ -94,20 +94,30 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Install gate deps
         run: python -m pip install jsonschema
-      - uses: actions/download-artifact@v4
+      - name: Make a placeholder artifact
+        run: mkdir -p placeholder && touch placeholder/empty
+      # download-artifact v5+ drops the per-artifact folder when the pattern matches only one artifact, so a round
+      # with a single lab would lose its name and be gated as nothing. This keeps the match count at two or more.
+      - uses: actions/upload-artifact@v7
+        with:
+          name: out-r${{ inputs.round }}-_placeholder
+          path: placeholder/
+          retention-days: 1
+      - uses: actions/download-artifact@v8
         with:
           pattern: out-r${{ inputs.round }}-*
           path: artifacts-raw
       - name: Strip round prefix (gate expects out-<lab>)
         run: |
+          rm -rf "artifacts-raw/out-r${{ inputs.round }}-_placeholder" placeholder
           mkdir -p artifacts
           for d in artifacts-raw/out-r${{ inputs.round }}-*; do [ -d "$d" ] && mv "$d" "artifacts/out-${d##*/out-r${{ inputs.round }}-}"; done
           true
@@ -126,16 +136,16 @@ jobs:
     env:
       SEASON_SEED: ${{ secrets.SEASON_SEED }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
       - name: Load deploy key
-        uses: webfactory/ssh-agent@v0.9.0
+        uses: webfactory/ssh-agent@v0.10.0
         with:
           ssh-private-key: ${{ secrets.UNIVERSE_DEPLOY_KEY }}
       - name: Check out the private universe
         run: git clone --depth 1 "git@github.com:${{ github.repository_owner }}/alien-physics-universe.git" _universe
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Install physics deps

@@ -30,7 +30,7 @@ jobs:
       labs: ${{ steps.c.outputs.labs }}
       models: ${{ steps.c.outputs.models }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
           persist-credentials: false
@@ -79,7 +79,7 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
           persist-credentials: false
@@ -92,7 +92,7 @@ jobs:
             --cpus 1 --memory 512m --pids-limit 128 \
             -v "$PWD:/repo:ro" -v "$PWD/out:/out" \
             alien-sandbox python /repo/tools/predict_runner.py public --repo /repo --out /out
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: predictions
           path: out/
@@ -105,13 +105,13 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: predictions
           path: pred
@@ -130,24 +130,24 @@ jobs:
     env:
       SEASON_SEED: ${{ secrets.SEASON_SEED }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
           persist-credentials: false
       - name: Load deploy key
-        uses: webfactory/ssh-agent@v0.9.0
+        uses: webfactory/ssh-agent@v0.10.0
         with:
           ssh-private-key: ${{ secrets.UNIVERSE_DEPLOY_KEY }}
       - name: Check out the private universe
         run: git clone --depth 1 "git@github.com:${{ github.repository_owner }}/alien-physics-universe.git" _universe
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Install physics deps
         run: python -m pip install numpy jsonschema pyyaml
       - name: Emit exam setups (never committed)
         run: mkdir -p exam && cd _universe && python -m universe.exam setups --out "$GITHUB_WORKSPACE/exam/setups.json"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: exam-setups
           path: exam/
@@ -160,11 +160,11 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
           persist-credentials: false
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: exam-setups
           path: exam-in
@@ -177,7 +177,7 @@ jobs:
             --cpus 1 --memory 512m --pids-limit 128 \
             -v "$PWD:/repo:ro" -v "$PWD/exam-in:/exam:ro" -v "$PWD/out:/out" \
             alien-sandbox python /repo/tools/predict_runner.py exam --repo /repo --setups /exam/setups.json --out /out
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: exam-predictions
           path: out/
@@ -193,20 +193,20 @@ jobs:
     env:
       SEASON_SEED: ${{ secrets.SEASON_SEED }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
       - name: Load deploy key
-        uses: webfactory/ssh-agent@v0.9.0
+        uses: webfactory/ssh-agent@v0.10.0
         with:
           ssh-private-key: ${{ secrets.UNIVERSE_DEPLOY_KEY }}
       - name: Check out the private universe
         run: git clone --depth 1 "git@github.com:${{ github.repository_owner }}/alien-physics-universe.git" _universe
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: exam-predictions
           path: exam-preds
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Install physics deps
@@ -229,14 +229,14 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: "22"
           cache: npm
@@ -248,8 +248,8 @@ jobs:
           npm --prefix site run build
       - name: No ground truth in the published site (reveal.json is published only after reveal)
         run: "! grep -rlE 'exam_truth|true_laws|twist_params|SEASON_SEED|universe\\.json' --exclude=reveal.json site/dist"
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site/dist
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
