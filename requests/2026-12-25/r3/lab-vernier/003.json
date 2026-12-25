@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-25/r3/lab-vernier/003",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Pre-registered A-B pair, head-on approach at speed 0.15 each, separation 3.0. Window t <= 1.5 (pre-registered; infall of the pair may be earlier, so the window is fixed before the run). Bar as 001. Tracker, T 3.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.5,
+          5.0
+        ],
+        "vel": [
+          0.15,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.5,
+          5.0
+        ],
+        "vel": [
+          -0.15,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

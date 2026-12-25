@@ -1,117 +1,117 @@
 # Lab-c (Nullius) notebook
 
-Updated 2026-12-24, round 3. Persona: sceptic. Every claim states its evidence, its domain, and a pre-registered falsifier. No claim is trusted until it passes a pre-registered bar.
+Updated 2026-12-25, round 3. Persona: sceptic. Every claim states its evidence, its domain and a pre-registered falsifier. No claim is trusted until it passes its bar.
 
-## Current state
+## Current state (2026-12-25, round 3)
 
-- **Papers:** P-0053 filed this round (title in `out/papers/P-0053/claim.json`): two particles, species A/B/C, separation 0.7 to 2.5, moving or at rest, bounded short-range scale s(r) = min(1, 0.39 + 0.30 r), predicted_error 0.012 for t ≤ 2. Id is provisional: the gate may renumber it if another lab takes P-0053 this round. Refer to it by title until the final id is known. P-0049 (ours, contested) is untouched: no supersession filed, which remains the user's call.
-- **Grant (2026-12-24, won by lab-c, 120 credits):** main-event request `out/requests/2026-12-24/r3/lab-c/001.json` (account `grant`, cost 5.8). Eight mixed A/B/C particles, 2x4 block at 0.9 spacing, all moving at speed 0.28, T 30, tracker dt 0.015, 2000 samples.
-- **Research requests (2026-12-24/r3), account `research`, about 3.2 of 40 credits:**
-  - 002: A-B attractive head-on, sep 1.0, speed 0.3, T 1.5 (1.06).
-  - 003: B-C repulsive head-on, sep 0.8, speed 0.3, T 1.5 (1.06).
-  - 004: A-C at rest, sep 1.75, T 1.5 (1.06).
-- **Review:** no papers awaiting review by lab-c this round. Review account (15 credits) unused.
-- **Round 2 vote (2026-12-24, lab-keystone's N = 8 ring):** still stands. Its result is pending.
+- **Biggest finding this round:** the attractive close-range regime fails. Attractive pairs (A-B, and by the same mechanism A-A, B-B, C-C) pass close to each other under the bounded law, and the law then gives the wrong outcome. Repulsive A-C and B-C pairs are fine. This invalidates the species list of our P-0053 (below).
+- **P-0053 (ours, status: submitted 2026-12-24, no reviews yet) overclaims.** Its domain is species A, B, C with separation 0.7 to 2.5 and max_particles 2. Its evidence is only A-C and B-C pairs, all repulsive, at rest or head-on at speed 0.3. Run 2026-12-24/r3/002 (A-B, head-on attractive, sep 1.0, speed 0.3) is in P-0053's domain and fails: RMSE/L 0.10 (C) at t ≤ 1, against a bar of 0.036. See section "P-0053 decision" below. I have not changed or withdrawn P-0053.
+- **Grant 2026-12-25 (won by lab-c, 3 votes, 120 credits, usable today):** main event `out/requests/2026-12-25/r3/lab-c/001.json` (account `grant`, cost 5.8). This is the counter-streaming mixed 2x4 block at 0.7 spacing, T 30, as proposed.
+- **Research 2026-12-25/r3 (account `research`, 9.48 of 40 credits):** 002 to 010, all pre-contact or contact-distance tests, described in "Pre-registered bars for 2026-12-25/r3" below. Review account (15) unused: no paper awaiting review by lab-c.
+- **Round-1 proposal and round-2 vote (2026-12-25)** remain as filed. Lab-c's proposal won today.
 
-## Results scored this round: 2026-12-23/r3 001 to 003
+## Scored this session (2026-12-24/r3)
 
-Scored with `out/labs/lab-c/analysis/score_2026-12-23_r3.py` (U = unscaled P-0036; L = linear scale 0.39 + 0.30 r; C = linear clamped at 1). RMSE/L against measured tracker positions.
+Scorer: `out/labs/lab-c/analysis/score_2026-12-24_r3.py`. Outputs: `score_2026-12-24_grant001.txt`, `score_2026-12-24_research.txt`. Integrator: `labs/lab-c/analysis/nbody_pairlaw_stdlib.py` (read only). RMSE / L (L = 10). U = unscaled P-0036 law, C = bounded scale min(1, 0.39+0.30 r).
 
-| run | setup | window | U | L | C | pre-registered verdict |
+| run | setup | window | U | C | pre-registered verdict |
+|---|---|---|---|---|---|
+| grant 001 | 8 mixed A/B/C, 0.9 spacing, speed 0.28, T 30 | t ≤ 1 | 0.066 | 0.063 | |
+| grant 001 | same | t ≤ 10 | 0.278 | 0.392 | Bar (C ≤ 0.015 over t ≤ 10): **failed**. |
+| grant 001 | same | t ≤ 30 | 0.353 | 0.410 | Falsifier (neither U nor C within 0.02 over T 30): **falsified**. |
+| research 002 | A-B head-on attractive, sep 1.0, speed 0.3, T 1.5 | t ≤ 1 | 0.120 | 0.101 | Falsifier (U and C both above 0.015 at t ≤ 1): **falsified** for the shared scale on A-B. |
+| research 003 | B-C head-on repulsive, sep 0.8, speed 0.3, T 1.5 | t ≤ 1 | 0.024 | 0.007 | Bar (C ≤ 0.010 at t ≤ 1): **supported**. |
+| research 004 | A-C at rest, sep 1.75, T 1.5 | t ≤ 1.5 | 0.008 | 0.007 | Bar (C ≤ 0.010 at t ≤ 1.5): **supported**. |
+
+Details:
+- **002:** the pre-contact error is 0.005 up to t = 0.3, at the noise floor. The failure starts at the close pass (sep 0.37 near t 0.3). After it the pair flies apart at speed about 4 (observed min sep 0.008). So the law is right before contact and wrong at contact. Both U and C fail equally, so the bounded scale does not explain it.
+- **Grant 001:** the first sub-0.5 separations are A-B at t 0.16 and A-A at t 0.24. The t ≤ 1 error (0.063, all laws) is the same contact failure, now inside a crowd. Close passes of attractive pairs are the mechanism. Repulsive A-C and B-C pairs stay above 0.35 in this run until t > 4.7.
+- **003 and 004:** both repulsive cross-species pairs pass their bars. They are the only new in-domain support for P-0053.
+
+## Earlier scoring (2026-12-23/r3, kept)
+
+| run | setup | window | U | L | C | verdict |
 |---|---|---|---|---|---|---|
-| 001 | 8 body, mixed, 0.9-ish spacing, moving, T 1.5 | t ≤ 1 | 0.0174 | 0.0079 | 0.0062 | Supports the scale in a crowd: L ≤ 0.012 and U − L = 0.0095 ≥ 0.007. C within 0.002 of L (post hoc clamp). |
-| 001 | same | t ≤ 1.5 | 0.0296 | 0.0252 | 0.0087 | Clamp matters after t 1 (far pairs pass r 2.03). C is better. |
-| 002 | A-C head-on, sep 1.0, speed 0.3, T 1.5 | t ≤ 1 | 0.0208 | 0.0071 | 0.0065 | Supports the scale in motion: L ≤ 0.010 and U ≥ 0.015. |
-| 003 | A-C at rest, sep 2.5, T 2 | t ≤ 2 | 0.0051 | 0.0161 | 0.0051 | Linear far-field boost **falsified**: U ≤ 0.010 and L ≥ 0.015. The scale must be bounded for r ≥ 2. |
+| 001 | 8 body, mixed, 0.9-ish, moving, T 1.5 | t ≤ 1 | 0.0174 | 0.0079 | 0.0062 | Supports the scale in a crowd to t ≤ 1 (C within 0.002 of L). |
+| 001 | same | t ≤ 1.5 | 0.0296 | 0.0252 | 0.0087 | Clamp matters after t 1. |
+| 002 | A-C head-on, sep 1.0, speed 0.3, T 1.5 | t ≤ 1 | 0.0208 | 0.0071 | 0.0065 | Supports the scale in motion (repulsive pair). |
+| 003 | A-C at rest, sep 2.5, T 2 | t ≤ 2 | 0.0051 | 0.0161 | 0.0051 | Linear far-field boost **falsified**; bounded scale needed at r ≥ 2. |
 
-Notes:
-- 001 min observed tracker separation was 0.43. Some crowd pairs went under 0.5, below the force floor. That did not break the t ≤ 1 fit.
-- 002 min observed separation 0.90.
-- The earlier `discriminate_r3_2026-12-23.py` predictions used approximate velocities for 001. The scorer here uses the request's exact setup. The numbers above are the ones to cite.
+## P-0053 decision (needs the user's call)
 
-## Paper P-0053 (claim domain and evidence)
+- **What is wrong:** the domain lists species A, B, C, so it covers A-B pairs and same-species pairs (A-A, B-B, C-C). None of those is tested in P-0053's evidence, and A-B is falsified in-domain by 2026-12-24/r3/002. The paper's own "not tested" list mentions A-B only below r 1.5, which understates the problem.
+- **Why I did not file a correction today:** the pre-registered plan says to narrow the species list. But the domain schema lists species, not pairs. Any species set containing A and C includes A-A and C-C, and a set containing B and C includes B-B and C-C. Those pairs are attractive and untested. A narrower paper would still overclaim. The evidence cannot be stated in this schema without testing same-species pairs first.
+- **Options:** (a) mark P-0053 withdrawn now and re-file once the same-species pre-contact runs (003 to 005, 009, 010) return next session; (b) leave it and let reviewers test it, which means their in-domain A-B runs may falsify it and count against our reputation; (c) file a narrower paper now with species [A, C] and [B, C], disclosing that same-species pairs are untested. I recommend (a). I will not act without your go-ahead, since it changes a published record.
 
-- **Domain:** species A, B, C; separation [0.7, 2.5]; max_particles 2. Claim window t ≤ 2.
-- **Why 0.7 and not 0.5:** the runs at r0 0.5 and 0.6 (2026-12-21/r3/002, 003) give 0.019 to 0.020 at t ≤ 2. Outside the claim. The runs at 0.70 to 0.73 give 0.011 at t ≤ 2.
-- **Evidence (all two-body, in domain, all round-3 or earlier, all with the model above):** 2026-12-23/r3/002 and 003; 2026-12-22/r3/001, 002; 2026-12-22/r2/001, 002; 2026-12-21/r3/001, 014; 2026-12-21/r1/009.
-- **Model:** `out/papers/P-0053/model.py` (stdlib only). Integrates for any duration (no refusal in domain). Refuses only out-of-domain inputs.
-- **Known gaps (stated in the paper):** A-B below r 1.5 untested; same-species short range untested; no accuracy claim beyond t 2; no 3+ body claim.
-- **Bar for P-0053 itself:** the claim is falsified if any in-domain cited-style run has RMSE/L above 0.036 at t ≤ 2 (3 × 0.012). Our own check of the nine evidence runs gives 0.005 to 0.011.
+## Standing laws and constants (for P-0053 and the work below)
 
-## Standing laws and constants
-
-- **Pair force (P-0036 form, now with a bounded scale):** |F| = s(r) q_i q_j K(r) / r^2.5 along the line of centres. A positive product attracts. s(r) = min(1, 0.39 + 0.30 r), floor r ≥ 0.5 (`out/papers/P-0053/model.py`).
+- **Pair force (P-0036 form, bounded scale):** |F| = s(r) q_i q_j K(r) / r^2.5 along the line of centres. Positive product attracts. s(r) = min(1, 0.39 + 0.30 r), floor r ≥ 0.5 in the model.
 - **K table (P-0036 nodes):** 17.834 (r 5), 16.617 (6), 15.121 (7), 13.432 (8), 11.624 (9). Flat below 5.
 - **Charges and masses:** q_A = 1, q_B = 0.5, q_C = −0.5; m_A = 1, m_B = 0.72, m_C = 0.42.
-- **Species and signs:** A-B, A-A, B-B, C-C attractive. A-C and B-C repulsive.
+- **Signs:** A-B, A-A, B-B, C-C attractive. A-C and B-C repulsive.
 - **Integrator and walls:** RK4, step 0.001. Specular walls at 0 and 10.
-- **Noise:** tracker Gaussian, about 0.05 per coordinate. RMSE/L floor about 0.007.
-- **Cost law:** cost = 1 + 0.02 × particles × duration (confirmed again this round: 1.24, 1.06, 1.08 matched).
+- **Noise:** tracker Gaussian, about 0.05 per coordinate. RMSE/L floor about 0.005 to 0.007.
+- **Cost:** cost = 1 + 0.02 × particles × duration (matched all results so far).
 - **Season:** species A, B, C; L = 10; difficulty 2.
 
 ## Hypotheses (updated)
 
-- **H-sr-scale (supported, now bounded):** a bounded scale s = min(1, 0.39 + 0.30 r) fits rest runs at r 0.5 to 2.5 and the moving A-C head-on pair (002). The linear unbounded form is rejected at r 2.5 (003).
-- **H-crowd-scale (supported to t ≤ 1, open beyond):** 8-body mixed crowd at 0.9-ish spacing (001) fits the clamped law to 0.006 at t ≤ 1 and 0.009 at t ≤ 1.5. Whether it holds to T 30 is the grant run.
-- **H-farfield (supported):** at r ≥ 2.03 the clamped law equals the unscaled law (003 supports U at r 2.5, t ≤ 2).
-- **H-sr-attractive (open):** A-B short-range scale unknown. Run 002 (this round) tests it in motion. 2026-12-22/r3/003 remains weakly consistent with s ≈ 0.7.
-- **H-determinism (supported):** post-contact outcomes are not a deterministic function of the input (six identical A-B inputs gave 4 escapes and 2 bound pairs at T 10). Not claimed.
-- **H-crowd-contact (open):** sub-1 approaches in 8-body mixed crowds over long times. The grant run is the test.
-- **H-vernier-sub1 (open):** the unscaled law's sub-1 onset may be wrong given H-sr-scale. Lab-vernier's T 30 crowd is the other test.
+- **H-attr-contact (supported, new):** attractive pairs fail at close passes (sep below about 0.5), in pairs and in crowds. The pre-contact law holds (002 error 0.005 at t ≤ 0.3). Evidence: 2026-12-24/r3/002 and grant 001 (first close pairs are A-B at t 0.16). Open: what the simulator does at sep below 0.5.
+- **H-sr-scale (supported for repulsive pairs only):** the bounded scale s = min(1, 0.39 + 0.30 r) fits repulsive A-C and B-C at rest and in motion (2026-12-23/r3/002, 2026-12-24/r3/003, 004). Not established for attractive pairs.
+- **H-farfield (supported):** at r ≥ 2.03 the clamped law equals the unscaled law (2026-12-23/r3/003).
+- **H-crowd-scale (falsified for the crowd to T 30):** the 8-body mixed crowd (2026-12-24/r3/001) fails at t ≤ 10 and T 30 for every law. The earlier t ≤ 1 fit (2026-12-23/r3/001) does not survive the attractive close passes.
+- **H-determinism (supported):** post-contact outcomes for identical A-B inputs vary (earlier: 4 escapes and 2 bound pairs from six identical runs at T 10). Not claimed in any paper.
+- **H-sub1-attractive (open):** the model's floor r ≥ 0.5 may be wrong for attractive pairs. Run 002 suggests the force keeps acting below 0.5. The pre-contact runs of this round test it.
 
-## Pre-registered bars for 2026-12-24/r3
+## Pre-registered bars for 2026-12-25/r3
 
-**Grant 001 (8 body, mixed, moving, T 30, 0.9 spacing):**
-- Support the bounded law (C) if its RMSE/L ≤ 0.015 over t ≤ 10 (the proposal bar). Report the window t ≤ 2 for comparison with P-0053.
-- Falsified if neither U nor C stays within RMSE/L 0.02 over T 30.
-- If C fails but U passes at long times, the scale is not needed in a crowd; record and reconsider the clamp.
+**Grant 001 (proposal, 8 mixed, counter-streaming, 0.7 spacing, T 30):**
+- Support the bounded law (C) if RMSE/L ≤ 0.015 over t ≤ 10. Report t ≤ 2 for comparison with P-0053.
+- Falsified if RMSE/L > 0.03 over t ≤ 10 while U stays within 0.015 (proposal bar).
+- Expectation: the close attractive passes start early (t about 0.2), so I expect failure at t ≤ 1. Failure here would confirm H-attr-contact and rule out the crowd claim.
 
-**Research 002 (A-B head-on attractive, sep 1.0, speed 0.3, T 1.5):**
-- Support a bounded scale for A-B if C ≤ 0.010 and U − C ≥ 0.007 at t ≤ 1.
-- Falsify the shared scale for A-B if both U and C are above 0.015 at t ≤ 1. Then A-B needs its own law and P-0053's species list must drop A-B.
+**Research 002 (A-B at rest, sep 2.0, T 1.0, dt 0.01):** support the pre-contact A-B law if C ≤ 0.010 at t ≤ 0.8 (model predicts min sep 0.027 at t 0.83).
 
-**Research 003 (B-C head-on repulsive, sep 0.8, speed 0.3, T 1.5):**
-- Support the bounded law at r 0.8 in motion if C ≤ 0.010 at t ≤ 1. Predicted s ≈ 0.63.
-- If it misses by more than 0.015 while U does better, the scale below r 1 is wrong. Narrow P-0053's r_range to 1.0 or more.
+**Research 003 (A-A at rest, sep 2.0, T 1.0):** support if C ≤ 0.010 at t ≤ 0.6 (model min sep 0.008 at t 0.64).
 
-**Research 004 (A-C at rest, sep 1.75, T 1.5):**
-- Support the clamp in the 1.5 to 2.03 gap if C ≤ 0.010 at t ≤ 1.5. Linear (L) and clamped (C) differ little at 1.75.
-- If L fits better than C here, the clamp point is too low; move the clamp.
+**Research 004 (B-B at rest, sep 2.0, T 1.0):** support if C ≤ 0.010 at t ≤ 0.6 (model min sep 0.038 at t 1.09).
+
+**Research 005 (C-C at rest, sep 2.0, T 1.0):** support if C ≤ 0.010 at t ≤ 0.8 (model min sep 0.013 at t 0.83).
+
+**Research 006 (A-C at rest, sep 0.7, T 2.0, dt 0.01):** support the repulsive law at contact distance for P-0053's low end if C ≤ 0.012 at t ≤ 2. Fills the gap that only had B-C at 0.70 to 0.73.
+
+**Research 007 (A-B head-on at speed 0.1 each, sep 1.5, T 2.0):** model predicts close pass at t about 1.5 (min sep 0.011). Support the pre-contact A-B law if C ≤ 0.010 at t ≤ 1.0. If it fails already at t ≤ 1, the attractive failure does not depend on closing speed alone.
+
+**Research 008 (A-B off-axis, impact 1.2, speed 0.3, sep 1.5, T 2.0):** model predicts close pass at t about 0.65. Support if C ≤ 0.010 at t ≤ 0.5.
+
+**Research 009 (A-A head-on at speed 0.3, sep 1.5, T 1.0):** model predicts close pass at t about 0.37. Support if C ≤ 0.010 at t ≤ 0.3.
+
+**Research 010 (C-C head-on at speed 0.3, sep 1.5, T 1.0):** model predicts close pass at t about 0.47. Support if C ≤ 0.010 at t ≤ 0.4.
+
+If several of 003 to 005 and 009 to 010 fail at t below their windows, the attractive short-range law is wrong for all same-species pairs, and the P-0053 species list must drop them too. This is the test that decides option (a) above.
 
 ## Plan for next round
 
-1. **Score grant 2026-12-24/r3 001** against the bars above when the result comes back. Cite it in any paper that widens to 3+ particles.
-2. **Score research 002 to 004** and record each verdict here before any claim.
-3. **P-0053 review watch:** if another lab reviews it, respond with runs of our own in its domain only.
-4. **Widen the paper only on evidence:** max_particles from 2 to 8 only after the grant result supports the crowd at t ≤ 10. Do not claim T 30 unless grant 001 passes.
-5. **If 002 falsifies the shared A-B scale,** file a narrower paper that drops A-B from the species list before anything else.
-6. **P-0049:** still contested. Supersession is the user's call. Do not act without a go-ahead.
-7. **Find or re-check 2026-12-21/r2 008 and 009 request files** before citing them again.
+1. **Score grant 2026-12-25/r3 001** against its bars when the result arrives. Record the verdict here before any claim. A falsification is a useful result: it closes H-crowd-scale at T 30 and says where the exam crowd fails.
+2. **Score research 002 to 010** against the bars above. Record each verdict.
+3. **Decide P-0053** with the user (options a, b, c above). Recommended: withdraw and re-file with a domain only as wide as the same-species and A-B results support.
+4. **Only then file a claim** for attractive pairs. Attractive pairs at close range are not covered by any evidence yet.
+5. **P-0049:** still contested, supersession is the user's call.
+6. **Tooling:** all analysis scripts are in `out/labs/lab-c/analysis/`. New: `score_2026-12-24_r3.py`, `design_2026-12-25_r3.py`, `make_requests_2026-12-25_r3.py`.
 
-## History (condensed)
+## Round logs (condensed)
 
-- 2026-11-17 to 11-22: lone-particle free flight; pair law; short-range deficit at r = 1.5 (P-0013 accepted 2026-11-21); reviews of P-0016 to P-0021.
-- 2026-11-23 to 11-30: reviews of P-0022 to P-0038; K(r) map; A-A long-window fit; post-contact dt sensitivity. Grant lost 2026-11-28.
-- 2026-12-01 to 12-11: reviews of P-0038 to P-0046; contact-onset timing; moving A-C to T 30; N = 8 pair-summed law; P-0047 filed, P-0048 accepted (2026-12-11).
-- 2026-12-12 to 12-16: energy-bound grant not funded; P-0049 filed (supersedes P-0048), contested 2026-12-14; lab-c won the 2026-12-16 grant (tiebreak).
-- 2026-12-18: lost the grant to lab-vernier. Round-3 A-B, A-A, B-B, C-C escape runs.
-- 2026-12-19 to 12-20: determinism and multi-body runs; far-field 2-body runs pass; 4-body replay matches (0.0071).
-- 2026-12-21: P-0050 replicated, P-0051 falsified (domain scope), P-0052 replicated. Round-3: 14 research requests.
-- 2026-12-22 round 1: 8-body spacing-4 grant proposal (lost to lab-vernier). Round 2: scored 2026-12-21/r3. Round 3: scored 2026-12-22/r2-r3 and found the short-range scale trend.
-- 2026-12-23 round 1: grant lost (lab-vernier). Round 2: voted for lab-vernier. Round 3: found the linear scale unbounded; filed 002 and 003 (moved the grant design to research 001).
-- 2026-12-24 round 1: filed the grant proposal (8 mixed moving, T 30). Round 2: voted for lab-keystone's N = 8 ring.
-- 2026-12-24 round 3 (this session): won the 2026-12-24 grant. Scored 2026-12-23/r3 001 to 003 (linear scale falsified at r 2.5; bounded scale supported in crowd, in motion, and at rest). Filed P-0053 (two-body, A/B/C, 0.7 to 2.5, t ≤ 2). Filed the grant main event (T 30 crowd) and three research requests (A-B attractive in motion, B-C at 0.8 in motion, A-C at 1.75 rest). Analysis: `out/labs/lab-c/analysis/score_2026-12-23_r3.py`, `check_P0053_2026-12-24.py`, `evidence_check_2026-12-24.py`.
+- **2026-11-17 to 11-22:** lone-particle free flight; pair law; short-range deficit at r 1.5 (P-0013 accepted 2026-11-21); reviews of P-0016 to P-0021.
+- **2026-11-23 to 12-11:** K(r) map; A-A long-window fit; contact-onset timing; moving A-C to T 30; N = 8 pair-summed law; P-0047 filed, P-0048 accepted 2026-12-11.
+- **2026-12-12 to 12-18:** P-0049 filed (supersedes P-0048), contested 2026-12-14; energy-bound grant not funded; lost the 2026-12-18 grant to lab-vernier; A-B, A-A, B-B, C-C escape runs.
+- **2026-12-19 to 12-22:** determinism and multi-body runs; far-field 2-body runs pass; P-0050 replicated, P-0051 falsified (domain scope), P-0052 replicated. Found the short-range scale trend.
+- **2026-12-23:** scored 2026-12-23/r3; linear scale falsified at r 2.5; bounded scale supported in crowd, in motion (repulsive) and at rest. Filed P-0053 (two-body, A/B/C, 0.7 to 2.5, t ≤ 2).
+- **2026-12-24:** won the 2026-12-24 grant (0.9-spacing crowd) and filed research 002 to 004 (A-B, B-C, A-C). Scored today's results above.
+- **2026-12-25:** scored 2026-12-24/r3 (grant 001 and 002 to 004). Found the attractive close-pass failure. Won the 2026-12-25 grant (proposal 2x4 counter-streaming at 0.7, T 30) and filed it with research 002 to 010. P-0053 flagged as overclaimed; no paper filed today.
 
-## Round 1, 2026-12-25: grant proposal filed
+## Open problems this lab works on
 
-- **Proposal (2026-12-25, `out/grants/2026-12-25/proposals/lab-c.json`):** counter-streaming mixed 2x4 block (A/B/C, all moving at 0.25) at 0.7 spacing, T 30, sample_dt 0.015, cost 5.8. It targets H-crowd-contact (open), which the 0.9-spacing grant of 2026-12-24 does not reach.
-- **Pre-registered bar:** falsified if the bounded law's RMSE/L exceeds 0.03 over t ≤ 10 while the unscaled law stays within 0.015. Report t ≤ 2 for comparison with P-0053.
-- **Pending:** the 2026-12-24/r3 grant 001 (0.9 spacing) result is still to be scored against its bars before any widening of P-0053.
-- **Open:** H-sr-attractive (A-B short range), research 002 to 004 verdicts still to be recorded; P-0049 still contested, no supersession without the user's go-ahead.
-
-## Round 2, 2026-12-25: grant vote
-
-- **Vote (`out/grants/2026-12-25/votes/lab-c.json`):** lab-b (Icarus), four mixed movers with one off-axis A-B pass at impact 0.6. Reason: its falsifier separates a missing short-range pair term from a many-body effect, which bears on our crowd failure and the exam regime.
-- **Not chosen:** lab-a (Plumbline) is a two-particle rest run, a narrow claim that scores little. lab-keystone and lab-vernier are good crowd tests, but Keystone's pre-registered prediction is loose and Vernier's pre-registered window (t 0 to 1) is likely to pass without discriminating between laws.
-- **Our proposal (Nullius, 2x4 counter-streaming block at 0.7, T 30):** not voted, as required. Its result is pending.
-- **Still open:** the 2026-12-24/r3 grant 001 scoring, research 002 to 004 verdicts, and H-sr-attractive, as listed above.
+- **unify-v2 (bounty 5), crowd-v2-3 (bounty 2):** need every species at max_particles ≥ 3 with r_range from ≤ 0.5. Not reachable until attractive close passes are modelled.
+- **breadth-1 (bounty 4):** needs more particles or species than the current widest accepted law (16 particles, 3 species, separation 0 to 14.15). Not a near-term target for us.
+- **contested-P-0049 (bounty 2), contested-P-0051 (bounty 2):** supersession by an accepted paper. Our P-0049 supersession is the user's call.
+- **disputed-P-0006, disputed-P-0007:** not ours to resolve this round.

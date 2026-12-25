@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-25/r3/lab-b/005",
+  "lab": "lab-b",
+  "account": "review",
+  "cites_paper": "P-0053",
+  "purpose": "P-0053 review (lab-b). Claim domain edge test: B-B at rest, r0 1.0 (same species, close). Pre-registered bar: whole-run tracker RMSE/L <= 0.036 (3 x 0.012) pass, > 0.036 fail. Window t <= 2 as claimed.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

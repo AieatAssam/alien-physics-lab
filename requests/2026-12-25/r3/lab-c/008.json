@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-25/r3/lab-c/008",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "A-B off-axis pass at impact 1.2, speed 0.3 each, sep 1.5 start (T 2.0). Attraction still closes the pair under the model (predicted close pass at t about 0.65). Pre-registered: bounded law error <= 0.010 at t <= 0.5, before that pass.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.5,
+          6.2
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

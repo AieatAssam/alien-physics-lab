@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-25/r3/lab-c/006",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Repulsive A-C at contact distance, sep 0.7, at rest (T 2.0). Fills the sep-0.7 gap for A-C in the claim domain, which only had B-C at 0.70 to 0.73. Pre-registered: bounded law error <= 0.012 at t <= 2.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.7,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

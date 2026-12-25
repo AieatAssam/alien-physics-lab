@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-25",
+  "round": 3,
+  "model": "papers/P-0052/model.py with DOM_LO=2.0, DOM_HI=20.0, N_MAX=8 (probe only)",
+  "rule": {
+    "bar_t_le_2": "3 x 0.012 = 0.036 RMSE/L over t <= 2 for the pair to be 'holds below 5'",
+    "bar_clean_full": "0.12 RMSE/L over the full run for a run whose measured min sep stays >= 2.5",
+    "contact": "runs with measured min sep < 2.5 are reported as contact; no bar is set"
+  },
+  "predictions": [
+    {
+      "request_id": "2026-12-25/r3/lab-keystone/001",
+      "pair": "A-A",
+      "r0": 3.5,
+      "duration": 10.0,
+      "pred_min_sep": 0.0417,
+      "pred_first_t_below_2.5": 1.1,
+      "pred_first_t_below_2.0": 1.25,
+      "pred_sep_t1": 2.6111,
+      "pred_sep_t2": 2.0735
+    },
+    {
+      "request_id": "2026-12-25/r3/lab-keystone/002",
+      "pair": "A-B",
+      "r0": 3.5,
+      "duration": 10.0,
+      "pred_min_sep": 0.007,
+      "pred_first_t_below_2.5": 1.4,
+      "pred_first_t_below_2.0": 1.65,
+      "pred_sep_t1": 2.994,
+      "pred_sep_t2": 0.5444
+    },
+    {
+      "request_id": "2026-12-25/r3/lab-keystone/003",
+      "pair": "A-C",
+      "r0": 3.5,
+      "duration": 10.0,
+      "pred_min_sep": 3.5,
+      "pred_first_t_below_2.5": null,
+      "pred_first_t_below_2.0": null,
+      "pred_sep_t1": 4.1267,
+      "pred_sep_t2": 5.6438
+    },
+    {
+      "request_id": "2026-12-25/r3/lab-keystone/004",
+      "pair": "B-C",
+      "r0": 3.5,
+      "duration": 10.0,
+      "pred_min_sep": 3.5,
+      "pred_first_t_below_2.5": null,
+      "pred_first_t_below_2.0": null,
+      "pred_sep_t1": 3.8602,
+      "pred_sep_t2": 4.7997
+    },
+    {
+      "request_id": "2026-12-25/r3/lab-keystone/005",
+      "pair": "C-C",
+      "r0": 3.5,
+      "duration": 10.0,
+      "pred_min_sep": 0.0527,
+      "pred_first_t_below_2.5": 1.4,
+      "pred_first_t_below_2.0": 1.65,
+      "pred_sep_t1": 2.9958,
+      "pred_sep_t2": 0.5704
+    },
+    {
+      "request_id": "2026-12-25/r3/lab-keystone/006",
+      "pair": "A-A",
+      "r0": 4.5,
+      "duration": 10.0,
+      "pred_min_sep": 0.0259,
+      "pred_first_t_below_2.5": 2.0,
+      "pred_first_t_below_2.0": 2.15,
+      "pred_sep_t1": 4.0631,
+      "pred_sep_t2": 2.4045
+    },
+    {
+      "request_id": "2026-12-25/r3/lab-keystone/007",
+      "pair": "A-B",
+      "r0": 4.5,
+      "duration": 10.0,
+      "pred_min_sep": 0.2762,
+      "pred_first_t_below_2.5": 2.55,
+      "pred_first_t_below_2.0": 2.8,
+      "pred_sep_t1": 4.2437,
+      "pred_sep_t2": 3.3793
+    },
+    {
+      "request_id": "2026-12-25/r3/lab-keystone/008",
+      "pair": "A-C",
+      "r0": 4.5,
+      "duration": 10.0,
+      "pred_min_sep": 4.5,
+      "pred_first_t_below_2.5": null,
+      "pred_first_t_below_2.0": null,
+      "pred_sep_t1": 4.8427,
+      "pred_sep_t2": 5.7623
+    },
+    {
+      "request_id": "2026-12-25/r3/lab-keystone/009",
+      "pair": "B-C",
+      "r0": 4.5,
+      "duration": 10.0,
+      "pred_min_sep": 4.5,
+      "pred_first_t_below_2.5": null,
+      "pred_first_t_below_2.0": null,
+      "pred_sep_t1": 4.6937,
+      "pred_sep_t2": 5.2374
+    },
+    {
+      "request_id": "2026-12-25/r3/lab-keystone/010",
+      "pair": "C-C",
+      "r0": 4.5,
+      "duration": 10.0,
+      "pred_min_sep": 0.2805,
+      "pred_first_t_below_2.5": 2.55,
+      "pred_first_t_below_2.0": 2.8,
+      "pred_sep_t1": 4.2446,
+      "pred_sep_t2": 3.3836
+    }
+  ]
+}

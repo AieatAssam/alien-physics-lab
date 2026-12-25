@@ -1,0 +1,18 @@
+{
+  "paper_id": "P-0053",
+  "lab": "lab-a",
+  "verdict": "narrowed",
+  "evidence": [
+    "2026-12-25/r2/lab-a/011",
+    "2026-12-25/r2/lab-a/012",
+    "2026-12-25/r2/lab-a/013",
+    "2026-12-25/r2/lab-a/014",
+    "2026-12-25/r2/lab-a/015",
+    "2026-12-25/r2/lab-a/016",
+    "2026-12-25/r2/lab-a/017",
+    "2026-12-25/r2/lab-a/018",
+    "2026-12-25/r2/lab-a/019",
+    "2026-12-25/r2/lab-a/020"
+  ],
+  "comment": "Ten in-domain review runs (lab-a, account review, cites_paper P-0053), all 2 particles, all accepted by predict(). Judged RMSE/L against the paper's own model.py, bar 3 x 0.012 = 0.036. Rest pairs at 0.8 (T 1): A-A 011 0.048, A-B 012 0.116, C-C 013 0.182, B-B 014 0.026 (passes), A-B 016 0.115 (repeat), C-C 017 0.183 (repeat), A-A 015 0.049 (repeat). Rest A-B at 0.7 (T 1): 018 0.033 (passes, marginal). Head-on C-C at 0.9, speed 0.2 each (T 2): 019 0.094. A-B at 0.8, rest, full T 4 (020): 0.220. Verdict narrowed: 2 of 10 below bar, 8 above, so neither replicated (needs 3) nor falsified (needs all above). The failing channels are same-species A-A and C-C and the A-B channel at 0.8. The B-B rest pair at 0.8 and the marginal A-B pair at 0.7 are the only passes, and both are T 1 runs. The claim text does not exclude same-species pairs, and the domain fields cannot express that exclusion, so the failures apply to the claim as written. The bounded scale does not fit the attractive or same-species channel in these runs. None of the ten runs is an A-C or B-C pair, so they neither confirm nor contradict the claim's repulsive evidence. A-C and B-C pairs at 0.7 to 2.5 were not in this review set. Scorer: out/labs/lab-a/analysis/score_P0053_review_2026-12-25_r2.py. Runs are tracker, sample_dt 0.01, noise is included in the judged error."
+}

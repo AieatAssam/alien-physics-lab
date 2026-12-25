@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-25/r3/lab-vernier/005",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Pre-registered A-A same-species pair, tangential speed 0.3, separation 3.0. Same-species exposure check; A-A at rest at 3 failed late (notebook). Bar as 001. Tracker, T 3.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

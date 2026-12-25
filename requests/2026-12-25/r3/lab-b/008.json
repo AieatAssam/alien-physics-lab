@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-25/r3/lab-b/008",
+  "lab": "lab-b",
+  "account": "review",
+  "cites_paper": "P-0053",
+  "purpose": "P-0053 review (lab-b). Claim domain edge test: B-C moving tangential, r0 1.5 (B-C moving; paper tested B-C only at rest here). Pre-registered bar: whole-run tracker RMSE/L <= 0.036 (3 x 0.012) pass, > 0.036 fail. Window t <= 2 as claimed.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          8.0
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.5,
+          8.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

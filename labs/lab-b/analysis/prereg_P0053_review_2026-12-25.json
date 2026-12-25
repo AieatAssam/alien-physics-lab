@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-25",
+  "bar": 0.036,
+  "window_t_max": 2.0,
+  "runs": [
+    {
+      "request_id": "2026-12-25/r3/lab-b/001",
+      "description": "A-B moving tangential, r0 0.8 (A-B below 1.5 is untested in the paper)",
+      "r0": 0.8,
+      "pred_t2_positions": [
+        [
+          3.4021631451789305,
+          5.287137240222128
+        ],
+        [
+          3.2414400761403646,
+          5.434531610802595
+        ]
+      ],
+      "pred_t2_separation": 0.2181
+    },
+    {
+      "request_id": "2026-12-25/r3/lab-b/002",
+      "description": "A-B opposing tangential, r0 1.2 (mid-range moving A-B)",
+      "r0": 1.2,
+      "pred_t2_positions": [
+        [
+          3.5358428213526936,
+          6.095268623796082
+        ],
+        [
+          3.455773859232359,
+          6.101015800283213
+        ]
+      ],
+      "pred_t2_separation": 0.0803
+    },
+    {
+      "request_id": "2026-12-25/r3/lab-b/003",
+      "description": "A-B at rest, r0 2.3 (far edge of the A-B domain)",
+      "r0": 2.3,
+      "pred_t2_positions": [
+        [
+          4.908453032650559,
+          4.0
+        ],
+        [
+          2.649370787985334,
+          4.0
+        ]
+      ],
+      "pred_t2_separation": 2.2591
+    },
+    {
+      "request_id": "2026-12-25/r3/lab-b/004",
+      "description": "A-A at rest, r0 2.0 (same species, paper says untested at short range)",
+      "r0": 2.0,
+      "pred_t2_positions": [
+        [
+          2.864575166996622,
+          7.0
+        ],
+        [
+          4.135424833003383,
+          7.0
+        ]
+      ],
+      "pred_t2_separation": 1.2708
+    },
+    {
+      "request_id": "2026-12-25/r3/lab-b/005",
+      "description": "B-B at rest, r0 1.0 (same species, close)",
+      "r0": 1.0,
+      "pred_t2_positions": [
+        [
+          6.579794051918744,
+          3.0
+        ],
+        [
+          6.420205948081256,
+          3.0
+        ]
+      ],
+      "pred_t2_separation": 0.1596
+    },
+    {
+      "request_id": "2026-12-25/r3/lab-b/006",
+      "description": "C-C opposing tangential, r0 2.2 (same species, moving)",
+      "r0": 2.2,
+      "pred_t2_positions": [
+        [
+          3.6896272263159284,
+          1.071522165456394
+        ],
+        [
+          2.510372773684063,
+          2.9284778345436093
+        ]
+      ],
+      "pred_t2_separation": 2.1998
+    },
+    {
+      "request_id": "2026-12-25/r3/lab-b/007",
+      "description": "A-C moving, r0 0.7 (lower cross-species edge, repulsive pair)",
+      "r0": 0.7,
+      "pred_t2_positions": [
+        [
+          2.6373980835518527,
+          7.0
+        ],
+        [
+          5.126886671229186,
+          7.0
+        ]
+      ],
+      "pred_t2_separation": 2.4895
+    },
+    {
+      "request_id": "2026-12-25/r3/lab-b/008",
+      "description": "B-C moving tangential, r0 1.5 (B-C moving; paper tested B-C only at rest here)",
+      "r0": 1.5,
+      "pred_t2_positions": [
+        [
+          0.19462473301660743,
+          8.69746088695317
+        ],
+        [
+          6.594929029114388,
+          7.832924193794576
+        ]
+      ],
+      "pred_t2_separation": 6.4584
+    }
+  ]
+}

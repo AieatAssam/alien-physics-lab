@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-25/r3/lab-vernier/001",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Pre-registered A-B pair, tangential motion at speed 0.3, separation 3.0 (wider than any moving A-B we have). Tests whether a pair law holds at 3.0 when moving. Bar against our frozen charge-mass model: whole-run RMSE/L <= 0.012 pass, > 0.036 fail, between marginal. Tracker, T 3.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

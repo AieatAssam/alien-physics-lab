@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-25/r3/lab-c/009",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Same-species attraction in motion, A-A head-on at speed 0.3, sep 1.5 (T 1.0). Pre-registered: bounded law error <= 0.010 at t <= 0.3.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.5,
+          5.0
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

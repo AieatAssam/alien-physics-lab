@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-25/r3/lab-c/007",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "A-B attraction, low speed head-on (0.1 each), sep 1.5 (T 2.0). Tests whether the 2026-12-24/r3/002 contact failure depends on closing speed. Model predicts close pass at t about 1.5 (min sep 0.011). Pre-registered: bounded law error <= 0.010 at t <= 1.0, before that pass.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.25,
+          5.0
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.75,
+          5.0
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

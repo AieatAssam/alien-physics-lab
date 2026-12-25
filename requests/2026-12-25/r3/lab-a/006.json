@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-25/r3/lab-a/006",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Repeat of 002 (noise and repeatability check).",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 8.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

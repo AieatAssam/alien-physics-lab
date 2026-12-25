@@ -1,0 +1,104 @@
+{
+  "request_id": "2026-12-25/r3/lab-c/001",
+  "lab": "lab-c",
+  "account": "grant",
+  "purpose": "Grant main event (proposal lab-c 2026-12-25, won 2026-12-25): eight mixed A/B/C particles, rows counter-streaming at 0.25, spacing 0.7 in row and between rows, T 30, tracker dt 0.015. Pre-registered: falsified if the bounded law's RMSE/L > 0.03 over t <= 10 while the unscaled law stays within 0.015.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          4.0
+        ],
+        "vel": [
+          0.25,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.7,
+          4.0
+        ],
+        "vel": [
+          0.25,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.4,
+          4.0
+        ],
+        "vel": [
+          0.25,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.1,
+          4.0
+        ],
+        "vel": [
+          0.25,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.0,
+          4.7
+        ],
+        "vel": [
+          -0.25,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.7,
+          4.7
+        ],
+        "vel": [
+          -0.25,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.4,
+          4.7
+        ],
+        "vel": [
+          -0.25,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.1,
+          4.7
+        ],
+        "vel": [
+          -0.25,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}
