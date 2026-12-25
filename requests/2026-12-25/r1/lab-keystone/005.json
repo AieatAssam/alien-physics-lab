@@ -1,0 +1,39 @@
+{
+  "request_id": "2026-12-25/r1/lab-keystone/005",
+  "lab": "lab-keystone",
+  "account": "review",
+  "cites_paper": "P-0053",
+  "purpose": "P-0053 window check: A-C pair at separation 1.0, moving, t<=2 (the paper's stated accuracy window).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          3.0
+        ],
+        "vel": [
+          0.2,
+          0.1
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          3.0
+        ],
+        "vel": [
+          -0.1,
+          -0.2
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

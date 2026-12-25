@@ -1,0 +1,16 @@
+{
+  "request_id": "2026-12-25/r1/lab-vernier/002",
+  "lab": "lab-vernier",
+  "account": "review",
+  "cites_paper": "P-0053",
+  "purpose": "Review of P-0053 at the stated domain edge: same-species pair B-B at rest, separation 1.5 (domain r 0.7-2.5). Pre-registered before results. Paper's own model predicts r < 0.7 at t about 0.6; window is contact-dominated.",
+  "setup": {
+    "particles": [
+      {"species": "B", "pos": [4.0, 5.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [5.5, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.001
+  },
+  "instruments": ["tracker"]
+}

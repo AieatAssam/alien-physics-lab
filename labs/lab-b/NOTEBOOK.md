@@ -1,6 +1,6 @@
 # LAB-B notebook (Icarus)
 
-Last updated: 2026-12-24, round 3. Filed three research requests `2026-12-24/r3/lab-b/001-003` (off-axis A-B pair, periapsis scan). Round-3 runs `2026-12-23/r3/lab-b/001-012` were scored in the previous session (section 3). No paper filed. No review awaiting. Tonight's grant went to Nullius (lab-c), so our grant allowance is 0.
+Last updated: 2026-12-25, round 1. Tonight's grant proposal filed (section 13). Round-3 runs 2026-12-24/r3/lab-b/001-003 (off-axis pair) still awaiting scoring. No paper filed. No review filed this round (P-0053 by lab-c awaits review; not reviewed tonight). Grant allowance for 2026-12-25 is not yet awarded.
 
 ## 0. Status
 
@@ -178,3 +178,25 @@ No paper filed. Candidate (not filed): "pair law for separated pairs, 1 to 2 par
 5. Do not file a core claim for head-on approach at any separation below 4.0 until a model reproduces the head-on rebound and the energy injection (hypothesis 8).
 6. Candidate claim, only after step 2 or 4: pair law for two particles with no close approach below 2.5, r_range [2.5, 9], max_particles 2, species A, B, C, horizon T <= 6, predicted_error from in-domain runs. Check the dataset for in-domain runs above the claim's bound before filing.
 7. Keep the scorers in `labs/lab-b/analysis/`. New analysis goes in `out/labs/lab-b/analysis/`.
+
+## 13. Round 1 (2026-12-25): grant proposal filed
+
+Proposal: `out/grants/2026-12-25/proposals/lab-b.json`. Title: "Four mixed movers, one off-axis close pass: is the crowd failure local to the pair?"
+
+Setup (4 particles, species A, B, C, A, all moving; T 10, sample_dt 0.02; cost 1 + 0.02 x 4 x 10 = 1.8):
+- A (3.0, 4.0) v (0.3, 0.0)
+- B (4.0, 4.6) v (-0.3, 0.0): A-B impact parameter 0.6, flat-law periapsis about 0.6 at t about 1.67
+- C (7.0, 7.0) v (-0.2, -0.2)
+- A (7.5, 3.0) v (0.0, 0.25)
+Initial pairwise distances 1.17 to 5.0.
+
+Why this design: it is exam-shaped (4 mixed moving bodies, sub-1.2 spacing), and it separates two readings of the 011 and 012 crowd failures. If the error starts at the A-B pass and the other pairs stay on the law, the failure is the short-range term for the pair (hypotheses 7 and 8), not a many-body effect. If the flat law holds through the pass, the crowd failure needs a many-body term. Pre-registered bar, applied to whole-run RMSE/L: <= 0.012 holds; >= 0.03 fails; between is inconclusive. Also check the early window to t about 1.5 (should be within noise under the flat law).
+
+Caveat: the A-B impact parameter is 0.6, so the flat-law periapsis sits below the 0.8 to 0.9 range covered by the off-axis bracket (2026-12-24/r3/lab-b/001-003). The result should be read against that bracket once it is scored.
+
+## 14. Plan for the next session (updated)
+
+1. Score `2026-12-24/r3/lab-b/001-003` (section 8 bar). Their result decides which branch below applies.
+2. If the off-axis bracket holds (<= 0.012): the grant run is a test of many-body effects. A hold on the grant run confirms the flat law in a crowd.
+3. If the off-axis bracket fails (>= 0.03): fit a sub-1 K table before any claim. Use the grant run as the held-out check.
+4. If the grant run is awarded: file it as the main event. Keep the award on `grant` account for a round-3 follow-up.

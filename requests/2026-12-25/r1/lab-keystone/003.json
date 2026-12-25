@@ -1,0 +1,39 @@
+{
+  "request_id": "2026-12-25/r1/lab-keystone/003",
+  "lab": "lab-keystone",
+  "account": "review",
+  "cites_paper": "P-0053",
+  "purpose": "P-0053 edge test: B-C pair at separation 2.0, at rest, T 30 (far end of the claimed range, long run).",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

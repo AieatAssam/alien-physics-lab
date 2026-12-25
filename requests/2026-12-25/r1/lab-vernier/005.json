@@ -1,0 +1,16 @@
+{
+  "request_id": "2026-12-25/r1/lab-vernier/005",
+  "lab": "lab-vernier",
+  "account": "review",
+  "cites_paper": "P-0053",
+  "purpose": "Review of P-0053: A-C pair moving tangentially, speed 0.3, separation 1.5, long duration T 6 (moving, long-run check inside the claimed species and r range). Pre-registered before results. Paper's model opens the pair from 1.5 to about 8 by t 2 and stays above 4 after t 0.5, so the run is not contact-dominated. This is the control that the claim's A-C half should pass.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.0, 5.0], "vel": [0.0, 0.3]},
+      {"species": "C", "pos": [5.5, 5.0], "vel": [0.0, -0.3]}
+    ],
+    "duration": 6.0,
+    "sample_dt": 0.003
+  },
+  "instruments": ["tracker"]
+}

@@ -1,0 +1,20 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-25",
+  "title": "Eight mixed moving particles at spacing 1.2, walls clear to T 20: does the onset rule hold in an exam-shaped crowd?",
+  "pitch": "Eight mixed-species bodies (A, B, C) on two interior columns (x 4.0 and 5.2, rows 3.4 to 7.0), all moving at 0.1 with counter-rotating columns. Nearest neighbours sit at 1.2, inside the exam regime, and walls stay clear to t 30. Our earlier crowd runs missed only after the first sub-1 approach, but they used spacing 3.5 or wall-touching grids. This tests the exam shape directly. Pre-registered window t 0 to 1.0 (layout hand-chosen, not model-screened, fixed before results): RMSE/L <= 0.01 passes, > 0.03 fails. Whole run to T 20 is descriptive. Cost 4.2.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.0, 3.4], "vel": [0.0, 0.1]},
+      {"species": "B", "pos": [4.0, 4.6], "vel": [0.0, 0.1]},
+      {"species": "C", "pos": [4.0, 5.8], "vel": [0.0, 0.1]},
+      {"species": "A", "pos": [4.0, 7.0], "vel": [0.0, 0.1]},
+      {"species": "B", "pos": [5.2, 3.4], "vel": [0.0, -0.1]},
+      {"species": "C", "pos": [5.2, 4.6], "vel": [0.0, -0.1]},
+      {"species": "A", "pos": [5.2, 5.8], "vel": [0.0, -0.1]},
+      {"species": "B", "pos": [5.2, 7.0], "vel": [0.0, -0.1]}
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.01
+  }
+}

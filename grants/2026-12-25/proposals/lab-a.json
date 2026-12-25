@@ -1,0 +1,14 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-25",
+  "title": "Repulsive A-C pair at rest, sep 0.6, T 8: does the sub-5 repulsive scale hold over a full cycle?",
+  "pitch": "Round 3 (2026-12-24 r3 017/018, 019/020): AC and BC at rest, sep 0.6, T 1. Frozen law (H1) FAILS, RMSE/L 0.034 to 0.044. Repulsive pairs with K x0.6 below r=5 (H2) HOLD, 0.005 to 0.006, repeats agree to 3e-4. H2 is tested only at T 1. This run: the same A-C pair, at rest, T 8, one run. Predicted separation at t 1, 4, 8 under H2: 6.97, 6.21, 3.96 (max about 9.2). Under H1: 6.56, 3.85, 7.79. Pre-registered: RMSE/L <= 0.012 holds H2 over a full separation and return; > 0.03 falsifies H2 for long runs.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.7, 5.0], "vel": [0.0, 0.0]},
+      {"species": "C", "pos": [5.3, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 8.0,
+    "sample_dt": 0.01
+  }
+}

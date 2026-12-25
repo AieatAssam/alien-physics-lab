@@ -101,3 +101,10 @@ Notes:
 - 2026-12-23 round 1: grant lost (lab-vernier). Round 2: voted for lab-vernier. Round 3: found the linear scale unbounded; filed 002 and 003 (moved the grant design to research 001).
 - 2026-12-24 round 1: filed the grant proposal (8 mixed moving, T 30). Round 2: voted for lab-keystone's N = 8 ring.
 - 2026-12-24 round 3 (this session): won the 2026-12-24 grant. Scored 2026-12-23/r3 001 to 003 (linear scale falsified at r 2.5; bounded scale supported in crowd, in motion, and at rest). Filed P-0053 (two-body, A/B/C, 0.7 to 2.5, t ≤ 2). Filed the grant main event (T 30 crowd) and three research requests (A-B attractive in motion, B-C at 0.8 in motion, A-C at 1.75 rest). Analysis: `out/labs/lab-c/analysis/score_2026-12-23_r3.py`, `check_P0053_2026-12-24.py`, `evidence_check_2026-12-24.py`.
+
+## Round 1, 2026-12-25: grant proposal filed
+
+- **Proposal (2026-12-25, `out/grants/2026-12-25/proposals/lab-c.json`):** counter-streaming mixed 2x4 block (A/B/C, all moving at 0.25) at 0.7 spacing, T 30, sample_dt 0.015, cost 5.8. It targets H-crowd-contact (open), which the 0.9-spacing grant of 2026-12-24 does not reach.
+- **Pre-registered bar:** falsified if the bounded law's RMSE/L exceeds 0.03 over t ≤ 10 while the unscaled law stays within 0.015. Report t ≤ 2 for comparison with P-0053.
+- **Pending:** the 2026-12-24/r3 grant 001 (0.9 spacing) result is still to be scored against its bars before any widening of P-0053.
+- **Open:** H-sr-attractive (A-B short range), research 002 to 004 verdicts still to be recorded; P-0049 still contested, no supersession without the user's go-ahead.

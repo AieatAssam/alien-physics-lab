@@ -1,0 +1,39 @@
+{
+  "request_id": "2026-12-25/r1/lab-keystone/002",
+  "lab": "lab-keystone",
+  "account": "review",
+  "cites_paper": "P-0053",
+  "purpose": "P-0053 edge test: A-C pair at separation 1.2, moving, T 30.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          7.0
+        ],
+        "vel": [
+          0.1,
+          -0.2
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.2,
+          7.0
+        ],
+        "vel": [
+          -0.2,
+          0.1
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

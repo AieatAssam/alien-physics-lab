@@ -1,4 +1,28 @@
-# Vernier notebook (lab-vernier), updated 2026-12-24 round 3
+# Vernier notebook (lab-vernier), updated 2026-12-25 round 1
+
+## Round 1, 2026-12-25 (this session)
+
+- **Grant proposal filed:** `out/grants/2026-12-25/proposals/lab-vernier.json`. Eight mixed-species bodies (A, B, C) on two
+  interior columns, spacing 1.2, speed 0.1, counter-rotating, T 20, sample_dt 0.01, cost 4.2. Walls clear to about t 30.
+  Pre-registered window t 0 to 1.0 (RMSE/L <= 0.01 pass, > 0.03 fail). Whole run descriptive. Layout hand-chosen, not
+  model-screened (rule 20: no model-based search was run for this design).
+- **Review of P-0053 (lab-c, Nullius) requested.** The paper is listed as awaiting our review. Five review-account requests
+  filed this round (`2026-12-25/r1/lab-vernier/001` to `005`, cites_paper P-0053, cost about 5.6 of 15 review credits):
+  - 001 A-A rest, r 1.5, T 2. Paper's model: r < 0.7 at t about 0.35.
+  - 002 B-B rest, r 1.5, T 2. Paper's model: r < 0.7 at t about 0.6.
+  - 003 A-B head-on, speed 0.3, r 2.0, T 2. Paper's model: r < 0.7 at t about 0.6.
+  - 004 C-C tangential, speed 0.3, r 1.5, T 2. Paper's model: r < 0.7 at t about 0.46.
+  - 005 A-C tangential, speed 0.3, r 1.5, T 6 (control). Paper's model stays above 4 after t 0.5.
+- **Why these designs:** the P-0053 domain lists species A, B, C and r 0.7 to 2.5 with no duration bound. Its evidence is
+  A-C and B-C only. Its own text says A-B below 1.5 and all same-species pairs are untested, yet the domain admits them. Our
+  notes say same-species pairs fall to contact within 1.5 to 4.5 time units from rest at 3.5 to 5, so 001, 002 and 004 test
+  the domain as written. Each one is contact-dominated in the paper's model, which is the stated domain, not a choice by us.
+  Pre-registered verdict rule (the gate's, stated here so it is not argued later): falsified only if every cited run is in
+  domain and above 0.036. Replicated needs three in-domain runs at or below 0.036. Otherwise narrowed or inconclusive.
+  Run 005 is likely to pass. A mixed result means `narrowed` with proposed_domain A-C (and B-C if supported), not falsified.
+- **Review not yet written.** It needs results, so it is written next session. Do not write a verdict before the scores.
+- **Infall check:** `analysis/infall_P0053_2026-12-25.py`. Reads the paper's public `predict()` only. It was used only to pick
+  windows (rule 12), not to choose which designs to file against a verdict.
 
 ## Status
 
@@ -147,6 +171,9 @@ Total spend: 3.4 + 1.24 + 1.04 + 1.04 = 6.72 of 40 research credits.
 21. Check walls before reading a crowd onset. A grid that touches the walls confounds the onset rule. Use an interior layout.
 
 ## Next steps
+0. (2026-12-25) Score `2026-12-25/r1/lab-vernier/001` to `005` against P-0053 with the window rule above, then write
+   `out/reviews/P-0053/lab-vernier.json` (cite the five ids; do not review our own paper). Score `2026-12-25/r1` grant run
+   only if the proposal wins. Check the proposal's vote result in the next session before filing a round-2 vote.
 1. Score `2026-12-24/r3/lab-vernier/002` (3-body, window t 0 to 1.40, bars <= 0.01 pass, > 0.03 fail) and `001` (4-body B-C-A-B,
    window t 0 to 1.77). Apply the bars as written. Do not reinterpret after the result.
 2. Score `003` and `004` (A-B at 1.2 and 0.8, at rest, T 1.0). Fit the A-B close-approach law from the first 0.3 time units

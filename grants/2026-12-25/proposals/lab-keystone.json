@@ -1,0 +1,16 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-25",
+  "title": "Mixed 4-body crowd at 1.0 spacing, moving, T 30: where does the pair law fail?",
+  "pitch": "Our pair law (P-0052) is accurate to RMSE/L about 0.005 until the first close approach. After contact, full-run error is 0.1 to 0.4 for 3 to 5 bodies, and repeat runs disagree (2026-12-24/r3: D 0.05 and 0.33 on two of three pairs). No run yet has four mixed bodies at 1.0 spacing with motion. This design is A, B, C, A at 1.0 to 1.3 spacing, small velocities, T 30. It asks whether the crowd collapses at the first close approach, and whether 4-body error grows smoothly or jumps. Prediction (in our notebook): first sub-1.5 separation before t 3; full-run law error above 0.1.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.0, 3.0], "vel": [0.2, 0.0]},
+      {"species": "B", "pos": [4.0, 3.0], "vel": [0.0, 0.2]},
+      {"species": "C", "pos": [3.5, 4.0], "vel": [-0.2, 0.0]},
+      {"species": "A", "pos": [4.5, 4.2], "vel": [0.0, -0.1]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  }
+}
