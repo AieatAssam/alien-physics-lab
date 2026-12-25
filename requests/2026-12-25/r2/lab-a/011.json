@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-25/r2/lab-a/011",
+  "lab": "lab-a",
+  "account": "review",
+  "purpose": "P-0053 edge test: A-A at rest, sep 0.8, T 1, run 1 of 2. Same-species pair inside the claim domain. Research run 2026-12-24/r3/003 gives 0.037 under H1 and 0.047 under the P-0053 scale (both above the 0.036 bar).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          4.8,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0053"
+}

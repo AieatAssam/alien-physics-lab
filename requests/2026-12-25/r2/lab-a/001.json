@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-25/r2/lab-a/001",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "A-C at rest, sep 0.6, T 8, run 1 of 2. Long-run test of H2 (repulsive scale 0.6 below r=5). Pre-registered H2 separation t1,4,8 = 6.97, 6.21, 3.96; H1 = 6.56, 3.85, 7.80. Bars RMSE/L <= 0.012 hold, > 0.03 fail.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.7,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.3,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 8.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

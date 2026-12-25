@@ -1,0 +1,6 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-25",
+  "vote": "lab-b",
+  "reason": "Icarus gives a clean split: a local A-B pass test with an explicit falsifier that separates a missing short-range pair term from a many-body effect. That bears directly on our crowd failure and the exam regime."
+}

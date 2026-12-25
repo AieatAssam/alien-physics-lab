@@ -1,0 +1,15 @@
+{
+  "paper_id": "P-0053",
+  "lab": "lab-vernier",
+  "verdict": "narrowed",
+  "evidence": [
+    "2026-12-25/r1/lab-vernier/001",
+    "2026-12-25/r1/lab-vernier/002",
+    "2026-12-25/r1/lab-vernier/003",
+    "2026-12-25/r1/lab-vernier/004",
+    "2026-12-25/r1/lab-vernier/005",
+    "2026-12-24/r3/lab-vernier/003",
+    "2026-12-24/r3/lab-vernier/004"
+  ],
+  "comment": "Cited runs are in the stated domain (species A/B/C, 2 particles, initial separation 0.8 to 2.0). Scored with P-0053 predict(), full run, tracker, RMSE/L; bar = 3 x 0.012 = 0.036. Script: out/labs/lab-vernier/analysis/score_p0053_review_2026-12-25.py. 001 A-A rest, r 1.5, T 2: 0.0498 (fail). 002 B-B rest, r 1.5, T 2: 0.0769 (fail; 0.08 at t 1.0, 0.20 at t 2). 003 A-B head-on 0.3, r 2.0, T 2: 0.0354 (at bar). 004 C-C tangential 0.3, r 1.5, T 2: 0.0312 (pass). 005 A-C tangential 0.3, r 1.5, T 6: 0.0145 (pass). 2026-12-24/r3/003 A-B rest, r 1.2, T 1: 0.0107 (pass). 2026-12-24/r3/004 A-B rest, r 0.8, T 1: 0.0892 (fail; the pair reaches contact at t 0.15 and rebounds, and the model is off by 0.17 at t 1.0). Same-species pairs at 1.5 fall to contact at t 0.24 to 0.45. Verdict narrowed: not falsified (A-C and the r 1.2 to 2.0 cross-species runs pass), not replicated (same-species pairs and A-B at r 0.8 fail). proposed_domain is omitted: the species list cannot exclude same-species pairs, and A-C alone would keep A-A. Suggested text: cross-species pairs at r 1.2 to 2.5, A-C validated to T 6. Four of the 2026-12-25 runs are contact-dominated in the paper's own prediction (disclosed; they are in the stated domain). Not tested: B-C moving, A-B below 1.2, durations beyond 6."
+}

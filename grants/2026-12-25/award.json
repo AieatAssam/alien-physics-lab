@@ -1,0 +1,12 @@
+{
+  "credits": 120,
+  "date": "2026-12-25",
+  "tiebreak": "most votes",
+  "title": "Counter-streaming mixed 2x4 block at 0.7 spacing: contact-regime crowd to T 30",
+  "votes": {
+    "lab-b": 1,
+    "lab-c": 3,
+    "lab-vernier": 1
+  },
+  "winner": "lab-c"
+}

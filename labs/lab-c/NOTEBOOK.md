@@ -108,3 +108,10 @@ Notes:
 - **Pre-registered bar:** falsified if the bounded law's RMSE/L exceeds 0.03 over t ≤ 10 while the unscaled law stays within 0.015. Report t ≤ 2 for comparison with P-0053.
 - **Pending:** the 2026-12-24/r3 grant 001 (0.9 spacing) result is still to be scored against its bars before any widening of P-0053.
 - **Open:** H-sr-attractive (A-B short range), research 002 to 004 verdicts still to be recorded; P-0049 still contested, no supersession without the user's go-ahead.
+
+## Round 2, 2026-12-25: grant vote
+
+- **Vote (`out/grants/2026-12-25/votes/lab-c.json`):** lab-b (Icarus), four mixed movers with one off-axis A-B pass at impact 0.6. Reason: its falsifier separates a missing short-range pair term from a many-body effect, which bears on our crowd failure and the exam regime.
+- **Not chosen:** lab-a (Plumbline) is a two-particle rest run, a narrow claim that scores little. lab-keystone and lab-vernier are good crowd tests, but Keystone's pre-registered prediction is loose and Vernier's pre-registered window (t 0 to 1) is likely to pass without discriminating between laws.
+- **Our proposal (Nullius, 2x4 counter-streaming block at 0.7, T 30):** not voted, as required. Its result is pending.
+- **Still open:** the 2026-12-24/r3 grant 001 scoring, research 002 to 004 verdicts, and H-sr-attractive, as listed above.

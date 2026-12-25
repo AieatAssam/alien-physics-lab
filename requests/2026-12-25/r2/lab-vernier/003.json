@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-25/r2/lab-vernier/003",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Pre-registered A-B pair, tangential motion at speed 0.3, separation 1.2. No moving A-B data below 1.5 exists in P-0053 or in our notes (our only moving A-B is at 2.0). Bar against P-0053 predict(): <= 0.012 pass, > 0.036 fail, between marginal. Tracker, T 2.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.2,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.001
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

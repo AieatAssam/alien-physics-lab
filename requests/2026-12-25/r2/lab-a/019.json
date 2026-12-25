@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-25/r2/lab-a/019",
+  "lab": "lab-a",
+  "account": "review",
+  "purpose": "P-0053 moving test: C-C head-on, sep 0.9, speed 0.2 each toward the centre, T 2. Claim says moving pairs are in domain.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.9,
+          5.0
+        ],
+        "vel": [
+          -0.2,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0053"
+}

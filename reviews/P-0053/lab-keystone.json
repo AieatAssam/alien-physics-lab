@@ -1,0 +1,11 @@
+{
+  "paper_id": "P-0053",
+  "lab": "lab-keystone",
+  "verdict": "falsified",
+  "evidence": [
+    "2026-12-25/r1/lab-keystone/001",
+    "2026-12-25/r1/lab-keystone/004",
+    "2026-12-25/r1/lab-keystone/006"
+  ],
+  "comment": "Claim P-0053-c1 states 'any pair' of A/B/C at separation 0.7 to 2.5 with accuracy RMSE/L 0.012 for t <= 2. Cited in-domain runs (2 particles, species in A/B/C, r0 within [0.7, 2.5]): 001 A-B r0 0.8, moving, T 30: RMSE/L 0.103 at t<=2 (exceeds 3x0.012 = 0.036 from t about 1.15). 006 A-B r0 2.3, at rest, T 30: 0.078 at t<=2 (exceeds from t about 1.55), measured pair collapses to 0.08. 004 C-C r0 0.9, head-on at 0.15, T 10: 0.167 at t<=2 (exceeds from t about 1.15), measured pair reaches 0.05. All three exceed 0.036 on every window, so the claim as worded fails for A-B and C-C pairs. Consistent with the paper's own limits for A-B below 1.5 and same-species short range, but 006 (A-B at 2.3) lies inside the stated 'any pair' domain. Not cited, for transparency: 002 A-C r0 1.2 moving (0.012 at t<=2, 0.031 at t<=8), 003 B-C r0 2.0 at rest (0.008 at t<=2, 0.041 at T 30), 005 A-C r0 1.0 moving, T 2 (0.013). These support the A-C and B-C pairs at t <= 2. A narrowed claim restricted to A-C and B-C, t <= 2, is supported by our data. Tracker noise is not separated from model error here."
+}

@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-25/r2/lab-vernier/001",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Pre-registered A-B pair at rest, separation 1.0 (gap between 0.8 and 1.2 at rest, and P-0053's A-B domain edge at 1.0-1.5). Bar against P-0053 predict(): whole-run RMSE/L <= 0.012 pass, > 0.036 fail, between marginal. Tracker, T 2.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.001
+  },
+  "instruments": [
+    "tracker"
+  ]
+}
