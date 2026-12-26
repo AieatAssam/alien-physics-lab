@@ -1,0 +1,17 @@
+{
+  "paper_id": "P-0055",
+  "lab": "lab-vernier",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-21/r2/lab-vernier/001",
+    "2026-12-21/r2/lab-vernier/002",
+    "2026-12-21/r2/lab-vernier/003",
+    "2026-12-21/r2/lab-vernier/004",
+    "2026-12-22/r1/lab-vernier/001",
+    "2026-12-22/r1/lab-vernier/004",
+    "2026-12-10/r1/lab-vernier/005",
+    "2026-12-24/r3/lab-vernier/001",
+    "2026-12-23/r3/lab-vernier/001"
+  ],
+  "comment": "Replicated for c1 (clean runs, bound 0.12) and c2 (all in-domain runs, bound 0.4). Every cited run is ours, in domain (species A/B/C, 2 to 4 particles, all initial separations in [3.5, 9]), and none is in P-0055's evidence list. Clean runs (no pair within 2.5 at any sample), against P-0055 predict(): 2026-12-21/r2/001-004 (4-body mixed species, speeds 0.07 to 0.66, T 30, closest measured pair 3.75 to 4.75) RMSE/L 0.051, 0.025, 0.016, 0.024; 2026-12-22/r1/001 (A-C, T 30) 0.021; 2026-12-22/r1/004 (3-body B-B-C, T 20) 0.006. Contact runs (c2 only): 2026-12-10/r1/005 (A-B at 3.5, at rest, T 30) 0.22; 2026-12-24/r3/001 (4-body B-C-A-B at 3.5, speed 0.3, T 30) 0.32; 2026-12-23/r3/001 (4-body A-B-C-A square at 3.5, speed 0.3, T 30) 0.34. Every cited error is below 3 x the bar of its claim. Limits: the speeds we have tested for multi-body runs are at most about 0.7, so 'any initial velocity' is tested only at low speed. Duration is tested to T 30, not to 100. Pre-registered edge runs 2026-12-26/r3/lab-vernier/003 to 005 (mixed 4-body at separations 3.5 to 5, moving, and a 2-body attractive pair at 3.5 at speed 2.0) will be scored next round."
+}

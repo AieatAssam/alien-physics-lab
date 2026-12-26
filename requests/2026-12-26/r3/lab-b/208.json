@@ -1,0 +1,103 @@
+{
+  "request_id": "2026-12-26/r3/lab-b/208",
+  "lab": "lab-b",
+  "account": "grant",
+  "purpose": "Mirror-image replicate of the proposal layout, 8 particles, T 30.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          7.9,
+          2.5
+        ],
+        "vel": [
+          -0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.1,
+          2.5
+        ],
+        "vel": [
+          -0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.5,
+          2.5
+        ],
+        "vel": [
+          -0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          1.5,
+          2.5
+        ],
+        "vel": [
+          -0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.6,
+          7.5
+        ],
+        "vel": [
+          -0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.4,
+          7.5
+        ],
+        "vel": [
+          -0.0,
+          -0.3
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.6500000000000004,
+          7.5
+        ],
+        "vel": [
+          -0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.3499999999999996,
+          7.5
+        ],
+        "vel": [
+          -0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

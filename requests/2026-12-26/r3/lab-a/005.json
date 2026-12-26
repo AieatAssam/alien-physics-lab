@@ -1,0 +1,26 @@
+{
+  "request_id": "2026-12-26/r3/lab-a/005",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Single free particle, species C, T 30. Closes the duration gap for species C in P-0056.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          4.0,
+          4.0
+        ],
+        "vel": [
+          1.5,
+          3.8
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.03
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

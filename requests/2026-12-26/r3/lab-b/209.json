@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-26/r3/lab-b/209",
+  "lab": "lab-b",
+  "account": "grant",
+  "purpose": "Single-pair baseline cell 1 (A-B 0.8, rest), T 30, for comparison with 207/208.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.1,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.9,
+          2.5
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

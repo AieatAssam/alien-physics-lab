@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-26/r3/lab-a/010",
+  "lab": "lab-a",
+  "account": "review",
+  "purpose": "Three-particle triangle, side 3.6, mixed A,B,C, spinning, T 30. Exam-length multi-body run at P-0055's 3.5 floor.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          7.078461
+        ],
+        "vel": [
+          -0.6,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.2,
+          3.96077
+        ],
+        "vel": [
+          0.3,
+          -0.519615
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.8,
+          3.96077
+        ],
+        "vel": [
+          0.3,
+          0.519615
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.03
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0055"
+}

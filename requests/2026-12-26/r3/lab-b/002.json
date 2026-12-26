@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-26/r3/lab-b/002",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Repeat of 2026-12-26/r2/lab-b/002 (A-B 1.0 rest, T4): the only A-B pass in round 2; checks it is not a noise accident.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

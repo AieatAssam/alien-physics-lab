@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-26/r3/lab-a/012",
+  "lab": "lab-a",
+  "account": "review",
+  "purpose": "Attractive A-A pair at sep 3.6, tangential (orbit-like), T 20. Same-species attractive pair at the floor.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.2,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -1.155977
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.8,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          1.155977
+        ]
+      }
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0055"
+}

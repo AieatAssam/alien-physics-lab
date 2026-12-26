@@ -1,0 +1,20 @@
+001 AB   r=0.80               vmax=0.00 T=4.0  cost=1.16  full=0.3112  t<=2=0.2752
+002 AB   r=1.00               vmax=0.00 T=4.0  cost=1.16  full=0.0439  t<=2=0.0318
+003 AB   r=1.50               vmax=0.00 T=4.0  cost=1.16  full=0.2965  t<=2=0.1999
+004 AB   r=1.80               vmax=0.00 T=4.0  cost=1.16  full=0.2464  t<=2=0.1905
+005 AB   r=2.30               vmax=0.00 T=4.0  cost=1.16  full=0.1919  t<=2=0.1066
+006 AB   r=3.00               vmax=0.00 T=4.0  cost=1.16  full=initial separation outside [0.  t<=2=initial separation outside [0.
+007 AA   r=1.00               vmax=0.00 T=4.0  cost=1.16  full=0.3043  t<=2=0.1333
+008 AA   r=1.50               vmax=0.00 T=4.0  cost=1.16  full=0.3138  t<=2=0.2418
+009 AA   r=2.00               vmax=0.00 T=4.0  cost=1.16  full=0.2221  t<=2=0.0827
+010 AA   r=2.50               vmax=0.00 T=4.0  cost=1.16  full=0.2565  t<=2=0.0865
+011 CC   r=1.00               vmax=0.00 T=4.0  cost=1.16  full=0.2348  t<=2=0.0928
+012 CC   r=2.20               vmax=0.00 T=4.0  cost=1.16  full=0.2892  t<=2=0.1790
+013 CC   r=1.50               vmax=0.00 T=4.0  cost=1.16  full=0.2855  t<=2=0.2761
+014 BB   r=2.00               vmax=0.00 T=4.0  cost=1.16  full=0.0679  t<=2=0.0568
+015 AB   r=2.30               vmax=0.30 T=4.0  cost=1.16  full=0.0643  t<=2=0.0406
+016 AB   r=2.30               vmax=0.30 T=4.0  cost=1.16  full=0.1756  t<=2=0.1057
+017 AB   r=0.80               vmax=0.30 T=4.0  cost=1.16  full=0.2746  t<=2=0.2949
+018 CC   r=2.20               vmax=0.30 T=4.0  cost=1.16  full=0.3133  t<=2=0.1794
+019 AB   r=0.80               vmax=0.00 T=12.0 cost=1.48  full=0.3273  t<=2=0.2754
+020 AB   r=2.30               vmax=0.00 T=12.0 cost=1.48  full=0.2603  t<=2=0.1062

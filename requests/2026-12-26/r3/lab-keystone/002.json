@@ -1,0 +1,28 @@
+{
+  "request_id": "2026-12-26/r3/lab-keystone/002",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "P-0054 edge test: species C from a near-corner start (9.7, 0.3), speed 4.8, both axes, T 30.",
+  "cites_paper": "P-0054",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          9.7,
+          0.3
+        ],
+        "vel": [
+          -2.9,
+          3.8
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

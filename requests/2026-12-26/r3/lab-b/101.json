@@ -1,0 +1,27 @@
+{
+  "request_id": "2026-12-26/r3/lab-b/101",
+  "lab": "lab-b",
+  "account": "review",
+  "cites_paper": "P-0054",
+  "purpose": "Single free particle, species B, speed ~3.9, several wall bounces, T 30: tests straight-line motion with specular walls at long duration.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          5.0
+        ],
+        "vel": [
+          0.7,
+          -3.8
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

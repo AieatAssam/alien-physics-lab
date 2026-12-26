@@ -1,0 +1,18 @@
+{
+  "request_id": "2026-12-26/r3/lab-vernier/003",
+  "lab": "lab-vernier",
+  "account": "review",
+  "cites_paper": "P-0055",
+  "purpose": "Review of P-0055 (lab-keystone, pair-sum law, 1-4 particles, separations 3.5-9). Edge test: mixed 4-body A/B/C/A, all six initial separations in [3.5, 9] (closest 3.54), moving, T 30. Pre-registered bar (before results): whole-run RMSE/L <= 0.36 (3 x c1 0.12) passes; above 0.36 for a run with no pair within 2.5 is a falsification candidate; contact runs are judged against c2 (1.2).",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.0, 2.0], "vel": [1.5, 0.5]},
+      {"species": "B", "pos": [6.0, 2.5], "vel": [-1.2, 1.2]},
+      {"species": "C", "pos": [5.0, 7.0], "vel": [-1.0, -1.5]},
+      {"species": "A", "pos": [1.5, 7.5], "vel": [1.3, -0.8]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": ["tracker"]
+}

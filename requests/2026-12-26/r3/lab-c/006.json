@@ -1,0 +1,50 @@
+{
+  "request_id": "2026-12-26/r3/lab-c/006",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0055: three-body (A,B,C) with an A-B pair at separation 3.6 (inside the untested 3.5 to 5 band), all moving, T 15. Attractive A-B pair at the domain edge with a third particle.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          3.0
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.6,
+          3.0
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.8,
+          6.2
+        ],
+        "vel": [
+          0.0,
+          -0.2
+        ]
+      }
+    ],
+    "duration": 15,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ],
+  "cites_paper": "P-0055"
+}

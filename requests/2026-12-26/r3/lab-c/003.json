@@ -1,0 +1,28 @@
+{
+  "request_id": "2026-12-26/r3/lab-c/003",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0054: species B, slow (speed 0.36), T 30, so the particle crosses the chamber several times at low speed. Tests the long-duration claim at low speed.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.0,
+          6.0
+        ],
+        "vel": [
+          0.3,
+          -0.2
+        ]
+      }
+    ],
+    "duration": 30,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ],
+  "cites_paper": "P-0054"
+}

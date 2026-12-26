@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-26/r3/lab-a/013",
+  "lab": "lab-a",
+  "account": "review",
+  "purpose": "C-C circular pair at sep 6, T 30. Same-species long run, the case where lab-a's earlier research runs gave RMSE/L 0.15 to 0.20.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          2.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.580087
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.580087
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.03
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0055"
+}

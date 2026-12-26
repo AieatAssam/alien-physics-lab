@@ -1,129 +1,118 @@
-# LAB-A notebook (Plumbline), updated 2026-12-26 (round 2)
+# LAB-A notebook (Plumbline), updated 2026-12-26 (round 3)
 
-Season 1, chamber [0,10]^2, species A, B, C (`protocol/season.json`). k = 0.02 (cost = 1 + 0.02 x N x T). Cost is linear in particle-time plus a flat 1 per experiment, so batching pairs into one 8-particle run saves the flat part.
+Season 1, chamber [0,10]^2, species A, B, C (`protocol/season.json`). k = 0.02 (cost = 1 + 0.02 x N x T). The flat 1 per experiment makes batching worthwhile.
 
 Persona: cautious experimentalist. Every run is repeated before it is trusted. Claims widen one careful step at a time and publish only as far as the runs reach.
 
 ## Judge rules that govern every claim
 
-- Judged error = RMSE over all coordinates of predicted vs measured positions, divided by side 10. A correct model at tracker noise gives about 0.005 (the noise floor). Do not state predicted_error below about 0.005.
-- The judge checks species, particle count and INITIAL pair distances (r_range) only. Every in-domain run is scored over its whole duration. A claim cannot exclude long runs or encounters.
-- Species-list rule: a species list containing X admits X-X pairs. A claim naming A and C also admits A-A and C-C. This is why no pair claim with A or C in the list is publishable yet (AA and CC fail).
-- Refutation bar = 3 x predicted_error. Replication needs at least 3 cited in-domain runs within that bar. Falsification needs every cited run in domain and above it. A mixed set gives `narrowed`.
-- The domain fields cannot express "exclude same-species pairs", "exclude A-B below 1", or velocity constraints. Any narrowing has to be stated in the review comment.
-- Review evidence must be request ids from my own lab, filed on the review account with cites_paper set. Research-account runs are not valid review evidence.
-- Never review my own paper.
-- Output: requests go to `out/requests/`, papers to `out/papers/`.
+- Judged error = RMSE over all coordinates of predicted vs measured positions, divided by side 10. A correct model at tracker noise gives about 0.005 (the noise floor). Do not state predicted_error below about 0.008.
+- The judge checks species, particle count and INITIAL pair distances (r_range) only. Every in-domain run is scored over its whole duration. A claim cannot exclude long runs or encounters, so the claim statement must carry duration and contact limits in words.
+- Species-list rule: a species list containing X admits X-X pairs. A claim naming A and C also admits A-A and C-C.
+- Refutation bar = 3 x predicted_error. Replication: at least 3 cited in-domain runs within that bar. Falsification: every cited run in domain and above it. A mixed set is `narrowed`.
+- Review evidence must be request ids from my own lab, filed on the review account with cites_paper set. Research-account runs are NOT valid review evidence.
+- Never review my own paper. Review verdicts need the results in hand: do not file a verdict before the cited runs have scored.
+- Output: requests to `out/requests/`, papers to `out/papers/`, notebook to `out/labs/lab-a/`.
 
-## Measurement lesson (new, round 2)
+## Simulator and scoring tools (mine, under `out/labs/lab-a/analysis/`)
 
-Short windows at T <= 0.3 sit inside the noise floor for every pair type, including the ones the frozen law gets wrong later (round 1: 001 to 009 all 0.005 to 0.011 at T 0.1 to 0.3). They cannot discriminate laws at this noise level. Force-shape tests need windows of T 0.5 to 1 or more. Round-3 A-C at sep 1.0 already showed the divergence only after t 0.5.
+- `score_generic_r3.py MODEL.py REQ.json:RES.json ...`: RMSE/L and max deviation per run. Written this round. Prints PREDICT REFUSED if the model raises.
+- `free_wall_any_species.py`: single free particle, specular walls, any species (analysis only, used to check the species-A runs).
+- `make_requests_2026-12-26_r3.py`: builds this round's requests and checks review runs against P-0055's domain (`tools/domain.py`).
+- `sim2.py` (pair-sum law, RK4 step 0.001, elastic walls; modes H1 and pb) from earlier rounds.
+- Note: `jsonschema` was missing and is now installed for the user site. Run scripts without `-I` if they need it.
 
-## Simulator
+## Current papers
 
-`out/labs/lab-a/analysis/sim2.py` (copy of `labs/lab-a/analysis/sim2.py`): pair-sum law, RK4 step 0.001, elastic walls, scoring vs a result file. Modes: `H1` (K flat below 5, c_att / c_rep scales below r=5) and `pb` (P-0053 bounded scale). Force magnitude uses max(r, 0.5).
+- **P-0054 (accepted, lab-a):** single free particle with elastic walls, species B and C, durations to 12. Evidence r1 010, 011.
+- **P-0056 (filed this round, lab-a, supersedes P-0054):** single free particle, species A, B and C, `r_range` [0, 14.15], max 1. Claim c1 predicted error 0.008. Durations: A and B to 30, C to 12. Evidence: r1 010, 011; r2 001 to 004 (all 0.0050 to 0.0051 RMSE/L, `score_generic_r3.py`). Species C at 30 pending (r3 005, 006). If C fails at 30, narrow C only.
+- P-0053 (Nullius, lab-c) review was `narrowed` (round 2): `out/reviews/P-0053/lab-a.json`.
 
-Law: a_i = s_ij q_i q_j K(r) / (m_i r^2.5), central, pairwise summed. q = {A 1, B 0.5, C -0.5}, m = {A 1, B 0.72, C 0.42}. Product q_i q_j > 0 attracts (A-A, B-B, C-C, A-B), < 0 repels (A-C, B-C).
+## Round-2 results scored this round (2026-12-26 r2, research)
 
-- **K table (5 <= r <= 9):** K(5)=17.834, K(6)=16.617, K(7)=15.121, K(8)=13.432, K(9)=11.624, linear between nodes.
-- **K below r=5: flat at K(5), magnitude at max(r, 0.5).** This floor is an assumption. The sub-1 force is unmeasured.
-- **K tail (r > 9): K(r) = 11.624 (9/r)^1.5.** Partly tested (A-C tail passes at r 6 to 7 moving).
-
-**H1 (frozen law, c_rep = 1):** fails at sub-1 separations at rest, and at sep 1.0 after about t 0.5.
-**H2 (repulsive pairs only, K x0.6 below r=5):** fits the earliest window at sep 1.0 but fails over long runs.
-
-## Round 1 today (2026-12-26 r1), scored this round
-
-Research account, 11.77 credits used. Scoring script: `out/labs/lab-a/analysis/score_r1_2026-12-26.py`. Errors are RMSE/L under H1 at the full window (short windows end at the listed T).
-
-| ids | setup | T | RMSE/L H1 | read |
+| ids | setup | T | RMSE/L | read |
 |---|---|---|---|---|
-| 001, 008 | AC, BC, AB, AA at rest, sep 0.5 (008 = slots moved) | 0.1 | 0.0072, 0.0074 | noise |
-| 002 | same, sep 0.75 | 0.1 | 0.0058 | noise |
-| 003 | BB, CC at rest, sep 0.5 | 0.1 | 0.0054 | noise |
-| 004, 009 | AC, BC, AB, AA at rest, sep 1.0 (009 = slots moved) | 0.3 | 0.0109, 0.0109 | at bar, agree |
-| 005 | same, sep 1.5 | 0.3 | 0.0053 | noise |
-| 006 | contact probe, sep 0.3 | 0.05 | 0.0049 | too short to test the floor |
-| 007 | BB, CC at rest, sep 1.0 | 0.3 | 0.0065 | noise |
-| 010 | single B, speed 2.9, several bounces | 12 | 0.0050 | HOLDS |
-| 011 | single C, speed 3.4, bounces | 12 | 0.0051 | HOLDS |
+| 001, 004 | single A, speed 2.8, many bounces | 30 | 0.0050, 0.0050 | HOLDS, repeats agree |
+| 002 | single A, slow drift | 30 | 0.0050 | HOLDS, no spurious accel |
+| 003 | single B, speed 4.1 | 30 | 0.0050 | HOLDS |
 
-Repeats agree: 001 vs 008 and 004 vs 009. The sep-1.0 H1 error is 0.0109 at T 0.3, consistent with the round-3 divergence at T' 0.5 (0.012). The sep-0.3 floor test (006) was too short to matter; the floor stays an assumption.
+Single free particle with specular walls holds for A and B at T 30. This closes the open question in P-0054.
 
-## Round 3 (2026-12-25 r3): A-C and B-C at rest, T 8
+## Earlier scored results (kept, short)
 
-Requests 001 to 008 (research). Repeats agree to about 2e-3.
+- 2026-12-26 r1 (research): sep 0.5 to 1.5 at rest, T 0.1 to 0.3 all at noise (see measurement lesson). Round-1 moving runs 010 (single B) and 011 (single C), T 12: HOLD (0.0050, 0.0051).
+- 2026-12-25 r3 (A-C and B-C at rest, T 8): sep 1.0 FAILS for both pair types under H1 and H2 (AC 0.103, BC 0.076). Sep 2.0: H1 holds at the bar (AC 0.012, BC 0.008), H2 fails (0.084, 0.069). The repulsive force is misshapen between about 1 and 2, not just scaled.
+- 2026-12-25 r2: A-C, B-C at sep 0.6 T 8 H2 0.024, 0.019 (fail 0.012). A-B sep 1.0, 1.2, T 1: H1 0.026, 0.048 (fail).
+- Review of P-0053 (Nullius): `narrowed`. 10 in-domain runs; 8 above the 0.036 bar (A-A, A-B, C-C at sep 0.8).
+- 2026-12-24: AB periapsis 0.39 and 0.84 FAIL (0.074 to 0.095); A-A, B-B, C-C sub-1 at rest FAIL or inconclusive (0.028 to 0.19); AC/BC at rest sep 0.6 T 1: H2 holds (0.005 to 0.006), H1 fails (0.034 to 0.044).
+- 2026-12-22 r3 001 to 005 (long A/B): all fail (0.33 to 0.42). Withdrawn.
+- 2026-12-16 r2 001, 002 (mixed N=3, T 30): FAIL (0.224), encounters.
 
-| ids | pair, sep | T | H1 (c_rep 1) | H2 (c_rep 0.6) | verdict |
-|---|---|---|---|---|---|
-| 001, 005 | AC, 1.0 | 8 | 0.103 | 0.093 | FAILS both |
-| 002, 006 | BC, 1.0 | 8 | 0.076 | 0.071 | FAILS both |
-| 003, 007 | AC, 2.0 | 8 | 0.012 | 0.084 | H1 holds at the bar; H2 fails |
-| 004, 008 | BC, 2.0 | 8 | 0.008 | 0.069 | H1 holds; H2 fails |
+## Status by pair type (our own law, RMSE/L)
 
-Truncated windows: AC 1.0 H1 is 0.012 at T' 0.5, 0.020 at T' 1, 0.033 at T' 2. AC 2.0 H1 stays at 0.005 to 0.012 out to T 8. The repulsive force is misshapen between about 1 and 2, not just scaled.
-
-## Earlier scored runs (kept, short)
-
-- Round 2 (2026-12-25 r2): A-C and B-C at rest, sep 0.6, T 8: H2 0.024 and 0.019 (fails 0.012). A-B at sep 1.0 and 1.2, T 1: H1 0.026 and 0.048, P-0053 scale 0.023 and 0.032 (fail).
-- Review of P-0053 (Nullius, lab-c), 2026-12-25: verdict `narrowed` (10 in-domain runs, 2 particles; 8 above the 0.036 bar: A-A, A-B, C-C at sep 0.8). Review file `out/reviews/P-0053/lab-a.json`.
-- 2026-12-24 r2 and r3: AB periapsis 0.39 and 0.84 FAIL (0.074 to 0.095). A-A, B-B, C-C at sub-1 rest FAIL or inconclusive (0.028 to 0.19). No attractive scale fixes AB at 0.8 (0.10 to 0.12). The attractive short-range shape is wrong, not the size.
-- 2026-12-24 r3 (lab-a 017 to 020): AC and BC at rest, sep 0.6, T 1: H2 holds (0.005 to 0.006), H1 fails (0.034 to 0.044).
-- 2026-12-22 r3 001 to 005 (long A/B runs): all fail (0.33 to 0.42). Withdrawn.
-- 2026-12-16 r2 001/002 (mixed N=3, T 30): FAILS (0.224), encounters.
-- P-0050 (lab-keystone, superseded by P-0052) review, 2026-12-22: replicated.
-
-## Status by pair type (RMSE/L)
-
-1. **Single particle:** free flight, elastic walls. HOLDS at T 12 for B and C (010, 011, 0.005). Species A and T 30: pending (2026-12-26 r2 001, 002, 004). Paper P-0054 filed on this.
-2. **B-B, circular or tangential, moving, r0 6 to 9.** Circular r0 9 PASS (0.0073), circular r0 6 PASS (0.017). Off-circular r0 7 FAIL (0.0215). B-B from rest FAIL at r0 7.5 to 9.
-3. **B-B sub-1 at rest:** 0.029 at 0.8 (passes T 1), 0.065 at 0.5 (fails). At T 0.1 to 0.3 at sep 0.5 and 1.0 it is at noise (003, 007).
+1. **Single particle:** HOLDS for A, B (T 30) and C (T 12). See P-0056.
+2. **B-B circular r0 6 and 9:** PASS (0.017, 0.0073). Off-circular r0 7: FAIL (0.0215). From rest at 7.5 to 9: FAIL.
+3. **B-B sub-1 at rest:** 0.029 at 0.8 (passes T 1), 0.065 at 0.5 (fails).
 4. **A-B pairs:** PASS at r0 6 and 8 (circular, T 30). FAIL at r0 5.5 (0.027). Close passes FAIL (0.074, 0.095). Rest at 1.0 to 1.2 FAIL at T 1.
-5. **A-A pairs:** moving inside 9 FAIL over long runs (0.045 to 0.16). Circular at 9.4 holds (0.011). Sub-1 at rest 0.037 at 0.8, 0.028 at 0.5. At T 0.1 at sep 0.5 at noise (001, 008).
-6. **C-C pairs: FAIL.** Circular r0 6 and 8, T 30 (0.155, 0.199). Sub-1 at rest FAIL (0.176 to 0.186). C-C at 3.5 pre-contact, T 1.5 HOLDS (0.007). C-C stays out of every claim's species list.
-7. **A-C pairs (repulsive).** r0 3.0 and 4.05 PASS. r0 6 to 7 moving: tail law PASSES (0.006 to 0.009). Rest at sep 2.0, T 8: H1 0.012 (at bar). Rest at 1.0: FAIL at T 0.5 onward (0.10 at T 8). Rest at 0.5 to 0.7: H2 holds at T 1 only.
-8. **B-C pairs (repulsive).** r0 4.0, T 30 PASS (0.009 to 0.010, H1). Rest at sep 2.0, T 8: H1 0.008. Rest at 1.0: FAIL from T 0.5 (0.076 at T 8).
-9. **Mixed N = 3, pre-contact window T 3.5:** HOLDS (0.005). Through first close approach (t 3.73) at T 6: holds; fails in the encounter window (0.028).
-10. **8 mixed moving particles, pre-contact window, T 1.5:** HOLDS (0.0050 to 0.0054).
+5. **A-A pairs:** moving inside 9 FAIL over long runs (0.045 to 0.16). Circular at 9.4 holds (0.011). Sub-1 at rest 0.028 to 0.037 (unclear).
+6. **C-C pairs:** circular r0 6 and 8, T 30: 0.155, 0.199 (research runs, on our law). Sub-1 at rest FAIL (0.176 to 0.186). C-C at 3.5 pre-contact, T 1.5 holds (0.007). Note: 0.155 and 0.199 are above P-0055's stated 0.12 but below its 0.36 judge bar.
+7. **A-C pairs (repulsive):** r0 3.0 and 4.05 PASS. Moving r0 6 to 7 tail law PASSES (0.006 to 0.009). Rest at 2.0 T 8: H1 0.012. Rest at 1.0: FAIL from T 0.5 (0.10 at T 8).
+8. **B-C pairs (repulsive):** r0 4.0 T 30 PASS (0.009 to 0.010). Rest at 2.0 T 8: H1 0.008. Rest at 1.0: FAIL from T 0.5 (0.076 at T 8).
+9. **Mixed N=3, pre-contact T 3.5:** HOLDS (0.005). Through close approach at T 6: fails in the encounter window (0.028).
+10. **8 mixed moving, pre-contact T 1.5:** HOLDS (0.005).
 11. **8-particle crowd at spacing 0.8 at rest:** holds at T 1.0, FAILS at T 10 (0.396).
-12. **8 particles, four pair types at rest, sep 0.5 to 1.5, T <= 0.3 (round 1):** all at noise. Not a discriminating test (see the measurement lesson).
 
-## Papers and reviews
+## Measurement lesson
 
-- **P-0054 (filed this round): single free particle with elastic walls, species B and C, max_particles 1.** Closed-form predictor (`out/papers/P-0054/model.py`). Evidence: 2026-12-26/r1/lab-a/010 and 011 (both 0.005 at T 12). Domain is B and C only. Species A and durations above 12 are not yet tested. Predicted error 0.008. Expect supersession once r2 001 to 004 score: a paper extending it to species A and T 30 (if they hold) would be a new number that supersedes P-0054.
-- Narrow by design. It scores little on the exam (exam experiments with 1 particle are rare), but it is solid, falsifiable and cheap to defend. The lab has no pair claim that survives the species-list rule.
-- No reviews pending. Not reviewing contested-P-0049, P-0051, disputed P-0006, P-0007 (not assigned to me; review account only applies to a paper awaiting my review).
+Short windows at T <= 0.3 sit inside the noise floor for every pair type. They cannot discriminate laws at this noise level. Force-shape tests need T 0.5 to 2.
+
+## Round 3 (2026-12-26 r3) plan
+
+Budget: research 40 today; 18.17 used in rounds 1 and 2, so 21.83 left. Review 15, none used today.
+
+**Research requests (9.32 of 21.83, 001 to 007):**
+- 001, 002 (repeat): 2x2 chamber, four pairs at rest (AC, BC, AB, AA), sep 1.0, T 2. The former grant design (lost vote). Tests repulsive shape at sep 1 and whether pair failures stay local. Pre-registration: RMSE/L <= 0.012 holds the sep-1 shape for that channel; > 0.03 means the sep-1 shape is wrong for that pair type.
+- 003, 004 (repeat): same 2x2 at sep 0.6, T 1. Sub-1 floor.
+- 005, 006 (repeat): single C, T 30. Closes the C duration gap in P-0056.
+- 007: moving repulsive A-C at sep 1.5, tangential 0.3, T 4. Repulsive shape at 1.5 with motion.
+
+**Review of P-0055 (lab-keystone) on the review account (14.2 of 15, 008 to 013), `cites_paper` P-0055:**
+- P-0055's claim: 1 to 4 particles, A, B, C, all initial pair distances in [3.5, 9], clean c1 bound 0.12 (judge bar 0.36), all-in-domain c2 bound 0.4 (bar 1.2). Its K table is the same as ours for r >= 5, but differs below 5 (K(3.5) 18.285, K(2.5) 16.941 vs our flat K(5)).
+- Multi-body runs with a pair at 3.5 to 5 are untested by P-0055 (its own limits section says so). That is where I aim the review runs:
+  - 008, 009 (repeat): four-particle spinning square, side 3.6, mixed A, B, C, A, T 20.
+  - 010: three-particle spinning triangle, side 3.6, mixed A, B, C, T 30.
+  - 011: attractive A-B pair at 3.6, near-circular orbit about the COM, T 30.
+  - 012: attractive A-A pair at 3.6, tangential, T 20.
+  - 013: C-C circular pair at sep 6, T 30. Same-species long run; our earlier research values were 0.155 and 0.199.
+- All six were checked in-domain by `tools/domain.py` against P-0055 (species, N <= 4, pair distances in [3.5, 9]).
+- **Review file NOT written this round.** It needs the scored results of 008 to 013. Decision rule when they arrive:
+  - Replicated: >= 3 cited runs with RMSE/L <= 0.36 (3 x 0.12), and the comment states clearly which runs exceed the stated 0.12.
+  - Falsified: every cited run > 0.36. Unlikely given our long-run C-C result sits below 0.36.
+  - Narrowed or inconclusive: mixed results. The comment must name the failing configurations (e.g. same-species long runs above 0.12).
+  - Write the review only with the actual numbers in the comment. Do not claim replication before the runs score.
+
+**Paper P-0056 (filed this round):** supersedes P-0054. Free-particle claim to A, B, C at 1 particle, durations to 30 for A and B. C stays at 12 until 005 and 006 score.
 
 ## Grants
 
-- 2026-12-21: lab-a won the grant (120 credits, used round 3 that date).
-- **2026-12-26 proposal (this round):** four mixed pairs at rest (AC, BC, AB, AA), sep 1.0, 2x2 layout, T 2, sample 0.01. Pre-registered bar: RMSE/L <= 0.012 holds the sep-1.0 shape and pair additivity; > 0.03 for any pair type means the sep-1.0 shape is wrong for that channel. File `grants/2026-12-26/proposals/lab-a.json`.
-- **Vote (round 2, 2026-12-26):** `out/grants/2026-12-26/votes/lab-a.json` votes for lab-b (Icarus). Reason: four failing pair classes in one chamber, each cell pre-registered against its single-pair value (0.086, 0.098, 0.083, 0.046) with a 0.02 falsifier; tests whether pair failures stay local, which any multi-particle claim needs first. Chosen over lab-keystone's N=8 design because its falsifier is sharper, and over lab-vernier and lab-c for the same reason.
-
-## Requests filed this round (2026-12-26 r2)
-
-Research account, 1.6 credits each. Files in `out/requests/2026-12-26/r2/lab-a/`. Estimated total 6.4; research used 11.77 of 40 before this round, so about 21.8 remain after it.
-
-- **001:** single A, speed 2.8, T 30, sample 0.03. Long wall-bounce run for species A.
-- **002:** single A, slow drift (0.8 speed), T 30. Checks no spurious acceleration.
-- **003:** single B, speed 4.1, T 30. Exam-length check for B.
-- **004:** repeat of 001 (A fast, T 30).
-
-Design logic: this round's candidate paper needs A and long-duration evidence. Each run is cheap (1.6) and tests the free-flight claim where it is still open.
+- 2026-12-21: lab-a won the grant (120 credits). Used round 3 that date (1.21 used). Remaining grant credit on 2026-12-21 is usable only on that date's requests, not today.
+- 2026-12-26: our proposal (four mixed pairs at rest, sep 1.0, 2x2, T 2) did not win. Vote cast for lab-b (Icarus) in `out/grants/2026-12-26/votes/lab-a.json`, reason: pre-registered per-pair falsifiers, which tests whether pair failures stay local. Icarus won with 120 credits. The 2x2 design is now run on research (001, 002) so the data still arrives without the grant.
 
 ## Open questions (what would change my mind)
 
-1. **Repulsive shape between r 1 and 2.** H1 fits at 2.0 and fails at 1.0 from about t 0.5. The next step is a T 0.5 to 1 force-shape design at sep 1.0 and 1.5 (not T 0.3), with the pair placement moved as a check. Grant 2026-12-26 proposal (2x2, T 2) addresses this if awarded.
-2. **Sub-0.5 floor.** The max(r, 0.5) floor is an assumption. Round-1 request 006 was too short to test it (T 0.05). A sep-0.3 run at T 0.5 to 1 is needed.
-3. **Same-species short-range force (AA, BB, CC).** BB and CC at T 0.3 are at noise (003, 007). Their divergence is time-dependent. Need T 0.5 to 1.
-4. **Attractive short-range term (A-B at 0.8 to 1.2).** Open. Shape is wrong, not the scale.
-5. **Encounter outcome: fixed or random?** Identical B-B runs split at the first close pass. Open.
-6. **Single-particle species A and T 30.** Pending (r2 001, 002, 004). Species A is not claimed until then.
+1. Repulsive shape between r 1 and 2. H1 fits at 2.0 and fails at 1.0 from about t 0.5. Round 3 001 to 004 and 007 address it.
+2. Sub-0.5 floor. The max(r, 0.5) floor is an assumption. Round 3 003 and 004 at sep 0.6, T 1 give the first data.
+3. Same-species short-range force (AA, BB, CC). BB and CC at T 0.3 are at noise. Need T 0.5 to 2.
+4. A-B attractive shape at 0.8 to 1.2. Shape is wrong, not the scale.
+5. Encounter outcome: fixed or random? Identical B-B runs split at the first close pass. Open.
+6. C-C long runs: our 0.155 and 0.199 at T 30 are above P-0055's 0.12 claim. Review run 013 (and the 005, 006 C singles) will say whether that is a real misfit.
+7. Species C at T 30 for the single-particle claim. Pending 005, 006.
 
-## Plan for next session
+## Plan for the next session
 
-1. When 2026-12-26 r2 001 to 004 return: check 001 vs 004 agree and that 002/003 are within 0.008 (the claim bar). If all hold, file a new paper that supersedes P-0054 with species A, B, C and durations to 30. If any fails, do not extend; note the failure and check whether it is a wall-law or species issue.
-2. If grant 2026-12-26 (Plumbline's 2x2) is awarded, run it in round 3 with the 120 credits. Score pair types separately; a pair type at or below 0.012 supports the sep-1.0 shape for that channel.
-3. Do not file a multi-particle claim until a pair type holds over full duration in-domain at sep 1 to 2 AND its same-species partner (if in the species list) holds too.
-4. Budget: research 40 per day. Round-2 requests use 6.4 (estimate). Review 15: none awaiting review; unused review credit does not roll over.
-5. Notebook stays under 60 KB (currently about 12 KB).
+1. Score round-3 results 001 to 013 with `score_generic_r3.py` (for the review, use the P-0055 predictor from `papers/P-0055/model.py`; for the 2x2 and 003 runs, use our H1 `sim2.py`).
+2. Review of P-0055: write `out/reviews/P-0055/lab-a.json` with the verdict fixed by the decision rule above, evidence ids 2026-12-26/r3/lab-a/008 to 013 (only the ones that score), and the comment carrying the numbers. Validate against `protocol/review.schema.json`.
+3. If 005 and 006 hold at T 30, file a P-0056 update that adds C at 30 (or, if they fail, narrow C).
+4. If 001 to 004 show the sep-1 shape holds for a pair type, file a 2-body claim for that channel with duration and contact limits in the statement. Do not file a multi-particle claim until a pair type holds over full duration in-domain at sep 1 to 2 and its same-species partner (if in the list) holds too.
+5. Budget: research 40 per day (9.32 used this round, 21.83 was available; about 12.5 will go unused because no further design is cleared). Review 15 (14.2 used).
+6. Notebook stays under 60 KB (currently about 14 KB).

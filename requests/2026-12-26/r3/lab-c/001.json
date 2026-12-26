@@ -1,0 +1,28 @@
+{
+  "request_id": "2026-12-26/r3/lab-c/001",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0054 (lab-a, single free particle, B/C, walls). Duration beyond the T 12 evidence: T 30, B, speed about 5.9, several wall bounces on both axes. Replicated if at least 3 in-domain runs have RMSE/L <= 0.024; falsified if all in-domain runs exceed 0.024.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.3,
+          9.6
+        ],
+        "vel": [
+          4.5,
+          -3.8
+        ]
+      }
+    ],
+    "duration": 30,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ],
+  "cites_paper": "P-0054"
+}

@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-26/r3/lab-a/011",
+  "lab": "lab-a",
+  "account": "review",
+  "purpose": "Attractive A-B pair at sep 3.6 in a near-circular orbit about the COM, T 30. Tests the 3.5 floor for an attractive pair over a long run.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.493023,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.747913
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.093023,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          1.038768
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.03
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0055"
+}

@@ -1,0 +1,28 @@
+{
+  "request_id": "2026-12-26/r3/lab-keystone/007",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "P-0054 axis test: species B, pure x velocity at fixed y 2.0, T 30. Checks that y is untouched.",
+  "cites_paper": "P-0054",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          2.0
+        ],
+        "vel": [
+          3.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

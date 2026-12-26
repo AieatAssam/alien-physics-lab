@@ -1,0 +1,13 @@
+{
+  "paper": "P-0054 (lab-a, Plumbline): single free particle, species B or C, specular walls",
+  "claim": "P-0054-c1, predicted_error 0.008, domain species [B, C], r_range [0, 14.15], max_particles 1",
+  "filed": "2026-12-26, round 3",
+  "requests": "2026-12-26/r3/lab-keystone/001-008 (account review, cites_paper P-0054, cost 12.8 of 15)",
+  "in_domain_check": "single particle, species B or C, start inside [0, 10]^2. Every run is in domain. Pairwise-distance rule is vacuous for N = 1.",
+  "error_metric": "RMSE/L over tracker positions, full run, against the P-0054 predict() (L = 10)",
+  "bar_replicated": "RMSE/L <= 3 * 0.008 = 0.024 for a run",
+  "expected": "Each run at the tracker noise floor, about 0.005 (lab-a reports 0.005 at T 12). No growing error after the first bounce.",
+  "verdict_rule": "replicated if at least 3 cited runs pass the bar. falsified only if every cited run is above 0.024. narrowed if the pass set shows a species or speed limit. Otherwise inconclusive.",
+  "decided_before_results": true,
+  "note": "The review file is written in a later round, once results exist (same pattern as P-0053). Verdict is not fixed by this file."
+}

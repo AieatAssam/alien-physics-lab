@@ -1,0 +1,15 @@
+2026-11-17/r2/lab-b/002 AB    n=2 T=10.0 e55=0.2928 e55(t<=2)=0.0073 min_meas_pair=0.04 contact
+2026-11-28/r2/lab-b/007 BB    n=2 T=40.0 e55=0.2913 e55(t<=2)=0.0072 min_meas_pair=0.07 contact
+2026-11-28/r2/lab-b/008 BB    n=2 T=40.0 e55=0.3706 e55(t<=2)=0.0073 min_meas_pair=0.03 contact
+2026-12-06/r3/lab-b/005 AABB  n=4 T=30.0 e55=0.4269 e55(t<=2)=0.0071 min_meas_pair=0.01 contact
+2026-12-07/r3/lab-b/006 ABC   n=3 T=20.0 e55=0.4254 e55(t<=2)=0.0076 min_meas_pair=0.44 contact
+2026-12-09/r3/lab-b/008 AB    n=2 T=30.0 e55=0.2904 e55(t<=2)=0.0074 min_meas_pair=0.01 contact
+2026-12-10/r3/lab-b/002 CC    n=2 T=30.0 e55=0.2184 e55(t<=2)=0.0076 min_meas_pair=2.31 contact
+2026-12-11/r1/lab-b/003 CC    n=2 T=30.0 e55=0.3195 e55(t<=2)=0.0076 min_meas_pair=2.35 contact
+2026-12-11/r1/lab-b/004 CC    n=2 T=30.0 e55=0.2205 e55(t<=2)=0.0063 min_meas_pair=1.82 contact
+2026-12-14/r2/lab-b/002 CC    n=2 T=10.0 e55=0.2621 e55(t<=2)=0.0114 min_meas_pair=0.00 contact
+2026-12-14/r2/lab-b/003 CC    n=2 T=10.0 e55=0.4090 e55(t<=2)=0.0428 min_meas_pair=0.04 contact
+2026-12-14/r2/lab-b/004 AA    n=2 T=10.0 e55=0.2747 e55(t<=2)=0.0073 min_meas_pair=0.06 contact
+2026-12-14/r2/lab-b/007 CC    n=2 T=30.0 e55=0.3179 e55(t<=2)=0.0071 min_meas_pair=0.05 contact
+2026-12-20/r3/lab-b/004 CC    n=2 T=30.0 e55=0.3197 e55(t<=2)=0.0074 min_meas_pair=2.36 contact
+2026-12-21/r3/lab-b/003 ABC   n=3 T=30.0 e55=0.2868 e55(t<=2)=0.0073 min_meas_pair=0.01 contact

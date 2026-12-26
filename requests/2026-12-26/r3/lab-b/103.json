@@ -1,0 +1,60 @@
+{
+  "request_id": "2026-12-26/r3/lab-b/103",
+  "lab": "lab-b",
+  "account": "review",
+  "cites_paper": "P-0055",
+  "purpose": "Four particles A,C,B,C with an A-C pair at separation 3.6 (repulsive) and all others 4 to 6.4, moving, T 30. Tests the multi-body pair at 3.5 to 5 that P-0055 lists as untested.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.4,
+          0.1
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.6,
+          2.0
+        ],
+        "vel": [
+          -0.3,
+          0.2
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          6.0
+        ],
+        "vel": [
+          0.2,
+          -0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.0,
+          6.0
+        ],
+        "vel": [
+          0.0,
+          -0.2
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

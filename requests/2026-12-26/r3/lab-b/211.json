@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-26/r3/lab-b/211",
+  "lab": "lab-b",
+  "account": "grant",
+  "purpose": "Single-pair baseline cell 3 (C-C 2.2, tangential), T 30.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          1.4,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.6,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

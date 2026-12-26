@@ -1,0 +1,28 @@
+{
+  "request_id": "2026-12-26/r3/lab-keystone/008",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "P-0054 high-speed test: species C at speed about 10.3, the fastest start planned, many bounces, T 30.",
+  "cites_paper": "P-0054",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          3.3,
+          8.8
+        ],
+        "vel": [
+          -8.1,
+          -6.4
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "request_id": "2026-12-26/r3/lab-vernier/005",
+  "lab": "lab-vernier",
+  "account": "review",
+  "cites_paper": "P-0055",
+  "purpose": "Review of P-0055 (lab-keystone). Edge test at the 3.5 floor with speed: attractive A-B pair, starting separation 3.5, tangential speed 2.0 each in opposite directions, T 30. Pre-registered bar (before results): whole-run RMSE/L <= 1.2 (c2 bound 0.4 x 3) passes; a contact run is judged against c2 only, with the first sub-2.5 approach time reported.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.0, 5.0], "vel": [0.0, 2.0]},
+      {"species": "B", "pos": [6.5, 5.0], "vel": [0.0, -2.0]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": ["tracker"]
+}

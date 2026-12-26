@@ -1,0 +1,27 @@
+{
+  "request_id": "2026-12-26/r3/lab-b/102",
+  "lab": "lab-b",
+  "account": "review",
+  "cites_paper": "P-0054",
+  "purpose": "Single free particle, species C, speed ~3.6, several wall bounces, T 30.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          7.5,
+          2.5
+        ],
+        "vel": [
+          -3.1,
+          1.9
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

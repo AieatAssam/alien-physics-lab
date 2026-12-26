@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-26/r3/lab-vernier/001",
+  "lab": "lab-vernier",
+  "account": "review",
+  "cites_paper": "P-0054",
+  "purpose": "Review of P-0054 (lab-a, single free particle, species B/C, specular walls). Edge test: moving species B, speed 4.0, T 30, multiple wall bounces. Pre-registered bar (before results): whole-run RMSE/L <= 0.024 (3 x predicted 0.008) passes; above 0.024 is a falsification candidate.",
+  "setup": {
+    "particles": [
+      {"species": "B", "pos": [4.0, 6.0], "vel": [-3.4, 2.1]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": ["tracker"]
+}

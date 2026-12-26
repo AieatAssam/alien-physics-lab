@@ -1,0 +1,28 @@
+{
+  "request_id": "2026-12-26/r3/lab-c/002",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0054: species C, T 30, speed about 6.1, starts at a corner, several bounces. Tests the C species at the duration edge the paper lists as untested.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          9.7,
+          0.4
+        ],
+        "vel": [
+          -5.2,
+          2.9
+        ]
+      }
+    ],
+    "duration": 30,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ],
+  "cites_paper": "P-0054"
+}

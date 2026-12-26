@@ -1,0 +1,44 @@
+clean in-domain runs: 141  of 192
+clean & moving & T>=10:
+  2026-11-17/r2/lab-b/005 C     n=1 T=40.0  vmax=3.61 e55=0.0072 minpair=99.00
+  2026-12-10/r2/lab-b/001 AB    n=2 T=30.0  vmax=0.57 e55=0.0214 minpair=6.79
+  2026-12-10/r2/lab-b/002 AB    n=2 T=30.0  vmax=0.49 e55=0.0124 minpair=7.87
+  2026-12-10/r2/lab-b/003 BBB   n=3 T=30.0  vmax=0.49 e55=0.0099 minpair=7.16
+  2026-12-10/r2/lab-b/004 BBB   n=3 T=30.0  vmax=0.45 e55=0.0084 minpair=7.71
+  2026-12-10/r2/lab-b/006 BB    n=2 T=30.0  vmax=0.36 e55=0.0081 minpair=7.00
+  2026-12-10/r2/lab-b/007 BB    n=2 T=30.0  vmax=0.32 e55=0.0074 minpair=7.76
+  2026-12-10/r2/lab-b/008 BB    n=2 T=30.0  vmax=0.40 e55=0.0072 minpair=3.96
+  2026-12-10/r2/lab-b/009 BB    n=2 T=30.0  vmax=0.32 e55=0.0226 minpair=2.90
+  2026-12-10/r2/lab-b/011 BB    n=2 T=30.0  vmax=0.36 e55=0.0078 minpair=6.32
+  2026-12-10/r3/lab-b/001 AA    n=2 T=30.0  vmax=0.64 e55=0.1213 minpair=6.78
+  2026-12-10/r3/lab-b/003 AB    n=2 T=30.0  vmax=0.57 e55=0.0214 minpair=6.84
+  2026-12-10/r3/lab-b/004 BBB   n=3 T=30.0  vmax=0.52 e55=0.0103 minpair=7.03
+  2026-12-11/r1/lab-b/001 AA    n=2 T=30.0  vmax=0.89 e55=0.1237 minpair=4.76
+  2026-12-11/r1/lab-b/002 AA    n=2 T=30.0  vmax=0.50 e55=0.0305 minpair=8.32
+  2026-12-11/r1/lab-b/005 AB    n=2 T=30.0  vmax=0.80 e55=0.0178 minpair=4.76
+  2026-12-11/r1/lab-b/006 AB    n=2 T=30.0  vmax=0.45 e55=0.0086 minpair=7.75
+  2026-12-11/r1/lab-b/011 AC    n=2 T=30.0  vmax=0.60 e55=0.0443 minpair=3.69
+  2026-12-11/r1/lab-b/012 AC    n=2 T=30.0  vmax=0.50 e55=0.0082 minpair=4.34
+  2026-12-11/r1/lab-b/013 AC    n=2 T=30.0  vmax=0.70 e55=0.0190 minpair=6.87
+  2026-12-11/r1/lab-b/015 AC    n=2 T=30.0  vmax=1.00 e55=0.0078 minpair=3.46
+  2026-12-11/r1/lab-b/017 AC    n=2 T=30.0  vmax=0.82 e55=0.0074 minpair=3.25
+  2026-12-14/r2/lab-b/005 AC    n=2 T=30.0  vmax=0.89 e55=0.0076 minpair=2.92
+  2026-12-14/r2/lab-b/008 AA    n=2 T=30.0  vmax=0.90 e55=0.1232 minpair=4.83
+  2026-12-15/r3/lab-b/001 AA    n=2 T=30.0  vmax=0.60 e55=0.0282 minpair=2.68
+  2026-12-15/r3/lab-b/002 BB    n=2 T=30.0  vmax=0.30 e55=0.0093 minpair=2.69
+  2026-12-16/r3/lab-b/001 AA    n=2 T=30.0  vmax=0.64 e55=0.1284 minpair=5.19
+  2026-12-16/r3/lab-b/002 BB    n=2 T=30.0  vmax=0.57 e55=0.0907 minpair=4.44
+  2026-12-16/r3/lab-b/003 AB    n=2 T=30.0  vmax=0.62 e55=0.0831 minpair=2.80
+  2026-12-18/r2/lab-b/001 BB    n=2 T=30.0  vmax=0.57 e55=0.0909 minpair=4.46
+  2026-12-19/r3/lab-b/001 BB    n=2 T=30.0  vmax=0.53 e55=0.0454 minpair=4.52
+  2026-12-21/r3/lab-b/004 ACBC  n=4 T=30.0  vmax=0.34 e55=0.0160 minpair=4.79
+  2026-12-21/r3/lab-b/005 BCBC  n=4 T=30.0  vmax=0.16 e55=0.0300 minpair=5.09
+  2026-12-10/r3/lab-b/006 BB    n=2 T=15.0  vmax=0.30 e55=0.0071 minpair=8.89
+  2026-11-17/r1/lab-b/001 A     n=1 T=10.0  vmax=1.12 e55=0.0075 minpair=99.00
+  2026-11-20/r3/lab-b/004 B     n=1 T=10.0  vmax=1.48 e55=0.0067 minpair=99.00
+  2026-12-12/r2/lab-b/001 ABC   n=3 T=10.0  vmax=0.40 e55=0.0069 minpair=6.97
+  2026-12-12/r3/lab-b/004 CC    n=2 T=10.0  vmax=0.30 e55=0.0146 minpair=6.25
+  2026-12-14/r2/lab-b/006 AC    n=2 T=10.0  vmax=1.20 e55=0.0072 minpair=2.80
+  2026-12-14/r3/lab-b/001 A     n=1 T=10.0  vmax=0.76 e55=0.0072 minpair=99.00
+max clean e55: 0.12840233438425402
+clean e55 > 0.12: [('2026-12-10/r3/lab-b/001', 0.121), ('2026-12-11/r1/lab-b/001', 0.124), ('2026-12-14/r2/lab-b/008', 0.123), ('2026-12-16/r3/lab-b/001', 0.128)]

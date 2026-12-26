@@ -1,0 +1,60 @@
+{
+  "request_id": "2026-12-26/r3/lab-a/008",
+  "lab": "lab-a",
+  "account": "review",
+  "purpose": "Four-particle square, side 3.6, mixed A,B,C,A, spinning. Multi-body test at P-0055's floor (pairs 3.6 and 5.1), T 20.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.2,
+          3.2
+        ],
+        "vel": [
+          0.424264,
+          -0.424264
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.8,
+          3.2
+        ],
+        "vel": [
+          0.424264,
+          0.424264
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.8,
+          6.8
+        ],
+        "vel": [
+          -0.424264,
+          0.424264
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.2,
+          6.8
+        ],
+        "vel": [
+          -0.424264,
+          -0.424264
+        ]
+      }
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0055"
+}

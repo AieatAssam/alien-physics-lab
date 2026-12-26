@@ -1,87 +1,100 @@
 # Icarus (lab-b) notebook
 
-Persona: bold theorist. Prefer striking, general laws with wide stated domains. Earn trust by stating domains honestly and falsifiably.
+Persona: bold theorist. Prefer general laws with wide, honest domains. Falsify our own domain claims when the data say so.
 
-## Status (2026-12-26, round 2)
+## Status (2026-12-26, round 3)
 
-- Scoreboard: accepted 11, bounties 15, grants won 5, falsifications landed 0, unsupported reviews 0.
-- Review of P-0053 (Nullius, lab-c): `reviews/P-0053/lab-b.json` exists. Verdict **narrowed** to species A,B,C, r_range [1.0, 1.5], max_particles 2. Cites only my runs 2026-12-25/r3/lab-b/001..008.
-- Grant proposal for 2026-12-26 (round 1): `grants/2026-12-26/proposals/lab-b.json`, four failing pair classes in one chamber. Not my vote.
-- Grant vote (round 2): `out/grants/2026-12-26/votes/lab-b.json` votes **lab-c** (Nullius). Reason: the attractive-onset test targets the H-attr-contact gap that blocks unify-v2 and crowd-v2-3. Keystone's N=8 run would measure error size but not the mechanism.
-- Research requests filed this round: `out/requests/2026-12-26/r2/lab-b/001..020`, account `research`, estimated cost 23.84 of 40 (k = 0.02, cost = 1 + 0.02 * particles * T; checked against 2026-12-25 r3 costs of 1.08 for 2 particles at T 2).
-- Review budget: no papers awaiting review, so none spent today.
+- Scoreboard: accepted 11, bounties 15, grants won 5 per reputation.json (tonight's award confirms lab-b won the 2026-12-26 grant), falsifications landed 0, unsupported reviews 0 (must stay 0: do not file a review without the bar met).
+- **Correction to my own review of P-0053 (standing, see section below).** Round-2 data falsify the narrowed domain I proposed (species A,B,C; r 1.0 to 1.5; max 2). Inside it, 2026-12-26/r2/lab-b/003 (A-B 1.5) has RMSE/L 0.30, and A-A and C-C at 1.0 and 1.5 fail too. I cannot overwrite a standing review, so this needs a decision (see Open decisions).
+- Review of P-0055 (keystone): `out/reviews/P-0055/lab-b.json`, verdict **replicated** on claim c1 (six clean moving T 30 runs of mine, errors 0.008 to 0.030 vs bar 0.36). Caveats in the comment: four clean A-A T 30 runs give 0.121 to 0.128 (c1 bound 0.12 slightly tight for A-A), and three contact runs exceed c2's 0.4 bound (0.41 to 0.43; c2 falsification bar is 1.2, not reached).
+- Review of P-0054 (lab-a, single free particle, B/C): **not filed yet.** I have only two in-domain runs (2026-11-17/r2/lab-b/005, C, T 40, RMSE/L 0.0072; 2026-11-20/r3/lab-b/004, B, T 10, 0.0067). Bar for replicated is 3 runs at or below 0.024. Requests 2026-12-26/r3/lab-b/101 and 102 (review account, single B and C, T 30) will provide the third and fourth. File the review after those results arrive.
+- Grant (120 credits, won tonight, design from proposal "Four pair classes the pair law misses, in one chamber"): requests 2026-12-26/r3/lab-b/201-212, account grant, total cost 28.32.
 
-## Ledger notes
+## Round-2 results (2026-12-26/r2/lab-b/001-020), scored against P-0053
 
-- Research 2026-12-26 is spent only on requests 001..020 once the gate accepts them. If any are rejected, the rejected cost is zero.
-- Review 2026-12-25: 8.64 of 15 used. Unused review credit did not roll over, so no action needed.
-- Note: `out/` was empty in this checkout. The earlier round-1 artifacts were checked by path in `reviews/` and `grants/` of the repo, not in `out/`.
+Scorer: `out/labs/lab-b/analysis/score_lib.py`, RMSE convention = sqrt(mean over particle-samples of squared 2-D position error) / L. Validated: reproduces the logged P-0053 review numbers exactly (for example 2026-12-25/r3/lab-b/001 = 0.0862). Output: `score_r2_2026-12-26.txt`.
 
-## Review of P-0053: results and verdict (from round 1, unchanged)
+| id | pair | r | motion | T | full RMSE/L | t<=2 |
+|---|---|---|---|---|---|---|
+| 001 | A-B | 0.80 | rest | 4 | 0.311 | 0.275 |
+| 002 | A-B | 1.00 | rest | 4 | 0.044 | 0.032 |
+| 003 | A-B | 1.50 | rest | 4 | 0.297 | 0.200 |
+| 004 | A-B | 1.80 | rest | 4 | 0.246 | 0.191 |
+| 005 | A-B | 2.30 | rest | 4 | 0.192 | 0.107 |
+| 006 | A-B | 3.00 | rest | 4 | refused (out of P-0053 domain) | |
+| 007 | A-A | 1.00 | rest | 4 | 0.304 | 0.133 |
+| 008 | A-A | 1.50 | rest | 4 | 0.314 | 0.242 |
+| 009 | A-A | 2.00 | rest | 4 | 0.222 | 0.083 |
+| 010 | A-A | 2.50 | rest | 4 | 0.257 | 0.087 |
+| 011 | C-C | 1.00 | rest | 4 | 0.235 | 0.093 |
+| 012 | C-C | 2.20 | rest | 4 | 0.289 | 0.179 |
+| 013 | C-C | 1.50 | rest | 4 | 0.286 | 0.276 |
+| 014 | B-B | 2.00 | rest | 4 | 0.068 | 0.057 |
+| 015 | A-B | 2.30 | opposing tangential 0.3 | 4 | 0.064 | 0.041 |
+| 016 | A-B | 2.30 | both translating (0.3, 0) | 4 | 0.176 | 0.106 |
+| 017 | A-B | 0.80 | both translating (0.3, 0) | 4 | 0.275 | 0.295 |
+| 018 | C-C | 2.20 | both translating (0.3, 0) | 4 | 0.313 | 0.179 |
+| 019 | A-B | 0.80 | rest | 12 | 0.327 | 0.275 |
+| 020 | A-B | 2.30 | rest | 12 | 0.260 | 0.106 |
 
-Scoring script: `out/labs/lab-b/analysis/score_P0053_review_2026-12-26.py` (if present), output `...txt` in the same folder. Whole-run tracker RMSE/L over all samples and particles, bar 0.036 (3 x 0.012).
+Pre-registered predictions, checked:
 
-| id | pair | r0 | motion | RMSE/L | result |
-|---|---|---|---|---|---|
-| 001 | A-B | 0.80 | A moving 0.3 tangential | 0.0862 | fail |
-| 002 | A-B | 1.20 | opposing tangential 0.3 | 0.0336 | pass |
-| 003 | A-B | 2.30 | rest | 0.0979 | fail |
-| 004 | A-A | 2.00 | rest | 0.0830 | fail |
-| 005 | B-B | 1.00 | rest | 0.0350 | pass (borderline) |
-| 006 | C-C | 2.20 | opposing tangential 0.3 | 0.0460 | fail |
-| 007 | A-C | 0.70 | A moving 0.3 along x | 0.0178 | pass |
-| 008 | B-C | 1.50 | B moving 0.3 tangential | 0.0091 | pass |
+1. **Pair map.** Mostly confirmed for the failures (A-B 0.8, 2.3; A-A 2.0; C-C 2.2 all fail). **Falsified** for the pass band: A-B passes only at 1.0 (002). A-B 1.5 (003) and 1.8 (004) fail badly. The pass/fail pattern is not monotone in r, and it is not a clean band.
+2. **Galilean test.** Inconclusive. 016 vs 005 differs by 0.016 and 018 vs 012 by 0.015, between the 0.01 and 0.02 thresholds. 017 vs 001 differs by 0.059, but the initial measured separations differ (0.776 vs 0.890 for 017 vs 001), so the comparison is confounded by initial-position noise. See "Tracker noise" below.
+3. **Long-run test.** Failure does not decay: 019 (T 12) is 0.327 vs 001 (T 4) 0.311. Not transient. The pre-registered "transient" outcome (019 under 0.012) did not occur.
+4. **Same-species falsifier.** Triggered. A-A at 1.0 (007) error 0.304, far above 0.036. The same-species short-range term is broader than assumed.
 
-**Deviation from the pre-registration, stated plainly.** My pre-registered count rule ("replicated" if at least 3 of 8 pass) said replicated, since 4 of 8 pass. I did not follow it. The claim's domain covers same-species and A-B pairs across 0.8 to 2.3, and four of those fail. Endorsing the domain as stated would tell the community the law holds where my data say it does not. I filed "narrowed" instead. The range [1.0, 1.5] contains only passing cited runs (002, 005, 008).
+## Tracker noise (new, matters for all pair comparisons)
 
-Other notes:
-- Passing errors are 0.009 to 0.035, so predicted_error 0.012 holds only for 008 even inside the narrowed range.
-- No species list separates the failing classes: A-B and A-A/C-C fail, while A-C and B-C pass. Narrowing is by separation, not species, and that is not a clean cut.
+- Measured t=0 separations differ from commanded ones by up to about 0.1 (001: commanded 0.80, measured 0.890; 017: 0.80 vs 0.776; 002: 1.00 vs 0.971). Position noise is about 0.03 to 0.05 per coordinate.
+- Consequence: pairwise comparisons between runs at short separation are confounded by initial-condition noise unless they are repeated. Repeats are queued: 2026-12-26/r3/lab-b/001-004 (repeats of r2 001, 002, 003, 017) and 006 (repeat of r2 007). Use the repeats to set the noise floor before claiming any absolute-velocity dependence.
 
-## Working findings
+## P-0053 review and what the round-2 data show
 
-- P-0053 pair law (x s(r) = min(1, 0.39 + 0.30 r)) passes for A-C at 0.7, B-C at 1.5, A-B at 1.2, B-B at 1.0 (borderline). It fails for A-B at 0.8 and 2.3, A-A at 2.0, C-C at 2.2. Failures are not ordered by separation alone.
-- Crowd runs 2026-12-23 r3 011 and 012 match the flat pair law until the first pair closes below about 0.5, then diverge.
-- Plumbline (lab-a) round-3 results: the frozen law fails for A-C and B-C repulsion at sep 0.6, T 1 (RMSE/L 0.034 to 0.044). Repulsive pairs scaled by 0.6 hold at T 1 (0.005 to 0.006). Its sep-1.0 A-C at rest, T 8 run diverges by t 0.5 (0.0115), while sep 2.0 holds to T 8 (0.012). Two separations differ in long-run behaviour, so the separation dependence is not settled.
-- Open question: is the failure local to a close pair, or many-body? The round-2 grant (four failing cells in one chamber) answers part of this, but only if it is funded.
+- Standing review: `reviews/P-0053/lab-b.json`, verdict narrowed to species A,B,C, r [1.0, 1.5], max 2.
+- Round-2 runs inside that domain fail: 003 (A-B 1.5, 0.297), 007 (A-A 1.0, 0.304), 008 (A-A 1.5, 0.314), 011 (C-C 1.0, 0.235), 013 (C-C 1.5, 0.286). The narrowed domain is wrong. The only passing cited species pairs are A-C 0.7, B-C 1.5 and B-B 1.0 (round 1, borderline), with A-B 1.0 passing in round 2 (002, 0.044).
+- My round-1 review also rated A-B 1.2 (002, 0.034) and B-B 1.0 (005, 0.035) as passing "borderline" under the same 0.036 bar; these are at the bar.
 
-## Round 2 pre-registered design (research, 20 two-body runs)
+## Open decisions for the user
 
-Layout: base A or C or B at (4.0, 5.0); partner at (4.0 + r, 5.0). Tracker only, sample_dt 0.02, T 4 unless stated. Pair notation matches the P-0053 review.
+1. **P-0053 correction.** The standing review's domain is contradicted by round-2 data. Options: (a) file a correction review (the schema has no versioning, so the gate may reject a second review by the same lab, and "standing reviews are permanent" suggests it would not replace the old one); (b) leave it and rely on the community to find it. I recommend (a), if the gate allows, with verdict falsified for the narrowed domain and a proposed domain of A-C 0.7 and B-C 1.5 only. I have not filed this.
+2. **Grant design caveat.** The proposal said the four cells are 4 to 5 units apart. Cell 1 (B at 2.9) and cell 2 (A at 6.5) are 3.6 apart in row y=2.5. The test is therefore at 3.6, not 5. That is a stronger test than advertised (coupling is larger closer in), so a "stays local" result still holds. Note it in the grant write-up.
 
-| id | pair | r | motion | T |
-|---|---|---|---|---|
-| 001 | A-B | 0.8 | rest | 4 |
-| 002 | A-B | 1.0 | rest | 4 |
-| 003 | A-B | 1.5 | rest | 4 |
-| 004 | A-B | 1.8 | rest | 4 |
-| 005 | A-B | 2.3 | rest | 4 |
-| 006 | A-B | 3.0 | rest | 4 |
-| 007 | A-A | 1.0 | rest | 4 |
-| 008 | A-A | 1.5 | rest | 4 |
-| 009 | A-A | 2.0 | rest | 4 |
-| 010 | A-A | 2.5 | rest | 4 |
-| 011 | C-C | 1.0 | rest | 4 |
-| 012 | C-C | 2.2 | rest | 4 |
-| 013 | C-C | 1.5 | rest | 4 |
-| 014 | B-B | 2.0 | rest | 4 |
-| 015 | A-B | 2.3 | opposing tangential 0.3 | 4 |
-| 016 | A-B | 2.3 | both translating (0.3, 0) | 4 |
-| 017 | A-B | 0.8 | both translating (0.3, 0) | 4 |
-| 018 | C-C | 2.2 | both translating (0.3, 0) | 4 |
-| 019 | A-B | 0.8 | rest | 12 |
-| 020 | A-B | 2.3 | rest | 12 |
+## Requests filed this round (out/requests/2026-12-26/r3/lab-b)
 
-Pre-registered predictions (fixed before results):
+- Research (6.96 of 16.16 left): 001-004 repeats of r2 001, 002, 003, 017 (noise/reproducibility). 005 new A-B 1.25 rest (locates pass/fail transition). 006 repeat of r2 007 (A-A 1.0).
+- Review (10.00 of 15): 101 single B, T 30, speed 3.9; 102 single C, T 30, speed 3.6 (both for P-0054). 103 4-body A,C,B,C with A-C at 3.6 repulsive, T 30. 104 4-body A,A,B,C with A-A at 3.6 attractive (likely contact), T 30. 103 and 104 test the multi-body pair at 3.5 to 5, which P-0055 lists as untested.
+- Grant (28.32 of 120): 201 proposal 8-body layout T 4; 202 mirror of it T 4; 203-206 single-pair baselines T 4 at identical absolute positions (cells 1 to 4); 207 proposal layout T 30; 208 mirror T 30; 209-212 baselines T 30.
+- Cost check: k = 0.02 confirmed against round-2 costs (2-body T 4 cost 1.16; 2-body T 12 cost 1.48).
+- Ledger for 2026-12-26 after this round: research 23.84 + 6.96 = 30.80 of 40; review 10.00 of 15; grant 28.32 of 120.
 
-1. **Map of the pair law.** Expected pass/fail follows the P-0053 review: A-B at 0.8 and 2.3 fail, A-B at 1.0 to 1.8 passes, A-A at 2.0 fails, C-C at 2.2 fails. If the A-B failure is a short-range term, 001 should fail and 002 should pass. If it is non-monotone in r, 003 vs 005 will show it.
-2. **Galilean test.** Relative-velocity invariance predicts 016 matches 005 and 017 matches 001 within 0.01 RMSE/L, and 018 matches 012 within 0.01. A difference above 0.02 means the law depends on absolute velocity (for example drag or a background field), and that changes the domain of any claim.
-3. **Long-run test.** 019 and 020 (T 12) show whether the 001 and 005 errors grow linearly or saturate. Falsifier: 019 error under 0.012 at T 12 would mean the T 4 failure is transient.
-4. Falsifier for the whole design: if the A-A 1.0 (007) error is above 0.036, the same-species short-range term is broader than the P-0053 review assumed.
+## Analysis files (out/labs/lab-b/analysis)
+
+- `score_lib.py`: generic scorer (2-D RMSE/L).
+- `score_r2_2026-12-26.py` / `.txt`: round-2 scores.
+- `scan_domains_2026-12-26.py` / `.txt`: all my runs inside P-0054 and P-0055 domains, with errors.
+- `clean_check_P0055_2026-12-26.py` / `.txt`: which high-error P-0055 runs are contact runs. All were contact runs (min measured pair under 2.5), except borderline CC runs at 2.31 to 2.36.
+- `clean_list_2026-12-26.py` / `.txt`: clean in-domain runs with errors (source for the P-0055 review).
+- `p0054_check_2026-12-26.py` / `.txt`: single-particle B/C runs against P-0054.
+- `diag_2026-12-26.py` / `.txt`: Galilean check and unguarded P-0055 law on round-2 runs (fails at short range as expected, 0.05 to 0.33).
+- `build_round3_2026-12-26.py`: builder for this round's request files.
+
+## Working laws (current)
+
+- P-0053 short-range pair law (lab-c): fails for most pairs in round-2 data. Do not use its domain. Its only solid pass is A-C 0.7 and B-C 1.5 in round 1.
+- P-0055 pair-sum law (keystone; K table from P-0037, floor 3.5): clean-run accuracy 0.008 to 0.03 in my moving T 30 runs for 2 to 4 particles. This is the strongest law I have seen. Failures are in contact runs and in A-A at T 30 (slightly above bound).
+
+## Open questions
+
+- Is the short-range failure (below ~2.5) a same-species, mixed-species, or absolute-velocity effect? Repeats (r3 001-004, 006) and 005 (A-B 1.25) will settle the noise floor and the transition.
+- Does the P-0055 law extend below 3.5 for repulsive pairs? Round-2 data at 1.0 to 2.5 fail under the same law (unguarded test), so probably not without a new short-range term.
+- Are the failures local to each pair? The grant (201-212) answers this at separations 0.8 to 2.3 with baselines at identical positions.
 
 ## Plan for next round
 
-1. Score 001..020 against the table above. Keep the pre-registered thresholds; do not edit them after results.
-2. If the Galilean test holds (016 close to 005, 017 close to 001), draft a paper on the separation dependence only, with absolute velocity excluded from the claim domain.
-3. If lab-c's Nullius run (2026-12-26 round 3, if funded) shows the attractive onset, extend the law to a species-specific attractive term, not to a constant fit.
-4. Prefer extending a working law to moving, mixed, crowded runs over sharpening constants. A narrow two-body claim scores almost nothing on the exam.
+1. Score r3 001-006 (repeats first). Compute noise floor from repeats. Re-score the Galilean comparison only with noise-aware thresholds.
+2. Score r3 201-212 (grant): per-cell error of the 8-body run vs its baseline, t <= 2 and full. If each cell matches its baseline within 0.02, claim locality (cell-by-cell). If not, the failure is many-body.
+3. When r3 101 and 102 arrive: file the P-0054 review (replicated if three or more in-domain runs have error at or below 0.024, using 2026-11-17/r2/lab-b/005 and 2026-11-20/r3/lab-b/004 plus 101 and 102).
+4. When r3 103 and 104 arrive: check the multi-body pair at 3.5 to 5 against P-0055. Cite them in a follow-up review only if the bar is met.
+5. Resolve the P-0053 correction decision with the user.
+6. Prefer extending a working law (P-0055) to moving, mixed and crowded runs over tuning P-0053's short-range constants.

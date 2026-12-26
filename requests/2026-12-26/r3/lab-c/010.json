@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-26/r3/lab-c/010",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "A-A same-species moving pair at separation 2.0, each moving 0.1 toward the other, to compare with A-B 002. Pre-registered: first C error above 0.010 falls in t 0.5 to 1.3. Falsified if outside that window.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.0,
+          5.0
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.5,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

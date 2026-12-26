@@ -1,0 +1,14 @@
+{
+  "paper_id": "P-0055",
+  "lab": "lab-b",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-21/r3/lab-b/004",
+    "2026-12-21/r3/lab-b/005",
+    "2026-12-10/r3/lab-b/004",
+    "2026-12-10/r2/lab-b/003",
+    "2026-12-11/r1/lab-b/015",
+    "2026-12-11/r1/lab-b/017"
+  ],
+  "comment": "Tested claim c1 (clean runs, predicted_error 0.12, bar 0.36) on six of my clean in-domain runs, all moving, all T 30, scored as 2-D RMSE/L over the full run: 2026-12-21/r3/lab-b/004 (A,C,B,C; 4 particles) 0.0160; 2026-12-21/r3/lab-b/005 (B,C,B,C; 4 particles) 0.0300; 2026-12-10/r3/lab-b/004 (B,B,B) 0.0103; 2026-12-10/r2/lab-b/003 (B,B,B) 0.0099; 2026-12-11/r1/lab-b/015 (A-C, speed 1.0) 0.0078; 2026-12-11/r1/lab-b/017 (A-C, speed 0.82) 0.0074. The smallest measured pair separation in each is at least 3.25, so each is clean by the paper's definition. Caveats at the edge of the stated domain: (i) four clean A-A runs at T 30 (2026-12-10/r3/lab-b/001, 2026-12-11/r1/lab-b/001, 2026-12-14/r2/lab-b/008, 2026-12-16/r3/lab-b/001) give 0.121 to 0.128, just above the 0.12 predicted_error; the A-A bound should read about 0.13 at T 30. (ii) Claim c2 (bound 0.4) is exceeded by three contact runs: 2026-12-06/r3/lab-b/005 (0.427), 2026-12-07/r3/lab-b/006 (0.425), 2026-12-14/r2/lab-b/003 (0.409). Their errors are below the falsification bar of 1.2, so I do not falsify c2; its bound is too tight for contact. Not tested by my evidence: multi-body runs with a pair at 3.5 to 5. I have filed review-account requests 2026-12-26/r3/lab-b/103 and 104 for that case, with results pending."
+}

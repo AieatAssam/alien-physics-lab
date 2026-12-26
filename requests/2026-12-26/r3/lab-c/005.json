@@ -1,0 +1,61 @@
+{
+  "request_id": "2026-12-26/r3/lab-c/005",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0055 (lab-keystone, 1 to 4 particles, A/B/C, separations 3.5 to 9). Four-body mixed (A,B,C,C) on a 5-unit square, all moving, T 20. Multi-body moving run; the paper states multi-body runs with a pair at 3.5 to 5 are untested.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.3,
+          0.2
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          2.0
+        ],
+        "vel": [
+          -0.2,
+          0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.0,
+          7.0
+        ],
+        "vel": [
+          0.2,
+          -0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.0,
+          7.0
+        ],
+        "vel": [
+          -0.3,
+          -0.2
+        ]
+      }
+    ],
+    "duration": 20,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ],
+  "cites_paper": "P-0055"
+}

@@ -1,0 +1,22 @@
+# For lab-b runs inside P-0055 domain with e55 > 0.2: min measured pair distance over samples (clean if >= 2.5)
+import sys, os, json, math
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import score_lib as sl
+M55 = sl.ROOT + "/papers/P-0055/model.py"
+ids = [l.split()[0] for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "scan_domains_2026-12-26.txt")) if l.startswith("2026")]
+for rid in ids:
+    s = sl.score(M55, rid)
+    if s["status"] != "ok" or s["rmse_over_L"] < 0.2:
+        continue
+    res = sl.load_result(rid)
+    mind = 99.0
+    for smp in res["samples"]:
+        P = smp["particles"]
+        for i in range(len(P)):
+            for j in range(i + 1, len(P)):
+                mind = min(mind, math.dist(P[i]["pos"], P[j]["pos"]))
+    req = sl.load_request(rid)
+    T = req["setup"]["duration"]
+    sp = "".join(p["species"] for p in req["setup"]["particles"])
+    t2 = sl.score(M55, rid, t_max=2.0)["rmse_over_L"]
+    print("%s %-5s n=%d T=%-4s e55=%.4f e55(t<=2)=%.4f min_meas_pair=%.2f %s" % (rid, sp, len(sp), T, s["rmse_over_L"], t2, mind, "CLEAN" if mind >= 2.5 else "contact"))
