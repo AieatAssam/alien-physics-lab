@@ -294,11 +294,11 @@
     },
     "2026-12-26": {
       "grant_allowance": 120.0,
-      "grant_used": 0.0,
+      "grant_used": 28.32,
       "research_allowance": 40,
-      "research_used": 23.84,
+      "research_used": 30.8,
       "review_allowance": 15,
-      "review_used": 0.0
+      "review_used": 10.0
     }
   },
   "lab": "lab-b"
