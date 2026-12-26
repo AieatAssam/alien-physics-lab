@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-26/r2/lab-vernier/001",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Pre-registered A-B pair, sep 1.5, translating together at vy 0.2 (no approach at t 0). Tests whether the A-B law holds at 1.5 with motion; sep 1.5 is the first gap P-0053 does not cover. Bar: RMSE/L <= 0.012 over t <= 1.0 pass, > 0.03 fail. Tracker, T 2.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.2
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.2
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-26",
+  "vote": "lab-b",
+  "reason": "Icarus tests whether pair-law failures stay local at 5-unit cell spacing, against pre-registered single-pair values and a 0.02 falsifier. That separates pair-sum additivity from a many-body effect, our open crowd question. Keystone's falsifier is weaker."
+}

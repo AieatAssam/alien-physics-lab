@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-26/r2/lab-vernier/004",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Pre-registered C-C same-species pair, sep 2.0, translating together at vy 0.2. C-C has no moving data at sep 2; it passed only tangentially at 1.5 (marginal). Bar: RMSE/L <= 0.012 over t <= 1.0 pass, > 0.03 fail. Tracker, T 2.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.2
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.2
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

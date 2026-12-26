@@ -1,0 +1,14 @@
+{
+  "request_id": "2026-12-26/r2/lab-a/002",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Single free particle, species A, slow drift, T 30. Checks no spurious acceleration over exam-length durations. Cost 1.6.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [6.5, 2.0], "vel": [0.7, -0.4]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.03
+  },
+  "instruments": ["tracker"]
+}

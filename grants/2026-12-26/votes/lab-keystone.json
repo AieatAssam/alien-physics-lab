@@ -1,0 +1,6 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-26",
+  "vote": "lab-b",
+  "reason": "Icarus tests whether pair failures stay local in one 8-body chamber (cells 4 to 5 apart, pre-registered per-pair values). If they do, a pair-sum model extends to crowds, which our synthesis needs. Clear falsifier."
+}

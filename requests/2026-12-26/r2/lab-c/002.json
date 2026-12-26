@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-26/r2/lab-c/002",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Rest-vs-motion control: same geometry as 2026-12-25/r3/002 (A-B, sep 2.0, at rest, C <= 0.0054 to t 1.0) but moving toward each other at speed 0.1. Model first sub-0.5 approach at t about 0.75 (sep 0.23 at t 0.8). Pre-registered: C <= 0.010 at t <= 0.6 and C > 0.010 at t <= 1.0. Falsified if C <= 0.010 at t <= 1.0: then speed does not break the attractive close approach at this closing rate.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.0, 5.0], "vel": [0.1, 0.0]},
+      {"species": "B", "pos": [6.0, 5.0], "vel": [-0.1, 0.0]}
+    ],
+    "duration": 1.5,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker", "census"]
+}

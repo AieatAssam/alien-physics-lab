@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-26/r2/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Replicate of 2026-12-25/r3/007 (A-B head-on at speed 0.1 each, sep 1.5). Pre-registered: bounded law error C > 0.010 at t <= 0.8 (007 gave 0.0130; first model sub-0.7 approach at t about 0.5-0.6). Falsified if C <= 0.010 at t <= 0.8: then 007 was a chance outcome and the moving A-B failure is not established.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.25, 5.0], "vel": [0.1, 0.0]},
+      {"species": "B", "pos": [5.75, 5.0], "vel": [-0.1, 0.0]}
+    ],
+    "duration": 1.5,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker", "census"]
+}

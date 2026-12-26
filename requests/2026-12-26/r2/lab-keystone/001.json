@@ -1,0 +1,60 @@
+{
+  "request_id": "2026-12-26/r2/lab-keystone/001",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "P-0054 extension test (pre-registered): mixed square of side 3.6 at rest (A B C A), T 30. Tests N=4 with pairs at 3.6 and 5.1 (diagonal), contact expected for attractive sides; checks the 0.4 bound for N=4 at the new floor.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.2,
+          3.2
+        ],
+        "vel": [
+          0,
+          0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.8,
+          3.2
+        ],
+        "vel": [
+          0,
+          0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.8,
+          6.8
+        ],
+        "vel": [
+          0,
+          0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.2,
+          6.8
+        ],
+        "vel": [
+          0,
+          0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

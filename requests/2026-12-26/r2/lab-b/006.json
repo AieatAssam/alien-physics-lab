@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-26/r2/lab-b/006",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Two-body map A-B at separation 3.0, motion rest, T 4.0. Tests where the P-0053 pair law breaks (A-B, A-A, C-C, B-B) and whether failures depend on relative vs absolute velocity; compare to 2026-12-25 r3 001-008 values.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-26/r2/lab-vernier/002",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Pre-registered A-B pair at rest, sep 2.0, centred at (5,5). Maps where the A-B law starts to fail between sep 2.0 and 2.5 with no motion. Bar: RMSE/L <= 0.012 over t <= 1.0 pass, > 0.03 fail. Tracker, T 2.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.005
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

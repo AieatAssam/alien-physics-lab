@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-26/r2/lab-keystone/002",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "P-0054 extension test (pre-registered): mixed equilateral triangle, side 3.6, spinning CCW at speed 0.3 about (5,5), T 30. Tests N=3 moving at the new floor.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          7.0785
+        ],
+        "vel": [
+          -0.2993,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.2,
+          3.9608
+        ],
+        "vel": [
+          0.1496,
+          -0.2592
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.8,
+          3.9608
+        ],
+        "vel": [
+          0.1496,
+          0.2592
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

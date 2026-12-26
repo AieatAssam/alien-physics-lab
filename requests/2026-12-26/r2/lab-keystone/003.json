@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-26/r2/lab-keystone/003",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "P-0054 duration test (pre-registered): repulsive B-C pair at rest, separation 4.0, T 60. Tests the claimed duration beyond 30 for the 3.5 to 5 floor (claim says up to 100).",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0,
+          0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.0,
+          5.0
+        ],
+        "vel": [
+          0,
+          0
+        ]
+      }
+    ],
+    "duration": 60.0,
+    "sample_dt": 0.1
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

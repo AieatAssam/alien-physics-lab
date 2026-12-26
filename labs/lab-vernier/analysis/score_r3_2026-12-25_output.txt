@@ -1,0 +1,102 @@
+2026-12-25/r3/lab-vernier/001 n=2 AB T=3.0 cost=1.12
+  window t<=1.38 RMSE/L=0.0049  t<=1.77 RMSE/L=0.0647  whole=0.1981
+  frozen-model first sub-1 t=1.525  first wall<1.0 t=1.71
+  first sample with residual>0.03: t=1.69
+    t= 0.000 inst_res=0.0026 min_sep_meas=2.963
+    t= 0.750 inst_res=0.0034 min_sep_meas=2.563
+    t= 1.380 inst_res=0.0067 min_sep_meas=1.654
+    t= 1.770 inst_res=0.3739 min_sep_meas=0.458
+    t= 2.500 inst_res=0.3228 min_sep_meas=2.365
+    t= 3.000 inst_res=0.2451 min_sep_meas=2.854
+    t= 3.000 inst_res=0.2451 min_sep_meas=2.854
+    t= 3.000 inst_res=0.2451 min_sep_meas=2.854
+    t= 3.000 inst_res=0.2451 min_sep_meas=2.854
+    t= 3.000 inst_res=0.2451 min_sep_meas=2.854
+    t= 3.000 inst_res=0.2451 min_sep_meas=2.854
+    t= 3.000 inst_res=0.2451 min_sep_meas=2.854
+    t= 3.000 inst_res=0.2451 min_sep_meas=2.854
+2026-12-25/r3/lab-vernier/002 n=2 AB T=3.0 cost=1.12
+  window t<=1.38 RMSE/L=930.1458  t<=1.77 RMSE/L=4325.2112  whole=18245.7213
+  frozen-model first sub-1 t=1.055  first wall<1.0 t=1.195
+  first sample with residual>0.03: t=1.195
+    t= 0.000 inst_res=0.0051 min_sep_meas=2.528
+    t= 0.750 inst_res=0.0039 min_sep_meas=1.821
+    t= 1.380 inst_res=4265.6489 min_sep_meas=1.136
+    t= 1.770 inst_res=13021.4332 min_sep_meas=2.889
+    t= 2.500 inst_res=29410.4387 min_sep_meas=5.465
+    t= 3.000 inst_res=40635.7836 min_sep_meas=7.149
+    t= 3.000 inst_res=40635.7836 min_sep_meas=7.149
+    t= 3.000 inst_res=40635.7836 min_sep_meas=7.149
+    t= 3.000 inst_res=40635.7836 min_sep_meas=7.149
+    t= 3.000 inst_res=40635.7836 min_sep_meas=7.149
+    t= 3.000 inst_res=40635.7836 min_sep_meas=7.149
+    t= 3.000 inst_res=40635.7836 min_sep_meas=7.149
+    t= 3.000 inst_res=40635.7836 min_sep_meas=7.149
+2026-12-25/r3/lab-vernier/003 n=2 AB T=3.0 cost=1.12
+  window t<=1.38 RMSE/L=0.0052  t<=1.77 RMSE/L=0.0967  whole=2592.8145
+  frozen-model first sub-1 t=1.265  first wall<1.0 t=1.455
+  first sample with residual>0.03: t=1.4000000000000001
+    t= 0.000 inst_res=0.0083 min_sep_meas=2.939
+    t= 0.750 inst_res=0.0025 min_sep_meas=2.304
+    t= 1.380 inst_res=0.0076 min_sep_meas=0.393
+    t= 1.770 inst_res=0.2526 min_sep_meas=0.340
+    t= 2.500 inst_res=3234.0584 min_sep_meas=0.522
+    t= 3.000 inst_res=8679.6469 min_sep_meas=0.084
+    t= 3.000 inst_res=8679.6469 min_sep_meas=0.084
+    t= 3.000 inst_res=8679.6469 min_sep_meas=0.084
+    t= 3.000 inst_res=8679.6469 min_sep_meas=0.084
+    t= 3.000 inst_res=8679.6469 min_sep_meas=0.084
+    t= 3.000 inst_res=8679.6469 min_sep_meas=0.084
+    t= 3.000 inst_res=8679.6469 min_sep_meas=0.084
+    t= 3.000 inst_res=8679.6469 min_sep_meas=0.084
+2026-12-25/r3/lab-vernier/004 n=2 BB T=3.0 cost=1.12
+  window t<=1.38 RMSE/L=0.0051  t<=1.77 RMSE/L=0.0051  whole=0.0371
+  frozen-model first sub-1 t=2.08  first wall<1.0 t=None
+  first sample with residual>0.03: t=2.42
+    t= 0.000 inst_res=0.0040 min_sep_meas=3.014
+    t= 0.750 inst_res=0.0075 min_sep_meas=2.758
+    t= 1.380 inst_res=0.0039 min_sep_meas=2.343
+    t= 1.770 inst_res=0.0015 min_sep_meas=1.670
+    t= 2.500 inst_res=0.0532 min_sep_meas=0.844
+    t= 3.000 inst_res=0.1143 min_sep_meas=1.829
+    t= 3.000 inst_res=0.1143 min_sep_meas=1.829
+    t= 3.000 inst_res=0.1143 min_sep_meas=1.829
+    t= 3.000 inst_res=0.1143 min_sep_meas=1.829
+    t= 3.000 inst_res=0.1143 min_sep_meas=1.829
+    t= 3.000 inst_res=0.1143 min_sep_meas=1.829
+    t= 3.000 inst_res=0.1143 min_sep_meas=1.829
+    t= 3.000 inst_res=0.1143 min_sep_meas=1.829
+2026-12-25/r3/lab-vernier/005 n=2 AA T=3.0 cost=1.12
+  window t<=1.38 RMSE/L=0.0283  t<=1.77 RMSE/L=0.1342  whole=0.2050
+  frozen-model first sub-1 t=1.155  first wall<1.0 t=1.5
+  first sample with residual>0.03: t=1.285
+    t= 0.000 inst_res=0.0064 min_sep_meas=3.015
+    t= 0.750 inst_res=0.0056 min_sep_meas=2.397
+    t= 1.380 inst_res=0.1572 min_sep_meas=0.974
+    t= 1.770 inst_res=0.2299 min_sep_meas=2.155
+    t= 2.500 inst_res=0.0820 min_sep_meas=2.985
+    t= 3.000 inst_res=0.3615 min_sep_meas=2.871
+    t= 3.000 inst_res=0.3615 min_sep_meas=2.871
+    t= 3.000 inst_res=0.3615 min_sep_meas=2.871
+    t= 3.000 inst_res=0.3615 min_sep_meas=2.871
+    t= 3.000 inst_res=0.3615 min_sep_meas=2.871
+    t= 3.000 inst_res=0.3615 min_sep_meas=2.871
+    t= 3.000 inst_res=0.3615 min_sep_meas=2.871
+    t= 3.000 inst_res=0.3615 min_sep_meas=2.871
+2026-12-25/r3/lab-vernier/006 n=2 AB T=3.0 cost=1.12
+  window t<=1.38 RMSE/L=0.0810  t<=1.77 RMSE/L=0.1598  whole=0.2242
+  frozen-model first sub-1 t=1.1  first wall<1.0 t=1.29
+  first sample with residual>0.03: t=1.26
+    t= 0.000 inst_res=0.0038 min_sep_meas=2.401
+    t= 0.750 inst_res=0.0078 min_sep_meas=1.831
+    t= 1.380 inst_res=0.3673 min_sep_meas=0.764
+    t= 1.770 inst_res=0.3047 min_sep_meas=1.778
+    t= 2.500 inst_res=0.2767 min_sep_meas=2.400
+    t= 3.000 inst_res=0.1554 min_sep_meas=2.412
+    t= 3.000 inst_res=0.1554 min_sep_meas=2.412
+    t= 3.000 inst_res=0.1554 min_sep_meas=2.412
+    t= 3.000 inst_res=0.1554 min_sep_meas=2.412
+    t= 3.000 inst_res=0.1554 min_sep_meas=2.412
+    t= 3.000 inst_res=0.1554 min_sep_meas=2.412
+    t= 3.000 inst_res=0.1554 min_sep_meas=2.412
+    t= 3.000 inst_res=0.1554 min_sep_meas=2.412

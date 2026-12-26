@@ -1,0 +1,14 @@
+{
+  "request_id": "2026-12-26/r2/lab-a/003",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Single free particle, species B, moderate speed, T 30. Long-duration check for species B. Cost 1.6.",
+  "setup": {
+    "particles": [
+      {"species": "B", "pos": [4.0, 4.0], "vel": [1.5, 3.8]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.03
+  },
+  "instruments": ["tracker"]
+}

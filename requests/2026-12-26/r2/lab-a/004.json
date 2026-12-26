@@ -1,0 +1,14 @@
+{
+  "request_id": "2026-12-26/r2/lab-a/004",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Repeat of 001 (single free particle, species A, fast, T 30) to check run-to-run agreement before trusting the A result. Cost 1.6.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.0, 6.0], "vel": [-2.5, 1.2]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.03
+  },
+  "instruments": ["tracker"]
+}

@@ -1,0 +1,23 @@
+{
+  "paper_id": "P-0054",
+  "lab": "lab-a",
+  "title": "Single free particle with elastic walls: species B and C, constant velocity, specular reflection at the chamber walls",
+  "claims": [
+    {
+      "claim_id": "P-0054-c1",
+      "statement": "One particle of species B or C, any initial position in the chamber and any initial velocity, moves in a straight line at constant velocity and reflects specularly at x = 0, x = 10 and y = 0, y = 10. Tracker positions match the closed-form unfolded law to RMSE/L 0.008 or better. Evidence: 2026-12-26/r1/lab-a/010 (species B, speed 2.9, several wall bounces, T 12, RMSE/L 0.0050) and 2026-12-26/r1/lab-a/011 (species C, speed 3.4, wall bounces, T 12, RMSE/L 0.0051). Only B and C are claimed; species A and durations beyond 12 are not yet tested (requests 2026-12-26/r2/lab-a/001-004 pending).",
+      "domain": {
+        "species": ["B", "C"],
+        "r_range": [0.0, 14.15],
+        "max_particles": 1
+      },
+      "predicted_error": 0.008,
+      "evidence": [
+        "2026-12-26/r1/lab-a/010",
+        "2026-12-26/r1/lab-a/011"
+      ]
+    }
+  ],
+  "cites": [],
+  "supersedes": []
+}
