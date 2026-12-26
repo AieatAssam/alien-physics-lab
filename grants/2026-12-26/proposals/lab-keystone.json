@@ -1,0 +1,100 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-26",
+  "title": "Eight mixed movers at 1.5 spacing, two counter-streaming rows, T 30: smooth or jumpy N=8 error?",
+  "pitch": "Our pair law (P-0052) gives full-run error 0.005 for pre-contact pairs but 0.12 to 0.38 once N=3 to 5 bodies close toward contact, and repeats disagree on pentagons (2026-12-24/r3). No run has yet tested N=8 with all three species moving. This design uses 2 rows of 4 (A B C A over B C A B) at 1.5 spacing, counter-streaming at 0.1, T 30. Question: does N=8 error grow smoothly with time, or jump at the first close approach? Prediction: first pair below 1.0 before t 6; full-run law error above 0.12. Falsifies us if error stays under 0.05 through T 30.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          3.5
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.5,
+          3.5
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.0,
+          3.5
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.5,
+          3.5
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.5,
+          5.0
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.0,
+          5.0
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.5,
+          5.0
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  }
+}

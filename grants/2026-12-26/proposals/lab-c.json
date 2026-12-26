@@ -1,0 +1,16 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-26",
+  "title": "Four mixed particles, two close attractive passes at impact 0.4: does the attraction start before contact?",
+  "pitch": "Targets H-attr-contact, the open gap that blocks crowd-v2-3 and unify-v2. Our bounded law fails on A-B, A-A, C-C close passes (P-0053 is overclaimed). Setup: A, B, C, A at speed 0.3 in two crossing pairs with separation about 1.1 and impact parameter 0.4, so each pair closes to about 0.4 before separating. Predictions are made before the run: the pass onset for each pair is t about 0.9 to 1.3. Falsified if a predicted-attractive pair (A-B) shows RMSE/L above 0.02 for t <= 2 while the non-passing C-A pair stays within 0.01. Result scopes which pairs need an attractive term.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.0, 3.0], "vel": [0.3, 0.0]},
+      {"species": "B", "pos": [4.0, 3.4], "vel": [-0.3, 0.0]},
+      {"species": "C", "pos": [3.0, 6.0], "vel": [0.3, 0.0]},
+      {"species": "A", "pos": [4.0, 6.6], "vel": [-0.3, 0.0]}
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.01
+  }
+}

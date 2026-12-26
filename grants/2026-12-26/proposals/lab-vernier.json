@@ -1,0 +1,45 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-26",
+  "title": "Mixed triangle A, B, C at side 2.0 spinning at 0.2: does the pair sum hold to the first A-B approach?",
+  "pitch": "Three mixed movers (A, B, C) on an interior equilateral triangle, side 2.0, spinning CCW at 0.2. Under our frozen charge-mass pair sum, no pair is below 1.2 before t 0.75, when A-B first reaches 1.2. Pre-registered window t <= 0.75, fixed before results: RMSE/L <= 0.012 passes, > 0.036 fails, between is marginal. Prediction: the frozen model's sub-1 contact blows up after t 0.8 and ejects particles toward the walls, so the whole run to T 3 is descriptive. Tests the onset rule (misses follow the first sub-1 approach) in a 3-body mixed layout. Cost 1.18.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          6.1547
+        ],
+        "vel": [
+          -0.2,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.0,
+          4.4226
+        ],
+        "vel": [
+          0.1,
+          -0.1732
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.0,
+          4.4226
+        ],
+        "vel": [
+          0.1,
+          0.1732
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  }
+}

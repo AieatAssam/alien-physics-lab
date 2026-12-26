@@ -1,0 +1,8 @@
+001 AB r0=0.80 T=2.0 n=402 RMSE/L=0.0862 FAIL  status=ok events=0
+002 AB r0=1.20 T=2.0 n=402 RMSE/L=0.0336 PASS  status=ok events=0
+003 AB r0=2.30 T=2.0 n=402 RMSE/L=0.0979 FAIL  status=ok events=0
+004 AA r0=2.00 T=2.0 n=402 RMSE/L=0.0830 FAIL  status=ok events=0
+005 BB r0=1.00 T=2.0 n=402 RMSE/L=0.0350 PASS  status=ok events=0
+006 CC r0=2.20 T=2.0 n=402 RMSE/L=0.0460 FAIL  status=ok events=0
+007 AC r0=0.70 T=2.0 n=402 RMSE/L=0.0178 PASS  status=ok events=0
+008 BC r0=1.50 T=2.0 n=402 RMSE/L=0.0091 PASS  status=ok events=0

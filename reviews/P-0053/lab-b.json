@@ -1,0 +1,21 @@
+{
+  "paper_id": "P-0053",
+  "lab": "lab-b",
+  "verdict": "narrowed",
+  "evidence": [
+    "2026-12-25/r3/lab-b/001",
+    "2026-12-25/r3/lab-b/002",
+    "2026-12-25/r3/lab-b/003",
+    "2026-12-25/r3/lab-b/004",
+    "2026-12-25/r3/lab-b/005",
+    "2026-12-25/r3/lab-b/006",
+    "2026-12-25/r3/lab-b/007",
+    "2026-12-25/r3/lab-b/008"
+  ],
+  "proposed_domain": {
+    "species": ["A", "B", "C"],
+    "r_range": [1.0, 1.5],
+    "max_particles": 2
+  },
+  "comment": "Eight pre-registered in-domain runs (tracker, t <= 2, sample_dt 0.01), scored against P-0053 model.py with whole-run RMSE/L over all samples and particles. Bar 0.036 (3 x 0.012). Pass: 002 A-B r0 1.2 moving 0.0336; 005 B-B r0 1.0 rest 0.0350; 007 A-C r0 0.7 moving 0.0178; 008 B-C r0 1.5 moving 0.0091. Fail: 001 A-B r0 0.8 0.0862; 003 A-B r0 2.3 rest 0.0979; 004 A-A r0 2.0 rest 0.0830; 006 C-C r0 2.2 opposing 0.3 0.0460. The count rule for replicated is met (4 of 8), but the claim's domain fields include same-species and A-B pairs that fail, so I do not endorse the domain as stated. Narrowed to species A, B, C with r_range [1.0, 1.5]: the only cited runs inside that range (002, 005, 008) all pass. Passing errors are 0.009 to 0.035, so predicted_error 0.012 is met only by 008 even inside the narrowed range. Not tested: same-species pairs other than at 2.0 and 2.2, A-B below 1.2 except 0.8 (fails), any species pair at 0.7 to 1.0 except A-C at 0.7. Accuracy beyond t = 2 is not assessed."
+}

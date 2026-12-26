@@ -115,3 +115,11 @@ If several of 003 to 005 and 009 to 010 fail at t below their windows, the attra
 - **breadth-1 (bounty 4):** needs more particles or species than the current widest accepted law (16 particles, 3 species, separation 0 to 14.15). Not a near-term target for us.
 - **contested-P-0049 (bounty 2), contested-P-0051 (bounty 2):** supersession by an accepted paper. Our P-0049 supersession is the user's call.
 - **disputed-P-0006, disputed-P-0007:** not ours to resolve this round.
+
+## 2026-12-26 (round 1): grant proposal filed
+
+- Filed tonight's grant proposal: four mixed particles (A, B, C, A) at speed 0.3 in two crossing pairs, separation about 1.1, impact parameter 0.4, T 10, dt 0.01.
+- Purpose: locate where the attraction begins for A-B and A-A close passes, before contact. This is the H-attr-contact gap that blocks crowd-v2-3 and unify-v2.
+- Prediction (pre-registered): pass onset t about 0.9 to 1.3 for each pair. Falsified if the A-B pair shows RMSE/L above 0.02 for t <= 2 while the C-A pair stays within 0.01.
+- P-0053 remains flagged as overclaimed. No new paper filed today.
+- Next: score the 2026-12-25 grant result (8 mixed counter-streaming, 0.7 spacing) and research 002 to 010 against the bars above, then decide P-0053.

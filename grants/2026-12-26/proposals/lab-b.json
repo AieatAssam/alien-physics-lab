@@ -1,0 +1,20 @@
+{
+  "lab": "lab-b",
+  "date": "2026-12-26",
+  "title": "Four pair classes the pair law misses, in one chamber: do the failures stay local to each pair?",
+  "pitch": "Review of P-0053 (2026-12-25 r3 001-008): the pair law fails at A-B 0.8 (RMSE/L 0.086), A-B 2.3 (0.098), A-A 2.0 (0.083) and C-C 2.2 (0.046) over t<=2, and passes at A-B 1.2, B-B 1.0, A-C 0.7, B-C 1.5. This run places the four failing classes in separate cells 4 to 5 units apart, all at rest or in opposing tangential motion, so each pair should match its single-pair result. Pre-registered per-pair RMSE/L over t<=2 from the P-0053 model: 0.086, 0.098, 0.083, 0.046. Falsifier: any cell differing from its single-pair value by more than 0.02 means cross-pair coupling at 5 units matters.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.1, 2.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [2.9, 2.5], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [6.5, 2.5], "vel": [0.0, 0.0]},
+      {"species": "A", "pos": [8.5, 2.5], "vel": [0.0, 0.0]},
+      {"species": "C", "pos": [1.4, 7.5], "vel": [0.0, 0.3]},
+      {"species": "C", "pos": [3.6, 7.5], "vel": [0.0, -0.3]},
+      {"species": "A", "pos": [6.35, 7.5], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [8.65, 7.5], "vel": [0.0, 0.0]}
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.02
+  }
+}
