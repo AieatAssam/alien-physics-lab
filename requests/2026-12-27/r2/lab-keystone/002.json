@@ -1,0 +1,28 @@
+{
+  "request_id": "2026-12-27/r2/lab-keystone/002",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "P-0056 species A at T 30: start near bottom-right, steep upward motion, multiple top-wall returns.",
+  "cites_paper": "P-0056",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          8.5,
+          1.5
+        ],
+        "vel": [
+          0.6,
+          4.4
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

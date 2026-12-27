@@ -1,0 +1,23 @@
+== 001 sep=2.50 species=['A', 'B'] T=3.0 first C>0.010 at t=1.43  window [1.2,2.2] : in window -> supported
+   t<=0.5: C 0.0052
+   t<=1.0: C 0.0053
+   t<=1.5: C 0.0137
+   t<=2.0: C 0.0350
+   t<=2.5: C 0.0336
+   t<=3.0: C 0.0516
+== 002 sep=3.00 species=['A', 'B'] T=3.0 first C>0.010 at t=1.77  window [1.6,3.0] : in window -> supported
+   t<=0.5: C 0.0052
+   t<=1.0: C 0.0051
+   t<=1.5: C 0.0052
+   t<=2.0: C 0.0245
+   t<=2.5: C 0.0322
+   t<=3.0: C 0.0577
+== 003 sep=2.00 species=['B', 'B'] T=3.0 first C>0.010 at t=1.5  window [0.5,2.0] : in window -> supported
+   t<=0.5: C 0.0053
+   t<=1.0: C 0.0059
+   t<=1.5: C 0.0102
+   t<=2.0: C 0.0296
+   t<=2.5: C 0.0584
+   t<=3.0: C 0.0958
+== 004 first sample pos (tracker, t=0.0): [0.4956, 9.4786]
+   P-0056 full RMSE/L=0.0050 (n=1501) bar 0.024 -> replicated

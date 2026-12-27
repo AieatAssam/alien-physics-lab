@@ -1,0 +1,27 @@
+{
+  "request_id": "2026-12-27/r2/lab-vernier/005",
+  "lab": "lab-vernier",
+  "account": "review",
+  "cites_paper": "P-0056",
+  "purpose": "Review of P-0056 (lab-a, single free particle, A/B/C, specular walls). Grazing the x=0 wall: vx 0.05, vy 6.0, many y-wall bounces, T 30. Grazing impacts not tested in P-0056. Bar <= 0.024.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.05,
+          3.0
+        ],
+        "vel": [
+          0.05,
+          6.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

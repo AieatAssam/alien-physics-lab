@@ -1,0 +1,28 @@
+{
+  "request_id": "2026-12-27/r2/lab-keystone/003",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "P-0056 species C at T 30 (claim lists C only to 12): start mid-right, speed 4.7, bounces on both axes.",
+  "cites_paper": "P-0056",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          6.5,
+          3.0
+        ],
+        "vel": [
+          2.7,
+          -3.9
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

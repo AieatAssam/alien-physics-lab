@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-27/r2/lab-c/003",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Asymmetric closing A-B at sep 2.0: A at rest, B moving 0.2 toward A. Same relative speed as 2026-12-26/r2/002 (0.1 each, relative 0.2) but the centre of mass is at rest. Pre-registered: if the law depends only on relative motion, first C > 0.010 falls in t 0.8 to 1.5 (same as the symmetric 0.1 closing run). Falsified if outside that window.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          5.0
+        ],
+        "vel": [
+          -0.2,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

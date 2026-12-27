@@ -1,0 +1,27 @@
+{
+  "request_id": "2026-12-27/r2/lab-vernier/003",
+  "lab": "lab-vernier",
+  "account": "review",
+  "cites_paper": "P-0056",
+  "purpose": "Review of P-0056 (lab-a, single free particle, A/B/C, specular walls). C moving, T 30: beyond the C duration of 12 the paper claims. Speed 5.7. Bar <= 0.024.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          5.1,
+          5.4
+        ],
+        "vel": [
+          3.3,
+          -4.7
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

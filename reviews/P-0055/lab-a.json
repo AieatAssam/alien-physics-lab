@@ -1,0 +1,19 @@
+{
+  "paper_id": "P-0055",
+  "lab": "lab-a",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-26/r3/lab-a/008",
+    "2026-12-26/r3/lab-a/009",
+    "2026-12-26/r3/lab-a/010",
+    "2026-12-26/r3/lab-a/011",
+    "2026-12-26/r3/lab-a/012",
+    "2026-12-26/r3/lab-a/013"
+  ],
+  "comment": "Scored with papers/P-0055/model.py: RMSE over all coords / L, tracker. All six runs are in domain (A/B/C, N<=4, every initial pair in [3.6, 6.0], inside [3.5, 9]). c2 (all runs, bar 1.2): all six pass (0.015 to 0.393). c1 (clean runs only, bar 0.36): clean means no measured pair within 2.5. 011 (A-B, N=2, T30, min 3.29) 0.053 and 012 (A-A, N=2, T20, min 3.35) 0.015 are clean and pass. 013 (C-C, N=2, T30) 0.199 passes its bar but is NOT clean (min measured 2.40). 008 (N=4 spinning square, T20) 0.369 and 009 (repeat) 0.369, and 010 (N=3 triangle, T30) 0.393, exceed the c1 bar but are contact runs (min measured pair 0.03, 0.03, 0.14; contacts at t 2.76, 3.72, 15.63). So: c2 replicated on all six; c1 replicated on two clean 2-body runs. We found no clean 3 to 4 particle setup: 300 random screens with the P-0055 model found none. Attractive pairs at 3.5 reach contact in about 3 time units. We do not claim c1 for 3 to 4 particles.",
+  "proposed_domain": {
+    "species": ["A", "B", "C"],
+    "r_range": [3.5, 9.0],
+    "max_particles": 4
+  }
+}

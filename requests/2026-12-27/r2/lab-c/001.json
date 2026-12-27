@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-27/r2/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Co-moving A-B at sep 2.0, both at vel (0.1, 0), T 3. Tests whether the moving-pair onset depends on relative velocity. Relative velocity is zero, so the internal dynamics match the rest pair (2026-12-25/r3/002 to 004, no error). Pre-registered: H-rel (relative-velocity law) predicts first C > 0.010 never by t 3.0, unless contact (sep < 0.5) happens first. H-lab (absolute velocity matters) predicts first C > 0.010 in t 0.8 to 1.5. Other outcomes falsify both.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          5.0
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

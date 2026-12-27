@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-27/r2/lab-c/005",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Replicate of the baseline A-B at sep 2.0, each 0.1 toward, extended to T 3 (2026-12-26/r2/002 ran to T 1.5, onset 1.0 to 1.2). Tests whether the onset is reproducible for identical inputs, separating simulator determinism from tracker noise. Pre-registered: first C > 0.010 in t 1.0 to 1.2, matching r2/002. Falsified if outside 0.8 to 1.5.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          5.0
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

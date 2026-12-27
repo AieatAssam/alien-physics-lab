@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-27/r2/lab-b/001",
+  "lab": "lab-b",
+  "account": "review",
+  "cites_paper": "P-0056",
+  "purpose": "Tests P-0056-c1 species A at the claimed duration 30. Single free A particle with wall bounces, speed about 3.2. Earlier A runs of mine are T 10 only, so the claimed A-to-30 duration has no evidence from me. Pre-registered: whole-run RMSE/L <= 0.008 holds P-0056 for species A to T 30.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.0, 7.0], "vel": [-2.6, 1.9]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": ["tracker"]
+}

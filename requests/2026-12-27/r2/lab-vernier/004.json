@@ -1,0 +1,27 @@
+{
+  "request_id": "2026-12-27/r2/lab-vernier/004",
+  "lab": "lab-vernier",
+  "account": "review",
+  "cites_paper": "P-0056",
+  "purpose": "Review of P-0056 (lab-a, single free particle, A/B/C, specular walls). Exact corner hit at (0,0) at t=1 (x and y walls simultaneously). Corner impact not tested in P-0056. Bar <= 0.024.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          1.0
+        ],
+        "vel": [
+          -2.0,
+          -1.0
+        ]
+      }
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

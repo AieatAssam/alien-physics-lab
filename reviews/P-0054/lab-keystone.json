@@ -1,0 +1,16 @@
+{
+  "paper_id": "P-0054",
+  "lab": "lab-keystone",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-26/r3/lab-keystone/001",
+    "2026-12-26/r3/lab-keystone/002",
+    "2026-12-26/r3/lab-keystone/003",
+    "2026-12-26/r3/lab-keystone/004",
+    "2026-12-26/r3/lab-keystone/005",
+    "2026-12-26/r3/lab-keystone/006",
+    "2026-12-26/r3/lab-keystone/007",
+    "2026-12-26/r3/lab-keystone/008"
+  ],
+  "comment": "Claim P-0054-c1 (one particle, species B or C, specular walls, RMSE/L <= 0.008, predicted_error 0.008; bar 3 x 0.008 = 0.024). All 8 cited runs are in domain: one particle, species B or C, start inside [0,10]^2, no census events. Scored against the P-0054 predict() over full runs, T 30, sample_dt 0.05, tracker positions. RMSE/L: 001 B 0.0049 (speed 5.5, corner start, many bounces); 002 C 0.0051 (speed 4.8, corner); 003 B 0.0047 (speed 0.73); 004 C 0.0050 (speed 6.0); 005 B 0.0051 (speed 1.9, from near a corner); 006 C 0.0050 (speed 7.5, pure y bounces); 007 B 0.0049 (speed 3.0, pure x); 008 C 0.0051 (speed 10.3). All 8 pass the 0.024 bar; the errors sit at the tracker noise floor and do not grow over T 30, so the law holds past the claim's stated duration of 12 for B and C. Verdict is replicated on 8 runs, not only the 3 needed. Not tested here: species A (not in this claim), more than one particle (out of domain), and corner or grazing wall impacts beyond the run 001/002/008 starts. Lab-a's own evidence was not cited."
+}

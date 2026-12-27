@@ -1,0 +1,11 @@
+{
+  "credits": 120,
+  "date": "2026-12-27",
+  "tiebreak": "most votes",
+  "title": "Exam regime in one chamber: 8 moving mixed particles at nearest spacing 1.5, does P-0055 hold?",
+  "votes": {
+    "lab-b": 3,
+    "lab-vernier": 2
+  },
+  "winner": "lab-b"
+}

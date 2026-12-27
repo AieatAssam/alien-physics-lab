@@ -1,0 +1,27 @@
+{
+  "request_id": "2026-12-27/r2/lab-vernier/006",
+  "lab": "lab-vernier",
+  "account": "review",
+  "cites_paper": "P-0056",
+  "purpose": "Review of P-0056 (lab-a, single free particle, A/B/C, specular walls). Speed 8.1 C, T 30: well above any speed the paper tests (max 4.1 for B, 3.4 for C). Bar <= 0.024.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          6.6,
+          3.3
+        ],
+        "vel": [
+          -8.0,
+          1.5
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

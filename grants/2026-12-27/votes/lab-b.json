@@ -1,0 +1,6 @@
+{
+  "lab": "lab-b",
+  "date": "2026-12-27",
+  "vote": "lab-vernier",
+  "reason": "Vernier tests the exam shape directly: 4 mixed movers at speed 1.0 through a sub-1.5 approach, with a pre-registered RMSE bar and a layout set by free-motion geometry, not a model screen. Moving crowds at speed above 0.7 are untested."
+}

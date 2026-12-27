@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-27/r2/lab-c/004",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Rest control at far separation: A-B at sep 3.0, both at rest, T 3. Checks that the rest law holds at 3.0, so the onset-versus-separation points (2026-12-27/r1/001, 002) are not a far-field law error. Pre-registered: C <= 0.010 at all t <= 3.0. Falsified if C > 0.010 at any time, which would mean the far-field attraction is wrong at rest.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

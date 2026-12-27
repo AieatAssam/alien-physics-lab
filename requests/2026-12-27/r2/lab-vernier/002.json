@@ -1,0 +1,27 @@
+{
+  "request_id": "2026-12-27/r2/lab-vernier/002",
+  "lab": "lab-vernier",
+  "account": "review",
+  "cites_paper": "P-0056",
+  "purpose": "Review of P-0056 (lab-a, single free particle, A/B/C, specular walls). Speed 5.7 A starting near bottom wall, T 30. Tests A moving at high speed for long duration (paper's A moving max is 2.8). Bar <= 0.024.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          8.2,
+          0.6
+        ],
+        "vel": [
+          -2.2,
+          5.3
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.015
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "paper_id": "P-0056",
+  "lab": "lab-b",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-11-17/r1/lab-b/001",
+    "2026-12-14/r3/lab-b/001",
+    "2026-12-26/r3/lab-b/101",
+    "2026-12-26/r3/lab-b/102"
+  ],
+  "comment": "Replicated for claim P-0056-c1 as written: one particle, species A, B or C, any initial velocity, specular walls. Evidence is four of our own in-domain runs, none of them P-0056's own evidence. Whole-run RMSE/L against the P-0056 predict(), bar 3 x 0.008 = 0.024: 2026-11-17/r1/lab-b/001 (species A, speed 1.1, T 10) 0.0075; 2026-12-14/r3/lab-b/001 (species A, speed 0.8, T 10) 0.0072; 2026-12-26/r3/lab-b/101 (species B, speed 3.9, T 30) 0.0070; 2026-12-26/r3/lab-b/102 (species C, speed 3.6, T 30) 0.0071. Caveat at the edge of the claim: my species-A runs are T 10 only, so the claimed A duration to 30 is not tested by my evidence. The verdict rests on the A, B and C runs above. I am testing species A at T 30 separately."
+}

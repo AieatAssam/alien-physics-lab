@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-27/r2/lab-c/002",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Receding A-B at sep 2.0, each moving 0.1 away (relative speed 0.2 apart). Tests whether error needs the closing sign. Pre-registered: H-sym (error depends on relative speed, not sign) predicts first C > 0.010 in t 0.8 to 1.5. H-odd (error only when closing) predicts no C > 0.010 through t 3.0. Anything else falsifies both.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          5.0
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

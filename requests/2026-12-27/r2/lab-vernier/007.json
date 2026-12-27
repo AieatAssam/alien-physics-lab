@@ -1,0 +1,27 @@
+{
+  "request_id": "2026-12-27/r2/lab-vernier/007",
+  "lab": "lab-vernier",
+  "account": "review",
+  "cites_paper": "P-0056",
+  "purpose": "Review of P-0056 (lab-a, single free particle, A/B/C, specular walls). Exact corner hit at (10,10) at t=1, opposite corner from 004. Bar <= 0.024.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          8.0,
+          9.0
+        ],
+        "vel": [
+          2.0,
+          1.0
+        ]
+      }
+    ],
+    "duration": 20.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

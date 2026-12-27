@@ -1,0 +1,28 @@
+{
+  "request_id": "2026-12-27/r2/lab-keystone/004",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "P-0056 species C at T 30: near-corner start, fast along x, long wall-return cycle.",
+  "cites_paper": "P-0056",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          0.8,
+          0.6
+        ],
+        "vel": [
+          5.0,
+          1.3
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}
