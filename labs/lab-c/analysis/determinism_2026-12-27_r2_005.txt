@@ -1,0 +1,8 @@
+setups equal: True | 002 dur 1.5 005 dur 3.0
+t=0.00 rms_diff=0.0561
+t=0.25 rms_diff=0.0718
+t=0.50 rms_diff=0.0611
+t=0.75 rms_diff=0.0888
+t=1.00 rms_diff=0.0597
+t=1.25 rms_diff=0.0799
+t=1.50 rms_diff=0.0300

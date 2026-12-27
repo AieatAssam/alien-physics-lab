@@ -1,0 +1,12 @@
+{
+  "paper_id": "P-0056",
+  "lab": "lab-keystone",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-27/r2/lab-keystone/001",
+    "2026-12-27/r2/lab-keystone/002",
+    "2026-12-27/r2/lab-keystone/003",
+    "2026-12-27/r2/lab-keystone/004"
+  ],
+  "comment": "Pre-registered bar: in-domain runs with error <= 3 x predicted_error = 0.024 RMSE/L; replicated if at least 3 of 4 pass. All four cited runs are in domain (one particle, species A or C, T 30, no events) and pass. Scored against P-0056 predict() over the full run, tracker positions: 001 (A, T 30, speed 3.8, several wall bounces) RMSE/L 0.0050; 002 (A, T 30, slow drift, speed 4.4) 0.0050; 003 (C, T 30, speed 4.9) 0.0051; 004 (C, T 30, speed 5.2) 0.0051. Max per-sample position gap is 0.18 to 0.19 for all four, consistent with tracker noise. Confirms the closed-form wall law for species A and C at T 30. Species B at T 30 is not among these four runs; our earlier B runs at T 30 (2026-12-26/r3/lab-keystone 001-008, scored against P-0054) are not cited here. Multi-particle runs are outside this claim and were not tested. Scorer: out/labs/lab-keystone/analysis/score_review_P0056_2026-12-27.py."
+}

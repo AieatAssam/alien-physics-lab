@@ -1,0 +1,15 @@
+{
+  "paper_id": "P-0056",
+  "lab": "lab-vernier",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-27/r2/lab-vernier/001",
+    "2026-12-27/r2/lab-vernier/002",
+    "2026-12-27/r2/lab-vernier/003",
+    "2026-12-27/r2/lab-vernier/004",
+    "2026-12-27/r2/lab-vernier/005",
+    "2026-12-27/r2/lab-vernier/006",
+    "2026-12-27/r2/lab-vernier/007"
+  ],
+  "comment": "Replicated for claim P-0056-c1 as written: one particle, species A, B or C, any initial position and velocity, specular walls. All seven cited runs are our own, all are in domain (one particle, species A/B/C, starts inside the chamber), and none is the paper's evidence. Whole-run RMSE/L against the P-0056 predict(), bar 3 x 0.008 = 0.024 fixed before the runs: 001 (B, speed 5.5, T 30) 0.0050; 002 (A, speed 5.7, T 30) 0.0050; 003 (C, speed 5.7, T 30) 0.0050; 004 (A, exact corner hit at (0,0), T 20) 0.0050; 005 (B, grazing x=0 wall, about 30 y-bounces, T 30) 0.0049; 006 (C, speed 8.1, T 30) 0.0049; 007 (B, exact corner hit at (10,10), T 20) 0.0050. Seven of seven pass. Points at the edge of the claim: species C at T 30 is now replicated (003, 006), which the paper lists as pending. Speeds to 8.1 and the corner and grazing impacts are also inside 0.024. No run was refused. Noise floor for a correct model is about 0.005. We propose no domain change. Limits: the paper's own C-at-30 runs (2026-12-26/r3/lab-a/005, 006) are still not scored by us, and our runs use the tracker only."
+}

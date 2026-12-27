@@ -1,0 +1,40 @@
+== 001
+   t=0.00 sep_meas=1.982 sep_law=2.000 diff=-0.018
+   t=0.50 sep_meas=1.521 sep_law=1.492 diff=+0.029
+   t=1.00 sep_meas=1.537 sep_law=1.041 diff=+0.496
+   t=1.50 sep_meas=4.810 sep_law=1.888 diff=+2.921
+   t=2.00 sep_meas=7.960 sep_law=1.565 diff=+6.395
+   t=2.50 sep_meas=8.364 sep_law=0.855 diff=+7.509
+   t=3.00 sep_meas=5.635 sep_law=1.866 diff=+3.769
+== 002
+   t=0.00 sep_meas=1.912 sep_law=2.000 diff=-0.088
+   t=0.50 sep_meas=1.744 sep_law=1.611 diff=+0.133
+   t=1.00 sep_meas=0.361 sep_law=0.811 diff=-0.450
+   t=1.50 sep_meas=2.387 sep_law=1.850 diff=+0.537
+   t=2.00 sep_meas=4.884 sep_law=1.636 diff=+3.248
+   t=2.50 sep_meas=6.822 sep_law=0.643 diff=+6.179
+   t=3.00 sep_meas=8.989 sep_law=1.826 diff=+7.163
+== 003
+   t=0.00 sep_meas=2.077 sep_law=2.000 diff=+0.077
+   t=0.50 sep_meas=1.463 sep_law=1.371 diff=+0.092
+   t=1.00 sep_meas=1.878 sep_law=1.220 diff=+0.658
+   t=1.50 sep_meas=5.657 sep_law=1.989 diff=+3.668
+   t=2.00 sep_meas=7.694 sep_law=1.721 diff=+5.973
+   t=2.50 sep_meas=7.091 sep_law=0.468 diff=+6.623
+   t=3.00 sep_meas=3.748 sep_law=1.810 diff=+1.939
+== 004
+   t=0.00 sep_meas=3.100 sep_law=3.000 diff=+0.100
+   t=0.50 sep_meas=2.858 sep_law=2.825 diff=+0.033
+   t=1.00 sep_meas=2.219 sep_law=2.235 diff=-0.015
+   t=1.50 sep_meas=0.782 sep_law=0.778 diff=+0.005
+   t=2.00 sep_meas=2.966 sep_law=1.804 diff=+1.162
+   t=2.50 sep_meas=6.019 sep_law=2.626 diff=+3.393
+   t=3.00 sep_meas=7.867 sep_law=2.933 diff=+4.934
+== 005
+   t=0.00 sep_meas=1.974 sep_law=2.000 diff=-0.026
+   t=0.50 sep_meas=1.563 sep_law=1.371 diff=+0.192
+   t=1.00 sep_meas=1.932 sep_law=1.220 diff=+0.711
+   t=1.50 sep_meas=5.483 sep_law=1.989 diff=+3.494
+   t=2.00 sep_meas=8.163 sep_law=1.721 diff=+6.442
+   t=2.50 sep_meas=7.327 sep_law=0.468 diff=+6.859
+   t=3.00 sep_meas=3.618 sep_law=1.810 diff=+1.808

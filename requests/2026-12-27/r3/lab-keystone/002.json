@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-27/r3/lab-keystone/002",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "3-body clean probe (pre-registered): equilateral triangle side 5.0, A-C-B, spin CW at 0.5, T 10. Tests whether a moving 3-body run at separations 5 stays clean (min measured sep >= 2.5) under the P-0055 pair-sum law.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          7.8868
+        ],
+        "vel": [
+          0.5,
+          -0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.5,
+          3.5566
+        ],
+        "vel": [
+          -0.25,
+          0.433
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.5,
+          3.5566
+        ],
+        "vel": [
+          -0.25,
+          -0.433
+        ]
+      }
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+ "request_id": "2026-12-27/r3/lab-a/006",
+ "lab": "lab-a",
+ "account": "research",
+ "purpose": "Round-3 short-range shape scan, two-body at rest, T 1: B-C rest sep 2.5. Pre-registered H1 (c 1/1) and fit (c_att 0.25, c_rep 0.5) predictions are in analysis/preds_2026-12-27.",
+ "setup": {
+  "particles": [
+   {
+    "species": "B",
+    "pos": [
+     3.75,
+     5.0
+    ],
+    "vel": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     6.25,
+     5.0
+    ],
+    "vel": [
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "duration": 1.0,
+  "sample_dt": 0.01
+ },
+ "instruments": [
+  "tracker"
+ ]
+}

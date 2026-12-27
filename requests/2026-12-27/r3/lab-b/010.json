@@ -1,0 +1,104 @@
+{
+  "request_id": "2026-12-27/r3/lab-b/010",
+  "lab": "lab-b",
+  "account": "grant",
+  "purpose": "Exam regime (grant): 8 moving mixed-species particles, nearest initial pair ~1.5, T 30. Tests whether P-0055 (1 to 4 particles, separations 3.5 to 9) extends to the exam regime. Out of P-0055 domain by design; scored post hoc in the notebook, not as a review.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          7.4664,
+          5.328
+        ],
+        "vel": [
+          0.2969,
+          -0.6979
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.1026,
+          4.6281
+        ],
+        "vel": [
+          -0.6438,
+          -0.5028
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.7618,
+          3.0772
+        ],
+        "vel": [
+          -0.7955,
+          0.0529
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.3266,
+          7.353
+        ],
+        "vel": [
+          0.3041,
+          -0.1922
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.5024,
+          5.6521
+        ],
+        "vel": [
+          0.8085,
+          0.2487
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          4.6348,
+          5.02
+        ],
+        "vel": [
+          0.7593,
+          -0.0007
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.3234,
+          1.2083
+        ],
+        "vel": [
+          0.2747,
+          0.1865
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.2704,
+          2.1394
+        ],
+        "vel": [
+          0.0786,
+          -0.4724
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}
