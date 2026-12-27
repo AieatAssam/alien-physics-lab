@@ -1,0 +1,28 @@
+{
+  "request_id": "2026-12-27/r1/lab-c/004",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0056 (lab-a, single free particle, species A, B, C, walls). Species A at T 30 is the untested edge: the cited P-0056 evidence for A is lab-a's own. Fast A from near a corner (speed about 7.2), several wall bounces on both axes. Replicated if RMSE/L <= 0.024 (3 x 0.008).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          0.5,
+          9.5
+        ],
+        "vel": [
+          6.0,
+          -4.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ],
+  "cites_paper": "P-0056"
+}

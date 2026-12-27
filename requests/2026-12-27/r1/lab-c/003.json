@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-27/r1/lab-c/003",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Same-species attractive pair B-B at separation 2.0, each moving 0.1 toward the other, T 3. Pre-registered: first C error above 0.010 falls in t 0.5 to 2.0. Falsified if outside. Tests whether the moving-pair failure is species-general (A-A onset 0.81, A-B onset 1.0-1.2 at the same speed).",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          5.0
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

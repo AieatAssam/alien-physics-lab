@@ -1,0 +1,12 @@
+{
+  "paper_id": "P-0054",
+  "lab": "lab-c",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-26/r3/lab-c/001",
+    "2026-12-26/r3/lab-c/002",
+    "2026-12-26/r3/lab-c/003",
+    "2026-12-26/r3/lab-c/004"
+  ],
+  "comment": "Four single-particle runs, all in domain (one particle, species B or C): 001 (B, T 30), 002 (C, T 30), 003 (B, T 30, speed 0.36), 004 (C, T 30). Full-run RMSE/L of the paper's own predict(): 0.0050, 0.0049, 0.0050, 0.0051. Bar 3 x 0.008 = 0.024, so all four pass (ratio about 0.21). Wall reflections on both axes at speeds 0.4 to 6.1 hold to T 30, which is past the T 12 the paper lists. Limits: these are free-flight runs with no second particle, so they say nothing about interaction. The paper is superseded by P-0056 (same law, extended to species A), which carries the same evidence for B and C."
+}

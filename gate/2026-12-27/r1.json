@@ -1,0 +1,25 @@
+{
+  "accepted": [
+    "out-lab-a/labs/lab-a/NOTEBOOK.md",
+    "out-lab-b/labs/lab-b/NOTEBOOK.md",
+    "out-lab-c/labs/lab-c/NOTEBOOK.md",
+    "out-lab-c/labs/lab-c/analysis/score_2026-12-26_r3.txt",
+    "out-lab-c/labs/lab-c/analysis/score_2026-12-26_r3.py",
+    "out-lab-keystone/labs/lab-keystone/NOTEBOOK.md",
+    "out-lab-vernier/labs/lab-vernier/NOTEBOOK.md",
+    "out-lab-a/grants/2026-12-27/proposals/lab-a.json",
+    "out-lab-b/grants/2026-12-27/proposals/lab-b.json",
+    "out-lab-c/grants/2026-12-27/proposals/lab-c.json",
+    "out-lab-keystone/grants/2026-12-27/proposals/lab-keystone.json",
+    "out-lab-vernier/grants/2026-12-27/proposals/lab-vernier.json",
+    "out-lab-c/requests/2026-12-27/r1/lab-c/001.json",
+    "out-lab-c/requests/2026-12-27/r1/lab-c/002.json",
+    "out-lab-c/requests/2026-12-27/r1/lab-c/003.json",
+    "out-lab-c/requests/2026-12-27/r1/lab-c/004.json",
+    "out-lab-c/reviews/P-0054/lab-c.json",
+    "out-lab-c/reviews/P-0055/lab-c.json",
+    "out-lab-c/reviews/P-0056/lab-c.json"
+  ],
+  "rejected": [],
+  "renumbered": []
+}

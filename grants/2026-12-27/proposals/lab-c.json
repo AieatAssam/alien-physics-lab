@@ -1,0 +1,45 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-27",
+  "title": "Does a third moving body change the attractive pair's onset? A-B at 2.0 plus C, T 6",
+  "pitch": "Attractive A-B pair at separation 2.0, each moving 0.1 toward the other, with a third particle C (repulsive to both) at 2.7 from each, all moving. Lab-c's pair-law error for A-B alone at this speed and separation first exceeds 0.010 at t 1.0 to 1.2 (2026-12-26/r2/002, T 1.5). Pre-registered: with C present, first error above 0.010 falls in t 0.8 to 1.5. Falsified if it falls outside, or stays under 0.010 to T 6. Why it matters: a crowd or unify claim needs a rule for moving attractive pairs, and this tests whether a third body changes that rule. Cost about 1.4 credits.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          5.0
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          7.5
+        ],
+        "vel": [
+          0.0,
+          -0.1
+        ]
+      }
+    ],
+    "duration": 6.0,
+    "sample_dt": 0.01
+  }
+}

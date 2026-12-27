@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-27/r1/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Attractive A-B pair at separation 2.5, each moving 0.1 toward the other, T 3. Pre-registered: first C error above 0.010 falls in t 1.2 to 2.2. Falsified if it falls at or before 1.2, or never by 3.0. Tests whether onset lags with start separation (sep 2.0 onset 1.0-1.2, sep 1.5 onset 0.6-0.8).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.5,
+          5.0
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

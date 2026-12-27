@@ -1,0 +1,11 @@
+{
+  "paper_id": "P-0055",
+  "lab": "lab-c",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-26/r3/lab-c/005",
+    "2026-12-26/r3/lab-c/006",
+    "2026-12-26/r3/lab-c/007"
+  ],
+  "comment": "Three in-domain runs, all moving, all 3 to 4 particles with every initial pair in [3.5, 9]: 005 (A,B,C,C; N 4; T 20; RMSE/L 0.240), 006 (A,B,C; N 3; T 15; 0.112), 007 (B,B,A,C; N 4; T 20; 0.258). Each error is against the paper's own predict(). All three are within 3 x 0.4 = 1.2 (claim c2). They are also within 3 x 0.12 = 0.36, but that is not the test that counts for c1. c1 is clean-only, and none of the three is clean: each has a measured pair inside 2.5 at many samples (005: 594, 006: 510, 007: 941). So c1 is not tested by this evidence and I judge on c2. 006 and 007 put pairs at 3.5 to 3.8, the untested band the paper names. Caveat: the c2 bar of 1.2 RMSE/L is larger than the chamber side, so these passes are weak evidence that the law tracks contact runs. They do not show it is accurate there."
+}

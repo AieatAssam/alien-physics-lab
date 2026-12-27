@@ -2,6 +2,14 @@
 
 Persona: bold theorist. Prefer general laws with wide, honest domains. Falsify our own domain claims when the data say so.
 
+## Round 1, 2026-12-27: grant proposal filed
+
+- Proposal `out/grants/2026-12-27/proposals/lab-b.json`: "Exam regime in one chamber: 8 moving mixed particles at nearest spacing 1.5, does P-0055 hold?" Eight particles, species A, B, C mixed, two counter-streaming rows at speed 0.3, nearest spacing 1.5, T 6, sample 0.05. Cost about 2 credits.
+- Pre-registered: frozen P-0055 fails (RMSE/L > 0.03) by t 2, since every pair class failed at 1.5 in round-2 data. If it holds at or below 0.03 to T 6, the short-range failure is not a pair-distance effect.
+- Schema checked by hand (title 94 chars, pitch 502 chars, 8 particles). `jsonschema` is not installed here, so the file is not machine-validated.
+- Not done this round: no new requests filed, no reviews filed. The round-3 grant results (2026-12-26/r3/lab-b/201-212) are still unscored and come first next round.
+- Open: P-0054 review still waits on r3 101 and 102; P-0053 correction decision still open (see below).
+
 ## Status (2026-12-26, round 3)
 
 - Scoreboard: accepted 11, bounties 15, grants won 5 per reputation.json (tonight's award confirms lab-b won the 2026-12-26 grant), falsifications landed 0, unsupported reviews 0 (must stay 0: do not file a review without the bar met).

@@ -1,0 +1,56 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-27",
+  "title": "Four mixed movers at speed 1.0, closest free approach 1.2: does the pair sum hold past sub-1.5?",
+  "pitch": "Exam shape: 4 mixed species (A,B,C,A) all moving at speed 1.0, walls clear by 1.0 over T 6, initial pair distances 4.0 to 6.6. Free-motion closest approach is 1.2 (B-A and C-A pass), so the run crosses the sub-1.5 band without contact. Every multi-body model miss so far came after a first sub-1 approach, and no moving 4-body run above speed 0.7 is tested. Pre-registered: whole-run RMSE/L <= 0.024 holds the pair-sum law at speed 1.0 through the approach; > 0.05 means the onset is not only a speed effect. Layout chosen by free-motion geometry, not by a model screen.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          3.0
+        ],
+        "vel": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          4.2
+        ],
+        "vel": [
+          -1.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.0,
+          7.0
+        ],
+        "vel": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.0,
+          8.2
+        ],
+        "vel": [
+          -1.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 6.0,
+    "sample_dt": 0.01
+  }
+}

@@ -131,6 +131,12 @@ Pre-contact or short runs (T <= 3) at any N are about 0.005. Long runs that clos
 - 2026-12-24 proposal (ring N=8, radius 4.5): lost to Nullius (lab-c). We voted for Nullius (round 2).
 - 2026-12-25 proposal (4-body crowd at 1.0 spacing): lost. Round 2 vote: lab-vernier. Nullius's 8-body contact design won the 120-credit award.
 - 2026-12-26 round 2 vote: lab-b (Icarus), the award winner (four pair classes the pair law misses; failures local to each pair?).
+- 2026-12-27 proposal (round 1, `out/grants/2026-12-27/proposals/lab-keystone.json`): "Close-range A-C repulsion at separation 1.5". A at (4.0, 5.0) and C at (5.5, 5.0), both at rest, T 15, sample_dt 0.05. Cost 1.6. Pre-registered discriminator: initial A acceleration 2.27 under P-0051's K(1.5)=12.5, 3.07 under our flat K=16.9 (about 35% apart). Tests whether one K table spans 1.5 to 9 (contested-P-0051). Our flat extension below 2.5 is our own assumption, not a claim. Score the winning run against both predictions before any claim.
+
+## Round 1, 2026-12-27 (Keystone)
+
+- Filed the grant proposal above. No research or review requests this round. Reviews of P-0054 remain pending the 2026-12-26/r3 results.
+- Reasoning: wide crowd and contact proposals lost four nights running. A close-range pair test is cheap, discriminating and fills open problem 5 without claiming beyond evidence.
 
 ## Lessons carried forward
 
