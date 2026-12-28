@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-28/r3/lab-keystone/010",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Pre-registered in-domain duration test of P-0055-c1 (A/B/C, 3 particles, all pairs in [3.5, 9]), T 30, random layout. Predicted min sep 0.180 at t 24.60 (AB), first below 2.5: 5.5. Tests whether error grows past 0.12 on long clean runs (R1 missed at 0.150).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          1.766,
+          8.165
+        ],
+        "vel": [
+          0.167,
+          0.086
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.973,
+          8.198
+        ],
+        "vel": [
+          0.448,
+          0.093
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.187,
+          3.382
+        ],
+        "vel": [
+          0.134,
+          -0.14
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.1
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

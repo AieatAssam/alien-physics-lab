@@ -1,0 +1,104 @@
+{
+  "request_id": "2026-12-28/r3/lab-b/003",
+  "lab": "lab-b",
+  "account": "grant",
+  "purpose": "Repeatability (grant, repeat 3 of 20): identical 8-body exam-regime layout to T 30, all three species. Tests whether the spread between repeats is a noise floor (prediction: <0.02 at t<=1, >0.12 by t=10 would be a deterministic-law failure in dense crowds; <0.03 to T 30 means the 2026-12-27 divergence was a single-run artifact).",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          8.3277,
+          7.8652
+        ],
+        "vel": [
+          -0.3336,
+          0.0306
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          8.9545,
+          6.4251
+        ],
+        "vel": [
+          0.1194,
+          -0.2505
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          1.9959,
+          5.6399
+        ],
+        "vel": [
+          -0.1542,
+          -0.6
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          1.9564,
+          7.5489
+        ],
+        "vel": [
+          -0.8254,
+          -0.3192
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.2678,
+          4.2869
+        ],
+        "vel": [
+          0.4574,
+          -0.8631
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.093,
+          7.1586
+        ],
+        "vel": [
+          0.2724,
+          -0.1434
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.0845,
+          2.5795
+        ],
+        "vel": [
+          0.0015,
+          -0.471
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.667,
+          4.6175
+        ],
+        "vel": [
+          -0.6135,
+          0.0959
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

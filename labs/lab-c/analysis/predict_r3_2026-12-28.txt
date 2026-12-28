@@ -1,0 +1,4 @@
+001 species=['A', 'A'] sep0=0.80 model first sep<0.5 at 0.12, first sep<0.1 at 0.17, H-contact onset (first C>0.010) predicted at 0.47
+   sep(t) at 0.1 steps: [0.8, 0.582, 0.325, 0.775, 0.734, 0.124, 0.672, 0.811, 0.527, 0.416, 0.796, 0.725, 0.068, 0.692, 0.816, 0.522]
+002 species=['A', 'B'] sep0=0.80 model first sep<0.5 at 0.15, first sep<0.1 at 0.21, H-contact onset (first C>0.010) predicted at 0.51
+   sep(t) at 0.1 steps: [0.8, 0.676, 0.165, 0.55, 0.785, 0.757, 0.437, 0.337, 0.731, 0.8, 0.62, 0.005, 0.618, 0.786, 0.694, 0.238]

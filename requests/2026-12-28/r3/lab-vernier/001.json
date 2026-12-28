@@ -1,0 +1,16 @@
+{
+  "request_id": "2026-12-28/r3/lab-vernier/001",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Pre-registered sub-1 onset with a third body (filed grant layout, research account). A and C head-on at speed 2.5 turn around at about 0.81 (frozen model, no contact); B drifts from 3.5 away. Walls clear by 1.05 for T 1.0. Bar: whole-run RMSE/L <= 0.024 holds the pair law through sub-1 with a third body; > 0.05 means the onset or the third body breaks it. Frozen-model layout (disclosed; rule 20).",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.2, 4.6], "vel": [2.5, 0.0]},
+      {"species": "C", "pos": [5.8, 4.6], "vel": [-2.5, 0.0]},
+      {"species": "B", "pos": [5.0, 8.0], "vel": [0.0, -0.3]}
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.0005
+  },
+  "instruments": ["tracker"]
+}

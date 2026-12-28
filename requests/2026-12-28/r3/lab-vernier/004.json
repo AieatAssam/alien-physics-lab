@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-28/r3/lab-vernier/004",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "A-B pair at rest, separation 1.5, centred in the chamber, T 1.0. Our frozen model (A-B attractive) predicts collapse into contact and a wall hit by T 1; the A-B law is unvalidated at this range (notebook: A-B 1.0 to 2.5 uncovered). Outcome is a measurement, not a bar: the run decides whether A-B at 1.5 is attractive contact or a bound pair. Dense sampling.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.25, 5.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [5.75, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.0005
+  },
+  "instruments": ["tracker"]
+}

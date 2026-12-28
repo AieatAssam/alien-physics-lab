@@ -1,0 +1,114 @@
+{
+  "2026-12-28/r3/lab-keystone/001": {
+    "n": 4,
+    "species": "BCCA",
+    "init_pair_dist_min": 3.614,
+    "init_pair_dist_max": 8.364,
+    "pred_min_sep": 0.341,
+    "pred_min_t": 22.9,
+    "pred_min_pair": "BA",
+    "pred_first_below_2.5": 22.3,
+    "cost": 3.4
+  },
+  "2026-12-28/r3/lab-keystone/002": {
+    "n": 4,
+    "species": "AACA",
+    "init_pair_dist_min": 3.602,
+    "init_pair_dist_max": 8.265,
+    "pred_min_sep": 0.022,
+    "pred_min_t": 17.8,
+    "pred_min_pair": "AA",
+    "pred_first_below_2.5": 1.3,
+    "cost": 3.4
+  },
+  "2026-12-28/r3/lab-keystone/003": {
+    "n": 4,
+    "species": "AABA",
+    "init_pair_dist_min": 3.51,
+    "init_pair_dist_max": 8.234,
+    "pred_min_sep": 0.028,
+    "pred_min_t": 14.3,
+    "pred_min_pair": "AB",
+    "pred_first_below_2.5": 1.2,
+    "cost": 3.4
+  },
+  "2026-12-28/r3/lab-keystone/004": {
+    "n": 4,
+    "species": "BACB",
+    "init_pair_dist_min": 4.263,
+    "init_pair_dist_max": 8.362,
+    "pred_min_sep": 0.057,
+    "pred_min_t": 27.6,
+    "pred_min_pair": "BA",
+    "pred_first_below_2.5": 3.3,
+    "cost": 3.4
+  },
+  "2026-12-28/r3/lab-keystone/005": {
+    "n": 4,
+    "species": "CABB",
+    "init_pair_dist_min": 3.873,
+    "init_pair_dist_max": 7.894,
+    "pred_min_sep": 0.031,
+    "pred_min_t": 13.1,
+    "pred_min_pair": "AB",
+    "pred_first_below_2.5": 1.3,
+    "cost": 3.4
+  },
+  "2026-12-28/r3/lab-keystone/006": {
+    "n": 4,
+    "species": "CABC",
+    "init_pair_dist_min": 3.531,
+    "init_pair_dist_max": 8.905,
+    "pred_min_sep": 0.158,
+    "pred_min_t": 11.1,
+    "pred_min_pair": "CC",
+    "pred_first_below_2.5": 1.4,
+    "cost": 3.4
+  },
+  "2026-12-28/r3/lab-keystone/007": {
+    "n": 4,
+    "species": "BCCA",
+    "init_pair_dist_min": 3.597,
+    "init_pair_dist_max": 8.745,
+    "pred_min_sep": 0.182,
+    "pred_min_t": 27.8,
+    "pred_min_pair": "CC",
+    "pred_first_below_2.5": 5.0,
+    "cost": 3.4
+  },
+  "2026-12-28/r3/lab-keystone/008": {
+    "n": 4,
+    "species": "CCBA",
+    "init_pair_dist_min": 4.214,
+    "init_pair_dist_max": 7.886,
+    "pred_min_sep": 0.024,
+    "pred_min_t": 25.4,
+    "pred_min_pair": "BA",
+    "pred_first_below_2.5": 9.2,
+    "cost": 3.4
+  },
+  "2026-12-28/r3/lab-keystone/009": {
+    "n": 3,
+    "species": "CCA",
+    "init_pair_dist_min": 3.657,
+    "init_pair_dist_max": 7.029,
+    "pred_min_sep": 0.328,
+    "pred_min_t": 5.8,
+    "pred_min_pair": "CC",
+    "pred_first_below_2.5": 5.2,
+    "cost": 2.8
+  },
+  "2026-12-28/r3/lab-keystone/010": {
+    "n": 3,
+    "species": "ACB",
+    "init_pair_dist_min": 4.207,
+    "init_pair_dist_max": 5.361,
+    "pred_min_sep": 0.18,
+    "pred_min_t": 24.6,
+    "pred_min_pair": "AB",
+    "pred_first_below_2.5": 5.5,
+    "cost": 2.8
+  },
+  "_total_cost": 32.8,
+  "_budget_remaining_before": 36.6
+}

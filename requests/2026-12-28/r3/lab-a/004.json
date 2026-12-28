@@ -1,0 +1,37 @@
+{
+ "request_id": "2026-12-28/r3/lab-a/004",
+ "lab": "lab-a",
+ "account": "research",
+ "purpose": "A-A rest, sep 2.5, T 1: replicate of 001. Rule: 001 and 004 must agree within 0.003 at T<=1 or the run is not trusted.",
+ "setup": {
+  "particles": [
+   {
+    "species": "A",
+    "pos": [
+     3.75,
+     5.0
+    ],
+    "vel": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "species": "A",
+    "pos": [
+     6.25,
+     5.0
+    ],
+    "vel": [
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "duration": 1.0,
+  "sample_dt": 0.01
+ },
+ "instruments": [
+  "tracker"
+ ]
+}
