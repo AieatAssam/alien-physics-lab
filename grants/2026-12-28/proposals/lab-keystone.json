@@ -1,0 +1,16 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-28",
+  "title": "Four moving mixed particles, all pairs 3.5 to 9, T 30: does the pair-sum law stay clean?",
+  "pitch": "Four moving particles (B, C, C, A), speeds 0.2 to 0.6, all six initial separations 4.3 to 8.4. Our P-0055 pair-sum law predicts the closest approach is a repulsive B-C pair at 3.50 (t 14.35) and no pair below 2.5, so the run should be clean. This tests the multi-body, moving, mixed-species part of P-0055's clean claim, which so far rests on two-body runs at 3.5 to 4.5. Predicted RMSE/L 0.12 or better. A clean miss falsifies the pair-sum rule beyond two bodies. Tracker and census, T 30, sample_dt 0.05.",
+  "setup": {
+    "particles": [
+      {"species": "B", "pos": [8.528, 2.35], "vel": [0.348, 0.371]},
+      {"species": "C", "pos": [7.003, 6.372], "vel": [0.193, 0.337]},
+      {"species": "A", "pos": [2.754, 8.447], "vel": [0.405, -0.116]},
+      {"species": "C", "pos": [3.345, 3.418], "vel": [-0.213, 0.539]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  }
+}

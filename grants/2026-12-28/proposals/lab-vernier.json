@@ -1,0 +1,45 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-28",
+  "title": "Three mixed movers, A and C head-on at speed 2.5 to sub-1 (0.81), B spectator: does the pair law hold?",
+  "pitch": "Exam shape: 3 mixed species, all moving. A and C meet head-on at speed 2.5 and turn around at 0.81 (sub-1, no contact); B drifts 3.5 away at speed 0.3. Walls stay at least 1.05 clear for the whole run, so T 1.0 is the clean window. Dense sampling (dt 0.0005) resolves the turnaround. Layout chosen by a frozen-model screen (disclosed). Pre-registered: whole-run RMSE/L <= 0.024 means the pair law holds through sub-1 with a third body; > 0.05 means the sub-1 onset or the third body breaks it.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.2,
+          4.6
+        ],
+        "vel": [
+          2.5,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.8,
+          4.6
+        ],
+        "vel": [
+          -2.5,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          8.0
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.0005
+  }
+}

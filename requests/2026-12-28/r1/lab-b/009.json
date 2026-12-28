@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-28/r1/lab-b/009",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Exact repeat of 008 (identical setup). Repeatability check for a clean two-body run.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.5
+        ],
+        "vel": [
+          0.4,
+          0.2
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.3,
+          4.4
+        ],
+        "vel": [
+          -0.3,
+          0.1
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-28",
+  "title": "Rotating mixed trio (A, B, C), equilateral side 3.0, bound tangential motion, T 6",
+  "pitch": "Equilateral A-B-C triangle, side 3.0 (circumradius 1.73), tangential speed 0.3 so the trio starts rotating. Tests whether the pair-sum law that holds for single mixed pairs at separation 3.5+ and for pre-contact moving trios also holds for a rotating three-body system at spacing 3. Our prediction: RMSE/L <= 0.01 over the full T 6 before any pair closes within 2.5. Failure, or a clean run that departs after a pair approach, shows multi-body coupling or a missing term. Cost about 1.36 credits.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [5.0, 6.732], "vel": [-0.3, 0.0]},
+      {"species": "B", "pos": [3.5, 4.134], "vel": [0.15, -0.26]},
+      {"species": "C", "pos": [6.5, 4.134], "vel": [0.15, 0.26]}
+    ],
+    "duration": 6.0,
+    "sample_dt": 0.02
+  }
+}

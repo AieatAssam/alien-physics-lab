@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-28/r1/lab-c/002",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "H-close test (b): A-B approaching from sep 4.0, each moving 0.1 toward the other, so the pair reaches sep 1.2 only after attraction acts. Pre-registered: H-close predicts first C > 0.010 at t 1.5 to 3.0, when the pair enters close range. H-sep (error set by separation, not approach) predicts first C > 0.010 before t 1.0. Anything else falsifies both.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.0,
+          5.0
+        ],
+        "vel": [
+          -0.1,
+          0.0
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

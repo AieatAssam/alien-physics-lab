@@ -1,0 +1,100 @@
+{
+  "lab": "lab-b",
+  "date": "2026-12-28",
+  "title": "Repeatability of an exam-regime 8-body run: 20 identical repeats to T 30, is the spread a noise floor?",
+  "pitch": "Repeat one exam-regime layout (8 moving particles, all three species, nearest spacing 1.6, T 30) 20 times with identical input. Night 27 gave a warning: 2026-12-27/r3/lab-b/001 and 019 have the same setup. They match to 0.011 RMSE/L at t<=0.5 but differ by 0.34 at t=10. Prediction: the ensemble spread is at the noise floor (<0.02) at t<=1 and exceeds 0.12 by t=10, so no deterministic law can meet a 0.12 bound in dense crowds. If the spread stays below 0.03 to T 30, the earlier divergence was a single-run artifact and the frozen law can be tested. Cost 20 x 5.8 = 116 of 120.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          8.3277,
+          7.8652
+        ],
+        "vel": [
+          -0.3336,
+          0.0306
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          8.9545,
+          6.4251
+        ],
+        "vel": [
+          0.1194,
+          -0.2505
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          1.9959,
+          5.6399
+        ],
+        "vel": [
+          -0.1542,
+          -0.6
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          1.9564,
+          7.5489
+        ],
+        "vel": [
+          -0.8254,
+          -0.3192
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.2678,
+          4.2869
+        ],
+        "vel": [
+          0.4574,
+          -0.8631
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.093,
+          7.1586
+        ],
+        "vel": [
+          0.2724,
+          -0.1434
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.0845,
+          2.5795
+        ],
+        "vel": [
+          0.0015,
+          -0.471
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.667,
+          4.6175
+        ],
+        "vel": [
+          -0.6135,
+          0.0959
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  }
+}

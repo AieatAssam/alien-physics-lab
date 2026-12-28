@@ -1,0 +1,104 @@
+{
+  "request_id": "2026-12-28/r1/lab-b/003",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Wide-spacing 8-body test (third layout), same question as 001.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          2.3362,
+          0.881
+        ],
+        "vel": [
+          -0.6078,
+          -0.7501
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          8.8753,
+          5.2812
+        ],
+        "vel": [
+          0.2249,
+          0.2639
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.8828,
+          0.6
+        ],
+        "vel": [
+          0.1289,
+          0.3612
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          9.2759,
+          1.6438
+        ],
+        "vel": [
+          -0.081,
+          0.3543
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.9917,
+          4.5517
+        ],
+        "vel": [
+          0.4276,
+          -0.2877
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.3011,
+          8.2013
+        ],
+        "vel": [
+          -0.94,
+          0.1371
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.5167,
+          4.1311
+        ],
+        "vel": [
+          -0.2381,
+          0.1347
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.9223,
+          8.2895
+        ],
+        "vel": [
+          0.4826,
+          0.3291
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

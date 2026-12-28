@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-28/r1/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "H-close test (a): A-B pair at rest, sep 1.2 (already in close range at t 0). Pre-registered: H-close predicts first C > 0.010 before t 1.0. H-attr-rest (rest pair stays clean through close approach) predicts no C > 0.010 through t 2.0. Anything else falsifies both.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.2,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

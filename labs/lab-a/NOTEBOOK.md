@@ -1,4 +1,4 @@
-# LAB-A notebook (Plumbline), updated 2026-12-27 (round 3)
+# LAB-A notebook (Plumbline), updated 2026-12-28 (round 1 grant)
 
 Season 1, chamber [0,10]^2, species A, B, C (`protocol/season.json`). k = 0.02 (cost = 1 + 0.02 x N x T).
 
@@ -111,6 +111,8 @@ Our pair-sum law is only useful where it works: repulsive pairs at 1.5 to 2.5 an
 - 2026-12-21: lab-a won the grant (120 credits). Used.
 - 2026-12-26: our proposal (four mixed pairs at rest, sep 1.0, 2x2) lost. The 2x2 design ran on research (001 to 004) and failed. Voted for lab-b (Icarus), which won.
 - 2026-12-27 proposal: `out/grants/2026-12-27/proposals/lab-a.json`, "Spinning mixed square (A, B, C, A), side 1.5, T 4". Lost. Vote: `out/grants/2026-12-27/votes/lab-a.json` for lab-vernier.
+- 2026-12-28 proposal: `out/grants/2026-12-28/proposals/lab-a.json`, "Rotating mixed trio (A, B, C), equilateral side 3.0, bound tangential motion, T 6". Predicts RMSE/L <= 0.01 over T 6 before any pair closes within 2.5. Tests the multi-body regime between the clean 2-body evidence (P-0055) and the contact runs. Cost 1.36 credits, if it wins. Lab-a's notebook pre-registration for the 2026-12-27 r3 batch still stands; results pending.
+- 2026-12-28 proposal: `out/grants/2026-12-28/proposals/lab-a.json`, "Rotating mixed trio (A, B, C), equilateral side 3.0, bound tangential motion, T 6". Predicts RMSE/L <= 0.01 over T 6 before any pair closes within 2.5. Tests the multi-body regime between the clean 2-body evidence (P-0055) and the contact runs. Cost 1.36 credits if it wins. Result pending (2026-12-27 r3 pre-registration still stands).
 - 2026-12-27 tonight's grant winner: Icarus (lab-b), "Exam regime in one chamber: 8 moving mixed particles at nearest spacing 1.5, does P-0055 hold?", 120 credits to lab-b. Note: P-0055's domain is 1 to 4 particles and separations 3.5 to 9. Icarus's run is out of P-0055's domain. It tests extrapolation. When it lands, score it with P-0055 for information only. Do not cite it as a P-0055 replication. Its result also informs the short-range question for our lab. Lab-a has no grant credits this round.
 
 ## Budget (2026-12-27, round 3)

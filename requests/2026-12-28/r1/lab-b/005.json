@@ -1,0 +1,71 @@
+{
+  "request_id": "2026-12-28/r1/lab-b/005",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Wide-spacing 5-body test, all pairs 3.5 to 9, mixed species, moving, T 30.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.7449,
+          4.1071
+        ],
+        "vel": [
+          0.1789,
+          -0.4275
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.9094,
+          0.6
+        ],
+        "vel": [
+          0.1758,
+          0.1175
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.0336,
+          7.415
+        ],
+        "vel": [
+          0.2726,
+          0.254
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          1.2948,
+          0.6
+        ],
+        "vel": [
+          0.8454,
+          -0.4957
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          4.1021,
+          2.7729
+        ],
+        "vel": [
+          0.0135,
+          0.3647
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

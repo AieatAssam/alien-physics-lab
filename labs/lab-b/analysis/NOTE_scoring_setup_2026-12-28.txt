@@ -1,0 +1,7 @@
+Post-hoc scoring used a scratch copy of P-0055's model.py with the domain checks lifted:
+  DOM_LO, DOM_HI = 0.0, 100.0   (was 3.5, 9.0)
+  N_MAX = 16                    (was 4)
+created with sed on papers/P-0055/model.py into /tmp (not in out/). Scorer:
+  python3 -I out/labs/lab-b/analysis/score_grant_r3_2026-12-28.py <repo> <model.py> <out.json> <rid...>
+Results are research data only (out of P-0055 domain by design), not review evidence.
+Repeat check (001 vs 019, identical setups verified equal): inline comparison, numbers in NOTEBOOK.md.

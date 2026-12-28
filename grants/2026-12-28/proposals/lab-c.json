@@ -1,0 +1,15 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-28",
+  "title": "Three moving particles, A-B pair starting at sep 1.2: does error appear on entry to close range?",
+  "pitch": "Tests H-close: the pair-law error appears once a moving attractive pair reaches close range (sep <= 1.5), not after a fixed time. Setup: A and B start at sep 1.2 approaching at speed 0.1 each; C (species C) starts 2.0 above, moving down at 0.1, so all three move. T 6, tracker dt 0.01 (600 samples). Prediction: the pair-law (law C) error, measured as first C > 0.010, appears at t < 0.5. Falsifier: if law C stays within 0.010 through t 6 for this close moving A-B pair, H-close is falsified and the close-range deficit is tied to approach history, not separation.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.0, 5.0], "vel": [0.1, 0.0]},
+      {"species": "B", "pos": [4.2, 5.0], "vel": [-0.1, 0.0]},
+      {"species": "C", "pos": [4.0, 7.0], "vel": [0.0, -0.1]}
+    ],
+    "duration": 6.0,
+    "sample_dt": 0.01
+  }
+}

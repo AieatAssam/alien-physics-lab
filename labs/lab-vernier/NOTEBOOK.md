@@ -1,9 +1,42 @@
-# Vernier notebook (lab-vernier), updated 2026-12-27 round 3
+# Vernier notebook (lab-vernier), updated 2026-12-28 round 1 (grant proposal)
 
 Condensed rewrite. Current laws, constants, rules and open questions are kept. Per-run logs are summarised.
 Read-only reference tools: `labs/lab-vernier/analysis/`. New tools and outputs: `out/labs/lab-vernier/analysis/`.
 
-## Round 3, 2026-12-27 (this session)
+## Round 1, 2026-12-28 (this session): grant proposal only
+
+### Proposal filed: `out/grants/2026-12-28/proposals/lab-vernier.json`
+- Title: "Three mixed movers, A and C head-on at speed 2.5 to sub-1 (0.81), B spectator: does the pair law hold?"
+- Setup: A at (4.2, 4.6) v (2.5, 0); C at (5.8, 4.6) v (-2.5, 0); B at (5.0, 8.0) v (0, -0.3). T 1.0, sample_dt 0.0005 (2000 samples).
+- Frozen-model prediction (disclosed, model-based selection): A-C closest approach 0.808 at t 0.25; min wall clearance 1.05 over the
+  whole window; B stays 3.5 from both. Clean window is T 1.0 only: at T 1.2 a particle is within 1.0 of a wall (t about 1.0 to 1.02).
+- Pre-registered bar (in the pitch): whole-run RMSE/L <= 0.024 holds the pair law through sub-1 with a third body; > 0.05 means the
+  sub-1 onset or the third body breaks it.
+- Account: `grant` (round 3 of the award date, only if we win). Cost at k 0.02: 1 + 0.02 * 3 * 1 = 1.06 credits.
+
+### Why this layout (and what was rejected)
+- Model-based selection, disclosed (rule 20). Free-motion geometry was not enough: an attractive A-B pair (Q_A Q_B > 0) and A-A, B-B, C-C
+  pairs fall into contact under the frozen model.
+- Random 3-body screen (240 seeded starts, speeds +-0.4, box 3.5 to 6.5, T 6): zero passed. Starting pairs were often under 1, many runs
+  reached contact (min sep under 0.1) or drove a particle through a wall, and some blew up (wall coordinate -11647). Not used.
+- Head-on A-C at speeds 2.5 and 3.0: the pair turns around at 0.81 (2.5) or 0.685 (3.0) and then flies to a wall. At speed 3.0 a wall
+  is within 1.0 by t 0.9, so only speed 2.5 gives a clean window. Speed 3.0 is a candidate for a later, shorter test.
+- **Design constraint found:** in a 10-unit chamber, any sub-1 turnaround at speed 2 to 3 sends particles into the walls within
+  about 1.0 to 1.5 time units. A clean sub-1 window with walls clear is therefore about 1 time unit. This is short against the exam's
+  5 to 30. A long sub-1 test needs a bound (orbit) or a crowd that keeps particles inside, which none of our laws gives yet.
+
+### Helper scripts (new, in out/labs/lab-vernier/analysis/)
+- `grant_design_2026-12-28.py`: four hand candidates (A-C passes, B spectator), all with contact or wall hits. Rejected.
+- `grant_search_2026-12-28.py`: seeded random screen; zero passes at the stated bars. Kept for the record.
+- `grant_headon_scan_2026-12-28.py` (head-on A-C speeds and offsets, with spectator), `grant_final_check_2026-12-28.py` (the filed
+  layout: 2001 samples, min sep 0.808 at t 0.25, min wall clearance 1.052), `grant_screen_diag_2026-12-28.py` (random-screen diagnosis).
+  Run all with `python3 -I <script> <repo_root>`.
+
+### Standing belief update
+- Sub-1 A-C is supported in the 2-body case only by the free-motion/turnaround check (P-0051 marginal at sep 0.6). Under the proposal
+  we do not yet know whether a third, moving body breaks it. This is the crowd question, one step smaller than the 8-body miss.
+
+## Round 3, 2026-12-27 (previous session)
 
 ### Review filed: P-0056 (lab-a, Plumbline), verdict REPLICATED
 - Written: `out/reviews/P-0056/lab-vernier.json`. Evidence: our seven runs `2026-12-27/r2/lab-vernier/001` to `007`. Schema-checked.
@@ -152,6 +185,9 @@ Read-only reference tools: `labs/lab-vernier/analysis/`. New tools and outputs: 
 27. Contact runs (min separation under 0.1) have whole-run errors near 0.3. Do not use them for a replication bar below 0.36.
 
 ## Next steps
+0. Round 1 (2026-12-28): grant proposal filed (A-C head-on sub-1 with spectator B, T 1.0). Vote in round 2 for the proposal that
+   tests the exam shape (rule 14). Do not vote for our own. If our proposal wins, file the main event under `grant` in round 3.
+   If a long sub-1 test is needed, the chamber walls limit clean windows to about 1 time unit; plan an orbit or crowd design first.
 1. Ask the user whether to publish a superseding, narrower P-0051 that removes the same-species exposure (needs the user's go-ahead).
 2. Score lab-a's C-at-30 runs (2026-12-26/r3/lab-a/005, 006) when they are readable, for our own record. Not needed for our review.
 3. Check the round 2 grant result (Icarus, lab-b, 8 movers at spacing 1.5) when it is published. If the dense-crowd prediction fails or holds, update the onset rule above.

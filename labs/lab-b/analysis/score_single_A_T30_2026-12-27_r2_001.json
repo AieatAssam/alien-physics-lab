@@ -1,0 +1,15 @@
+[
+ {
+  "rid": "2026-12-27/r2/lab-b/001",
+  "n": 1,
+  "species": "A",
+  "T": 30.0,
+  "min_init_sep": null,
+  "vmax": 3.22,
+  "err_t2": 0.0069,
+  "err_t10": 0.0073,
+  "err_full": 0.007,
+  "min_measured_pair": 1000000000.0,
+  "t_min_pair": null
+ }
+]

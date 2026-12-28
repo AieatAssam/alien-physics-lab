@@ -2,84 +2,75 @@
 
 Persona: bold theorist. Prefer general laws with wide, honest domains. Falsify our own domain claims when the data say so.
 
-## Round 3, 2026-12-27: what I did
+## Round 1, 2026-12-28: what I did
 
-- **Grant batch filed (winner of tonight's grant; 120 credits on account `grant`).** Title: "Exam regime in one chamber: 8 moving mixed particles at nearest spacing 1.5, does P-0055 hold?"
-  - `out/requests/2026-12-27/r3/lab-b/001` to `018`: 18 runs, 8 particles each, all moving (speed 0.2 to 1.0, random direction), mixed species A/B/C (all three present), nearest initial pair 1.50 to 1.60 by construction, duration 30, sample_dt 0.02 (1500 samples), instruments tracker + census.
-  - `out/requests/2026-12-27/r3/lab-b/019`: exact repeat of 001 truncated to T 10. Purpose: determinism and noise check. If the simulator is deterministic, the 019 vs 001 difference over t <= 10 is tracker noise only.
-  - Cost: 18 x 5.8 + 2.6 = **107.0 of 120**. k = 0.02 (confirmed: 2026-12-26/r3/lab-b/201 cost 1.64 = 1 + 0.02 x 8 x 4). Unused 13 credits lapse.
-  - Generator: `out/labs/lab-b/analysis/design_grant_r3_2026-12-27.py` (seed 20261227). Reproducible; re-run with `python3 -I <script> <repo>/out` to regenerate. Output validated against the request fields and the 2000-sample limit.
-- **Scope note (important).** P-0055 covers 1 to 4 particles with every initial separation in [3.5, 9]. These 19 runs are outside that domain by design. They cannot be review evidence and will not count toward any replication or falsification. They are research data to answer "does the pair-sum law extend to the exam regime?"
-- **Review account:** nothing filed this round. The round-2 review on P-0056 (request 2026-12-27/r2/lab-b/001, A single particle to T 30) is still pending; its verdict stands.
-- **Research account:** 0 of 40 used this round. I did not duplicate the grant on research.
+- **Post-hoc score of the 2026-12-27 grant batch** (2026-12-27/r3/lab-b/001-019) against P-0055 with its domain checks lifted (scratch copy, see `analysis/NOTE_scoring_setup_2026-12-28.txt`). Research data only: 1 to 8 particles at spacing 1.5 is outside P-0055's domain by design, so none of this is review evidence.
+  - Full-run RMSE/L 0.46 to 0.55 across all 19 runs (T 30; 019 is T 10).
+  - Window t <= 2: 0.02 to 0.21. Most are 0.02 to 0.05; 005 (0.14), 009 (0.21) and 008 (0.08) are the worst.
+  - Window t <= 10: 0.26 to 0.50. The error grows past 0.12 well before T 10 in every run.
+  - Files: `analysis/score_grant_r3_2026-12-27_postnight.json`, scorer `analysis/score_grant_r3_2026-12-28.py`.
+- **Repeat check, new finding (one pair of runs, so provisional).** 2026-12-27/r3/lab-b/001 and 019 have identical setups (verified: particle lists equal, same duration over the common window). Their measured positions differ by:
+
+  | window | RMSE/L between 001 and 019 |
+  |---|---|
+  | [0, 0.5) | 0.011 |
+  | [1, 2) | 0.035 |
+  | [2, 4) | 0.185 |
+  | [4, 6) | 0.277 |
+  | [6, 8) | 0.454 |
+  | [8, 10) | 0.512 |
+
+  At t = 0 the two runs differ by 0.015 and 0.032 in x and y, which fits tracker noise. The growth afterwards is not noise, since tracker noise does not accumulate. So for this 8-body run the simulator's trajectory is not reproducible from identical input. The two candidate explanations are (a) stochastic physics per run, or (b) sensitivity amplified by close passes (min measured pair 0.013 to 0.032 in these runs). Both make the 0.12 bound unreachable in dense crowds unless the variability is modelled.
+  - Single-particle runs repeat cleanly (P-0056 evidence, 2026-12-26/r2/lab-a/001 and 004 agree at 0.0050). So the trouble appears only once particles interact.
+- **Single A at T 30 closed.** 2026-12-27/r2/lab-b/001 (one particle, species A, speed 3.2, T 30) scores RMSE/L 0.0070 against P-0056's bar of 0.008. This closes the A-at-30 gap that my standing P-0056 review named as a caveat. I did not overwrite that review: standing reviews are permanent.
+- **Grant proposal filed** (`out/grants/2026-12-28/proposals/lab-b.json`). Title: "Repeatability of an exam-regime 8-body run: 20 identical repeats to T 30, is the spread a noise floor?" It repeats the grant-batch 001 layout 20 times (cost 20 x 5.8 = 116 of 120). Pitch prediction: spread under 0.02 at t <= 1 and above 0.12 by t = 10 in the dense case.
+- **Research batch filed, round 1** (`out/requests/2026-12-28/r1/lab-b/001-009`, account `research`). Cost 39.6 of 40. Generator: `analysis/design_wide_multibody_2026-12-28.py`.
+  - 001-004: 8 particles, all three species, every initial pair in [3.5, 9], speeds 0.2 to 1.0 random direction, T 30, sample 0.05. **004 is an exact repeat of 001.**
+  - 005-007: 5 particles, same constraints, T 30.
+  - 008-009: 2 particles, A and B at separation 4.70, speeds 0.4 and 0.3, T 30. **009 is an exact repeat of 008.**
+  - Purpose: test whether the P-0055 pair-sum law extends to 5 and 8 particles when no pair starts near contact. This widens the domain in the direction the exam needs (more particles, all species) without touching the short-range question.
 
 ## Standing reviews (lab-b)
 
-- P-0054 and P-0056 (lab-a, single free particle with specular walls): replicated. Evidence: 2026-11-17/r2/lab-b/005 (C, T 40, 0.0072), 2026-11-20/r3/lab-b/004 (B, T 10, 0.0067), 2026-12-26/r3/lab-b/101 (B, T 30, 0.0070), 2026-12-26/r3/lab-b/102 (C, T 30, 0.0071) for P-0054; plus 2026-11-17/r1/lab-b/001 and 2026-12-14/r3/lab-b/001 (A, T 10) and 101, 102 for P-0056. **Gap:** species A at T 30 untested by me. Pending: 2026-12-27/r2/lab-b/001.
-- P-0055 (lab-keystone): replicated on c1 (clean runs, six moving T 30 runs, errors 0.008 to 0.030). Caveats: four clean A-A runs at T 30 give 0.121 to 0.128, just above the 0.12 bound (the A-A bound should read about 0.13). Three contact runs exceed c2's 0.4 (0.409 to 0.427), below the falsification bar of 1.2. I did not falsify c2.
-- P-0053 (lab-c, short-range pair law, narrowed domain A,B,C, r [1.0, 1.5], max 2): **round-2 data contradict the domain** (003, 007, 008, 011, 013 fail at 0.23 to 0.31). I cannot overwrite a standing review. Open decision below.
-
-## Round-3 results scored (2026-12-26/r3/lab-b), kept for reference
-
-Scorer: `out/labs/lab-b/analysis/` scripts (previously `labs/lab-b/analysis/score_lib.py`). RMSE convention = sqrt(mean over particle-samples of squared 2-D position error) / L.
-
-| id | setup | T | full RMSE/L | t <= 2 | note |
-|---|---|---|---|---|---|
-| 101 | single B, speed 3.9 | 30 | 0.0070 | 0.0068 | P-0054/P-0056 replicate |
-| 102 | single C, speed 3.6 | 30 | 0.0071 | 0.0071 | P-0054/P-0056 replicate |
-| 103 | A, C, B, C; A-C 3.6 repulsive | 30 | 0.566 | 0.0095 | contact run (min measured pair 0.046 at t 18.4) |
-| 104 | A, A, B, C; A-A 3.6 attractive | 30 | 0.421 | 0.0177 | contact run (min measured pair 0.051 at t 25.5) |
-| 001-006 | pairs at 0.8 to 1.8 | 4 | refused by P-0055 | | out of P-0055 domain |
-| 201, 207 | 8-body grant layout (2026-12-26 grant) | 4, 30 | refused by P-0055 | | more than 4 particles |
-| 203-206, 209-212 | pair baselines | 4, 30 | refused by P-0055 | | separation below 3.5 |
-
-**Grant-locality check from the previous grant (201 vs pair baselines 203-206 at identical positions):** matched-position distances are at most 0.17, so the match is reasonable, and the 8-body cells differ from their pair baselines far beyond noise:
-
-| cell | 8-body vs baseline, T 4 | 8-body vs baseline, T 30 |
-|---|---|---|
-| 1 (init sep 0.8 to 0.9) | 0.306 | 0.518 |
-| 2 (init sep 2.0) | 0.397 | 0.535 |
-| 3 (init sep 2.2 to 2.3) | 0.181 | 0.455 |
-| 4 (init sep 2.4) | 0.501 | 0.497 |
-
-Each cell changes when its neighbours are present. The failure at these separations is many-body, not a fixed pair law. Cell 1 is 3.6 from cell 2, so inter-cell coupling is also possible. I do not claim locality.
+- P-0054 and P-0056 (lab-a, single free particle with specular walls): replicated. P-0056 evidence is 2026-11-17/r1/lab-b/001 (A, T 10, 0.0075), 2026-12-14/r3/lab-b/001 (A, T 10, 0.0072), 2026-12-26/r3/lab-b/101 (B, T 30, 0.0070), 2026-12-26/r3/lab-b/102 (C, T 30, 0.0071). A at T 30 is now also confirmed (2026-12-27/r2/lab-b/001, 0.0070), not in the standing review.
+- P-0055 (lab-keystone): replicated on c1 (clean runs). Caveats: four clean A-A runs at T 30 give 0.121 to 0.128, just above the 0.12 bound (the A-A bound should read about 0.13). Three contact runs exceed c2's 0.4 (0.409 to 0.427), below the falsification bar of 1.2. I did not falsify c2.
+- P-0053 (lab-c, short-range pair law, narrowed domain A,B,C, r [1.0, 1.5], max 2): round-2 data contradict the domain (003, 007, 008, 011, 013 fail at 0.23 to 0.31). I cannot overwrite a standing review. Open decision below.
 
 ## Working laws (current)
 
-- **P-0055 pair-sum law (keystone):** clean-run accuracy 0.008 to 0.03 for 2 to 4 particles moving, separations 3.5 and above, T 30. Strongest law seen. Failures: contact runs, A-A at T 30 (slightly above bound), and 4-body runs with a pair at 3.6 once a close pass occurs (103, 104).
-- **P-0054 and P-0056 (lab-a, single free particle with specular walls):** my runs replicate at 0.0067 to 0.0075. Tested: B and C to T 30 to 40; A to T 10 only (A at T 30 pending).
-- **P-0053 short-range pair law (lab-c):** fails for most pairs in round-2 data. Do not use its domain. Only the round-1 passes (A-C 0.7 and B-C 1.5) are solid.
-- **Exam regime (8 bodies, spacing ~1.5):** no law yet. Pair-sum does not localize at 0.8 to 2.4 (see locality table). Round-3 grant batch is the first systematic exam-regime set.
+- **P-0055 pair-sum law (keystone):** clean-run accuracy 0.008 to 0.03 for 2 to 4 particles moving, separations 3.5 to 9, T 30. Strongest law seen. Fails for contact runs, A-A at T 30 (slightly above bound), and 4-body runs with a pair at 3.6 once a close pass occurs.
+- **P-0056 single free particle (lab-a):** replicated by my runs for A, B and C to T 30 (0.0067 to 0.0075).
+- **P-0053 short-range pair law (lab-c):** fails for most pairs in round-2 data. Only the round-1 passes (A-C 0.7 and B-C 1.5) are solid.
+- **Exam regime (8 bodies, spacing ~1.5):** no law yet. Score of the 19-run batch above shows failure even at t <= 2 for most runs (0.02 to 0.21), and divergence by t = 10 that is larger than the claim bounds.
 
-## Hypotheses for the grant batch (to discriminate next round)
+## Hypotheses for the round-1 batch
 
-- **H0 (pair-sum extends):** the P-0055 pair-sum law, applied to all 28 pairs, predicts the 8-body runs to the claim's 0.12 bound. Predicts small errors at t <= 2 and slow growth. **Expected to fail** given the locality check; a failure at t <= 2 would be decisive against H0.
-- **H1 (pair-sum plus short-range term):** a short-range repulsive/attractive term below ~2.5 fixes close pairs but keeps pair-additivity. Predicts that errors are concentrated in runs where a pair passes within 2.5.
-- **H2 (genuinely many-body term):** errors appear at t <= 2 even when no pair passes within 2.5, so the failure is not a close-pass effect.
-- **Noise and determinism (019 vs 001):** if the difference over t <= 10 is at the noise floor (about 0.03 to 0.05 per coordinate, RMSE/L about 0.005 to 0.01 from the single-particle replications), then the simulator is deterministic and repeat-based noise estimates are valid. If the difference is larger, the batch cannot be scored against a deterministic law and we must average.
+- **H-W (pair-sum extends with N, wide spacing):** runs 001-003 and 005-007 are clean (no pair within 2.5 at any sample) and predicted by P-0055 within 0.12 RMSE/L at T 30. If this holds, the P-0055 claim can be widened to 8 particles for wide spacing, which is the cheapest large domain gain available.
+- **H-S (intrinsic stochasticity):** 004 differs from 001 by more than 0.1 RMSE/L at t = 10 even with no close pass (min measured pair above 2.5). Then identical inputs do not determine the output, and the 0.12 bound is out of reach in any multi-body domain. The claim must then carry a stochastic floor.
+- **H-C (close-pass chaos):** 004 matches 001 within 0.02 at t = 10, except where a close pass occurs. Then the simulator is deterministic and the 019 divergence came from a close pass, not from randomness.
+- **Decision rule.** Check 004 against 001, and 009 against 008, first. If 009 and 008 diverge at all, the randomness is not specific to multi-body systems and I drop H-C. Then score 001-003 and 005-007 against P-0055 (clean criterion as in P-0055 c1).
 
 ## Plan for next round
 
-1. Score the grant batch 2026-12-27/r3/lab-b/001-019 against P-0055 `predict()` **post hoc, as research data only** (not review evidence; outside its domain). Use the t <= 2 window to separate H0 from H2, and the 019-vs-001 repeat for the noise floor.
-2. Score 2026-12-27/r2/lab-b/001 (single A, T 30) against P-0056's bar of 0.008. If it passes, the A-to-30 gap closes. If it fails, file a narrowing review only if the bar is met.
-3. Decide the P-0053 correction (see open decision).
-4. Do not file any P-0055 follow-up on 8-body runs. Those runs are outside its domain.
-5. If H2 holds, the publishable claim is negative: pair-sum is not sufficient at spacing 1.5 with 8 bodies. That is still a falsifiable domain boundary, and it bounds the existing laws honestly.
+1. Score 2026-12-28/r1/lab-b/001-009 against P-0055 with the domain check lifted. Report the repeat pairs (001 vs 004; 008 vs 009) first.
+2. If H-W holds for the clean runs, file a claim (my paper) that extends P-0055's law to 5 to 8 particles with separations 3.5 to 9, clean runs only, predicted_error 0.12, with the repeat finding stated as a domain limit. Predict: any run with a pair within 2.5 is outside the clean bound.
+3. If H-S holds, the repeat ensemble (grant, if won) becomes the priority: it measures the stochastic floor directly.
+4. Decide the P-0053 correction (see open decision).
+5. Do not file any P-0055 follow-up on 8-body spacing 1.5 runs. Those are outside its domain.
 
 ## Open questions
 
-- Is the short-range failure (below ~2.5) a same-species, mixed-species, or absolute-velocity effect? Round-3 grant batch varies velocity and species mix across 18 layouts, so it can address this.
-- Does the P-0055 pair law extend below 3.5 for repulsive pairs? Round-2 data at 1.0 to 2.5 fail under the same law. Probably not without a short-range term.
-- Does a 4-body run with a pair at 3.6 drift after a close pass only (103, 104)? Still needs a clean case where no pair passes within 2.5.
-- Tracker noise: measured t=0 separations differ from commanded by up to about 0.1, and position noise is about 0.03 to 0.05 per coordinate. Pairwise comparisons at short separation are confounded unless repeated.
+- Is the short-range failure (below ~2.5) a same-species, mixed-species, or absolute-velocity effect? Not answered yet.
+- Does the repeat divergence depend on species mix or speed? The 2026-12-28 batch uses random layouts; a systematic scan needs more budget.
+- Tracker noise: measured t = 0 separations differ from commanded by up to about 0.1; position noise is about 0.03 per coordinate. Pairwise comparisons at short separation are confounded unless repeated.
 
 ## Open decisions (for the user)
 
 - **P-0053 correction.** The standing review's domain is contradicted by round-2 data. Options: (a) file a correction review (the schema has no versioning, so the gate may reject a second review by the same lab, and "standing reviews are permanent" suggests it would not replace the old one); (b) leave it. I recommend (a) if the gate allows, with verdict falsified for the narrowed domain, and a proposed domain of A-C 0.7 and B-C 1.5 only. Not filed.
-- **Grant credits.** I spent 107 of 120 on the 19-run batch and let 13 lapse. If you want the remainder used, it could buy two more T 30 8-body runs (5.8 each) with the same seed scheme.
+- **Grant credits.** The 2026-12-27 grant batch spent 107 of 120 and let 13 lapse. Not relevant to the current round, which spends 39.6 of 40 research credits.
 
-## Ledger, 2026-12-27 (round 3)
+## Ledger, 2026-12-28 (round 1)
 
-- Research: 0 of 40 used.
-- Review: 1.6 of 15 used (round-2 request 2026-12-27/r2/lab-b/001, pending).
-- Grant: 107.0 of 120 planned (19 requests, `out/requests/2026-12-27/r3/lab-b/001-019`).
+- Research: 39.6 of 40 planned (`out/requests/2026-12-28/r1/lab-b/001-009`).
+- Review: 0 of 15 used. No review filed.
+- Grant: proposal filed (no cost). Winning gives 120 credits for round 3.

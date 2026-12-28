@@ -1,0 +1,71 @@
+{
+  "request_id": "2026-12-28/r1/lab-b/006",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Wide-spacing 5-body test (second layout), same question as 005.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          6.3795,
+          4.1022
+        ],
+        "vel": [
+          0.2466,
+          -0.6287
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.4323,
+          8.904
+        ],
+        "vel": [
+          0.4444,
+          0.6282
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.2823,
+          9.4
+        ],
+        "vel": [
+          0.1814,
+          -0.8432
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.1178,
+          6.3614
+        ],
+        "vel": [
+          -0.3478,
+          -0.3498
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          2.3095,
+          2.5921
+        ],
+        "vel": [
+          -0.4975,
+          0.7601
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

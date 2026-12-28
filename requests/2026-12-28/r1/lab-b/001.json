@@ -1,0 +1,104 @@
+{
+  "request_id": "2026-12-28/r1/lab-b/001",
+  "lab": "lab-b",
+  "account": "research",
+  "purpose": "Wide-spacing 8-body test of P-0055 pair-sum: all pairs 3.5 to 9, mixed A/B/C, moving, T 30. Extension question: does the pairwise law hold at N=8 when no pair starts near contact?",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.4135,
+          9.0851
+        ],
+        "vel": [
+          -0.02,
+          -0.7111
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          0.6635,
+          4.6116
+        ],
+        "vel": [
+          0.677,
+          0.5194
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          9.4,
+          3.7102
+        ],
+        "vel": [
+          0.9564,
+          -0.2389
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.9598,
+          8.9243
+        ],
+        "vel": [
+          -0.2473,
+          0.7053
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.8057,
+          1.287
+        ],
+        "vel": [
+          0.5959,
+          0.1191
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          9.1672,
+          7.4027
+        ],
+        "vel": [
+          -0.1382,
+          -0.6742
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.4306,
+          2.3877
+        ],
+        "vel": [
+          0.0535,
+          0.2355
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.973,
+          5.896
+        ],
+        "vel": [
+          0.2838,
+          0.4859
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}
