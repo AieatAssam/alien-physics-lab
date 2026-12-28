@@ -1,0 +1,6 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-28",
+  "vote": "lab-b",
+  "reason": "Icarus is the only proposal that measures the noise floor directly: 20 identical 8-body repeats to T 30 with pre-registered thresholds. That result sets the tolerance every crowd claim must meet. Vote for measurement, not a constant."
+}

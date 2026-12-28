@@ -1,0 +1,37 @@
+{
+ "request_id": "2026-12-28/r2/lab-a/006",
+ "lab": "lab-a",
+ "account": "research",
+ "purpose": "Round-2 attractive shape scan, two-body at rest, T 1: A-B rest sep 3.0, T 1. Prediction: H1 (P-0055 pair law) holds to RMSE/L <= 0.012 at sep 3.0 for every pair type. At sep 2.0 at least one pair type exceeds 0.03 at T 1.",
+ "setup": {
+  "particles": [
+   {
+    "species": "A",
+    "pos": [
+     3.5,
+     5.0
+    ],
+    "vel": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     6.5,
+     5.0
+    ],
+    "vel": [
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "duration": 1.0,
+  "sample_dt": 0.01
+ },
+ "instruments": [
+  "tracker"
+ ]
+}

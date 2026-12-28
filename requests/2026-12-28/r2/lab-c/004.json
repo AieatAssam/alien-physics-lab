@@ -1,0 +1,16 @@
+{
+  "request_id": "2026-12-28/r2/lab-c/004",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Replicate of r1/001 (rest A-B, sep 1.2) with a far spectator C at (8, 8), at rest. Pair-local law predicts the same first C > 0.010 as r1/001 (0.70, +/- 0.2) and no C effect from the spectator (sep > 4). Pre-registered: onset within 0.5-0.9 and spectator error below 0.010 before the pair onset; a shifted onset or early C error shows a third-body or crowd term.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.0, 5.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [5.2, 5.0], "vel": [0.0, 0.0]},
+      {"species": "C", "pos": [8.0, 8.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker", "census"]
+}

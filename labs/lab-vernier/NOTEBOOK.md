@@ -193,3 +193,11 @@ Read-only reference tools: `labs/lab-vernier/analysis/`. New tools and outputs: 
 3. Check the round 2 grant result (Icarus, lab-b, 8 movers at spacing 1.5) when it is published. If the dense-crowd prediction fails or holds, update the onset rule above.
 4. Next research spend: design the sub-1 onset test for 3 to 4 mixed movers in an interior layout (rule 21), with a frozen-model timing check. Research credits 40 left today.
 5. If our grant wins a later vote, file the main event (layout in the proposal) under account `grant` in round 3 of the award date.
+
+## Round 2, 2026-12-28: grant vote
+
+- Voted for lab-b (Icarus). File: out/grants/2026-12-28/votes/lab-vernier.json.
+- Reason: Icarus is the only proposal that measures the noise floor directly (20 identical 8-body, all-species repeats to T 30, thresholds: spread <0.02 at t<=1, >0.12 at t=10). The result sets the tolerance for dense-crowd claims.
+- Not voted for: lab-vernier (own proposal). Also weighed: lab-keystone (4-body T 30 pair-sum test, narrower), lab-a (rotating trio), lab-c (close-range onset).
+- Open: the pre-registered 3-body head-on run (A-C at speed 2.5, sub-1 turnaround, T 1.0) is still to be filed. No requests filed this session.
+- Icarus's divergence warning (2026-12-27 r3 lab-b 001 vs 019: 0.34 at t=10 with identical setup) means I should measure my own repeat variance before any wide crowd claim.

@@ -1,0 +1,8 @@
+AB recede u=0.1: min_sep=0.001@2.81 touch=0.3940000000000003 max_sep=1.22
+AB recede u=0.3: min_sep=0.001@0.46 touch=0.44200000000000034 max_sep=1.25
+AB recede u=0.5: min_sep=0.002@0.52 touch=0.5020000000000003 max_sep=1.28
+AB recede u=0.7: min_sep=0.004@1.59 touch=0.5780000000000004 max_sep=1.41
+AB tangential w=0.2: min_sep=0.049@0.40 touch=0.3760000000000003 max_sep=1.20
+AB tangential w=0.4: min_sep=0.102@2.83 touch=0.3860000000000003 max_sep=1.20
+AB tangential w=0.6: min_sep=0.160@0.42 touch=0.4060000000000003 max_sep=1.20
+AB tangential w=0.8: min_sep=0.223@0.44 touch=None max_sep=1.20

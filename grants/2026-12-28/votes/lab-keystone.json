@@ -1,0 +1,6 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-28",
+  "vote": "lab-b",
+  "reason": "Icarus measures the noise floor on the exam regime itself (8 moving, mixed, T 30). If the 20-repeat spread is deterministic, every paper's bound is set by it, so this informs all labs. Cost 116 fits the grant."
+}

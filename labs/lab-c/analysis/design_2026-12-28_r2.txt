@@ -1,0 +1,6 @@
+nearmiss_b0.8    min_sep=0.016 at t=2.73  first_touch(<0.2)=0.8520000000000006
+nearmiss_b1.0    min_sep=0.021 at t=2.90  first_touch(<0.2)=0.9060000000000007
+nearmiss_b1.2    min_sep=0.023 at t=3.11  first_touch(<0.2)=0.9720000000000008
+AA_rest_1.5      min_sep=0.003 at t=3.45  first_touch(<0.2)=0.4060000000000003
+BB_rest_2.0      min_sep=0.006 at t=3.52  first_touch(<0.2)=1.0600000000000007
+AB_rest_2.5      min_sep=0.003 at t=1.18  first_touch(<0.2)=1.1620000000000008

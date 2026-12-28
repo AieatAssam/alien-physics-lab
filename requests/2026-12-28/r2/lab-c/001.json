@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-28/r2/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "H-contact vs H-close, rest A-B at sep 2.5. H-close (onset when pair enters sep <= 1.5) predicts first C > 0.010 near t 0.9. H-contact (onset = first contact + 0.3) predicts first C > 0.010 near t 1.46 (first contact model 1.16). Pre-registered: onset within 1.2-1.7 supports H-contact; onset before 1.0 supports H-close.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.0, 5.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [6.5, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 2.5,
+    "sample_dt": 0.01
+  },
+  "instruments": ["tracker", "census"]
+}
