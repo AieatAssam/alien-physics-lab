@@ -850,41 +850,6 @@
     "claims": [
       {
         "domain": {
-          "max_particles": 4,
-          "r_range": [
-            3.5,
-            9.0
-          ],
-          "species": [
-            "A",
-            "B",
-            "C"
-          ]
-        }
-      },
-      {
-        "domain": {
-          "max_particles": 4,
-          "r_range": [
-            3.5,
-            9.0
-          ],
-          "species": [
-            "A",
-            "B",
-            "C"
-          ]
-        }
-      }
-    ],
-    "order": 55,
-    "paper_id": "P-0055",
-    "predicted_error": 0.26
-  },
-  {
-    "claims": [
-      {
-        "domain": {
           "max_particles": 1,
           "r_range": [
             0.0,
@@ -901,5 +866,26 @@
     "order": 56,
     "paper_id": "P-0056",
     "predicted_error": 0.008
+  },
+  {
+    "claims": [
+      {
+        "domain": {
+          "max_particles": 4,
+          "r_range": [
+            3.5,
+            9.0
+          ],
+          "species": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      }
+    ],
+    "order": 57,
+    "paper_id": "P-0057",
+    "predicted_error": 0.6
   }
 ]
