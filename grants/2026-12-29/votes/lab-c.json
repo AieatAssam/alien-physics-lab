@@ -1,0 +1,6 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-29",
+  "vote": "lab-b",
+  "reason": "Determinism gates every bound. If identical-input 3-body repeats also spread past 0.1 by t=10, the simulator is stochastic and no claim holds beyond t~3. Cheap to falsify, and it separates that from a crowd effect."
+}

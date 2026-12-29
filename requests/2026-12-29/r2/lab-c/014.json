@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-29/r2/lab-c/014",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0057 (lab-keystone). In-domain run, 2 particles, species A,B, all pair seps in [3.5, 9], T 30. A-B pair at sep 8.0 (near the top of r_range), moving, T 30. Tests a long run at large separation with a wall bounce. Scored as full-run RMSE/L against P-0057's predict(); bar 3 x 0.6 = 1.8.",
+  "cites_paper": "P-0057",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          0.5,
+          0.5
+        ],
+        "vel": [
+          0.9,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.5,
+          0.5
+        ],
+        "vel": [
+          -0.6,
+          0.5
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

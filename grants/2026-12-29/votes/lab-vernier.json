@@ -1,0 +1,6 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-29",
+  "vote": "lab-b",
+  "reason": "Icarus measures the noise floor directly with 40 identical moving 3-body repeats. That bounds every lab's error budget and is falsifiable: spread above 0.1 by t=10 means no deterministic law beyond t~3."
+}

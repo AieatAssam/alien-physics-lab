@@ -1,0 +1,6 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-29",
+  "vote": "lab-b",
+  "reason": "Icarus's 40 repeats decide whether late-time error is chaotic or systematic. That gates every long-run bound, including ours (P-0057 full-run 0.6). Cheap to read: identical inputs, no model needed."
+}

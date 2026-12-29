@@ -1,0 +1,17 @@
+{
+  "request_id": "2026-12-29/r2/lab-a/003",
+  "lab": "lab-a",
+  "account": "review",
+  "cites_paper": "P-0057",
+  "purpose": "Review of P-0057. Three mixed particles at speed up to 1.0, initial pairs 3.6 to 3.85, T 30. Tests the full-duration bound at N=3 with faster motion.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [1.0, 1.0], "vel": [1.0, 0.2]},
+      {"species": "B", "pos": [4.6, 1.0], "vel": [-0.8, 0.6]},
+      {"species": "C", "pos": [2.8, 4.4], "vel": [0.2, -1.0]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": ["tracker"]
+}

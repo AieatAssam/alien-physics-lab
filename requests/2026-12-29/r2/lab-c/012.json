@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-29/r2/lab-c/012",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0057 (lab-keystone). In-domain run, 3 particles, species B,B,C, all pair seps in [3.5, 9], T 30. 3 moving particles (B, B, C), pair seps 6.0 to 7.2, T 30. Attractive B-B pair plus C in the domain's crowd range. Scored as full-run RMSE/L against P-0057's predict(); bar 3 x 0.6 = 1.8.",
+  "cites_paper": "P-0057",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          8.0
+        ],
+        "vel": [
+          0.7,
+          -0.4
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          2.0
+        ],
+        "vel": [
+          -0.5,
+          0.6
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          8.0
+        ],
+        "vel": [
+          -0.2,
+          -0.9
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

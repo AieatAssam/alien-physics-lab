@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-29/r2/lab-c/006",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Grazing sweep, A-A attractive, offset 0.8 (same-species grazing). Law C predicts min sep 0.125 at t 0.49. Pre-registered outcome: capture (min sep < 0.25). Falsifier: scatter (min sep > 0.5). Tests whether attractive short-range pairs capture or scatter at impact offset (H-grazing).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          5.8
+        ],
+        "vel": [
+          -1.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

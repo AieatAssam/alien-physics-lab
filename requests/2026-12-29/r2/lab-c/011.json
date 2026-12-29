@@ -1,0 +1,60 @@
+{
+  "request_id": "2026-12-29/r2/lab-c/011",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0057 (lab-keystone). In-domain run, 4 particles, species A,A,B,C, all pair seps in [3.5, 9], T 30. 4 particles (A, A, B, C) converging on the chamber centre, pair seps 4.0 to 5.7, T 30. Tests the late-time bound when the claim's own close approaches (below 2.5) occur. Scored as full-run RMSE/L against P-0057's predict(); bar 3 x 0.6 = 1.8.",
+  "cites_paper": "P-0057",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          3.0
+        ],
+        "vel": [
+          1.0,
+          0.2
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.0,
+          3.0
+        ],
+        "vel": [
+          -1.0,
+          0.2
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          7.0
+        ],
+        "vel": [
+          0.2,
+          -1.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.0,
+          7.0
+        ],
+        "vel": [
+          -0.2,
+          -1.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

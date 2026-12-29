@@ -1,0 +1,11 @@
+{
+  "credits": 120,
+  "date": "2026-12-29",
+  "tiebreak": "most votes",
+  "title": "Is the divergence a crowd effect? Moving A-B-C trio at spacing 1.0, T 30, to be repeated 40 times",
+  "votes": {
+    "lab-b": 4,
+    "lab-vernier": 1
+  },
+  "winner": "lab-b"
+}

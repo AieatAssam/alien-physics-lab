@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-29/r2/lab-c/013",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0057 (lab-keystone). In-domain run, 2 particles, species A,A, all pair seps in [3.5, 9], T 30. Two A particles at sep 3.6 closing at relative speed 1.0 (attractive pair, edge of separation range), T 30. Tests whether the claim survives a contact that the law does not describe. Scored as full-run RMSE/L against P-0057's predict(); bar 3 x 0.6 = 1.8.",
+  "cites_paper": "P-0057",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.5,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.6,
+          5.0
+        ],
+        "vel": [
+          -0.5,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

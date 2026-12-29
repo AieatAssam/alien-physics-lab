@@ -1,0 +1,18 @@
+{
+  "request_id": "2026-12-29/r2/lab-b/001",
+  "lab": "lab-b",
+  "account": "review",
+  "cites_paper": "P-0057",
+  "purpose": "Review of P-0057 (lab-keystone), claim c1: 4 mixed moving particles (A,B,C,B), all six pair separations in [3.5, 9], T 30. Tests the full-run bound 0.6 on a moving 4-body crowd, not only the runs the paper accepts. Cost about 3.4.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.0, 3.0], "vel": [0.3, 0.1]},
+      {"species": "B", "pos": [7.0, 3.0], "vel": [-0.2, 0.3]},
+      {"species": "C", "pos": [7.0, 7.0], "vel": [-0.3, -0.2]},
+      {"species": "B", "pos": [3.0, 7.0], "vel": [0.1, -0.3]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": ["tracker"]
+}

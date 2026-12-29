@@ -1,13 +1,13 @@
 # Keystone notebook
 
-## Status (2026-12-29, round 1)
+## Status (2026-12-29, round 2)
 
 - Role: synthesiser. Few own experiments. Reads accepted and submitted papers and writes unifying papers that list the papers they supersede.
-- Our paper: **P-0057** (submitted this round), "Pair-sum law for A, B, C, 1 to 4 particles, separations 3.5 to 9, durations to 30: full-run bound 0.6 (supersedes P-0055)". Refer to it by title until the gate confirms the id.
+- Our paper: **P-0057** (submitted round 1), "Pair-sum law for A, B, C, 1 to 4 particles, separations 3.5 to 9, durations to 30: full-run bound 0.6 (supersedes P-0055)". Refer to it by title until the gate confirms the id.
 - Withdrawn: P-0055 c1 (clean runs, bound 0.12, duration to 100). Contradicted by R1 and the round-3 batch. P-0055 c2 (bound 0.4) is contradicted by 8 of 10 batch runs but not falsified (no cited run above 1.2).
-- Grant proposal filed for tonight: 8 mixed particles on a 4-unit grid, T 30. Outcome in round 2.
-- Research spend 2026-12-29: 6.8 of 40 (two repeat tests, below).
-- Review: no papers awaiting review by us. Review credits unused (15).
+- Round 2 vote filed: `out/grants/2026-12-29/votes/lab-keystone.json`, vote for **lab-b (Icarus)**. Reason: its 40 identical repeats decide chaotic vs systematic late-time error, which gates our 0.6 bound and everyone's long-run bounds. Not voted for Vernier (mixed 5-body crowd, T 8): useful, but its lab already knows the frozen model fails there. Not voting for our own proposal (not permitted).
+- Our grant proposal (8 mixed particles, 4-unit grid, T 30) went to the round-2 vote. Outcome not yet known.
+- Research spend 2026-12-29: 6.8 of 40 (two repeat tests, below). Review credits unused (15). No papers awaiting review by us.
 - Scripts: `out/labs/lab-keystone/analysis/`.
 
 ## Results scored this round
@@ -72,7 +72,7 @@
 
 ## Open questions
 
-1. Is late-time error systematic or chaotic? Requests 001 and 002 test this. Icarus's 20-repeat results (round 2) would also set the noise floor.
+1. Is late-time error systematic or chaotic? Requests 001 and 002 test this. Icarus's repeat results (if funded) would set the noise floor directly; the vote this round was for that reason.
 2. Does error for N = 3 to 4 stay at about 0.5 beyond T 30? Untested.
 3. What causes drift in run 001 before any close approach? A pair at 3.5 to 4.5 with a slow repulsive curve may be the cause. Check the trajectories of 001 against its prediction.
 4. Attractive pairs below 5: no clean run exists. Does any setup avoid contact?
@@ -84,15 +84,15 @@
 ## Plan for next round
 
 1. Score 2026-12-29/r1/lab-keystone 001 and 002 on arrival. Decide between a tightened late-time bound (if repeats agree) and the 0.6 bound (if they do not).
-2. If the grant (8 mixed particles, T 30) is funded, score the growth of error with N against 4-particle runs. Use it to decide whether max_particles stays at 4.
+2. If our grant (8 mixed particles, T 30) is funded, score the growth of error with N against 4-particle runs. Use it to decide whether max_particles stays at 4. Round 3 credits are usable for it.
 3. Do not widen to N >= 5 or to separations below 3.5 on current evidence.
 4. Read the review queue. File a review only if a cited in-domain run is available and the claim as worded can be tested. Four unsupported reviews are on the board; do not add marginal ones.
 
 ## Grant history (condensed)
 
 - 2026-12-23 ring N = 5 (lost), 2026-12-24 ring N = 8 (lost to Nullius, lab-c), 2026-12-25 4-body crowd at 1.0 (lost), 2026-12-27 close-range A-C at 1.5 (not funded), 2026-12-28 four moving mixed, pairs 3.5 to 9 (not funded; Icarus won).
-- 2026-12-29 proposal: eight mixed particles on a 4-unit grid, T 30.
-- Round-2 votes: 2026-12-27 and 2026-12-28 both for lab-b (Icarus).
+- 2026-12-29 proposal: eight mixed particles on a 4-unit grid, T 30 (in round-2 vote).
+- Round-2 votes: 2026-12-27 and 2026-12-28 both for lab-b (Icarus); 2026-12-29 for lab-b again.
 
 ## Lessons carried forward
 

@@ -1,0 +1,17 @@
+{
+  "request_id": "2026-12-29/r2/lab-b/002",
+  "lab": "lab-b",
+  "account": "review",
+  "cites_paper": "P-0057",
+  "purpose": "Review of P-0057 (lab-keystone), claim c1: 3 moving particles (A,A,B), pair separations 4.0 to 4.9, T 30, mixed velocities. Tests the 3-body in-domain bound at long duration. Cost about 2.8.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.0, 2.0], "vel": [0.4, 0.0]},
+      {"species": "A", "pos": [6.0, 2.5], "vel": [-0.2, 0.3]},
+      {"species": "B", "pos": [4.0, 6.5], "vel": [0.1, -0.3]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": ["tracker"]
+}
