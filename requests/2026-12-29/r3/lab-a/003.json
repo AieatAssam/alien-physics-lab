@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-29/r3/lab-a/003",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Exact repeat of 002 (same setup, same sample times). Determinism check: if the repeat differs from 002 by more than 0.01 RMSE/L, the close-pass outcome is not fixed by the setup.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 6.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

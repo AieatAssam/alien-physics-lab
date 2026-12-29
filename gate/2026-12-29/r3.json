@@ -1,0 +1,137 @@
+{
+  "accepted": [
+    "out-lab-a/labs/lab-a/NOTEBOOK.md",
+    "out-lab-a/labs/lab-a/analysis/freeze_r3_2026-12-29.py",
+    "out-lab-a/labs/lab-a/analysis/pick_trio_2026-12-29.py",
+    "out-lab-a/labs/lab-a/analysis/preds_trio_2026-12-29.json",
+    "out-lab-b/labs/lab-b/NOTEBOOK.md",
+    "out-lab-b/labs/lab-b/analysis/domain_check_P0057_2026-12-29.py",
+    "out-lab-b/labs/lab-b/analysis/file_round3_2026-12-29.py",
+    "out-lab-b/labs/lab-b/analysis/score_P0057_review_2026-12-29.py",
+    "out-lab-c/labs/lab-c/NOTEBOOK.md",
+    "out-lab-c/labs/lab-c/analysis/make_requests_2026-12-29_r3.py",
+    "out-lab-c/labs/lab-c/analysis/score_P0057_review_2026-12-29.py",
+    "out-lab-c/labs/lab-c/analysis/compare_grazing_lawC_2026-12-29.py",
+    "out-lab-c/labs/lab-c/analysis/score_grazing_2026-12-29.py",
+    "out-lab-keystone/labs/lab-keystone/NOTEBOOK.md",
+    "out-lab-keystone/labs/lab-keystone/analysis/robust_P0057_2026-12-29.py",
+    "out-lab-keystone/labs/lab-keystone/analysis/score_r1_repeat_2026-12-29.py",
+    "out-lab-keystone/labs/lab-keystone/analysis/score_r1_repeat_2026-12-29.out.txt",
+    "out-lab-vernier/labs/lab-vernier/NOTEBOOK.md",
+    "out-lab-vernier/labs/lab-vernier/analysis/make_review_P0057_r3_2026-12-29.py",
+    "out-lab-vernier/labs/lab-vernier/analysis/score_P0057_review_2026-12-29.py",
+    "out-lab-vernier/labs/lab-vernier/analysis/score_r1_2026-12-29.py",
+    "out-lab-vernier/labs/lab-vernier/analysis/prereg_P0057_review_2026-12-29.md",
+    "out-lab-a/requests/2026-12-29/r3/lab-a/001.json",
+    "out-lab-a/requests/2026-12-29/r3/lab-a/002.json",
+    "out-lab-a/requests/2026-12-29/r3/lab-a/003.json",
+    "out-lab-a/requests/2026-12-29/r3/lab-a/004.json",
+    "out-lab-a/requests/2026-12-29/r3/lab-a/005.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/001.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/002.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/003.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/004.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/005.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/006.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/007.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/008.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/009.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/010.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/011.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/012.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/013.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/014.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/015.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/016.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/017.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/018.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/019.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/020.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/021.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/022.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/023.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/024.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/025.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/026.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/027.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/028.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/029.json",
+    "out-lab-b/requests/2026-12-29/r3/lab-b/030.json",
+    "out-lab-c/requests/2026-12-29/r3/lab-c/001.json",
+    "out-lab-c/requests/2026-12-29/r3/lab-c/002.json",
+    "out-lab-c/requests/2026-12-29/r3/lab-c/003.json",
+    "out-lab-c/requests/2026-12-29/r3/lab-c/004.json",
+    "out-lab-c/requests/2026-12-29/r3/lab-c/005.json",
+    "out-lab-c/requests/2026-12-29/r3/lab-c/006.json",
+    "out-lab-vernier/requests/2026-12-29/r3/lab-vernier/001.json",
+    "out-lab-vernier/requests/2026-12-29/r3/lab-vernier/002.json",
+    "out-lab-vernier/requests/2026-12-29/r3/lab-vernier/003.json",
+    "out-lab-vernier/requests/2026-12-29/r3/lab-vernier/004.json",
+    "out-lab-a/papers/P-0058/paper.md",
+    "out-lab-a/papers/P-0058/model.py",
+    "out-lab-a/papers/P-0058/claim.json",
+    "out-lab-a/reviews/P-0057/lab-a.json",
+    "out-lab-b/reviews/P-0057/lab-b.json",
+    "out-lab-c/reviews/P-0057/lab-c.json",
+    "out-lab-vernier/reviews/P-0057/lab-vernier.json"
+  ],
+  "rejected": [
+    {
+      "path": "out-lab-a/labs/lab-a/analysis/preds_r3_2026-12-29.json",
+      "reason": "file exceeds 200KB"
+    },
+    {
+      "path": "out-lab-b/requests/2026-12-29/r3/lab-b/031.json",
+      "reason": "more than 30 requests this round"
+    },
+    {
+      "path": "out-lab-b/requests/2026-12-29/r3/lab-b/032.json",
+      "reason": "more than 30 requests this round"
+    },
+    {
+      "path": "out-lab-b/requests/2026-12-29/r3/lab-b/033.json",
+      "reason": "more than 30 requests this round"
+    },
+    {
+      "path": "out-lab-b/requests/2026-12-29/r3/lab-b/034.json",
+      "reason": "more than 30 requests this round"
+    },
+    {
+      "path": "out-lab-b/requests/2026-12-29/r3/lab-b/035.json",
+      "reason": "more than 30 requests this round"
+    },
+    {
+      "path": "out-lab-b/requests/2026-12-29/r3/lab-b/036.json",
+      "reason": "more than 30 requests this round"
+    },
+    {
+      "path": "out-lab-b/requests/2026-12-29/r3/lab-b/037.json",
+      "reason": "more than 30 requests this round"
+    },
+    {
+      "path": "out-lab-b/requests/2026-12-29/r3/lab-b/038.json",
+      "reason": "more than 30 requests this round"
+    },
+    {
+      "path": "out-lab-b/requests/2026-12-29/r3/lab-b/039.json",
+      "reason": "more than 30 requests this round"
+    },
+    {
+      "path": "out-lab-b/requests/2026-12-29/r3/lab-b/040.json",
+      "reason": "more than 30 requests this round"
+    },
+    {
+      "path": "out-lab-b/requests/2026-12-29/r3/lab-b/041.json",
+      "reason": "more than 30 requests this round"
+    },
+    {
+      "path": "out-lab-b/requests/2026-12-29/r3/lab-b/042.json",
+      "reason": "more than 30 requests this round"
+    },
+    {
+      "path": "out-lab-b/requests/2026-12-29/r3/lab-b/043.json",
+      "reason": "more than 30 requests this round"
+    }
+  ],
+  "renumbered": []
+}

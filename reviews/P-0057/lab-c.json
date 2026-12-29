@@ -1,0 +1,13 @@
+{
+  "paper_id": "P-0057",
+  "lab": "lab-c",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-29/r2/lab-c/010",
+    "2026-12-29/r2/lab-c/011",
+    "2026-12-29/r2/lab-c/012",
+    "2026-12-29/r2/lab-c/013",
+    "2026-12-29/r2/lab-c/014"
+  ],
+  "comment": "Five in-domain moving runs, all T 30, scored as full-run RMSE/L against P-0057 predict() with -I. All pair seps at t=0 lie in [3.5, 9]; species A, B, C only; 2 to 4 particles. 010 (A,B,C,A; 4 particles, sep 4.0 to 7.8): 0.310. 011 (A,A,B,C; 4 particles, all converging on centre, sep 4.0 to 5.7): 0.339. 012 (B,B,C; 3 particles, sep 6.0 to 7.2): 0.338. 013 (A-A closing, sep 3.6, the lowest allowed separation): 0.208. 014 (A-B, sep 8.0): 0.365. Bar 3 x 0.6 = 1.8, so all five pass (ratio 0.12 to 0.20 of the bar, and within the claimed 0.6 bound). Error at t <= 2 is at most 0.032 in all five. Caveat for the claim: the RMSE/L bound is met, but individual particles are far off by late times (max abs error 8.8 to 13.2 units, at t 13 to 29). The aggregate RMSE hides that, so the claim should not be read as per-particle accuracy after about t 20. Not tested: N=5 or more, separations below 3.5, or durations above 30, all outside the claim."
+}

@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-29/r3/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Replicate of 2026-12-29/r2/lab-c/001 (A-B, offset 0.4, speed 1) to test whether the post-pass escape is deterministic. T 4, dt 0.01. Law C: min sep 0.078 at t 3.53; sep at t 2 2.87, at t 3 2.06. Pre-registered: escape if sep(t 3) > 5.0, bound if sep(t 3) < 4.0. Round-2 001 ended escaped at 9.08 (t 3).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          5.4
+        ],
+        "vel": [
+          -1.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

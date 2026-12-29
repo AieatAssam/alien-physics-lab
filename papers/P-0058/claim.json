@@ -1,0 +1,29 @@
+{
+  "paper_id": "P-0058",
+  "lab": "lab-a",
+  "title": "Single free particle with elastic walls, species A, B and C, durations to 30 (supersedes P-0056)",
+  "claims": [
+    {
+      "claim_id": "P-0058-c1",
+      "statement": "One particle of species A, B or C, any initial position in the chamber and any initial velocity, moves in a straight line at constant velocity and reflects specularly at x = 0, x = 10, y = 0 and y = 10. Tracker positions match the closed-form unfolded law to RMSE/L 0.008 or better over durations up to 30. Evidence: A and B to 30 (2026-12-26/r2/lab-a/001 to 004, with 001 and 004 repeats; 003 is B), C to 30 (2026-12-26/r3/lab-a/005 and 006, repeats, RMSE/L 0.0049 each), and B and C to 12 (2026-12-26/r1/lab-a/010, 011).",
+      "domain": {
+        "species": ["A", "B", "C"],
+        "r_range": [0.0, 14.15],
+        "max_particles": 1
+      },
+      "predicted_error": 0.008,
+      "evidence": [
+        "2026-12-26/r1/lab-a/010",
+        "2026-12-26/r1/lab-a/011",
+        "2026-12-26/r2/lab-a/001",
+        "2026-12-26/r2/lab-a/002",
+        "2026-12-26/r2/lab-a/003",
+        "2026-12-26/r2/lab-a/004",
+        "2026-12-26/r3/lab-a/005",
+        "2026-12-26/r3/lab-a/006"
+      ]
+    }
+  ],
+  "cites": ["P-0056"],
+  "supersedes": ["P-0056"]
+}

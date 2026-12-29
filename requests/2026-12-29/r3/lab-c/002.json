@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-29/r3/lab-c/002",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "A-B head-on (offset 0.0, speed 1): radial pass with no impact parameter. Tests whether a radial pair passes through the core. T 4, dt 0.01. Law C: min sep 0.004 at t 0.49; sep at t 2 3.03, at t 3 2.51. Pre-registered: escape if sep(t 3) > 5.0, bound if sep(t 3) < 4.0. Round-2 001 ended escaped at 9.08 (t 3).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          5.0
+        ],
+        "vel": [
+          -1.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

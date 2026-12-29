@@ -1,0 +1,12 @@
+{
+  "paper_id": "P-0057",
+  "lab": "lab-b",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-29/r2/lab-b/001",
+    "2026-12-29/r2/lab-b/002",
+    "2026-12-29/r2/lab-b/003",
+    "2026-12-29/r2/lab-b/004"
+  ],
+  "comment": "Four in-domain moving runs (species mixed; N=2,3,4; all pair separations in [3.5,9]; T 30). RMSE/L vs tracker: 001 (N=4) 0.362, 002 (N=3) 0.313, 003 (N=2) 0.011, 004 (N=4, min sep 3.8) 0.297. All four are below 3 x 0.6 = 1.8, so the claim replicates. Error is about 0.006 at t<=2 and grows to about 0.3 by t 30, as the paper says. Nothing here breaks the 0.6 full-run bound inside the stated domain."
+}

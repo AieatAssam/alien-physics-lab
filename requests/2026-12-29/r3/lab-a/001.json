@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-29/r3/lab-a/001",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Two moving particles, A and B (attractive), initial sep 3.59, T 30, sample 0.02. Tests whether the H1 pair law holds beyond T 1 for a mixed attractive pair. H1 frozen predictions: min sep 0.18 at t 1.76 (out/labs/lab-a/analysis/preds_r3_2026-12-29.json, key 005).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.5,
+          4.0
+        ],
+        "vel": [
+          0.5,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.5,
+          6.0
+        ],
+        "vel": [
+          -0.3,
+          0.2
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-29/r3/lab-b/024",
+  "lab": "lab-b",
+  "account": "grant",
+  "purpose": "Tonight's grant (Icarus): identical repeat 24 of 40 of the moving A-B-C trio at spacing 1.0, T 30. Tests whether the 8-body divergence (2026-12-28/r3/lab-b) appears in a 3-body system: spread below 0.02 RMSE/L to T 30 means a many-body effect; above 0.1 by t 10 means stochastic.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          5.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          5.0
+        ],
+        "vel": [
+          -0.2,
+          0.2
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.5,
+          5.9
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

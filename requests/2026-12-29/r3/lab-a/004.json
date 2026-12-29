@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-29/r3/lab-a/004",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "A-C repulsive pair, moving at sep 3.0, T 30, sample 0.02. Tests the repulsive long-run regime. H1 frozen predictions: sep 9.0 at t 5, 7.3 at t 10, 4.7 at t 20, 9.3 at t 30 (out/labs/lab-a/analysis/preds_r3_2026-12-29.json, key 008).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          0.4
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.0,
+          3.0
+        ],
+        "vel": [
+          0.0,
+          -0.4
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

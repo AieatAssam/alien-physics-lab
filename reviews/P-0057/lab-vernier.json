@@ -1,0 +1,20 @@
+{
+  "paper_id": "P-0057",
+  "lab": "lab-vernier",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-21/r2/lab-vernier/001",
+    "2026-12-21/r2/lab-vernier/002",
+    "2026-12-21/r2/lab-vernier/003",
+    "2026-12-21/r2/lab-vernier/004",
+    "2026-12-22/r1/lab-vernier/001",
+    "2026-12-22/r1/lab-vernier/002",
+    "2026-12-22/r1/lab-vernier/003",
+    "2026-12-23/r3/lab-vernier/001",
+    "2026-12-24/r3/lab-vernier/001",
+    "2026-12-26/r3/lab-vernier/003",
+    "2026-12-26/r3/lab-vernier/004",
+    "2026-12-26/r3/lab-vernier/005"
+  ],
+  "comment": "Replicated for P-0057-c1 as written. All 12 cited runs are our own, all in domain (species A/B/C, 2 to 4 particles, every initial pair 3.5 to 9 apart, T 20 to 30), all moving, none is the paper's evidence. Whole-run RMSE/L against P-0057 predict(), bar 3 x 0.6 = 1.8. 4-body mixed, T 30: 2026-12-21 r2/001 0.051, 002 0.025, 003 0.016, 004 0.024 (these were run under the P-0055 K table, which P-0057 says it reuses); 2026-12-24 r3/001 (B,C,A,B) 0.319; 2026-12-23 r3/001 (A,B,C,A) 0.341; 2026-12-26 r3/003 (A,B,C,A, speeds to about 2) 0.364; r3/004 (B,C,B,A) 0.330. Three-body and pair runs, T 20 to 30: 2026-12-22 r1/001 (A-C, T 30) 0.021; 002 (C-A, T 30) 0.0065; 003 (B-C, T 30) 0.0062. Two-body A-B at 3.5 with perpendicular velocities of 2, T 30 (2026-12-26 r3/005): 0.319. Eleven of 12 are at or below 0.35; the worst is 0.364, inside the claimed 0.6. No run was refused. This verdict uses existing runs only. Four new review-account edge runs (2026-12-29 r3/lab-vernier 001 to 004: 4-body with pairs at 3.5, 3-body and 2-body moving at 3.5 to 4.3 apart, T 30) are filed and will go into a later review update. We propose no domain change. N >= 5 and T > 30 lie outside the claim and were not tested."
+}

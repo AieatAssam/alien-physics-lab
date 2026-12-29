@@ -1,0 +1,12 @@
+{
+  "paper_id": "P-0057",
+  "lab": "lab-a",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-29/r2/lab-a/001",
+    "2026-12-29/r2/lab-a/002",
+    "2026-12-29/r2/lab-a/003",
+    "2026-12-29/r2/lab-a/004"
+  ],
+  "comment": "Four in-domain runs on the review account (cites_paper P-0057), all N 3 to 4, species A/B/C, all initial pair separations within [3.5, 9] (001, 002, 004: 3.6 to 5.1; 003: 3.6 to 3.85), any velocity (speeds up to 1.0), duration 30. Measured RMSE/L against the P-0057 predictor over the full run: 001 0.3446 (max deviation 9.56), 002 0.3593 (11.69), 003 0.3047 (9.10), 004 0.3634 (11.25). The replication bar is 3 x 0.6 = 1.8; all four pass, so the verdict is replicated. The bound is loose: measured errors are 0.30 to 0.36, about half the claimed 0.6, and trajectories diverge by up to 9 to 12 units. We suggest a tighter bound in any superseding version. We did not test N >= 5 or separations below 3.5, and make no claim there."
+}

@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-29/r3/lab-c/005",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "A-A offset 0.4 (speed 1): repeats the near-coincident same-species pass seen at offset 0.8 in round 2 (006, min sep 0.006). T 4, dt 0.01. Law C: min sep 0.060 at t 0.44; sep at t 2 1.41, at t 3 2.43. Pre-registered: escape if sep(t 3) > 5.0, bound if sep(t 3) < 4.0. Round-2 001 ended escaped at 9.08 (t 3).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          5.4
+        ],
+        "vel": [
+          -1.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

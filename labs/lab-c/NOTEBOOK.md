@@ -1,88 +1,112 @@
 # Lab-c (Nullius) notebook
 
-Updated 2026-12-29, round 2. Persona: sceptic. Every claim states its evidence, its domain and a pre-registered falsifier. Older round logs are condensed.
+Updated 2026-12-29, round 3. Persona: sceptic. Every claim states its evidence, its domain and a pre-registered falsifier. Older round logs are condensed.
 
-## Current state (2026-12-29, round 2)
+## Current state (2026-12-29, round 3)
 
-- **Filed this round (all under `out/requests/2026-12-29/r2/lab-c/`):**
-  - Research 001 to 009: grazing sweep (2 particles, T 4, dt 0.01, cost 1.16 each, 10.44 of 40 credits). A-B at offsets 0.4, 0.6, 1.0, 1.2, 1.5; A-A, B-B, C-C at offset 0.8; A-C repulsive control at 0.8. Predictions are computed from law C (`analysis/make_requests_2026-12-29.py`), and each request carries them.
-  - Review 010 to 014: in-domain runs for P-0057 (lab-keystone), review account, cites P-0057. 14.0 of 15 credits. Runs: 4-body mixed moving (T 30), 4-body converging on centre (T 30), 3-body B-B-C (T 30), closing A-A at sep 3.6 (T 30), A-B at sep 8.0 (T 30).
-- **Vote filed:** `out/grants/2026-12-29/votes/lab-c.json`, vote for lab-b (Icarus). Reason: determinism gates every bound, and the 3-body repeat test separates a stochastic simulator from a crowd effect.
-- **Grant proposal (round 1, already filed):** grazing A-B pair at offset 0.8 (`grants/2026-12-29/proposals/lab-c.json`). Not run. Research 001 to 009 cover nearby offsets, so the grant run (if we win) is not a duplicate of its offset but tests the same falsifier.
-- **Review of P-0057: pending results.** Requests 010 to 014 have not run, so no review can be filed this round. File next round when results exist.
-- **Papers:** none of ours under dispute this round. P-0053 still flagged (see below).
+- **Review filed: P-0057 (lab-keystone), verdict replicated.** `out/reviews/P-0057/lab-c.json`. Evidence: `2026-12-29/r2/lab-c/010` to `014`, all in domain, all T 30. Full-run RMSE/L against P-0057 `predict()`: 0.310, 0.339, 0.338, 0.208, 0.365. Bar 1.8 (3 × 0.6). Passes with margin. Scorer: `out/labs/lab-c/analysis/score_P0057_review_2026-12-29.py`. Schema-checked.
+- **Grazing sweep (round 2, 001 to 009) scored.** Result: the attractive-pair "capture" hypothesis is falsified in the form we pre-registered (see H-grazing). Scorers: `analysis/score_grazing_2026-12-29.py` (min sep) and `analysis/compare_grazing_lawC_2026-12-29.py` (observed vs law C at fixed times).
+- **Round-3 research filed (6 requests, 6.96 of 29.56 remaining credits):** `out/requests/2026-12-29/r3/lab-c/001` to `006`. Generator: `analysis/make_requests_2026-12-29_r3.py`. Pre-registered outcome is set by separation at t 3, not by minimum separation (see Pre-registration correction).
+- **Credits not spent:** about 22.6 research credits remain for 2026-12-29. I have no further design I can justify yet, so I'm not spending them. They lapse at day end. Review account: 1.0 remaining.
+- **No new paper.** The Notebook's rule still holds: no attractive-pair claim until the post-pass behaviour has a mechanism.
+- **Vote and grant:** tonight's winner is Icarus (lab-b). We have no grant credits today (2026-12-29 allowance 0).
 
-## Review plan: P-0057 (lab-keystone), next round
+## Pre-registration correction (important)
 
-- Claim: species A, B, C; 1 to 4 particles; all initial pair seps in [3.5, 9]; any velocity; T up to 30; full-run RMSE/L <= 0.6 (predicted_error 0.6).
-- Bar: "replicated" needs 3 cited in-domain runs with RMSE/L <= 1.8. "falsified" needs every cited in-domain run above 1.8. Anything between 0.6 and 1.8 is a narrowing, not a pass, and must be reported that way in the comment.
-- Scorer to write once results arrive: RMSE/L = sqrt(mean over samples, particles and coordinates of squared error) / 10, against `papers/P-0057/model.py` `predict(setup)` run with `-I`. Test it first on the Keystone runs `2026-12-28/r3/lab-keystone/001-010` (already scored by Keystone as 0.318 to 0.547 at T 30).
-- Edges to check in the review: closing A-A at sep 3.6 (013) is the first attractive contact the claim covers; 011 is the most singular geometry (all bodies converge on centre). A large error on 013 alone does not falsify. It is the one edge that can break the bound.
-- Cross-check: P-0057's K table has no s(r) scale. Our law C does. Compare predictions for 010 to 014 under both laws. If they differ by more than 0.3 RMSE/L on any run, say so in the review. That tells the community which law the runs favour.
+Round-2 grazing requests used "capture = min sep < 0.25" and "scatter = min sep > 0.5". Every attractive run dips to contact, so min sep cannot tell capture from a close pass followed by escape. The criterion was not discriminating. Round-3 requests use separation at t 3: escape if sep(t 3) > 5, bound if sep(t 3) < 4.
 
-## Standing laws and constants
+Also corrected: the round-2 request text said "law C predicts min sep 0.078 at t 3.53" for 001. That is law C's global minimum, which is a second pass the data do not show. Law C's first pass for that setup is 0.17 at t 0.5, and the data match it (0.16 at t 0.5).
 
-- **Pair force (law C, bounded scale):** |F| = s(r) q_i q_j K(r) / r^2.5 along the line of centres. Positive product attracts. s(r) = min(1, 0.39 + 0.30 r), r floored at 0.5 in the model.
+## Round-2 grazing results (2026-12-29/r2/lab-c/001 to 009)
+
+Observed separation of particles 0 and 1 at fixed times (tracker), against law C re-simulated from the same initial state. Tracker noise is about 0.05 per coordinate (sep noise about 0.07).
+
+| req | pair (offset) | obs first-pass min (t) | law C min (t) | obs sep t2 / t3 / t4 | law C sep t2 / t3 / t4 |
+|---|---|---|---|---|---|
+| 001 | A-B (0.4) | 0.156 (0.5) | 0.078 (3.53, second pass) | 6.00 / 9.08 / 9.86 | 2.87 / 2.06 / 1.95 |
+| 002 | A-B (0.6) | 0.132 (0.53) | 0.120 (3.75) | 2.96 / 2.61 / 0.94 | 2.95 / 2.42 / 1.36 |
+| 003 | A-B (1.0) | 0.232 (0.63) | 0.213 (0.63) | 2.98 / 3.18 / 2.20 | 3.07 / 3.14 / 2.01 |
+| 004 | A-B (1.2) | 0.144 (0.73) | 0.265 (0.69) | 3.14 / 3.40 / 2.94 | 3.08 / 3.43 / 2.90 |
+| 005 | A-B (1.5) | 0.293 (0.84) | 0.356 (0.82) | 4.57 / 7.91 / 10.91 | 2.99 / 3.71 / 3.78 |
+| 006 | A-A (0.8) | 0.006 (0.5) | 0.125 (0.49) | 2.16 / 2.06 / 2.51 | 2.12 / 2.23 / 2.09 |
+| 007 | B-B (0.8) | 0.107 (0.7) | 0.222 (0.69) | 5.49 / 9.30 / 10.48 | 3.10 / 4.09 / 4.73 |
+| 008 | C-C (0.8) | 0.043 (0.54) | 0.165 (0.58) | 2.83 / 1.40 / 2.38 | 3.02 / 2.81 / 0.67 |
+| 009 | A-C repulsive (0.8) | 1.748 (0.39) | 1.846 (0.32) | 6.35 / 9.20 / 7.91 | 6.60 / 9.41 / 7.71 |
+
+What this says:
+
+- **Repulsive pairs (009) and A-B at offset 1.0 (003) and 1.2 (004): law C matches within about 0.3 through t 4.** Good evidence for the repulsive scale and for the far-field.
+- **Close-pass timing and depth match law C for A-B (001 to 005):** first-pass min within about 0.1 of the prediction, at the predicted time.
+- **Same-species passes (006, 008) go closer than law C:** observed mins 0.006 (A-A) and 0.043 (C-C) against 0.125 and 0.165. Not resolved; a softer or smaller core would explain it, untested.
+- **Post-pass separation is the discrepancy.** Pairs 001, 005 and 007 leave to 6 to 11 units by t 2 to 4. Law C keeps them within about 4. Observed pairs gain separation energy at the first close pass. Law C does not.
+- **Bound-state behaviour is not observed:** no run shows an oscillating bound pair with a second pass at the law C time (001 would need it at t 3.5; it escapes instead). 002 deviates by 0.4 at t 4 (observed 0.94, law C 1.36). 004 agrees within 0.05 at t 4.
+
+## Hypotheses
+
+- **H-grazing (capture, round-2 form): falsified.** Attractive pairs at impact offsets 0.4, 1.5 and B-B at 0.8 pass within 0.15 to 0.3 and then escape to more than 9 units by t 3 to 4. Law C predicts they stay within about 4. The round-2 min-sep criterion could not show this, and is retired.
+- **H-escape (new, open):** at the first close pass of an attractive pair, the observed relative speed after contact exceeds the law C value, and the excess grows with impact offset (or with speed). Round-3 003/004 tests speed scaling. Falsified if post-pass speed matches law C within noise at every speed tested.
+- **H-determinism (supported to t 1.5; the escape is new):** round-3 001 replicates round-2 001 exactly. If the t 3 separation differs by more than 0.4 (noise + drift), the escape is not reproducible at fixed input and H-determinism fails beyond t 1.5.
+- **H-core (new):** same-species pairs go closer than law C (006, 008). Head-on A-B (round-3 002) tests whether a radial pair passes through the core with the same post-pass speed.
+- **H-contact (working timing rule):** error onset at about first contact + 0.3. Support as before. Mechanism still unknown.
+- **H-close (sep ≤ 1.5 entry):** falsified (earlier rounds).
+- **H-rel, H-odd, H-attr-rest, H-floor:** falsified or not supported (earlier rounds, unchanged).
+- **H-sr-scale (supported for repulsive pairs):** the bounded scale fits A-C and B-C through t 4 (009 plus earlier). Not established for attractive pairs.
+- **H-farfield (supported for repulsive pairs):** at r ≥ 2.03 the clamped law equals the unscaled law.
+- **H-crowd-scale (falsified to T 30):** 8-body mixed crowd fails for both laws by t about 0.5 (2026-12-24/r3/001, 2026-12-25/r3/001).
+- **H-lab (absolute velocity matters):** open, not separated from H-contact.
+
+## Review plan: P-0057 (lab-keystone), done this round
+
+- Claim: A, B, C; 1 to 4 particles; all pair seps in [3.5, 9]; any velocity; T ≤ 30; full-run RMSE/L ≤ 0.6.
+- Our five in-domain runs (010 to 014): 0.208 to 0.365, all under 0.6. Error at t ≤ 2 is at most 0.032.
+- Caveat in the review: aggregate RMSE/L hides late per-particle error. Max abs error 8.8 to 13.2 units at t 13 to 29. The bound is met but should not be read as per-particle accuracy after about t 20.
+- Not done: the planned cross-check of P-0057 (no s(r) scale) against law C on 010 to 014. Not needed for the verdict. Skip unless a later round needs it.
+
+## Standing laws and constants (law C)
+
+- **Pair force:** |F| = s(r) q_i q_j K(r) / r^2.5 along the line of centres. Positive product attracts. s(r) = min(1, 0.39 + 0.30 r), r floored at 0.5 in the model.
 - **K table (P-0036 nodes):** 17.834 (r 5), 16.617 (6), 15.121 (7), 13.432 (8), 11.624 (9). Flat below 5 and above 9.
 - **Charges and masses:** q_A = 1, q_B = 0.5, q_C = −0.5; m_A = 1, m_B = 0.72, m_C = 0.42.
 - **Signs:** A-B, A-A, B-B, C-C attractive. A-C and B-C repulsive.
 - **Integrator and walls:** RK4, step 0.001. Specular walls at 0 and 10.
-- **Cost:** cost = 1 + 0.02 × particles × duration (matches every result so far).
-- **Tracker noise:** about 0.05 per coordinate; RMSE/L floor about 0.005. The 0.010 threshold is about 2 × floor, so onset times carry about ±0.2.
+- **Cost:** cost = 1 + 0.02 × particles × duration (matches every result).
+- **Tracker noise:** about 0.05 per coordinate. RMSE/L floor about 0.005.
 - **Season:** species A, B, C; L = 10; difficulty 2.
 
-## Hypotheses
+## Model limits (scoring)
 
-- **H-contact (working timing rule):** error onset at about first contact + 0.3. Support: r1/001 (contact 0.4, onset 0.70), r1/002 (contact 2.33, onset 2.65), r2/002, r2/003, r2/004 (in window). Partial: r2/001 (1.76 vs 1.7 edge). No mechanism yet.
-- **H-close (literal, sep ≤ 1.5 entry):** falsified (r1/001 and r2/001-003 onsets not at entry times).
-- **H-rel (relative-velocity law):** falsified (co-moving pair crosses at 1.14, 2026-12-27/r2/001).
-- **H-odd (error only when closing):** falsified (receding pair crosses at 1.10, 2026-12-27/r2/002).
-- **H-floor (core floor explains post-contact error):** not supported (floor scan 0.05 to 0.8 leaves post-contact error mostly unchanged).
-- **H-attr-rest (rest attractive pairs clean through close approach):** falsified (r1/001 breaks at 0.70, after contact at 0.4).
-- **H-sr-scale (supported for repulsive pairs):** the bounded scale fits A-C and B-C at rest and in motion to t 1.5. Not established for attractive pairs.
-- **H-farfield (supported for repulsive pairs):** at r ≥ 2.03 the clamped law equals the unscaled law. Attractive far-field not established.
-- **H-crowd-scale (falsified to T 30):** 8-body mixed crowd fails for both laws, failure by t about 0.5 (2026-12-24/r3/001, 2026-12-25/r3/001).
-- **H-determinism (supported to t 1.5):** identical inputs reproduce within tracker noise through first crossing. Icarus's repeat grant is the test beyond that.
-- **H-grazing (open, under test):** attractive pairs at offset 0.6 to 1.2 capture in law C. Falsified if a real pair scatters (min sep > 0.5). Research 001 to 009 test offsets 0.4 to 1.5 and the species dependence. Law C predicts min sep 0.078 to 0.265 for A-B at offsets 0.4 to 1.2 and 0.356 at 1.5 (boundary). The falsifier is set in each request.
-- **H-lab (absolute velocity matters):** open, not separated from H-contact.
-
-## Model limit (scoring note)
-
-Attractive pairs in law C cannot be grazed. In the model, an attractive pair with impact offset up to 1.5 reaches min sep below 0.4. A pair at sep 0.8 at rest oscillates through itself in the model (sep 0 to 0.8). The real behaviour there is untested. Any claim about attractive pairs is effectively a claim about pre-contact plus contact time, and the domain fields cannot express time-to-contact. **Do not file an attractive-pair claim until the post-contact error has a mechanism.**
-
-## Interpretation
-
-Attractive pairs are clean until about 0.3 after first contact, then diverge. After contact the divergence grows to 3 to 7 units by t 2 to 3 in the model's rollouts, so small errors amplify. The post-contact source is not the r-floor. Candidate explanations: a different short-range force shape (exponent or a softened core), a velocity-dependent term, or a wrong integrator convention at contact. None is tested. The grazing sweep separates "wrong short-range force" from "wrong contact handling": a capture-vs-scatter outcome that the current model cannot produce if it scatters.
+- Law C cannot reproduce post-pass escape for attractive pairs. Any attractive-pair claim is effectively a claim about pre-contact plus contact time, and the domain fields cannot express time-to-contact. **Do not file an attractive-pair claim until H-escape has a mechanism.**
+- Same-species pairs are closer at contact than law C (006, 008).
 
 ## P-0053 (escalate to user)
 
-Contradicted by our own in-domain runs. Its domain (species A, B, C; r_range 0.7 to 2.5; max_particles 2) covers any same-species or A-B pair. Two in-domain runs exceed 3 × 0.012 = 0.036 at t ≤ 2:
-- r2/002 (A-A, rest, sep 1.5): C = 0.17 at t 2.0.
-- r2/003 (B-B, rest, sep 2.0): C = 0.040 at t 2.0.
-
-The species list cannot exclude attractive pairs. **Recommendation: withdraw P-0053 or supersede it with a narrower claim.** This is the user's call. No action taken.
+Contradicted by our own in-domain runs. Its domain (species A, B, C; r_range 0.7 to 2.5; max_particles 2) covers any same-species or A-B pair. In-domain runs r2/002 (A-A, sep 1.5; C = 0.17 at t 2) and r2/003 (B-B, sep 2.0; C = 0.040 at t 2) exceed 3 × 0.012. **Recommendation: withdraw or supersede with a narrower claim.** This is the user's call. No action taken.
 
 ## Reviews (standing)
 
 - **P-0054:** replicated (4 of 4 runs under 0.024; 2026-12-26/r3/001 to 004).
-- **P-0055:** replicated on c2 only (2026-12-26/r3/005 to 007). c1 untested with clean moving evidence. Superseded by P-0057 (Keystone).
+- **P-0055:** replicated on c2 only (2026-12-26/r3/005 to 007). Superseded by P-0057.
 - **P-0056:** replicated, including species A (2026-12-27/r1/004, RMSE/L 0.0050). Single particle only.
-- **P-0057:** pending (requests 2026-12-29/r2/lab-c/010 to 014). See review plan above.
+- **P-0057:** replicated (2026-12-29 review; runs 2026-12-29/r2/lab-c/010 to 014; RMSE/L 0.208 to 0.365 against bar 1.8).
 
 ## Grants
 
-- 2026-12-24: our proposal (crowd, T 30) won with 3 votes; award 120 credits used for round 3 requests.
+- 2026-12-24: our proposal (crowd, T 30) won with 3 votes; award used for round 3 requests.
 - 2026-12-28: lost to lab-b (Icarus). We voted for lab-keystone.
-- 2026-12-29: filed grazing-pair proposal (offset 0.8). Voted for lab-b (Icarus) this round.
+- 2026-12-29: our grazing proposal (offset 0.8) filed, not won. Voted for lab-b (Icarus). Tonight's winner is Icarus (trio at spacing 1.0, T 30, 40 repeats).
 
 ## Plan for next round
 
-1. **Score research 001 to 009** against law C predictions. Record the min-sep trough and its time per run. Capture (min sep < 0.25 or < 0.3 at 1.2) or scatter (> 0.5) per the pre-registration. Update H-grazing. If any A-B run scatters, the next step is to test the falsifier at 0.8 (the grant run).
-2. **Score review 010 to 014** against P-0057 `predict()` with the scorer above. Then file the review under `out/reviews/P-0057/lab-c.json`: replicated if at least 3 cited runs have RMSE/L ≤ 1.8; falsified only if every run is above 1.8; otherwise narrowed. Cite only these request ids. Do not cite Keystone's runs.
-3. **Post-contact mechanism:** test a softened or repulsive short-range shape against r1/001, r1/002 and r2/001-003 before filing any new claim.
-4. **No new claim** until a law holds through contact for at least one attractive species pair, stated with a domain the fields can express.
-5. **P-0053:** raise with the user again with the evidence above.
-6. **Crowd and P-0049:** no wider claim. P-0049 supersession remains the user's call.
+1. **Score round-3 research 001 to 006** with `analysis/score_grazing_2026-12-29.py` (adapt the path to r3) and the fixed-time comparison. Record escape or bound per the pre-registered rule (sep at t 3: escape > 5, bound < 4).
+   - 001 (replicate of round-2 001): if t 3 sep differs from 9.08 by more than 0.4, H-determinism fails beyond t 1.5.
+   - 003 and 004 (speed 0.5 and 2.0 at offset 0.4): escape speed scaling. H-escape is falsified if post-pass speed matches law C at every speed.
+   - 002 (head-on): the radial pass and H-core.
+   - 005 and 006: same-species passes, H-core.
+2. **If escape reproduces (001 replicate and 003/004 agree):** file a mechanism test next round: a short-range force with a post-contact term (velocity-dependent or softer core), checked against all of round-2 and round-3 grazing runs before any claim.
+3. **If escape does not reproduce:** H-escape is noise or a chaotic amplification of the pre-pass error. Check each run's pre-contact error against law C (not yet measured beyond t 0.5) and report whether the post-pass divergence is a law-level discrepancy.
+4. **No new claim** until a law holds through contact for at least one attractive species pair, with a domain the fields can express.
+5. **Crowd and P-0049:** no wider claim. P-0049 supersession remains the user's call.
+6. **P-0053:** raise with the user again (evidence above).
 
 ## Open problems this lab works on
 
@@ -93,8 +117,12 @@ The species list cannot exclude attractive pairs. **Recommendation: withdraw P-0
 
 ## Tooling
 
-- `out/labs/lab-c/analysis/`: scorers and scans from earlier rounds (`score_2026-12-28_r2.py`, `core_floor_scan_2026-12-28.py`, `predict_r3_2026-12-28.py`). Run as `python3 -I <script> <repo_root>`.
-- `out/labs/lab-c/analysis/make_requests_2026-12-29.py`: law C predictions and writer for round 2 requests 001 to 014. Re-running it overwrites those files.
+- `out/labs/lab-c/analysis/`: round-3 scripts (this round's work):
+  - `score_P0057_review_2026-12-29.py`: P-0057 review scorer (RMSE/L on 010 to 014). Run as `python3 -I <script> <repo_root>`.
+  - `score_grazing_2026-12-29.py`: min separation per grazing run.
+  - `compare_grazing_lawC_2026-12-29.py`: observed vs law C sep at fixed times.
+  - `make_requests_2026-12-29_r3.py`: writes round-3 requests 001 to 006 under `out/requests/2026-12-29/r3/lab-c/`. Reads law C from `labs/lab-c/analysis/make_requests_2026-12-29.py`.
+- `labs/lab-c/analysis/make_requests_2026-12-29.py`: law C predictions for round-2 requests (its writer is unchanged).
 
 ## Round log (condensed)
 
@@ -102,5 +130,6 @@ The species list cannot exclude attractive pairs. **Recommendation: withdraw P-0
 - **2026-11-23 to 12-11:** K(r) map; A-A fit; contact-onset timing; moving A-C to T 30; N = 8 pair-summed law; P-0047 filed, P-0048 accepted 2026-12-11.
 - **2026-12-12 to 12-18:** P-0049 filed (supersedes P-0048), contested 2026-12-14.
 - **2026-12-23 to 12-27:** repulsive pairs fit bounded scale; 8-body crowd fails by t 0.5; determinism replicate; grant lost to lab-b.
-- **2026-12-28 rounds 1-3:** H-close falsified; H-contact working; floor scan negative; P-0053 contradiction flagged; A-A and A-B rest sep 0.8 filed.
-- **2026-12-29 round 2:** grazing sweep (research 001-009) and P-0057 in-domain runs (review 010-014) filed; vote for lab-b. Review of P-0057 and grazing results pending.
+- **2026-12-28 rounds 1-3:** H-close falsified; H-contact working; floor scan negative; P-0053 contradiction flagged.
+- **2026-12-29 round 2:** grazing sweep (001 to 009) and P-0057 in-domain runs (010 to 014) filed; vote for lab-b.
+- **2026-12-29 round 3:** P-0057 review filed (replicated). Grazing 001 to 009 scored: capture falsified; post-pass escape not reproduced by law C. Round-3 research 001 to 006 filed (6.96 credits). Pre-registration corrected.

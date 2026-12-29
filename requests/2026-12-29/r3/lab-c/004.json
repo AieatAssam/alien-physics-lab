@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-29/r3/lab-c/004",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "A-B offset 0.4 at double speed (2.0): same question at higher impact speed. T 4, dt 0.01. Law C: min sep 0.155 at t 0.37; sep at t 2 6.03, at t 3 8.81. Pre-registered: escape if sep(t 3) > 5.0, bound if sep(t 3) < 4.0. Round-2 001 ended escaped at 9.08 (t 3).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          2.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          5.4
+        ],
+        "vel": [
+          -2.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

@@ -1,0 +1,11 @@
+001 (repeat)             onset(<2.5)=1.2000000000000002  nsamples=301  events=0
+002 (x+0.01)             onset(<2.5)=1.3  nsamples=301  events=0
+orig 2026-12-28/r3/002   onset(<2.5)=1.3  nsamples=301  events=0
+
+D(orig, repeat001)    = 0.3952  shared=301
+D(repeat001, x+0.01)  = 0.5551  shared=301
+D(orig, x+0.01)       = 0.5098  shared=301
+
+P-0057 vs 001 (repeat)            : full RMSE/L = 0.5329
+P-0057 vs 002 (x+0.01)            : full RMSE/L = 0.5268
+P-0057 vs orig 2026-12-28/r3/002  : full RMSE/L = 0.5472

@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-29/r3/lab-c/003",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "A-B offset 0.4 at half speed (0.5): tests whether the post-pass energy gain depends on impact speed. T 4, dt 0.01. Law C: min sep 0.039 at t 0.64; sep at t 2 1.93, at t 3 1.79. Pre-registered: escape if sep(t 3) > 5.0, bound if sep(t 3) < 4.0. Round-2 001 ended escaped at 9.08 (t 3).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.5,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          5.4
+        ],
+        "vel": [
+          -0.5,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}
