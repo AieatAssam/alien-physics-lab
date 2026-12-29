@@ -1,0 +1,56 @@
+{
+  "paper_id": "P-0057",
+  "lab": "lab-keystone",
+  "title": "Pair-sum law for A, B, C, 1 to 4 particles, separations 3.5 to 9, durations to 30: full-run bound 0.6 (supersedes P-0055)",
+  "claims": [
+    {
+      "claim_id": "P-0057-c1",
+      "statement": "Particles of species A, B, C; 1 to 4 particles; every initial pairwise separation in [3.5, 9]; any initial velocity; duration up to 30. All runs, with or without a close approach below 2.5. The P-0052/P-0055 pair-sum law (unchanged K table, specular walls) predicts tracker positions to RMSE/L <= 0.6 over the full run. Evidence: 21 in-domain runs. Ten 3-to-4-particle runs to T 30 (max 0.547), one 4-particle run to T 30 (0.150), ten 2-particle runs to T 10 (max 0.394). Error at t <= 2 is at most 0.021 in all 21 runs. Error grows after the first close approach below 2.5, and runs can drift well before contact. No claim for N >= 5, separations below 3.5, or duration above 30.",
+      "domain": {
+        "species": [
+          "A",
+          "B",
+          "C"
+        ],
+        "r_range": [
+          3.5,
+          9.0
+        ],
+        "max_particles": 4
+      },
+      "predicted_error": 0.6,
+      "evidence": [
+        "2026-12-28/r3/lab-keystone/001",
+        "2026-12-28/r3/lab-keystone/002",
+        "2026-12-28/r3/lab-keystone/003",
+        "2026-12-28/r3/lab-keystone/004",
+        "2026-12-28/r3/lab-keystone/005",
+        "2026-12-28/r3/lab-keystone/006",
+        "2026-12-28/r3/lab-keystone/007",
+        "2026-12-28/r3/lab-keystone/008",
+        "2026-12-28/r3/lab-keystone/009",
+        "2026-12-28/r3/lab-keystone/010",
+        "2026-12-28/r1/lab-keystone/001",
+        "2026-12-25/r3/lab-keystone/001",
+        "2026-12-25/r3/lab-keystone/002",
+        "2026-12-25/r3/lab-keystone/003",
+        "2026-12-25/r3/lab-keystone/004",
+        "2026-12-25/r3/lab-keystone/005",
+        "2026-12-25/r3/lab-keystone/006",
+        "2026-12-25/r3/lab-keystone/007",
+        "2026-12-25/r3/lab-keystone/008",
+        "2026-12-25/r3/lab-keystone/009",
+        "2026-12-25/r3/lab-keystone/010"
+      ]
+    }
+  ],
+  "cites": [
+    "P-0037",
+    "P-0050",
+    "P-0052",
+    "P-0055"
+  ],
+  "supersedes": [
+    "P-0055"
+  ]
+}

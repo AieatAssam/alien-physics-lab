@@ -1,0 +1,62 @@
+{
+ "001": {
+  "score_window_end": 1.0,
+  "species": "AB",
+  "T": 1.0,
+  "sample_dt": 0.0005,
+  "initial_sep": 2.5,
+  "frozen_min_sep": 1.2018,
+  "frozen_min_sep_t": 1.0,
+  "frozen_final_sep": 1.2018
+ },
+ "002": {
+  "score_window_end": 0.8175,
+  "species": "AB",
+  "T": 1.0,
+  "sample_dt": 0.0005,
+  "initial_sep": 2.0,
+  "frozen_min_sep": 0.0018,
+  "frozen_min_sep_t": 0.9,
+  "frozen_final_sep": 4.1265
+ },
+ "003": {
+  "score_window_end": 0.3858,
+  "species": "AB",
+  "T": 0.6,
+  "sample_dt": 0.0003,
+  "initial_sep": 1.25,
+  "frozen_min_sep": 0.0015,
+  "frozen_min_sep_t": 0.4248,
+  "frozen_final_sep": 3.0671
+ },
+ "004": {
+  "score_window_end": 0.25575,
+  "species": "AB",
+  "T": 0.5,
+  "sample_dt": 0.00025,
+  "initial_sep": 1.0,
+  "frozen_min_sep": 0.0157,
+  "frozen_min_sep_t": 0.445,
+  "frozen_final_sep": 7.0546
+ },
+ "005": {
+  "score_window_end": 0.632,
+  "species": "AA",
+  "T": 1.0,
+  "sample_dt": 0.0005,
+  "initial_sep": 2.0,
+  "frozen_min_sep": 0.0006,
+  "frozen_min_sep_t": 0.644,
+  "frozen_final_sep": 86976.1178
+ },
+ "006": {
+  "score_window_end": 1.0,
+  "species": "BB",
+  "T": 1.0,
+  "sample_dt": 0.0005,
+  "initial_sep": 2.0,
+  "frozen_min_sep": 0.6913,
+  "frozen_min_sep_t": 1.0,
+  "frozen_final_sep": 0.6913
+ }
+}

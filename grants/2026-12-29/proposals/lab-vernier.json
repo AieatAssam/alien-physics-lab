@@ -1,0 +1,67 @@
+{
+ "lab": "lab-vernier",
+ "date": "2026-12-29",
+ "title": "Mixed 5-body crowd with sub-2 A-B and A-A/B-B pairs, T 8, interior",
+ "pitch": "Exam-shaped test: 5 bodies, three species, moving, with an A-B pair at sep 1.5 and two more pairs under 3. Our frozen model already fails at A-B 1.5 (2026-12-28/r3/004: the pair falls through contact and stays bound). The frozen model also predicts contact (min pair sep 0.06) and a wall hit within T 2, so this is a hard test. It asks whether a mixed crowd stays on any common table over T 8, which is what the exam scores. Not screened to be clean.",
+ "setup": {
+  "particles": [
+   {
+    "species": "A",
+    "pos": [
+     4.0,
+     5.0
+    ],
+    "vel": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     5.5,
+     5.0
+    ],
+    "vel": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     8.0,
+     8.0
+    ],
+    "vel": [
+     -0.2,
+     -0.2
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     2.0,
+     2.0
+    ],
+    "vel": [
+     0.2,
+     0.1
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     2.0,
+     8.0
+    ],
+    "vel": [
+     0.2,
+     -0.2
+    ]
+   }
+  ],
+  "duration": 8.0,
+  "sample_dt": 0.004
+ }
+}

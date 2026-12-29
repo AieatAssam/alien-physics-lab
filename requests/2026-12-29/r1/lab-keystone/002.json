@@ -1,0 +1,60 @@
+{
+  "request_id": "2026-12-29/r1/lab-keystone/002",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Sensitivity test: 2026-12-28/r3/lab-keystone/002 with particle 0 x shifted by +0.01. Compared with the repeat (001): if the measured trajectories diverge by >= 0.3 RMSE/L, late-time error is dominated by sensitivity to initial conditions, not by the law alone.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.014,
+          1.93
+        ],
+        "vel": [
+          0.013,
+          -0.229
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.115,
+          8.934
+        ],
+        "vel": [
+          0.15,
+          -0.36
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.565,
+          5.186
+        ],
+        "vel": [
+          -0.215,
+          -0.326
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          1.423,
+          1.539
+        ],
+        "vel": [
+          -0.157,
+          -0.191
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.1
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

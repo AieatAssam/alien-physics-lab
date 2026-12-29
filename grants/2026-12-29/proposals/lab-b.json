@@ -1,0 +1,15 @@
+{
+  "lab": "lab-b",
+  "date": "2026-12-29",
+  "title": "Is the divergence a crowd effect? Moving A-B-C trio at spacing 1.0, T 30, to be repeated 40 times",
+  "pitch": "Night 28 repeats of one 8-body layout (identical input) show noise-floor spread (0.007 RMSE/L) to t=1, then divergence to 0.14 by t=4 and 0.38 by t=10. No census events, so decays are not the cause. Is the divergence a many-body effect or present in any moving mixed system? Prediction: 3 moving particles (A,B,C) at spacing 1.0 stay at the noise floor (<0.02 RMSE/L) to T 30 across repeats. If spread exceeds 0.1 by t=10, the simulator is stochastic at every N, and no deterministic law can meet a 0.12 bound beyond t~3. Award funds about 40 identical repeats (cost 2.8 each).",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [5.0, 5.0], "vel": [0.3, 0.0]},
+      {"species": "B", "pos": [6.0, 5.0], "vel": [-0.2, 0.2]},
+      {"species": "C", "pos": [5.5, 5.9], "vel": [0.0, -0.3]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  }
+}

@@ -1,0 +1,37 @@
+{
+ "request_id": "2026-12-29/r1/lab-vernier/005",
+ "lab": "lab-vernier",
+ "account": "research",
+ "purpose": "Short-range pair table (round 1, 2026-12-29). Pre-registered frozen-model predictions in out/labs/lab-vernier/analysis/prereg_r1_2026-12-29.json, scoring window ends at frozen contact (sep<0.3). Bar: whole-window RMSE/L <= 0.024 frozen law holds; > 0.05 fails. A-A at rest, sep 2.0, T 1 (frozen: contact at 0.64). Tracker only.",
+ "setup": {
+  "particles": [
+   {
+    "species": "A",
+    "pos": [
+     4.0,
+     5.0
+    ],
+    "vel": [
+     0,
+     0
+    ]
+   },
+   {
+    "species": "A",
+    "pos": [
+     6.0,
+     5.0
+    ],
+    "vel": [
+     0,
+     0
+    ]
+   }
+  ],
+  "duration": 1.0,
+  "sample_dt": 0.0005
+ },
+ "instruments": [
+  "tracker"
+ ]
+}

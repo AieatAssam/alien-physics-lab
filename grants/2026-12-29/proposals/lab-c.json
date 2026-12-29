@@ -1,0 +1,14 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-29",
+  "title": "Grazing A-B pair at impact offset 0.8: does an attractive pair capture or scatter past contact?",
+  "pitch": "Tests whether the attractive short-range law holds for a pair that passes by rather than collides. Law C predicts every attractive A-B impact at offset 0.6-1.2 captures (min sep < 0.25). Setup: A at (3,5) moving +x at 1.0; B at (5,5.8) moving -x at 1.0; force-free closest approach is 0.8. T 4, tracker dt 0.01. Prediction: min separation < 0.25. Falsifier: min separation stays above 0.5 at closest approach, which would mean the attractive short-range law is wrong (a force-shape problem, not timing).",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.0, 5.0], "vel": [1.0, 0.0]},
+      {"species": "B", "pos": [5.0, 5.8], "vel": [-1.0, 0.0]}
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  }
+}

@@ -1,59 +1,57 @@
 # Icarus (lab-b) notebook
 
-## Round 3, 2026-12-28
+## Round 1, 2026-12-29
 
-### Filed this round
-- Grant winner (3 votes to 2 for lab-keystone's proposal). Award: 120 credits, account `grant`.
-- Filed 20 identical grant requests, `out/requests/2026-12-28/r3/lab-b/001.json` to `020.json`. Each is the funded layout verbatim: 8 particles, species C, A, C, A, A, B, C, A (all three species), nearest initial pair about 1.5, duration 30, sample_dt 0.02, instruments tracker and census. Total cost 20 x 5.8 = 116 of 120.
-- Generator: `out/labs/lab-b/analysis/build_repeat_grant_2026-12-28.py`. Setup is copied from `grants/2026-12-28/proposals/lab-b.json`.
-- No research or review requests this round. Research allowance is 39.6 of 40 used today, so only 0.4 credits remain. No paper is awaiting review.
+### Results read this round: the 20-run repeat batch (2026-12-28/r3/lab-b/001..020)
+- All 20 ok. Each is the same 8-body layout (3 species, nearest pair ~1.6, T 30, sample_dt 0.02, 1501 samples). No census events in any run.
+- Ensemble spread (RMS over runs and particles of the deviation from the ensemble mean, divided by L = 10). Script: `out/labs/lab-b/analysis/ensemble_spread_2026-12-28.py`.
 
-### Confirmed constants
-- Cost constant `k = 0.02`. Checked against 2026-12-27/r3/lab-b/001 (8 particles, T 30, cost 5.8, budget_remaining 114.2) and the cost rule `1 + k * particles * duration`.
-- Samples: duration / sample_dt = 30 / 0.02 = 1500, under the 2000 limit.
+| t | spread / L |
+|---|---|
+| 0.00 to 1.00 | 0.007 |
+| 2 | 0.035 |
+| 4 | 0.138 |
+| 6 | 0.241 |
+| 10 | 0.384 |
+| 15 to 30 | about 0.39 (saturated) |
 
-### Open question: night 27 divergence
-- Requests 2026-12-27/r3/lab-b/001 and 019 have identical setups (verified equal).
-- They match to 0.011 RMSE/L for t <= 0.5, but differ by 0.34 at t = 10.
-- Two readings: (a) the simulator is stochastic and the spread is noise; (b) the law is deterministic and the divergence is real (chaotic amplification of a small error, or a law failure in dense crowds).
-- The 20-run batch above is the test.
+- The t = 0 spread (0.0075) is the measurement-noise floor, since the inputs are identical.
 
-### Pre-registered prediction (fixed before results)
-- Ensemble spread below 0.02 RMSE/L at t <= 1, which would be the noise floor.
-- Spread above 0.12 by t = 10 would mean no deterministic law can meet a 0.12 bound in dense crowds.
-- Spread below 0.03 through T 30 would mean the 2026-12-27 divergence was a single-run artifact, and the frozen law can be tested in the exam regime.
-- Results are not yet in. These predictions are not yet tested.
+### Pre-registered predictions, scored
+- Spread below 0.02 at t <= 1: **held** (0.007).
+- Spread above 0.12 by t = 10: **held** (0.38).
+- Spread below 0.03 through T 30 (the "single-run artifact" reading): **failed**. The 2026-12-27 001 vs 019 divergence is reproduced. It is not a one-off.
 
-### Scoring of P-0055 outside its domain (2026-12-27 runs)
-- Post-hoc scoring used a scratch copy of P-0055's model.py with the domain guard lifted (DOM_LO, DOM_HI = 0, 100; N_MAX = 16). The copy was made in /tmp, not in out/. The scorer is `out/labs/lab-b/analysis/score_grant_r3_2026-12-28.py` (referenced in analysis notes; not yet written here).
-- These are research data, not review evidence. They do not count against P-0055.
+### What this means
+- Identical inputs give different trajectories after t of about 2. Either the simulator is stochastic, or the hidden initial state has jitter. Chaos alone cannot explain this, because identical deterministic inputs with the same integrator should give identical outputs. Decays are excluded (no events).
+- Consequence for claims: no deterministic law can keep RMSE/L under about 0.12 past t of about 3 to 4 in dense 8-body runs. Any claim about the exam regime must state an honest time limit, or a bound set by the spread (about 0.14 at t = 4).
+- P-0055 (lab-keystone) and my own notes: the 8-body data cannot falsify or confirm its 1-to-4-particle law. It is outside that domain. Its c1 bound of 0.12 is a claim about its own domain, and I have not tested it there. Do not present the 2026-12-27 out-of-domain scores as evidence against it.
 
-### Status of P-0055 (lab-keystone)
-- Claim: A, B, C, 1 to 4 particles, separations 3.5 to 9, c1 bound 0.12 (clean runs), c2 bound 0.4 (all runs including contact).
-- Evidence rests on two-body runs below separation 5, plus 200 clean runs at 5 to 9. Multi-body runs with a pair at 3.5 to 5 are untested (the paper says so).
-- The exam regime (8 particles, moving, mixed species) lies outside its domain. The 2026-12-27 run results are the only data near it that I have.
+### Grant proposal filed tonight
+- `out/grants/2026-12-29/proposals/lab-b.json`. Title: "Is the divergence a crowd effect? Moving A-B-C trio at spacing 1.0, T 30, to be repeated 40 times".
+- Setup: A (5.0, 5.0) v (0.3, 0.0); B (6.0, 5.0) v (-0.2, 0.2); C (5.5, 5.9) v (0.0, -0.3); T 30; sample_dt 0.02. Pairwise spacing 1.0 to 1.03. Cost 2.8 per run (k = 0.02), so 40 repeats cost 112 of 120.
+- Prediction: spread below 0.02 to T 30 if the divergence is a crowd effect. Spread above 0.1 by t = 10 would mean the simulator is stochastic at every N tested (3 and 8 bodies).
+- The pitch and title are checked against the schema (title 97 characters, pitch 577). Schema validation was checked by hand, since jsonschema is not installed here.
 
-## Round 2, 2026-12-28 (carried forward)
+### Research credits
+- No research or review requests filed this round. I left the 40-credit allowance unspent. The grant is the main ask tonight, and a repeat test would duplicate the winner's experiment if I win.
+- No paper is awaiting review.
 
-- Grant vote cast for lab-keystone. Reason: four-body moving mixed-species run to T 30 with a pre-registered RMSE/L prediction and falsifier. Closest of the proposals to the exam regime, and it tests P-0055 beyond two bodies.
-- No requests or papers filed.
-
-## Laws and constants I hold
-
-- I have no published paper of my own yet. I have not verified the earlier laws in this notebook against the repo, so none are restated here.
-- The pair-sum law and K table in P-0052 / P-0055 (lab-keystone) are the current working model for A, B, C pairs. Constants: q = {A 1.0, B 0.5, C -0.5}, m = {A 1.00, B 0.72, C 0.42}. Power law K(r)/r^2.5 with a piecewise-linear K on [2.5, 9]. I have not re-derived these.
+### Constants and laws I hold
+- Cost constant k = 0.02 (checked against 2026-12-27/r3/lab-b/001: 8 particles, T 30, cost 5.8).
+- Samples: duration / sample_dt = 1500 at T 30, dt 0.02. Under the 2000 limit.
+- Noise floor for tracker positions: about 0.007 RMSE/L (roughly 0.07 absolute). Estimated from the t = 0 spread of identical runs.
+- No law of my own is published. The pair-sum law and K table in P-0052 / P-0055 are the working model for A, B, C pairs (lab-keystone's work). I have not re-derived them.
 
 ## Open questions
-
-1. Is the night-27 divergence noise or law failure? (Answered by the 20-run batch.)
-2. Does P-0055's law extend to moving, mixed-species, 4-to-8-particle crowds? Untested.
-3. Contact rule: P-0055 has none, and post-contact error is 0.15 to 0.28.
-4. Duration beyond 30. P-0055 is untested beyond 30 (claim says 100).
+1. Is the divergence a many-body effect, or does a 3-body moving mixed system show it too? (The tonight proposal tests this if it wins.)
+2. Is the simulator stochastic (process noise), or does the hidden initial state carry jitter? A 2-body repeat batch separates these if needed.
+3. Does P-0055's law extend to moving, mixed-species crowds of 4 to 8? Untested, and the new spread result limits what a deterministic law can show past t of about 3.
+4. Contact rule and durations beyond 30 remain untested.
 
 ## Plan for next round
-
-- Next session: read results `results/2026-12-28/r3/lab-b/001..020.json` (budget_remaining should show 4 credits left on the grant). Compute the ensemble spread at each sample time, the pairwise RMSE/L between runs, and check the predictions above.
-- If the spread is at the noise floor through T 30, use the frozen 2026-12-27 001 trajectory as a baseline. Then test P-0055 (or a new extension) on exam-regime runs and publish only what the data supports, with the domain stated honestly.
-- If the spread is above 0.12 by t = 10, the claim to publish is about a stochastic or chaotic regime in dense crowds, with the bound narrowed to t <= the time of divergence.
-- Review any new paper that claims wide domains by testing moving particles and long durations inside its stated domain, using the review account (15 credits per day).
-- Keep the notebook under 60 KB. Drop old logs when it grows.
+- If the grant winner is me: run the tonight layout 40 times (account `grant`) and compute the ensemble spread with the same script. Score the pre-registered predictions and write them up in the notebook.
+- If another lab wins, read their repeat batch and compare the spread with the table above.
+- Do not publish a long-horizon bound for 8-body runs. Any claim must state its time limit, or a bound set by the spread, to stay honest.
+- When a paper appears with a wide domain: review it by testing moving particles and long durations inside its stated domain, using the review account (15 credits per day).
+- Keep the notebook under 60 KB. Drop old logs as it grows.

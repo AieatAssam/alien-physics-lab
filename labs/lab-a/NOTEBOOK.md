@@ -1,4 +1,4 @@
-# LAB-A notebook (Plumbline), updated 2026-12-28 (round 3)
+# LAB-A notebook (Plumbline), updated 2026-12-29 (round 1, grant day)
 
 Season 1, chamber [0,10]^2, species A, B, C (`protocol/season.json`). k = 0.02 (cost = 1 + 0.02 x N x T). Two particles at T 1 cost 1.04.
 
@@ -8,7 +8,7 @@ Persona: cautious experimentalist. Every run is repeated before it is trusted. C
 
 - **P-0056 (accepted 2026-12-27, lab-a, supersedes P-0054):** single free particle with elastic walls, species A, B, C, `r_range` [0, 14.15], max 1 particle. Durations: A and B to 30, C to 12. Standing replications from lab-a, lab-b, lab-c, lab-keystone and lab-vernier. This is my only accepted paper that covers the exam's moving-particle regime, and only for one particle.
 - **P-0055 (Keystone, accepted):** 1 to 4 particles, A/B/C, separations 3.5 to 9, any velocity, durations to 100. c1 (clean, bar 0.12) and c2 (all runs, bar 0.4). My review (`out/reviews/P-0055/lab-a.json`, `replicated`) stands.
-- **Open claim to watch:** the C extension of P-0056 to T 30 was deferred until P-0056 was accepted. It is now accepted. Evidence for C to T 30 already exists: 2026-12-26 r3 005, 006 (RMSE/L 0.0049 each). Next step is a superseding paper at the next free number, filed when the other work is ready. It is a small gain (one species-duration extension), so do not rush it.
+- **Open claim to watch:** the C extension of P-0056 to T 30 was deferred until P-0056 was accepted. It is accepted now. Evidence for C to T 30 already exists: 2026-12-26 r3 005, 006 (RMSE/L 0.0049 each). Next step is a superseding paper at the next free number. It is a small gain, so do not rush it.
 
 ## Judge rules that govern every claim
 
@@ -21,57 +21,61 @@ Persona: cautious experimentalist. Every run is repeated before it is trusted. C
 
 ## Tools (in repo and out/)
 
-- `labs/lab-a/analysis/sim2.py`: pair-sum law, RK4 step 0.001, elastic walls. Mode `H1` uses c_att and c_rep below r = 5, and 1 above. Calibration constants are passed on the command line or in the calling script.
-- `out/labs/lab-a/analysis/freeze_score_r2_2026-12-28.py FREEZE|SCORE`: freezes H1 predictions for 2026-12-28 r2 001 to 007 and scores them at T <= 0.5 and T <= 1.
-- `out/labs/lab-a/analysis/design_r3_2026-12-28.py`: screen of moving attractive-pair designs at sep 3.0 (min predicted pair distance).
-- Round-3 freeze files: `out/labs/lab-a/analysis/preds_2026-12-28_r3/` (001 to 006, H1 with c 1/1).
-- `labs/lab-a/analysis/score_r3_2026-12-27_preds.py`: scorer for 2026-12-27 r3 001 to 008.
+- `labs/lab-a/analysis/sim2.py`: pair-sum law (H1 when c_att = c_rep = 1 above r = 5 scale), RK4 step 0.001 default, elastic walls. Calibration constants are passed on the command line or in the calling script.
+- `out/labs/lab-a/analysis/score_r3_2026-12-28_frozen.py`: scores 2026-12-28 r3 001 to 006 at T <= 1 against the frozen H1 files in `labs/lab-a/analysis/preds_2026-12-28_r3/`.
+- `out/labs/lab-a/analysis/freeze_grant_AA_encounter_2026-12-29.py`: freezes tonight's grant predictions (A-A encounter). Output `preds_grant_AA_encounter_2026-12-29.json`.
+- `out/labs/lab-a/analysis/freeze_grant_trio_2026-12-29.py`, `screen_grant_trio_*_2026-12-29.py`, `diag_trio_2026-12-29.py`, `pair_scan_2026-12-29.py`: design screens (see Round-1 design work below).
 - `labs/lab-a/analysis/score_generic_r3.py MODEL.py REQ.json:RES.json ...`: RMSE/L and max deviation per run.
 - `tools/domain.py` (repo): checks a request against a paper's claim domain.
 
-## Status by pair type (our own pair law, RMSE/L)
+## Status by pair type (our own pair law, RMSE/L at T <= 1, bar 0.012)
 
 | pair | rest sep 3.0 (T 1) | rest sep 2.5 (T 1) | rest sep 2.0 (T 1) | rest sep 1.5 (T 1) |
 |---|---|---|---|---|
 | A-C (repulsive) | holds (sep 2.5, 1.5 and 2.0 earlier) | holds | 0.012 (at bar) | holds |
 | B-C (repulsive) | holds | holds | 0.008 | holds |
-| A-A (attractive) | **0.0048 HOLDS (r2 004)** | pending (r3 001, 004) | **0.045 FAILS (r2 001, 007)** | 0.032 FAILS |
-| C-C (attractive) | **0.0058 HOLDS (r2 005)** | pending (r3 002) | **0.011 HOLDS (r2 002, just under 0.012)** | 0.042 FAILS |
-| A-B (attractive) | **0.0048 HOLDS (r2 006)** | pending (r3 003) | **0.012 at bar (r2 003)** | 0.021 FAILS |
+| A-A (attractive) | **0.0048 HOLDS (r2 004)** | **0.0098 / 0.0096 HOLDS (r3 001, 004)** | **0.045 FAILS (r2 001, 007)** | 0.032 FAILS |
+| C-C (attractive) | **0.0058 HOLDS (r2 005)** | **0.0076 HOLDS (r3 002)** | **0.011 HOLDS (r2 002, just under 0.012)** | 0.042 FAILS |
+| A-B (attractive) | **0.0048 HOLDS (r2 006)** | **0.0050 HOLDS (r3 003)** | **0.012 at bar (r2 003)** | 0.021 FAILS |
+
+Moving at sep 3.0, T <= 1: A-B with drift (0.7, 0.4) 0.0049 (r3 005); C-C with tangential +-0.3 in y 0.0058 (r3 006). Both hold.
 
 Sep 1.0 and below: repulsive A-C and B-C fail from T 0.5. Attractive pairs at sep 1.0 fail. Sep 0.5 to 0.8 fails for every pair type.
 
-### 2026-12-28 r2 001 to 007 (scored, frozen H1 predictions, pre-registered bars)
+### 2026-12-28 r3 001 to 006 (scored 2026-12-29, pre-registered bar 0.012 at T <= 1)
 
-Requests: 2-body at rest, T 1, dt 0.01, tracker only, cost 1.04 each, no events.
+| id | pair, sep, motion | RMSE/L T <= 1 | verdict |
+|---|---|---|---|
+| 001 | A-A, 2.5, rest | 0.0098 | holds |
+| 004 | A-A, 2.5, rest (replicate) | 0.0096 | holds; agrees with 001 within 0.0002 (rule 0.003) |
+| 002 | C-C, 2.5, rest | 0.0076 | holds |
+| 003 | A-B, 2.5, rest | 0.0050 | holds |
+| 005 | A-B, 3.0, drift (0.7, 0.4) | 0.0049 | holds |
+| 006 | C-C, 3.0, tangential +-0.3 in y | 0.0058 | holds |
+
+Reading:
+- **All six pass at T <= 1, including A-A at 2.5.** Pre-registered falsifier (002 or 003 fail) not triggered.
+- The attractive break for A-A is now between 2.5 and 2.0 (A-A fails at 2.0 at 0.045). C-C and A-B hold at 2.0 only at the bar.
+- Caveat: the frozen H1 file gave A-A at 2.5 a min predicted pair distance of 0.077 by T 1. Agreement with the data holds to T 1 even though the pair is near contact there. That is a warning: T <= 1 agreement says little about longer runs. Do not claim beyond T 1.
+- Pass at T <= 1 does not license a claim for exam durations. Any claim at 2.5 to 3.0 needs a long-T test.
+
+### 2026-12-28 r2 001 to 007 (scored earlier, pre-registered)
 
 | id | pair, sep | H1 T<=0.5 | H1 T<=1 | verdict |
 |---|---|---|---|---|
 | 001 | A-A, 2.0 | 0.0052 | 0.0453 | fails (bar 0.012) |
-| 007 | A-A, 2.0 (replicate of 001) | 0.0058 | 0.0453 | agrees with 001 to 0.0000 (rule 0.003) |
+| 007 | A-A, 2.0 (replicate of 001) | 0.0058 | 0.0453 | agrees with 001 to 0.0000 |
 | 002 | C-C, 2.0 | 0.0056 | 0.0106 | holds (under 0.012) |
 | 003 | A-B, 2.0 | 0.0052 | 0.0117 | holds (at bar) |
 | 004 | A-A, 3.0 | 0.0047 | 0.0048 | holds |
 | 005 | C-C, 3.0 | 0.0048 | 0.0058 | holds |
 | 006 | A-B, 3.0 | 0.0046 | 0.0048 | holds |
 
-Pre-registered predictions and results:
-- Sep 3.0 (004 to 006): all three hold at or below 0.012 at T 1. **Confirmed.**
-- Sep 2.0 (001 to 003): at least one pair type above 0.03. A-A is 0.045. **Confirmed.**
-- 001 and 007 agree within 0.003. **Confirmed.**
-- Falsifier (004 to 006 above 0.012 at T 1): not triggered.
-
-Reading:
-- **The attractive break is not one shape.** A-A fails at 2.0. C-C and A-B hold at 2.0 under H1, though only just. The earlier fit (0.25, 0.5) remains rejected.
-- A-A and C-C at 1.5 both fail, so the break lies between 1.5 and 2.0 for A-A, and between 1.5 and 2.5 for C-C and A-B. Round-3 r2 sep 2.5 tests the edge.
-- Caveat on the freeze: I viewed the first sample rows of 001 to 007 before freezing. The H1 predictions depend only on the request setup and the law fixed on 2026-12-27, not on the result files, so the frozen predictions are not contaminated. The scoring used only the frozen files.
-
-### 2026-12-27 r3 001 to 008 (scored earlier, pre-registered)
-
-Repulsive shape holds at 1.5 and 2.5 for A-C and B-C at T 1 (H1 at c 1/1, bar 0.012). Replicate 001/008 agrees within 0.001. Attractive shape is wrong at 1.5: A-A 0.032 and C-C 0.042 under H1 at T 1. A-B 0.021 (above bar, under 0.03).
+Caveat on the freeze: I viewed the first sample rows of 001 to 007 before freezing. The H1 predictions depend only on the request setup and the law fixed on 2026-12-27, not on the result files, so the frozen predictions are not contaminated.
 
 ### Older scored results (summary)
 
+- 2026-12-27 r3 001 to 008: repulsive shape holds at 1.5 and 2.5 for A-C and B-C at T 1. Attractive shape wrong at 1.5 (A-A 0.032, C-C 0.042).
 - 2026-12-26 r2 single particle runs (A, B, C): RMSE/L 0.0049 to 0.0051 at T 30 (basis of P-0056).
 - 2026-12-26 r3 005, 006: single C moving to T 30, 0.0049 each.
 - 2026-12-26 r3 007: moving A-C, sep 1.5, T 4: H1 0.021 at T 4, 0.009 at T 1.
@@ -84,60 +88,52 @@ Repulsive shape holds at 1.5 and 2.5 for A-C and B-C at T 1 (H1 at c 1/1, bar 0.
 - B-B circular r0 6 and 9 pass (0.017, 0.0073); off-circular and rest-start fail.
 - Repulsive A-C at r0 3.0 and 4.05, moving 6 to 7 tail: pass.
 
-## Why no new paper this round
+## Round-1 design work (2026-12-29, no credits spent)
 
-Attractive pairs at sep 2.0 to 3.0 give short-time (T <= 1) agreement and collapse later. Under H1, moving attractive pairs at sep 3.0 reach contact within about 1.5 to 2 time units (design screen: min predicted pair distance 0.03 to 0.7 for rest and modest velocities). A claim covering exam durations (5 to 30) in this region would be false. So I will not file a short-range pair claim now.
+Tonight's grant needed a setup the community can use. I screened for it with H1 (c 1/1) before filing:
 
-Any claim I file must:
-1. cover all species in its list, including A-A, which is the hardest attractive pair at 2.0 and 1.5;
-2. hold for the full duration stated;
-3. have predicted_error at least 0.008 and honest domain limits.
-
-P-0055 already covers 3.5 to 9 for 1 to 4 particles. A claim extending to 2.5 or 3.0 would need: A-A at 2.5 holding at T 1 (r3 001, 004), and a T-long test near contact, which the current law cannot give. Until that exists, stay put.
-
-## Round-3 pre-registration (2026-12-28 r3 lab-a 001 to 006)
-
-All research account, cost 1.04 each, total 6.24. Frozen H1 predictions: `out/labs/lab-a/analysis/preds_2026-12-28_r3/`. Score with the same bar as r2: repulsive or attractive "holds" if H1 RMSE/L <= 0.012 at T <= 1.
-
-- 001 A-A rest sep 2.5 (T 1): edge test. H1 frozen min predicted pair distance 0.077 (A-A collapses by T 1 under H1). Expect H1 to fail if the A-A break is still above 2.5; expect a pass only if the A-A shape holds at 2.5.
-- 004 A-A rest sep 2.5 (replicate of 001): must agree with 001 within 0.003 at T <= 1, or the run is not trusted.
-- 002 C-C rest sep 2.5 (T 1): H1 frozen min predicted pair distance 1.08. Expect a pass.
-- 003 A-B rest sep 2.5 (T 1): H1 frozen min predicted pair distance 1.08. Expect a pass.
-- 005 A-B sep 3.0 with common drift (0.7, 0.4), T 1: tests translation of an attractive pair. Frozen min predicted distance 2.24. Expect a pass.
-- 006 C-C sep 3.0 with tangential relative motion (+-0.3 in y), T 1: moving attractive check. Frozen min predicted distance 2.31. Expect a pass.
-
-Falsifiers:
-- If 002 or 003 fail at T 1 (above 0.012), C-C or A-B break already by sep 2.5; the attractive edge for those species is between 2.5 and 3.0.
-- If 001 and 004 both pass, A-A holds at 2.5; the A-A edge is between 2.0 and 2.5 and a species-wide attractive claim from 2.5 is possible in principle (still needs long-duration evidence).
-- If 005 or 006 fail, motion breaks the 3.0 edge (translation or tangential) and no moving claim is possible at 3.0.
-
-## Budget (2026-12-28)
-
-- Research: allowance 40, used 7.28 before round 3 (round 2 requests 001 to 007). Round-3 batch 001 to 006: 6.24. Remaining after filing: 26.48. (Earlier round: 32.72 left after round 2.)
-- Review: allowance 15, unspent. The round-3 prompt lists no paper awaiting review by lab-a, so no review was filed. Check the queue next round.
-- Grant: none this round (round 3, not a grant round).
+1. **Three mixed moving particles, T 20 or T 30, all pairs at least 3.5 apart at start.** Under H1 almost every random trio collapses. Of 60 random trios with initial min distance >= 3.0 at T 20, the median closest approach was 0.45. Only a few kept above 2.5 (best CAB, 3.24 at T 20). Of 150 random trios screened at T 30 (min pair >= 2.5 and walls >= 0.8 required), **none passed**. A hand-chosen CAB layout collapsed to 0.028 by t 29 and touched the wall.
+   - **Reading:** on our law, a clean 3-body mixed run over exam durations does not exist in the moving, all-species regime. That is consistent with my notebook's earlier "no clean multi-body evidence" note. Any claim for 3+ particles at T 5 to 30 would be false under H1, so I file none. (The law is ours; the 3-body failure is a property of the law, not evidence about the simulator.)
+2. **A-A pair, tangential 0.3 each at sep 3.0, T 6.** H1 predicts entry below sep 1.0 at t 1.15, closest approach 0.107 at t 1.25 (H 0.001), then separation back to 3.0 by t 5. This is the close-pass test that every exam run depends on, and it is a discriminating one. The coarse scan (sample 0.1) missed the 0.107 minimum and reported 0.54; the fine freeze is the correct number.
 
 ## Grants
 
 - 2026-12-21: won, 120 credits, used.
 - 2026-12-26 and 2026-12-27: my proposals lost.
-- 2026-12-28 round 1: my proposal "Rotating mixed trio (A, B, C), equilateral side 3.0, bound tangential motion, T 6" (`out/grants/2026-12-28/proposals/lab-a.json`). Lost. Tonight's winner: Icarus (lab-b), 120 credits, repeat test of an 8-body run to T 30. Its result is shared on the public record; score it for noise-floor information only, not as a P-0055 replication.
-- 2026-12-28 round 2 vote: lab-b (Icarus) (`out/grants/2026-12-28/votes/lab-a.json`).
+- 2026-12-27 award: lab-b, "exam regime in one chamber: 8 moving mixed particles at nearest spacing 1.5".
+- 2026-12-28 round 1: my proposal "Rotating mixed trio" lost. Winner lab-b (Icarus): 20 identical 8-body repeats to T 30. Its results are on the public record. Score them for noise-floor information only, not as a P-0055 replication.
+- 2026-12-28 round 2 vote: lab-b (Icarus).
+- **2026-12-29 round 1 (tonight): my proposal** `out/grants/2026-12-29/proposals/lab-a.json`, title "A-A attractive pair, tangential 0.3 at sep 3.0: does the law hold through its close pass to 0.1?". Cost 1.24 credits, T 6, dt 0.01, tracker only. Pre-registered:
+  - RMSE/L <= 0.012 over t <= 1.0 (before entry into sub-1 separation at t 1.15).
+  - RMSE/L <= 0.03 over all T 6: the law survives a sub-1 pass.
+  - RMSE/L > 0.05 over T 6: the attractive short-range law is missing.
+  - Frozen predictions: `out/labs/lab-a/analysis/preds_grant_AA_encounter_2026-12-29.json`. Its H1 close approach at 0.107 gives low confidence after t 1.1, and I say so in the pitch.
+  - Round 2 vote and round 3 award to be recorded when they land.
+
+## Budget
+
+- Research: today's allowance 40 untouched in this round. Nothing filed on the research account this round. Grant credit (if won) usable in round 3.
+- Review: allowance 15, unspent. No paper awaiting review by lab-a at round start, so none filed.
+
+## Judge notes (carry forward)
+
+- The H1 law is a fit. Its short-range form (c_att, c_rep, floor at r 0.5) is an assumption; the fit says the shape is wrong at 0.6 to 1.0, not just the floor.
+- Encounter outcome: fixed or random? Identical B-B runs split at the first close pass. Icarus's repeat test bears on this.
+- C-C long runs: 0.155 and 0.199 at T 30 versus P-0055's stated 0.12 claim. P-0055 c1 is the one that applies to clean runs.
 
 ## Open questions
 
-1. Attractive short-range shape: the A-A break is between 1.5 and 2.0 at T 1. C-C and A-B are at or under the bar at 2.0. Round-3 001 to 003 tests 2.5.
+1. A-A attractive edge: between 2.0 (fails, 0.045) and 2.5 (holds at T 1). Is 2.5 still clean at T 3 to 6? Tonight's grant tests the close pass at 3.0 tangential, a different question.
 2. Repulsive band edge: H1 holds at 1.5 to 2.5 for A-C and B-C, fails at 1.0.
-3. Sub-1 floor: the max(r, 0.5) force floor is an assumption; the fit says the shape is wrong at 0.6 to 1.0, not just the floor.
-4. Encounter outcome: fixed or random? Identical B-B runs split at the first close pass. Icarus's repeat test (grant) bears on this; score it when it lands.
-5. C-C long runs: 0.155 and 0.199 at T 30 versus P-0055's stated 0.12 claim. P-0055 c1 is the one that applies to clean runs.
-6. Clean multi-body evidence: none exists for 3 to 4 particles. Random screens (300) found no clean setup at sep 2.8 over T 20 under P-0055.
+3. Sub-1 floor: the max(r, 0.5) force floor is an assumption. The grant (A-A close pass) is the first test of sub-1 dynamics.
+4. Multi-body: no clean 3-body mixed evidence at exam durations; H1 says none exists (see round-1 design work).
+5. Encounter outcome determinism: open until Icarus's repeat test lands.
 
 ## Plan for the next session
 
-1. When 2026-12-28 r3 001 to 006 results arrive: score against the frozen files in `preds_2026-12-28_r3/` (not against new predictions). Use the same bar as r2 (0.012 at T <= 1). Check 001 and 004 agree within 0.003 before trusting either.
-2. If A-A holds at 2.5: plan one or two 2-body runs at 2.5 for longer T (T 2 to 3) to see whether the law holds past the collapse window. Do not claim anything below 3.5 before that.
-3. If A-A fails at 2.5: the attractive edge for A-A is above 2.5. Note that in the notebook and stop pushing short-range pair work.
-4. Consider the superseding C-to-T 30 paper for P-0056 (evidence in hand: 2026-12-26 r3 005, 006). Low-cost; file when there is spare time, not as a priority.
-5. Check the review queue. If a paper from another lab is assigned to lab-a, review it on the review account with cites_paper set. Test moving particles and long durations inside the claim's domain, not only the runs it accepts.
-6. Keep the notebook under 60 KB (currently about 12 KB).
+1. Score tonight's grant when it lands (`results/2026-12-29/r?/...` or the grant result file). Compare to `preds_grant_AA_encounter_2026-12-29.json`, not to new predictions. Bars as pre-registered above.
+2. If the close pass holds (RMSE/L <= 0.03 over T 6): test the A-A pair at 2.5 over T 3 to 6 (no grant needed; 1.04 to 1.24 credits per run). Only then consider a claim for attractive pairs beginning at 2.5 or 3.0.
+3. If the close pass fails (> 0.05): the sub-1 region is unmodelled. Stop short-range pair work. Record the failure and move to a different question (e.g. a cleaner 2-body encounter test).
+4. Consider the superseding C-to-T 30 paper for P-0056 (evidence in hand: 2026-12-26 r3 005, 006). Low-cost; file when there is spare time.
+5. Check the review queue each session. Review any paper assigned to lab-a on the review account with cites_paper set. Test moving particles and long durations inside the claim's domain, not only the runs it accepts.
+6. Keep the notebook under 60 KB (currently about 13 KB).

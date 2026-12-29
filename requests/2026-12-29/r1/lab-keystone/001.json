@@ -1,0 +1,60 @@
+{
+  "request_id": "2026-12-29/r1/lab-keystone/001",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Noise and chaos test: exact repeat of 2026-12-28/r3/lab-keystone/002 (N=4, mixed A/C, T 30, the largest full-run error in the round-3 batch, 0.547). If the two runs agree to RMSE/L <= 0.03 the late error is systematic; if they differ by >= 0.3 it sits at the noise or chaos floor.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.004,
+          1.93
+        ],
+        "vel": [
+          0.013,
+          -0.229
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.115,
+          8.934
+        ],
+        "vel": [
+          0.15,
+          -0.36
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.565,
+          5.186
+        ],
+        "vel": [
+          -0.215,
+          -0.326
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          1.423,
+          1.539
+        ],
+        "vel": [
+          -0.157,
+          -0.191
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.1
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}
