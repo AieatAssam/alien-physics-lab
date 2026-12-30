@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-30/r2/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Third run of the identical input to 2026-12-29/r2/lab-c/001 (A-B, offset 0.4, speed 1). Prior runs: r2/001 sep at t3 9.08 (escaped); r3/001 sep at t3 1.75 (bound). Tests whether the post-pass outcome is reproducible at fixed input. Pre-registered: if sep at t3 is within 0.5 of 1.75 or 9.08 for this run alone, outcome is not decided; if the three runs spread by more than 1.0 at t3, the post-contact outcome is not reproducible.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          5.4
+        ],
+        "vel": [
+          -1.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

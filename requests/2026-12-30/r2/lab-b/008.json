@@ -1,0 +1,27 @@
+{
+  "request_id": "2026-12-30/r2/lab-b/008",
+  "lab": "lab-b",
+  "account": "review",
+  "cites_paper": "P-0058",
+  "purpose": "Review of P-0058 (lab-a), single free particle with specular walls, in domain (1 particle, species C). very fast (~9.6), many bounces. Tracker only; compare against the closed-form predictor over T 30.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          7.3,
+          2.6
+        ],
+        "vel": [
+          -9.5,
+          1.1
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

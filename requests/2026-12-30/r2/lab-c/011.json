@@ -1,0 +1,27 @@
+{
+  "request_id": "2026-12-30/r2/lab-c/011",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0058: slow particle near the bottom wall, moving down, species A, speed 0.4, T 30. In domain: one particle, species A, T 30. Tests a start near the wall with a small normal velocity.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          0.02
+        ],
+        "vel": [
+          0.0,
+          -0.4
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0058"
+}

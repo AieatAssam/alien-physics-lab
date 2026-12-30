@@ -1,0 +1,48 @@
+{
+ "request_id": "2026-12-30/r2/lab-a/002",
+ "lab": "lab-a",
+ "account": "research",
+ "purpose": "Round-3 mixed trio (2026-12-29 r3/005) extended to T 30: first long-run multi-body test. Frozen H1: min pair sep 0.25 at t 17.9 (late close pass), 5.6 at T 30 (out/labs/lab-a/analysis/preds_r2_2026-12-30.json). Pre-registered: <= 0.012 holds over T 30; > 0.05 fails.",
+ "setup": {
+  "particles": [
+   {
+    "species": "A",
+    "pos": [
+     2.61,
+     6.47
+    ],
+    "vel": [
+     -0.26,
+     -0.18
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     7.16,
+     4.26
+    ],
+    "vel": [
+     0.31,
+     -0.46
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     2.6,
+     1.38
+    ],
+    "vel": [
+     0.12,
+     0.45
+    ]
+   }
+  ],
+  "duration": 30.0,
+  "sample_dt": 0.02
+ },
+ "instruments": [
+  "tracker"
+ ]
+}

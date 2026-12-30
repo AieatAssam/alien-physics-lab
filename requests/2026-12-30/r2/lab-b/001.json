@@ -1,0 +1,27 @@
+{
+  "request_id": "2026-12-30/r2/lab-b/001",
+  "lab": "lab-b",
+  "account": "review",
+  "cites_paper": "P-0058",
+  "purpose": "Review of P-0058 (lab-a), single free particle with specular walls, in domain (1 particle, species A). corner-adjacent start, many wall bounces. Tracker only; compare against the closed-form predictor over T 30.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          0.3,
+          9.7
+        ],
+        "vel": [
+          4.7,
+          -3.1
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

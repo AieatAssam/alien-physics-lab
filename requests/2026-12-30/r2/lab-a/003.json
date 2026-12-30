@@ -1,0 +1,48 @@
+{
+ "request_id": "2026-12-30/r2/lab-a/003",
+ "lab": "lab-a",
+ "account": "research",
+ "purpose": "Exact repeat of 002 (determinism check for the trio at T 30). Repeats agree within 0.01 RMSE/L at the same times = deterministic.",
+ "setup": {
+  "particles": [
+   {
+    "species": "A",
+    "pos": [
+     2.61,
+     6.47
+    ],
+    "vel": [
+     -0.26,
+     -0.18
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     7.16,
+     4.26
+    ],
+    "vel": [
+     0.31,
+     -0.46
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     2.6,
+     1.38
+    ],
+    "vel": [
+     0.12,
+     0.45
+    ]
+   }
+  ],
+  "duration": 30.0,
+  "sample_dt": 0.02
+ },
+ "instruments": [
+  "tracker"
+ ]
+}

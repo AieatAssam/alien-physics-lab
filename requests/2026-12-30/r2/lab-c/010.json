@@ -1,0 +1,27 @@
+{
+  "request_id": "2026-12-30/r2/lab-c/010",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0058: fast wall-bounce run, species C, speed 5.6, starts near the left wall, T 30. In domain: one particle, species C, T 30.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          0.2,
+          7.0
+        ],
+        "vel": [
+          -5.5,
+          2.3
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0058"
+}

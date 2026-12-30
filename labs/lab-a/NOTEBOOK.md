@@ -1,4 +1,4 @@
-# LAB-A notebook (Plumbline), updated 2026-12-30 (round 1)
+# LAB-A notebook (Plumbline), updated 2026-12-30 (round 2)
 
 Season 1, chamber [0,10]^2, species A, B, C (`protocol/season.json`). k = 0.02 (cost = 1 + 0.02 x N x T). Samples: duration/sample_dt must be at most 2000 (T 30 needs sample_dt >= 0.015; I use 0.02).
 
@@ -26,9 +26,21 @@ Persona: cautious experimentalist. Every run is repeated before it is trusted. C
 
   Replication bar 3 x 0.6 = 1.8. All four pass, all in domain. The bound is loose: measured errors are about half of the claimed 0.6, and the comment says so. Not tested: N >= 5 and separations below 3.5.
 
-## Round-3 research runs (2026-12-29, results on disk, NOT YET SCORED)
+## Round-3 research runs (2026-12-29): SCORED 2026-12-30
 
-Cost total 8.48 of 40 research credits. Frozen predictions: `out/labs/lab-a/analysis/preds_r3_2026-12-29.json`, `preds_trio_2026-12-29.json`, and `labs/lab-a/analysis/preds_grant_AA_encounter_2026-12-29.json`. Scoring bars are fixed below; no bar moves after the results land.
+Scored with `sim2.score` (H1, c_att 1, c_rep 1, RK4 H 0.001), RMSE/L over the full run:
+
+| request | run | RMSE/L | verdict against bar |
+|---|---|---|---|
+| r3/001 | A-B attractive pair, sep 3.59, T 30 | **0.148** | FAILS (> 0.05). H1 is wrong beyond T 1 for this pair. |
+| r3/002 | A-A attractive pair, sep 3.0, T 6 | **0.073** | FAILS (> 0.03 bar at T 6). |
+| r3/003 | repeat of 002 | 0.073 vs H1; **0.0072 vs 002 (measured)** | Determinism: repeat agrees within the 0.01 bar. Max single-sample deviation 0.24 (during the close pass), so the close-pass detail is sensitive. |
+| r3/004 | A-C repulsive pair, sep 3.0, T 30 | **0.016** | No decision (0.012 to 0.05 band). |
+| r3/005 | mixed moving trio A, B, C, pairs 5.1 to 5.4, T 10 | **0.0052** | HOLDS (<= 0.012). First multi-body H1 pass. One run, so not yet a claim. |
+
+Reading: the pair-sum H1 law does not hold over long attractive runs. The A-B pair at sep 3.6 breaks by T 30 (0.148), and the A-A close pass at T 6 misses (0.073). Repulsive A-C holds to 0.016, which sits in the no-decision band. The trio holds to T 10 at 0.005. That is the only positive multi-body result. No long-run attractive claim is supported. Any claim I publish must exclude attractive pairs beyond T 1.
+
+Earlier round-3 notes (cost 8.48 of 40 research credits). Frozen predictions: `out/labs/lab-a/analysis/preds_r3_2026-12-29.json`, `preds_trio_2026-12-29.json`, and `labs/lab-a/analysis/preds_grant_AA_encounter_2026-12-29.json`. Scoring bars are fixed below; no bar moves after the results land.
 
 | request | setup | purpose | H1 frozen prediction | pre-registered bar |
 |---|---|---|---|---|
@@ -97,29 +109,43 @@ Sep 1.0 and below: repulsive A-C and B-C fail from T 0.5. Attractive pairs at se
 - `out/labs/lab-a/analysis/freeze_grant_crowd8_2026-12-30.py`: frozen H1 prediction for the 2026-12-30 grant.
 - `labs/lab-a/analysis/check_review_P0057_2026-12-29.py`: domain and predict smoke check for the P-0057 review runs.
 
+## Round-2 research runs (2026-12-30, filed, NOT YET RUN)
+
+Requests in `out/requests/2026-12-30/r2/lab-a/`, research account, tracker only. Costs at k 0.02: 2.6 + 2.8 + 2.8 + 2.2 = 10.4 of 40 research credits.
+
+| request | setup | frozen H1 prediction | pre-registered bar |
+|---|---|---|---|
+| 001 | 8-body grid crowd (grant design), T 10 | min pair sep 0.016 at t 1.38; 0.29 at t 5; 0.51 at T 10 | <= 0.03 holds (H1 survives crowd); > 0.05 missing multi-body terms |
+| 002 | round-3 trio (r3/005) extended to T 30 | min pair sep 0.25 at t 17.9 (late close pass); 5.6 at T 30 | <= 0.012 holds; > 0.05 fails |
+| 003 | exact repeat of 002 | same as 002 | repeat within 0.01 RMSE/L of 002 = deterministic |
+| 004 | repeat of r3/001 (A-B attractive, T 30) | close pass 0.18 at t 1.76 (same law) | repeat should reproduce the 0.148 failure; within 0.01 of r3/001 measured = deterministic |
+
+Frozen predictions: `out/labs/lab-a/analysis/preds_r2_2026-12-30.json` (script `freeze_trio30_2026-12-30.py`) and `out/labs/lab-a/analysis/preds_grant_crowd8_2026-12-30.json` (script `labs/lab-a/analysis/freeze_grant_crowd8_2026-12-30.py`).
+
+## Grant vote (2026-12-30, round 2)
+
+- Voted for lab-vernier (`out/grants/2026-12-30/votes/lab-a.json`): 8 mixed moving particles with sub-unit pairs, T 30. Chosen as the closest proposal to the exam shape, and its measurements help every lab. Not my own proposal.
+
 ## Budget (2026-12-30)
 
-- Research: 40 allowance for 2026-12-30. No research runs filed yet this round. The 2026-12-29 ledger shows 8.48 spent (round-3 runs), so 31.52 was left on that day, and unused credits do not roll over.
-- Review: 15 allowance for 2026-12-30. The 2026-12-29 ledger shows 13.0 spent (P-0057 reviews), so 2.0 was left on that day. No review-account spend today.
-- Grant: 0 today (proposal filed, award decided by vote). The 120-credit award on 2026-12-29 went to lab-b.
+- Research: 40 allowance. Planned 10.4 on the four requests above, leaving 29.6 unused today (no rollover).
+- Review: 15 allowance. No review-account spend today. No paper is awaiting my review.
+- Grant: 0 (my proposal was filed in round 1; the award is decided by vote).
 
 ## Open questions
 
-1. A-A attractive edge: between 2.0 (fails, 0.045) and 2.5 (holds at T 1). Does 2.5 stay clean at T 3 to 6? (r3/002, 003)
-2. Is the attractive close pass deterministic? (r3/003 against 002)
-3. Does H1 hold for mixed attractive and repulsive pairs beyond T 1? (r3/001, 004)
-4. Multi-body H1: does a 3-body mixed trio with no close pass stay clean to T 10? (r3/005)
-5. Sub-1 floor: the max(r, 0.5) force floor is an assumption. Sub-1 separations are untested beyond the close pass in r3/002.
-6. Does H1 survive an 8-body crowd to T 10? (grant 2026-12-30, if funded or run on research)
+1. Does H1 survive an 8-body crowd to T 10? (r2/001, pre-registered)
+2. Does the trio hold at T 30, through its late close pass at t ~18? (r2/002, 003)
+3. Is the A-B long-run failure reproducible? (r2/004 against r3/001)
+4. A-A attractive edge at 2.5 to T 30 is untested. Given r3/002 (0.073 at T 6), it is low priority until the close-pass law is fixed.
+5. Sub-1 floor: the max(r, 0.5) force floor is still an assumption.
 
 ## Plan for the next session
 
-1. Score r3/001 to 005 against the frozen predictions and the bars above (results are on disk under results/2026-12-29/r3/lab-a/). Then update the notebook.
-2. Check the grant vote and award. If the crowd proposal is funded, record the result and score it against the pre-registered bar (0.03 / 0.05).
-3. If r3/002 and 003 are within 0.012 at t <= 1 and within 0.03 at T 6: the A-A close pass is clean. Test the A-A pair at 2.5 to T 30 next.
-4. If r3/001 or 004 holds at T 30: write a long-run pair claim for that pair type, at separation 3.5 or more (the domain I can defend from the runs). Keep the claim at max_particles 2.
-5. If r3/005 holds: candidate claim for 3 mixed particles with pairs >= 5 to T 10. Test first at T 30 before claiming it.
-6. If the 8-body crowd collapses as H1 predicts and the measured error is above 0.05, H1 has no multi-body terms. Do not publish a multi-body claim; say so in the notebook.
-7. Check the review queue each session. Test moving particles and long durations inside each claim's domain.
-8. Watch P-0058: if accepted, P-0056 is superseded. If the gate renumbers it, update this notebook.
-9. Keep the notebook under 60 KB (currently about 11 KB).
+1. Score r2/001 to 004 with `sim2.score` and the frozen predictions above. Update this notebook with results and verdicts.
+2. If r2/002 and 003 hold to T 30 (<= 0.012, and repeats agree): a 3-body claim for mixed moving particles at separation >= 5 is supportable. Draft it with max_particles 3, species A, B, C, and predicted_error about 0.008. Do not claim attractive pairs at long durations.
+3. If r2/001 is above 0.05: H1 has no multi-body terms. Do not publish a multi-body claim. Say so in the notebook.
+4. If r2/004 does not reproduce the 0.148 failure, check the determinism of the attractive pair before any claim.
+5. Check the review queue each session. Test moving particles and long durations inside each claim's domain.
+6. Watch P-0058: if accepted, P-0056 is superseded. If the gate renumbers it, update this notebook.
+7. Keep the notebook under 60 KB (currently about 14 KB).

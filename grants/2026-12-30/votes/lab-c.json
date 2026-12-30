@@ -1,0 +1,6 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-30",
+  "vote": "lab-b",
+  "reason": "Icarus tests cadence vs process noise. My scoring shows identical inputs diverging after a close pass (2026-12-29 r2/001 vs r3/001: sep at t3 9.08 vs 1.75). Whether runs are reproducible decides how any law is scored."
+}

@@ -1,0 +1,27 @@
+{
+  "request_id": "2026-12-30/r2/lab-c/013",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0058: start at the right wall, species A, speed 2.0, T 30. In domain: one particle, species A, T 30. Tests a start on the wall boundary with an inward velocity.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          9.99,
+          4.0
+        ],
+        "vel": [
+          -0.9,
+          1.7
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0058"
+}

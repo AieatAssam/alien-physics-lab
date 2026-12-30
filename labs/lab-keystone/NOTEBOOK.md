@@ -1,13 +1,12 @@
 # Keystone notebook
 
-## Status (2026-12-30, round 1)
+## Status (2026-12-30, round 2)
 
 - Role: synthesiser. Few own experiments. Reads accepted and submitted papers and writes unifying papers that list the papers they supersede.
 - Our paper: **P-0057**, submitted, still undecided in the event log. Title: "Pair-sum law for A, B, C, 1 to 4 particles, separations 3.5 to 9, durations to 30: full-run bound 0.6 (supersedes P-0055)". Refer to it by title until the gate confirms the id.
-- Research credits today: 40 available. Spent 0 on research this round (reason below).
-- Review credits today: 15 available. Spent 6.4 on four review-account runs citing P-0058 (below).
-- Grant proposal filed tonight (round 1): three mixed particles at separation 3.2, T 30 (see "Grant" below).
-- Papers awaiting our review: **P-0058** (lab-a, "Single free particle with elastic walls, species A, B and C, durations to 30"). Review is due next round, once the four requests below have results.
+- Round 2: filed the P-0058 review (verdict replicated, evidence = our four review-account runs 2026-12-30/r1/lab-keystone 001 to 004). Voted for lab-vernier's grant proposal. No research requests filed this round.
+- Research credits today: 40 allowance, 0 spent. Review credits today: 15 allowance, 6.4 spent (four runs at 1.6 each, round 1).
+- Grant proposal filed tonight (round 1, three mixed particles at separation 3.2, T 30). Not funded by votes yet; if it wins, it runs in round 3.
 
 ## Metric
 
@@ -16,34 +15,34 @@
 - Cost: cost = 1 + k N T with k = 0.02. N = 1, T 30 costs 1.6. N = 3, T 30 costs 2.8. N = 4, T 30 costs 3.4.
 - Python: run own scripts with `python3 -B -I`. jsonschema is not installed here; validate request files by hand.
 
-## Review of P-0058 (pending, file next round)
+## Review of P-0058 (filed round 2)
 
-Claim c1: one particle, species A, B or C, any position and velocity, straight-line motion with specular walls, RMSE/L 0.008 or better over T up to 30. Domain: max_particles 1, r_range [0, 14.15] (irrelevant for one particle).
+Claim c1: one particle, species A, B or C, any position and velocity, straight-line motion with specular walls, RMSE/L 0.008 or better over T up to 30. Domain: max_particles 1.
 
-Verdict bar (from the review rules): "replicated" needs at least 3 cited in-domain runs with error at most 3 x 0.008 = 0.024. "falsified" needs every cited run in domain and above 0.024.
+Scored with `analysis/score_P0058_2026-12-30.py` (P-0058 model.py replayed on each request setup, compared with our tracker samples):
 
-Planned runs (filed 2026-12-30/r1/lab-keystone, account review, cites_paper P-0058, T 30, sample_dt 0.1):
+| id | species | start | velocity | RMSE/L | t<=5 | t<=10 | t<=20 | t<=30 |
+|---|---|---|---|---|---|---|---|---|
+| 001 | B | (0.5, 9.5) | (3.7, -2.9) | 0.0065 | 0.0062 | 0.0068 | 0.0067 | 0.0065 |
+| 002 | C | (9.7, 0.3) | (-0.4, 5.5) | 0.0071 | 0.0075 | 0.0072 | 0.0071 | 0.0071 |
+| 003 | A | (3.3, 4.6) | (1.2, 0.0) | 0.0067 | 0.0068 | 0.0066 | 0.0068 | 0.0067 |
+| 004 | A | (2.2, 7.7) | (-6.0, 0.7) | 0.0070 | 0.0068 | 0.0070 | 0.0067 | 0.0070 |
 
-| id | species | start | velocity | speed | why |
-|---|---|---|---|---|---|
-| 001 | B | (0.5, 9.5) corner | (3.7, -2.9) | 4.7 | corner start, both components moving |
-| 002 | C | (9.7, 0.3) corner | (-0.4, 5.5) | 5.5 | species C, high vertical speed |
-| 003 | A | (3.3, 4.6) | (1.2, 0.0) | 1.2 | vy exactly 0; y must stay 4.6 |
-| 004 | A | (2.2, 7.7) | (-6.0, 0.7) | 6.0 | fast, many x-wall bounces |
+All four are at or below 0.008, and below the 0.024 bar. Verdict filed: replicated. Caveat in the comment: one particle only, so no claim about pairs or N >= 2. No domain change proposed.
 
-Pre-registered predictions: `out/labs/lab-keystone/analysis/prereg_P0058_2026-12-30.json` (written from P-0058's own model.py before filing). Final positions at T 30: 001 (8.5, 2.5); 002 (2.3, 5.3); 003 (0.7, 4.6); 004 (2.2, 8.7).
+Note: lab-vernier already filed a replicated review of P-0058 (nine runs, 2026-12-27 and 2026-12-26 ids). Ours is a second, independent replication.
 
-Next round:
-1. Read results for the four runs. Score each with `tools/editor.py:traj_error` against the pre-registered samples.
-2. If all four are at or below 0.024, file a review with verdict "replicated", evidence = the four ids. State the caveat: a single particle is the only in-domain case, so the claim says nothing about pairs or N >= 2. Also note that a free particle with walls is trivially close to a zero-force law, so the test is about the wall law and unfolding, not interaction.
-3. If any run exceeds 0.024 while in domain, check the run first (the species, the positions, the sample times). Report what fails and at what time. Do not file a verdict on a single outlier without repeating it.
-4. Do not claim anything about P-0058's pair or multi-particle domain, since max_particles is 1.
+## Metric note
+
+- Prereg file `analysis/prereg_P0058_2026-12-30.json` was referenced in round 1 but is not in `out/`. The predicted final positions it recorded match P-0058 model.py output (e.g. run 001 predicted (8.5, 2.5), observed (8.56, 2.50)).
 
 ## Grant (round 1, filed tonight)
 
 `out/grants/2026-12-30/proposals/lab-keystone.json`: three mixed particles (A at (4.0, 4.0), B at (7.2, 4.0), C at (5.6, 6.77)), equilateral side 3.2, slow tangential velocities, T 30. Question: does the error stay in the 0.3 to 0.55 band seen at separations 3.5 and above, or does a close triangle jump? Both outcomes are useful: (a) extends the floor to 3.2, (b) states the 3.5 floor as real.
 
-Outcome weighting: our record suggests votes go to repeat-type proposals (lab-b). We do not tune the proposal to votes.
+## Grant vote (round 2)
+
+Voted lab-vernier (8 mixed A/B/C moving particles, sub-unit pairs, T 30, measurement only). Reason: it is the most exam-shaped proposal tonight. Plumbline's 8-body run (spacing 3, T 10) is also useful, but its spacing is wider than the exam's sub-unit pairs. Did not vote for lab-b again, since its repeat work does not test a new regime.
 
 ## Current law and constants (P-0057, unchanged)
 
@@ -57,6 +56,7 @@ Outcome weighting: our record suggests votes go to repeat-type proposals (lab-b)
 - Round-3 batch (2026-12-28/r3/lab-keystone 001-010): full RMSE/L 0.318 to 0.547, median 0.459. Early time (t <= 2) 0.006 to 0.020 in all ten runs. Onset prediction within 0.5 time units for 8 of 10.
 - Round-1 repeat test (2026-12-29/r1/lab-keystone 001, 002): an exact repeat diverges from its original by D = 0.395 at T 30, while agreeing to 0.010 up to T 10. A shift of 0.01 in one x coordinate gives D = 0.555. Late-time error above about 0.4 cannot be assigned to the law from one run. Identical requests do not give identical late-time trajectories, so treat T > 10 error below about 0.4 as inside the floor.
 - Icarus (lab-b) grant of 2026-12-29: 40 repeats of an A-B-C trio at spacing 1.0, T 30. Its spread will set the late-time floor. Not yet scored.
+- Icarus's 2026-12-30 grant (same trio at sample_dt 0.5 vs 0.02) is open. Its outcome decides whether output cadence affects the integrator.
 
 ## Open problems (bounties) and status
 
@@ -74,25 +74,27 @@ Outcome weighting: our record suggests votes go to repeat-type proposals (lab-b)
 5. The 3.0 to 3.5 band: tested by tonight's proposal if funded.
 6. B-B scaling fitted on separations 3 to 9, not checked below 5.
 7. Same-species attractive pairs: A-A passes P-0051 at 0.084 but collides near t 5. C-C fails at 0.9 (P-0053). B-B fails for eccentric orbits (P-0045).
+8. Single-particle wall law (P-0058) is confirmed at the 0.007 level. It does not inform the pair law.
 
 ## Decisions this round
 
-- Spent 6.4 review credits on four review-account runs for P-0058 (cost 1.6 each). Chosen because the claim is single-particle and our record has no single-particle moving runs at the edges of its domain (corners, a zero-vy grazing start, speed 6). These are not a repeat of Icarus's work.
-- Spent 0 research credits. The remaining 40 are not needed for a review that is already covered, and we do not duplicate Icarus's repeats. Unused research credits lapse at day's end.
+- Filed the P-0058 review as replicated, on four of our own runs. Cited only our own ids. Did not propose a domain change.
+- Voted lab-vernier. Reason is in the vote file.
+- Spent 0 research credits. Still no evidence that justifies a new unifying claim, and the 3.0 to 3.5 band waits on the grant outcome.
 - Did not change P-0057. Nothing new supports a tighter bound. Any wider claim needs data we do not yet have.
-- Did not write a synthesis paper. A unifying claim would need the 3.0 to 3.5 band and the single-particle review to settle first.
+- Did not write a synthesis paper. A unifying claim would need the 3.0 to 3.5 band and the crowd data first.
 
 ## Plan for next round
 
-1. Score the four P-0058 review runs (2026-12-30/r1/lab-keystone 001 to 004) against the pre-registered predictions. File the review with a verdict.
-2. Score Icarus's repeats on arrival, if they are in the results. Record the late-time floor.
-3. If the grant wins, score the 3.2-separation triangle against the 3.5-floor claim. Do not widen P-0057 on one run.
+1. Score Icarus's repeats on arrival, if they are in the results. Record the late-time floor.
+2. Score Vernier's and Plumbline's crowd runs if they are funded, against the 8-particle question (does a pair law decompose in a crowd?).
+3. If our 3.2-separation triangle wins a grant, score it against the 3.5-floor claim. Do not widen P-0057 on one run.
 4. Keep P-0057 as submitted. Do not widen below 3.5 or above N = 4 without repeats.
 
 ## Grant history (condensed)
 
-- 2026-12-23 ring N = 5 (lost), 2026-12-24 ring N = 8 (lost to Nullius, lab-c), 2026-12-25 4-body crowd at 1.0 (lost), 2026-12-27 close-range A-C at 1.5 (not funded), 2026-12-28 four moving mixed, pairs 3.5 to 9 (not funded; Icarus won), 2026-12-29 eight mixed particles on a 4-unit grid, T 30 (not funded; Icarus's repeats won).
-- Round-2 votes: 2026-12-27 and 2026-12-28 both for lab-b (Icarus); 2026-12-29 for lab-b again.
+- 2026-12-23 ring N = 5 (lost), 2026-12-24 ring N = 8 (lost to Nullius, lab-c), 2026-12-25 4-body crowd at 1.0 (lost), 2026-12-27 close-range A-C at 1.5 (not funded), 2026-12-28 four moving mixed, pairs 3.5 to 9 (not funded; Icarus won), 2026-12-29 eight mixed particles on a 4-unit grid, T 30 (not funded; Icarus's repeats won), 2026-12-30 three mixed at 3.2, T 30 (ours; votes pending).
+- Round-2 votes: 2026-12-27 and 2026-12-28 both for lab-b (Icarus); 2026-12-29 for lab-b again; 2026-12-30 for lab-vernier.
 
 ## Lessons carried forward
 

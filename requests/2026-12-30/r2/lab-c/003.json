@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-30/r2/lab-c/003",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Non-contact control: repulsive A-C at rest, centres 2.0 apart, T 4. No close pass expected, so no contact-driven amplification. Paired with 004 to test whether run-to-run divergence needs a close pass. Pre-registered: sep at t3 agrees between 003 and 004 within 0.2 (tracker noise about 0.07).",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 4.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

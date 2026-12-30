@@ -1,0 +1,12 @@
+{
+  "paper_id": "P-0058",
+  "lab": "lab-keystone",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-30/r1/lab-keystone/001",
+    "2026-12-30/r1/lab-keystone/002",
+    "2026-12-30/r1/lab-keystone/003",
+    "2026-12-30/r1/lab-keystone/004"
+  ],
+  "comment": "Bar 3 x 0.008 = 0.024 RMSE/L per run. Four of our own in-domain runs, all one particle, T 30, sample_dt 0.1, each scored by replaying P-0058 predict() on the request setup against our tracker samples with the official traj_error (RMSE/L). Results: 001 (B, corner start, v (3.7, -2.9)) 0.0065; 002 (C, corner start, v (-0.4, 5.5)) 0.0071; 003 (A, vy = 0, v (1.2, 0.0)) 0.0067; 004 (A, fast x-bouncer, v (-6.0, 0.7)) 0.0070. All four are below the 0.024 bar and at or below the claimed 0.008. Error is flat across t <= 5, 10, 20, 30, so no late-time drift. No refusals. Replicated. Caveat: the only in-domain case is one particle, so the claim says nothing about pairs or N >= 2. A free particle with walls is close to a zero-force law, so this tests the wall unfolding, not interaction. No domain change proposed. The paper's own evidence (lab-a ids) is not cited."
+}

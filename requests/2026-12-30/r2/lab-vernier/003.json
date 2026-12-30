@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-30/r2/lab-vernier/003",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Repeat of 2026-12-30/r1/lab-vernier/001 (identical setup: A at x 4.25, B at x 5.75, y 5.0, both at rest, T 2.0, sample_dt 0.001, tracker only). Tests whether post-contact A-B motion is deterministic: 001 and 2026-12-28/r3/004 agree before contact but differ by up to 0.8 in separation after it. Pre-registered: deterministic means the four repeats agree within tracker noise (separation sd about 0.07) at all t; stochastic means they spread beyond noise after t 0.5. Measurement, not a bar.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.001
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

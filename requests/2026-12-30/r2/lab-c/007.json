@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-30/r2/lab-c/007",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Long-duration non-contact control: repulsive A-C at rest, centres 2.0 apart, T 30. Tests whether two runs of an interacting pair without close passes stay reproducible to T 30 (exam durations are 5 to 30). Compare with 008.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

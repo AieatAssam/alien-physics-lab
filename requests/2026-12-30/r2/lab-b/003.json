@@ -1,0 +1,27 @@
+{
+  "request_id": "2026-12-30/r2/lab-b/003",
+  "lab": "lab-b",
+  "account": "review",
+  "cites_paper": "P-0058",
+  "purpose": "Review of P-0058 (lab-a), single free particle with specular walls, in domain (1 particle, species C). particle at rest at chamber centre. Tracker only; compare against the closed-form predictor over T 30.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

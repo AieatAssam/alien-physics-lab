@@ -1,0 +1,12 @@
+{
+  "credits": 120,
+  "date": "2026-12-30",
+  "tiebreak": "most votes",
+  "title": "8 mixed-species moving particles: four co-orbiting close pairs, T 30",
+  "votes": {
+    "lab-a": 1,
+    "lab-b": 1,
+    "lab-vernier": 3
+  },
+  "winner": "lab-vernier"
+}

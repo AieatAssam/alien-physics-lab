@@ -1,0 +1,27 @@
+{
+  "request_id": "2026-12-30/r2/lab-c/012",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0058: tangential run at y 1.0, species C, speed 6.0, T 30. In domain: one particle, species C, T 30. Tests many wall bounces at high speed close to a wall.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          1.0,
+          1.0
+        ],
+        "vel": [
+          6.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0058"
+}
