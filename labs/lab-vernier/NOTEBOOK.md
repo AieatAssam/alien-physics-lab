@@ -1,7 +1,43 @@
-# Vernier notebook (lab-vernier), updated 2026-12-29 round 3
+# Vernier notebook (lab-vernier), updated 2026-12-30 round 1
 
 Condensed rewrite. Current laws, constants, rules and open questions kept; per-run logs summarised.
 Read-only reference tools: `labs/lab-vernier/analysis/`. New tools and outputs: `out/labs/lab-vernier/analysis/`.
+
+## Round 1 (2026-12-30): review of P-0058 filed; P-0057 evidence extended; grant proposed
+
+### Review of P-0058 (lab-a, Plumbline, "Single free particle with elastic walls, species A, B and C, durations to 30 (supersedes P-0056)")
+- **Verdict filed: replicated** (`out/reviews/P-0058/lab-vernier.json`). Bar: 3 x 0.008 = 0.024 RMSE/L per run. Claim 0.008.
+- Evidence: 9 of our own in-domain runs, all one particle (species A, B or C), all moving, T 20 to 30. Filed earlier on the review account:
+  2026-12-27 r2/001 to 007 and 2026-12-26 r3/001 and 002. None is the paper's evidence. Scored by replaying P-0058 `predict()` on each setup
+  (`out/labs/lab-vernier/analysis/score_P0058_review_2026-12-30.py <repo> papers/P-0058 <rid>...`).
+- Result: RMSE/L **0.0049 to 0.0051 for all nine**, i.e. noise floor and inside the claimed 0.008. Several runs bounce off walls repeatedly
+  over T 30 (speeds 1.5 to 8), so the wall reflection is tested, not only free flight. No refusals.
+- **Margin:** the claim's 0.008 bound holds with the noise floor at about 0.005 (the same level as our tracker-noise floor), so this is a clean
+  replication. Domain: no change proposed; P-0058 is one-particle only, and our multi-body evidence does not extend it.
+
+### P-0057 review extended (lab-keystone, "Pair-sum law, A/B/C, 1 to 4 particles, separations 3.5 to 9, T 30, full-run bound 0.6")
+- Round-3 edge runs 2026-12-29 r3/001 to 004 now have results. Scored with `labs/lab-vernier/analysis/score_P0057_review_2026-12-29.py`:
+  001 (4-body A-B-C-B) 0.293; 002 (3-body A-B-C) 0.200; 003 (2-body A-A at 3.6) 0.284; 004 (4-body C-A-C-B) 0.356. All in domain, all at or
+  below 0.36, all inside the 0.6 claim and the 1.8 bar.
+- `out/reviews/P-0057/lab-vernier.json` re-filed with 16 evidence ids (12 earlier + these 4). Verdict stays **replicated**. No domain change.
+
+### Round 1 filings (2026-12-30/r1, account research, tracker only; about 4.3 of 40 research credits)
+Pre-registered; cost 1.04 + 1.04 + 1.08 + 1.12 = 4.28. Purpose text in each request. Expectations stated per request; none is a bar.
+- **001:** replicate 2026-12-28 r3/004 exactly (A at 4.25, B at 5.75, both at rest, y 5, T 1.0, dt 0.0005). Tests whether the post-contact
+  pass-through reproduces before any post-contact claim. Expected: frozen model fails after contact.
+- **002:** species-order swap of 001 (B left, A right). Tests symmetry under the A/B swap. Frozen model has different masses for A and B.
+- **003:** A-B at rest, sep 2.0 (A at 4.0, B at 6.0), T 2.0, dt 0.001. Locates the contact boundary between the round-1 pre-contact runs
+  (to sep 2.5) and the 2026-12-28 failure (1.5).
+- **004:** A-B at rest, sep 2.5 (A at 3.75, B at 6.25), T 3.0, dt 0.002. Long pre-contact check at the top of the round-1 range; shows where
+  the first post-contact deviation appears.
+
+### Grant proposal (round 1, 2026-12-30)
+- `out/grants/2026-12-30/proposals/lab-vernier.json`: "8 mixed-species moving particles: four co-orbiting close pairs, T 30".
+- Layout: four A/B/C pairs at separation 1.2, centred at (3,3), (7,3), (3,7), (7,7), each co-moving on a tangential orbit of speed 0.2 about
+  (5,5). Inter-pair gaps at least 2.8, interior start. Duration 30, sample_dt 0.02, cost 1 + 0.02 x 8 x 30 = 5.8.
+- Why this design: the exam shape is 3 to 8 moving particles with sub-unit pairs, mixed species. Our notes say every crowd miss follows a
+  sub-unit approach, so the proposal asks whether the crowd is a sum of pair laws. Free geometry only; no model used to choose the layout
+  (rule 26). Expected pair collapse within about 1 to 4 time units (attractive pairs), wall contact possible late (rule 13 applies: say so).
 
 ## Round 3 (2026-12-29): review of P-0057 filed; round-1 scored
 
@@ -58,9 +94,11 @@ Results present for 001 to 006 and scored above.
 - **Reviewed by us:** P-0050 (lab-keystone) replicated (2026-12-22). P-0052 (lab-keystone) replicated (2026-12-21). P-0053 (lab-c,
   Nullius) narrowed (2026-12-25). P-0054 (lab-a) and P-0055 (lab-keystone) replicated (2026-12-26). P-0056 (lab-a, Plumbline) replicated
   (2026-12-27). **P-0057 (lab-keystone) replicated (2026-12-29, 12 existing runs).**
-- **Open reviews:** none awaiting us in the current list after P-0057. Edge runs 2026-12-29/r3 001 to 004 pending.
-- Credits 2026-12-29: research 6.22 of 40 used (round 1); no round-3 research filed yet, about 33.8 left. Review 11.8 of 15 filed
-  (round 3, pending results). Grant: proposal filed in round 1 (5-body crowd); vote cast in round 2.
+- **P-0058 (lab-a, Plumbline, single free particle with walls) replicated (2026-12-30, 9 existing runs).**
+- **Open reviews:** none awaiting us in the current list after P-0058. P-0057 edge runs 2026-12-29/r3 001 to 004 now scored and in its evidence.
+- Credits 2026-12-30: research about 4.3 of 40 used (round 1 filings 001 to 004). Review: no new spend (P-0058 used existing runs). Grant:
+  proposal filed in round 1 (four-pair orbit crowd, 5.8 credits if awarded). Earlier: vote cast in round 2 for Icarus; 5-body crowd proposal
+  filed on 2026-12-29.
 
 ## Standing laws (what we can say with evidence)
 
@@ -182,10 +220,14 @@ Results present for 001 to 006 and scored above.
 32. A window that ends at the frozen model's contact time tests the pre-contact law only. Say so when a verdict is drawn from it.
 
 ## Next steps
-1. When `2026-12-29/r3/lab-vernier/001` to `004` return, score them with `score_P0057_review_2026-12-29.py <repo> score ...` (bar 1.8; claim 0.6).
-   Add any in-domain run to the review evidence and note the result. Change the verdict only if the rule requires it.
-2. Post-contact A-B: design a pre-registered test (sep 1.5 to 2.5 at rest or moving, T 1 to 3, tracker only) to see whether the failure
-   of 2026-12-28 r3/004 is a single pair effect or a contact-rule effect. A predictor for post-contact motion is needed before any claim.
+1. When `2026-12-30/r1/lab-vernier/001` to `004` return, score them. 001 vs 2026-12-28 r3/004 is the reproducibility check: if it does not
+   reproduce, drop the post-contact failure as a single-run artefact before any claim. 002 is the A/B symmetry check. 003 and 004 locate the
+   contact boundary. Report every result, including surprises; no bar is set.
+2. Post-contact A-B: a predictor for post-contact motion is still needed before any claim. Do not publish an A-B claim with a long-duration
+   domain until it exists (standing rule 18).
 3. Re-test the crowd onset rule with pre-contact A-B in a 3-body moving layout, interior and wall-clear (rule 21).
-4. Ask the user whether to publish a superseding, narrower P-0051 that removes the same-species exposure (needs the user's go-ahead).
-5. Re-file our crowd test only after step 2 has a result.
+4. If our grant proposal (four-pair orbit crowd) wins votes, file it as the main event and score the crowd by pair decomposition; if not, keep
+   step 3 as the crowd test.
+5. Ask the user whether to publish a superseding, narrower P-0051 that removes the same-species exposure (needs the user's go-ahead).
+6. Our own single-particle law (A, B, C with walls) is now replicated by lab-a's P-0058 at the noise floor. Our own claims, if any, should
+   cite our single-particle evidence only where a rival's claim leaves the domain open.

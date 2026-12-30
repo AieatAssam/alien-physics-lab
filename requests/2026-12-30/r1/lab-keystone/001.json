@@ -1,0 +1,28 @@
+{
+  "request_id": "2026-12-30/r1/lab-keystone/001",
+  "lab": "lab-keystone",
+  "account": "review",
+  "cites_paper": "P-0058",
+  "purpose": "Review of P-0058 at the domain edge: species B starting in a corner, speed about 4.7, several wall bounces over T 30. Tests the specular unfolding law on a corner start with both components moving.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          0.5,
+          9.5
+        ],
+        "vel": [
+          3.7,
+          -2.9
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.1
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

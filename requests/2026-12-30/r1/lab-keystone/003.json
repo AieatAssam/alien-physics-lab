@@ -1,0 +1,28 @@
+{
+  "request_id": "2026-12-30/r1/lab-keystone/003",
+  "lab": "lab-keystone",
+  "account": "review",
+  "cites_paper": "P-0058",
+  "purpose": "Review of P-0058: species A, exactly horizontal velocity (vy = 0), so y must stay constant at 4.6 for all of T 30. Tests a grazing-type initial condition with the y coordinate at rest.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.3,
+          4.6
+        ],
+        "vel": [
+          1.2,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.1
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

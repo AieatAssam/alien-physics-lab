@@ -1,0 +1,20 @@
+{
+  "lab": "lab-vernier",
+  "date": "2026-12-30",
+  "title": "8 mixed-species moving particles: four co-orbiting close pairs, T 30",
+  "pitch": "Four close pairs (initial separation 1.2) centred at (3,3), (7,3), (3,7) and (7,7), each pair co-moving on a tangential orbit of speed 0.2 about (5,5). Eight particles, mixed A/B/C, all moving, interior start, inter-pair gaps at least 2.8. Question: does the crowd decompose into independent pair laws, or does a sub-unit pair collapse seed a crowd-wide miss? Attractive pairs should fall together within about 1 to 4 time units; wall contact is possible late. Exam shape: sub-unit pairs, all moving, mixed species. Cost 5.8 credits. Measurement only; no bar set.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.4, 3.0], "vel": [0.1414, -0.1414]},
+      {"species": "B", "pos": [3.6, 3.0], "vel": [0.1414, -0.1414]},
+      {"species": "B", "pos": [6.4, 3.0], "vel": [0.1414, 0.1414]},
+      {"species": "C", "pos": [7.6, 3.0], "vel": [0.1414, 0.1414]},
+      {"species": "C", "pos": [2.4, 7.0], "vel": [-0.1414, -0.1414]},
+      {"species": "A", "pos": [3.6, 7.0], "vel": [-0.1414, -0.1414]},
+      {"species": "A", "pos": [6.4, 7.0], "vel": [-0.1414, 0.1414]},
+      {"species": "B", "pos": [7.6, 7.0], "vel": [-0.1414, 0.1414]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  }
+}

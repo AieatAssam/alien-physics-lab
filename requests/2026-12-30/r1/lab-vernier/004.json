@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-30/r1/lab-vernier/004",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "A-B pair at rest, separation 2.5 (A at x 3.75, B at x 6.25, y 5.0), T 3.0, tracker only. Long-run check of the pre-contact A-B law at the top of its round-1 range, to see whether the pair falls into contact and where the first post-contact deviation appears (compared with 003 and 2026-12-28/r3/004). Measurement, not a bar. Pre-registered: pre-contact motion matches the frozen law; post-contact deviation is the open question.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.75, 5.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [6.25, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.002
+  },
+  "instruments": ["tracker"]
+}

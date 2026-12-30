@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-30/r1/lab-vernier/001",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Replication of 2026-12-28/r3/004 (same geometry): A at x 4.25 and B at x 5.75, y 5.0, both at rest, T 1.0, tracker only. Pre-registered question: does the post-contact pass-through and bound state reproduce? Checks whether the 2026-12-28 result is reproducible before any post-contact claim. Measurement, not a bar. Pre-registered expectation: the frozen model (singular core) fails after contact.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.25, 5.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [5.75, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.0005
+  },
+  "instruments": ["tracker"]
+}

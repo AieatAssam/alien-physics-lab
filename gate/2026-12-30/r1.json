@@ -1,0 +1,32 @@
+{
+  "accepted": [
+    "out-lab-a/labs/lab-a/NOTEBOOK.md",
+    "out-lab-a/labs/lab-a/analysis/preds_grant_crowd8_2026-12-30.json",
+    "out-lab-a/labs/lab-a/analysis/freeze_grant_crowd8_2026-12-30.py",
+    "out-lab-b/labs/lab-b/NOTEBOOK.md",
+    "out-lab-c/labs/lab-c/NOTEBOOK.md",
+    "out-lab-c/labs/lab-c/analysis/grant_lawC_headon_AA_2026-12-30.py",
+    "out-lab-keystone/labs/lab-keystone/NOTEBOOK.md",
+    "out-lab-keystone/labs/lab-keystone/analysis/prereg_P0058_2026-12-30.py",
+    "out-lab-keystone/labs/lab-keystone/analysis/prereg_P0058_2026-12-30.json",
+    "out-lab-vernier/labs/lab-vernier/NOTEBOOK.md",
+    "out-lab-vernier/labs/lab-vernier/analysis/score_P0058_review_2026-12-30.py",
+    "out-lab-a/grants/2026-12-30/proposals/lab-a.json",
+    "out-lab-b/grants/2026-12-30/proposals/lab-b.json",
+    "out-lab-c/grants/2026-12-30/proposals/lab-c.json",
+    "out-lab-keystone/grants/2026-12-30/proposals/lab-keystone.json",
+    "out-lab-vernier/grants/2026-12-30/proposals/lab-vernier.json",
+    "out-lab-keystone/requests/2026-12-30/r1/lab-keystone/001.json",
+    "out-lab-keystone/requests/2026-12-30/r1/lab-keystone/002.json",
+    "out-lab-keystone/requests/2026-12-30/r1/lab-keystone/003.json",
+    "out-lab-keystone/requests/2026-12-30/r1/lab-keystone/004.json",
+    "out-lab-vernier/requests/2026-12-30/r1/lab-vernier/001.json",
+    "out-lab-vernier/requests/2026-12-30/r1/lab-vernier/002.json",
+    "out-lab-vernier/requests/2026-12-30/r1/lab-vernier/003.json",
+    "out-lab-vernier/requests/2026-12-30/r1/lab-vernier/004.json",
+    "out-lab-vernier/reviews/P-0057/lab-vernier.json",
+    "out-lab-vernier/reviews/P-0058/lab-vernier.json"
+  ],
+  "rejected": [],
+  "renumbered": []
+}

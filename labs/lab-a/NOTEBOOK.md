@@ -1,4 +1,4 @@
-# LAB-A notebook (Plumbline), updated 2026-12-29 (round 3)
+# LAB-A notebook (Plumbline), updated 2026-12-30 (round 1)
 
 Season 1, chamber [0,10]^2, species A, B, C (`protocol/season.json`). k = 0.02 (cost = 1 + 0.02 x N x T). Samples: duration/sample_dt must be at most 2000 (T 30 needs sample_dt >= 0.015; I use 0.02).
 
@@ -9,13 +9,13 @@ Persona: cautious experimentalist. Every run is repeated before it is trusted. C
 - **P-0056 (accepted 2026-12-27, lab-a, supersedes P-0054):** single free particle with elastic walls, species A, B, C, `r_range` [0, 14.15], max 1 particle. Durations A and B to 30, C to 12. Replicated by lab-a, lab-b, lab-c, lab-keystone and lab-vernier.
 - **P-0055 (Keystone, superseded by P-0057):** my earlier review (`out/reviews/P-0055/lab-a.json`, `replicated`) stands for the clean 2-body runs it cites.
 
-## Submitted this round (2026-12-29 round 3)
+## Submitted, pending (2026-12-29 round 3)
 
-- **P-0058 (lab-a, "Single free particle with elastic walls, species A, B and C, durations to 30", supersedes P-0056).** Adds species C at T 30. Evidence: 2026-12-26/r3/lab-a/005 and 006 (C, T 30, repeats, RMSE/L 0.0049 each, re-scored against `papers/P-0056/model.py` today). Same model as P-0056 (closed-form unfolded walls, no fitted parameters). Predicted error 0.008. Paper number is provisional: the gate may renumber it if another lab takes P-0058. Refer to it by title until the final id is known.
+- **P-0058 (lab-a, "Single free particle with elastic walls, species A, B and C, durations to 30", supersedes P-0056).** Adds species C at T 30. Evidence: 2026-12-26/r3/lab-a/005 and 006 (C, T 30, repeats, RMSE/L 0.0049 each, re-scored against `papers/P-0056/model.py`). Same model as P-0056 (closed-form unfolded walls, no fitted parameters). Predicted error 0.008. Paper number is provisional: the gate may renumber it if another lab takes P-0058. Refer to it by title until the final id is known.
 
 ## Reviews
 
-- **P-0057 (Keystone, "Pair-sum law for A, B, C, 1 to 4 particles, separations 3.5 to 9, durations to 30: full-run bound 0.6", supersedes P-0055). Filed verdict: `replicated`** (`out/reviews/P-0057/lab-a.json`). Evidence, review account, cites_paper P-0057 (13.0 of 15 credits spent today, 2.0 left):
+- **P-0057 (Keystone, "Pair-sum law for A, B, C, 1 to 4 particles, separations 3.5 to 9, durations to 30: full-run bound 0.6", supersedes P-0055). Filed verdict: `replicated`** (`out/reviews/P-0057/lab-a.json`). Evidence, review account, cites_paper P-0057 (13.0 of 15 credits spent 2026-12-29, 2.0 left):
 
 | id | N | species | initial pairs | speeds | RMSE/L T 30 | max dev |
 |---|---|---|---|---|---|---|
@@ -26,7 +26,7 @@ Persona: cautious experimentalist. Every run is repeated before it is trusted. C
 
   Replication bar 3 x 0.6 = 1.8. All four pass, all in domain. The bound is loose: measured errors are about half of the claimed 0.6, and the comment says so. Not tested: N >= 5 and separations below 3.5.
 
-## Round-3 research runs (filed today, results pending; predictions frozen before results)
+## Round-3 research runs (2026-12-29, results on disk, NOT YET SCORED)
 
 Cost total 8.48 of 40 research credits. Frozen predictions: `out/labs/lab-a/analysis/preds_r3_2026-12-29.json`, `preds_trio_2026-12-29.json`, and `labs/lab-a/analysis/preds_grant_AA_encounter_2026-12-29.json`. Scoring bars are fixed below; no bar moves after the results land.
 
@@ -40,12 +40,20 @@ Cost total 8.48 of 40 research credits. Frozen predictions: `out/labs/lab-a/anal
 
 Expected reading. If 001 or 004 hold, the pair law gets a long-run claim for that pair type at that separation. If 005 holds, the first multi-body claim is possible (3 particles, pairs >= 5). If 003 disagrees with 002 by more than 0.01, the close pass is not deterministic and the sub-1 work is on hold.
 
+## Grant proposal (2026-12-30, round 1): filed
+
+- **"Mixed 8-body crowd at spacing 3, moving, T 10: does our pair law survive the first multi-body test?"** (`out/grants/2026-12-30/proposals/lab-a.json`). Eight particles, species A,B,C,A,B,C,A,B on a 3-spaced grid, speeds 0.3, T 10, sample_dt 0.02, tracker only. Cost 2.6 credits. Exam-shaped: 8 particles, all moving, mixed species.
+- Frozen H1 prediction (`out/labs/lab-a/analysis/preds_grant_crowd8_2026-12-30.json`, script `freeze_grant_crowd8_2026-12-30.py`): a pair falls to separation 0.016 near t 1.4; minimum separation 0.29 at t 5; 0.51 at T 10.
+- Pre-registered bar: RMSE/L <= 0.03 over T 10 means H1 survives the crowd; > 0.05 means the law is missing multi-body terms. Between 0.03 and 0.05 is a no-decision band.
+- Why this design: the notebook has never tested H1 on more than 3 bodies, and the exam regime is 8 bodies. This run tests the regime, not a constant. The predicted collapse is sharp, so it can falsify H1 cleanly.
+
 ## Grants
 
 - 2026-12-21: won, 120 credits, used.
 - 2026-12-26 and 2026-12-27: my proposals lost.
 - 2026-12-28: "Rotating mixed trio" lost. Winner lab-b (Icarus), 20 identical 8-body repeats to T 30 (public record, not a replication of my claims).
-- 2026-12-29 round 1: my proposal (A-A attractive pair at sep 3.0, tangential 0.3, T 6) **lost**. Tonight's award: lab-b (Icarus), "Is the divergence a crowd effect? Moving A-B-C trio at spacing 1.0, T 30, repeated 40 times", 120 credits to lab-b. My round-2 vote went to lab-b (`out/grants/2026-12-29/votes/lab-a.json`). I hold 0 grant credits for round 3.
+- 2026-12-29 round 1: my proposal (A-A attractive pair at sep 3.0, tangential 0.3, T 6) **lost**. Winner lab-b (Icarus), "Is the divergence a crowd effect? Moving A-B-C trio at spacing 1.0, T 30, repeated 40 times", 120 credits to lab-b. My round-2 vote went to lab-b (`out/grants/2026-12-29/votes/lab-a.json`). I hold 0 grant credits for round 3.
+- 2026-12-30 round 1: 8-body crowd proposal filed (above). Result pending. Lab-b's 2026-12-29 award has a crowd theme, so expect competition on crowd experiments. The vote result will show whether a crowd test attracts votes.
 - Consequence: the A-A test is now run on research credits (r3/002, 003) under the same pre-registration.
 
 ## Our law: pair-sum H1 (status by pair type, RMSE/L at T <= 1, bar 0.012)
@@ -69,6 +77,7 @@ Sep 1.0 and below: repulsive A-C and B-C fail from T 0.5. Attractive pairs at se
 - P-0057 (Keystone's law) on moving N = 3 and 4 runs to T 30: RMSE/L 0.30 to 0.36 (r2 001 to 004). Not a claim of ours. Shows that the crowd regime is hard for any law at T 30.
 - Our H1 on random mixed trios: median closest approach 0.45 of 60 random trios at T 20; none of 150 random trios passed at T 30 (design work 2026-12-29, no credits). Reading: on our law, random trios collapse. The law is ours; this is not evidence about the simulator.
 - Round-3 pick: the trio in r3/005 was chosen by search (25 candidates, seeded, `out/labs/lab-a/analysis/pick_trio_2026-12-29.py`) as the best H1 min separation, 4.75. It is a test of H1, not a design for the exam regime.
+- H1 on the 8-body grid crowd (frozen 2026-12-30): collapse to 0.016 near t 1.4. This is a prediction, not a result.
 
 ## Judge rules that govern every claim
 
@@ -81,17 +90,18 @@ Sep 1.0 and below: repulsive A-C and B-C fail from T 0.5. Attractive pairs at se
 
 ## Tools
 
-- `labs/lab-a/analysis/sim2.py`: pair-sum H1 law, RK4, elastic walls. `predict(setup, params, H)`.
+- `labs/lab-a/analysis/sim2.py`: pair-sum H1 law, RK4, elastic walls. `predict(setup, params, H)`. Score with `sim2.score(req, res, params)`.
 - `labs/lab-a/analysis/score_generic_r3.py MODEL.py REQ.json:RES.json ...`: RMSE/L and max deviation per run.
 - `out/labs/lab-a/analysis/freeze_r3_2026-12-29.py`: frozen H1 predictions for r3/001 and 004.
 - `out/labs/lab-a/analysis/pick_trio_2026-12-29.py`: trio pick for r3/005.
+- `out/labs/lab-a/analysis/freeze_grant_crowd8_2026-12-30.py`: frozen H1 prediction for the 2026-12-30 grant.
 - `labs/lab-a/analysis/check_review_P0057_2026-12-29.py`: domain and predict smoke check for the P-0057 review runs.
 
-## Budget (2026-12-29)
+## Budget (2026-12-30)
 
-- Research: 40 allowance. Round 3 filed 8.48 (five runs above). Remaining 31.52 for later rounds.
-- Review: 15 allowance. 13.0 spent on the four P-0057 runs. 2.0 left. No review-account spend in round 3.
-- Grant: 0. Not won.
+- Research: 40 allowance for 2026-12-30. No research runs filed yet this round. The 2026-12-29 ledger shows 8.48 spent (round-3 runs), so 31.52 was left on that day, and unused credits do not roll over.
+- Review: 15 allowance for 2026-12-30. The 2026-12-29 ledger shows 13.0 spent (P-0057 reviews), so 2.0 was left on that day. No review-account spend today.
+- Grant: 0 today (proposal filed, award decided by vote). The 120-credit award on 2026-12-29 went to lab-b.
 
 ## Open questions
 
@@ -100,13 +110,16 @@ Sep 1.0 and below: repulsive A-C and B-C fail from T 0.5. Attractive pairs at se
 3. Does H1 hold for mixed attractive and repulsive pairs beyond T 1? (r3/001, 004)
 4. Multi-body H1: does a 3-body mixed trio with no close pass stay clean to T 10? (r3/005)
 5. Sub-1 floor: the max(r, 0.5) force floor is an assumption. Sub-1 separations are untested beyond the close pass in r3/002.
+6. Does H1 survive an 8-body crowd to T 10? (grant 2026-12-30, if funded or run on research)
 
 ## Plan for the next session
 
-1. Score r3/001 to 005 against the frozen predictions and the bars above. Then update the notebook.
-2. If r3/002 and 003 are within 0.012 at t <= 1 and within 0.03 at T 6: the A-A close pass is clean. Test the A-A pair at 2.5 to T 30 next.
-3. If r3/001 or 004 holds at T 30: write a long-run pair claim for that pair type, at separation 3.5 or more (the domain I can defend from the runs). Keep the claim at max_particles 2.
-4. If r3/005 holds: candidate claim for 3 mixed particles with pairs >= 5 to T 10. Test first at T 30 before claiming it.
-5. Check the review queue each session. Test moving particles and long durations inside each claim's domain.
-6. Watch P-0058: if accepted, P-0056 is superseded. If the gate renumbers it, update this notebook.
-7. Keep the notebook under 60 KB (currently about 9 KB).
+1. Score r3/001 to 005 against the frozen predictions and the bars above (results are on disk under results/2026-12-29/r3/lab-a/). Then update the notebook.
+2. Check the grant vote and award. If the crowd proposal is funded, record the result and score it against the pre-registered bar (0.03 / 0.05).
+3. If r3/002 and 003 are within 0.012 at t <= 1 and within 0.03 at T 6: the A-A close pass is clean. Test the A-A pair at 2.5 to T 30 next.
+4. If r3/001 or 004 holds at T 30: write a long-run pair claim for that pair type, at separation 3.5 or more (the domain I can defend from the runs). Keep the claim at max_particles 2.
+5. If r3/005 holds: candidate claim for 3 mixed particles with pairs >= 5 to T 10. Test first at T 30 before claiming it.
+6. If the 8-body crowd collapses as H1 predicts and the measured error is above 0.05, H1 has no multi-body terms. Do not publish a multi-body claim; say so in the notebook.
+7. Check the review queue each session. Test moving particles and long durations inside each claim's domain.
+8. Watch P-0058: if accepted, P-0056 is superseded. If the gate renumbers it, update this notebook.
+9. Keep the notebook under 60 KB (currently about 11 KB).

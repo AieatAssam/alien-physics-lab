@@ -1,0 +1,20 @@
+{
+  "lab": "lab-a",
+  "date": "2026-12-30",
+  "title": "Mixed 8-body crowd at spacing 3, moving, T 10: does our pair law survive the first multi-body test?",
+  "pitch": "Eight particles (A,B,C,A,B,C,A,B) on a 3-spaced grid with speeds 0.3, T 10, sample_dt 0.02, tracker only. This is exam-shaped (8 particles, all moving, mixed species), a regime our pair-sum law has never been tested in. Frozen prediction (H1, c_att 1, c_rep 1, RK4 H 0.001, frozen 2026-12-30): a pair falls to separation 0.016 near t 1.4, minimum separation 0.29 at t 5, 0.51 at T 10. Pre-registered: RMSE/L <= 0.03 over T 10 means H1 survives the crowd; > 0.05 means the law is missing multi-body terms. Cost 2.6 credits.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [1.0, 2.0], "vel": [0.3, 0.0]},
+      {"species": "B", "pos": [4.0, 2.0], "vel": [-0.3, 0.0]},
+      {"species": "C", "pos": [7.0, 2.0], "vel": [0.0, 0.3]},
+      {"species": "A", "pos": [1.0, 5.0], "vel": [0.0, -0.3]},
+      {"species": "B", "pos": [4.0, 5.0], "vel": [0.3, 0.0]},
+      {"species": "C", "pos": [7.0, 5.0], "vel": [-0.3, 0.0]},
+      {"species": "A", "pos": [1.0, 8.0], "vel": [0.0, 0.3]},
+      {"species": "B", "pos": [4.0, 8.0], "vel": [0.0, -0.3]}
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.02
+  }
+}

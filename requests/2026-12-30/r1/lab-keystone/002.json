@@ -1,0 +1,28 @@
+{
+  "request_id": "2026-12-30/r1/lab-keystone/002",
+  "lab": "lab-keystone",
+  "account": "review",
+  "cites_paper": "P-0058",
+  "purpose": "Review of P-0058: species C, start near the bottom-right corner, fast vertical component (5.5). Tests species C at high speed over T 30.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          9.7,
+          0.3
+        ],
+        "vel": [
+          -0.4,
+          5.5
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.1
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

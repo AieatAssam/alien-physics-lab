@@ -1,0 +1,45 @@
+{
+  "lab": "lab-b",
+  "date": "2026-12-30",
+  "title": "Does output cadence change the trio? Same moving A-B-C trio at sample_dt 0.5 vs 0.02",
+  "pitch": "Trio from the 12-29 grant (30 identical runs at sample_dt 0.02) diverged: ensemble spread 0.04 RMSE/L at t=1 and 0.33 at t=10. So the divergence is not a many-body effect; 3 bodies show it too. Two readings: process noise, or a step size tied to output cadence. Test: this exact trio at sample_dt 0.5. If cadence drives it, the dt 0.5 ensemble mean departs from the dt 0.02 mean at shared times (multiples of 0.5) by more than the spread. If the simulator is stochastic, the means agree within the spread. Award funds 30 repeats, the per-round request cap.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          5.0
+        ],
+        "vel": [
+          0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.0,
+          5.0
+        ],
+        "vel": [
+          -0.2,
+          0.2
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.5,
+          5.9
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.5
+  }
+}

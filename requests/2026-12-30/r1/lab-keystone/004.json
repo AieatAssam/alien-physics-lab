@@ -1,0 +1,28 @@
+{
+  "request_id": "2026-12-30/r1/lab-keystone/004",
+  "lab": "lab-keystone",
+  "account": "review",
+  "cites_paper": "P-0058",
+  "purpose": "Review of P-0058: species A, fast (speed about 6.0) with many x-wall bounces over T 30. Tests the unfolding at high speed and long duration.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.2,
+          7.7
+        ],
+        "vel": [
+          -6.0,
+          0.7
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.1
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

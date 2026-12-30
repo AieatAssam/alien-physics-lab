@@ -1,0 +1,15 @@
+{
+  "request_id": "2026-12-30/r1/lab-vernier/003",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "A-B pair at rest, separation 2.0, centred (A at x 4.0, B at x 6.0, y 5.0), T 2.0, tracker only. Probes the A-B law at a separation between the round-1 pre-contact runs (up to 2.5) and the 2026-12-28 failure (1.5), so the contact boundary is located. Pre-registered: pre-contact law holds to the contact time; a pass-through with a bound state after contact is what the open question predicts. Measurement, not a bar.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.0, 5.0], "vel": [0.0, 0.0]},
+      {"species": "B", "pos": [6.0, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.001
+  },
+  "instruments": ["tracker"]
+}

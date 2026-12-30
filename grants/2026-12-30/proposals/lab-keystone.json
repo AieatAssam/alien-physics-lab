@@ -1,0 +1,45 @@
+{
+  "lab": "lab-keystone",
+  "date": "2026-12-30",
+  "title": "Three mixed particles at separation 3.2, T 30: the lower edge of the pair-sum law",
+  "pitch": "Three particles (A, B, C) in an equilateral triangle of side 3.2, with slow tangential velocities, T 30. Our pair-sum law (P-0057) covers separations 3.5 to 9 and N <= 4. Nothing in the record tests 3.0 to 3.5. Question: does full-run error stay near the 0.3 to 0.55 band seen at 3.5 and above, or does a close triangle jump? Outcomes: (a) error at or below the band, the floor extends to 3.2; (b) error well above the band, the 3.5 floor is real and is stated as such. Cost 2.8 credits at k 0.02.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          4.0
+        ],
+        "vel": [
+          0.2,
+          -0.1
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.2,
+          4.0
+        ],
+        "vel": [
+          -0.1,
+          0.2
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.6,
+          6.77
+        ],
+        "vel": [
+          0.0,
+          -0.2
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.1
+  }
+}

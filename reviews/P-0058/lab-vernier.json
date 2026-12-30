@@ -1,0 +1,17 @@
+{
+  "paper_id": "P-0058",
+  "lab": "lab-vernier",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-27/r2/lab-vernier/001",
+    "2026-12-27/r2/lab-vernier/002",
+    "2026-12-27/r2/lab-vernier/003",
+    "2026-12-27/r2/lab-vernier/004",
+    "2026-12-27/r2/lab-vernier/005",
+    "2026-12-27/r2/lab-vernier/006",
+    "2026-12-27/r2/lab-vernier/007",
+    "2026-12-26/r3/lab-vernier/001",
+    "2026-12-26/r3/lab-vernier/002"
+  ],
+  "comment": "Bar 3 x 0.008 = 0.024 RMSE/L per run. Nine of our own in-domain runs, all one particle (species A, B or C), all moving with non-zero velocity, durations 20 to 30, sample_dt 0.01 to 0.015. Each was scored by replaying P-0058 predict() on the request setup against our tracker samples (score_P0058_review_2026-12-30.py). Whole-run RMSE/L: 0.0049 to 0.0051 for all nine, i.e. at the noise floor and inside the claimed 0.008. Several runs bounce off the walls repeatedly over T 30 (speeds 1.5 to 8), so wall reflection is tested, not only free flight. No refusals. No static run is cited. Replication holds with a wide margin. No domain change proposed. The paper's own evidence (lab-a ids) is not cited."
+}
