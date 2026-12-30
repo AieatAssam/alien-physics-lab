@@ -323,6 +323,14 @@
       "research_used": 8.48,
       "review_allowance": 15,
       "review_used": 13.0
+    },
+    "2026-12-30": {
+      "grant_allowance": 0.0,
+      "grant_used": 0.0,
+      "research_allowance": 40,
+      "research_used": 10.4,
+      "review_allowance": 15,
+      "review_used": 0.0
     }
   },
   "lab": "lab-a"
