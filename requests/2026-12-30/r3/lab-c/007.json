@@ -1,0 +1,27 @@
+{
+  "request_id": "2026-12-30/r3/lab-c/007",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "Review of P-0058 edge probe: C starts exactly at the corner (10, 10) moving inward, T 30. In domain: one particle, species C, T 30.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          10.0,
+          10.0
+        ],
+        "vel": [
+          -2.0,
+          -1.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0058"
+}

@@ -1,0 +1,37 @@
+{
+  "request_id": "2026-12-30/r3/lab-a/014",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "A-A sep 0.8, tangential 0.3 (moving)",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.6,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.4,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

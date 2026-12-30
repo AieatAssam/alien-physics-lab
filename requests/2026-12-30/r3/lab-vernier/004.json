@@ -1,0 +1,103 @@
+{
+  "request_id": "2026-12-30/r3/lab-vernier/004",
+  "lab": "lab-vernier",
+  "account": "grant",
+  "purpose": "Repeat 4 of 4 of the grant crowd, identical to 001. Pre-registered: deterministic if runs agree within tracker noise before any pair collapse; post-collapse spread measures stochasticity. Measurement only.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.4,
+          3.0
+        ],
+        "vel": [
+          0.1414,
+          -0.1414
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.6,
+          3.0
+        ],
+        "vel": [
+          0.1414,
+          -0.1414
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.4,
+          3.0
+        ],
+        "vel": [
+          0.1414,
+          0.1414
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.6,
+          3.0
+        ],
+        "vel": [
+          0.1414,
+          0.1414
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.4,
+          7.0
+        ],
+        "vel": [
+          -0.1414,
+          -0.1414
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.6,
+          7.0
+        ],
+        "vel": [
+          -0.1414,
+          -0.1414
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.4,
+          7.0
+        ],
+        "vel": [
+          -0.1414,
+          0.1414
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.6,
+          7.0
+        ],
+        "vel": [
+          -0.1414,
+          0.1414
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

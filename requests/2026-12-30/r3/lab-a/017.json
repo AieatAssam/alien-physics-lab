@@ -1,0 +1,59 @@
+{
+  "request_id": "2026-12-30/r3/lab-a/017",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "4-body square side 0.8 at rest, species C B A C, T 1",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          4.6,
+          4.6
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.4,
+          4.6
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.4,
+          5.4
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.6,
+          5.4
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 1.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

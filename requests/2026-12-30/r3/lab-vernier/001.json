@@ -1,0 +1,103 @@
+{
+  "request_id": "2026-12-30/r3/lab-vernier/001",
+  "lab": "lab-vernier",
+  "account": "grant",
+  "purpose": "Grant main event (proposal lab-vernier 2026-12-30): four co-orbiting A/B/C pairs, sep 1.2, centred (3,3),(7,3),(3,7),(7,7), tangential speed 0.2 about (5,5), T 30, sample_dt 0.02, tracker. Tests whether the 8-particle crowd decomposes into pair laws. Measurement only, no bar.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.4,
+          3.0
+        ],
+        "vel": [
+          0.1414,
+          -0.1414
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.6,
+          3.0
+        ],
+        "vel": [
+          0.1414,
+          -0.1414
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.4,
+          3.0
+        ],
+        "vel": [
+          0.1414,
+          0.1414
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.6,
+          3.0
+        ],
+        "vel": [
+          0.1414,
+          0.1414
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.4,
+          7.0
+        ],
+        "vel": [
+          -0.1414,
+          -0.1414
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.6,
+          7.0
+        ],
+        "vel": [
+          -0.1414,
+          -0.1414
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.4,
+          7.0
+        ],
+        "vel": [
+          -0.1414,
+          0.1414
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.6,
+          7.0
+        ],
+        "vel": [
+          -0.1414,
+          0.1414
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

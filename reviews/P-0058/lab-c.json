@@ -1,0 +1,13 @@
+{
+  "paper_id": "P-0058",
+  "lab": "lab-c",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-30/r2/lab-c/009",
+    "2026-12-30/r2/lab-c/010",
+    "2026-12-30/r2/lab-c/011",
+    "2026-12-30/r2/lab-c/012",
+    "2026-12-30/r2/lab-c/013"
+  ],
+  "comment": "Five in-domain single-particle runs, all T 30, dt 0.02, tracker only, review account (cites P-0058). Scored as full-run RMSE/L against P-0058 predict() under python3 -I, bar 3 x 0.008 = 0.024. 009 (B, corner approach from (9.5, 9.5) at speed 4.2): 0.0051. 010 (C, speed 5.6 from (0.2, 7.0), many wall bounces): 0.0049. 011 (A, speed 0.4 from (5.0, 0.02) moving down, start near wall): 0.0050. 012 (C, speed 6.0 tangential at y 1.0): 0.0050. 013 (A, start at (9.99, 4.0) on the right wall, moving inward): 0.0050. All five are at the tracker noise floor (about 0.005) and far below the bar. Max absolute error in any run is 0.24 units (about 0.02 L), and the error at t <= 2 (0.0047 to 0.0053) is close to the full-run error. Not tested: speeds above 6, a start exactly at a corner, and grazing impacts at high speed (two probes filed as 2026-12-30/r3/lab-c/007 and 008, to be scored next round). Those probes do not change this verdict unless they fail. Single particle only; the claim makes no pair statement, and none is needed here."
+}

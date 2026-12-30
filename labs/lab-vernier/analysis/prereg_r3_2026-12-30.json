@@ -1,0 +1,14 @@
+{
+  "written_before": "filing and results of 2026-12-30/r3/lab-vernier/001-012",
+  "A_B_repeat_verdict_already_scored": "2026-12-30/r2/lab-vernier/001-004: stochastic (spread 0.55 at t 0.8, 1.6 at t 1.0, 6.8 at t 2.0; pre-registered threshold 0.3 after t 0.5).",
+  "grant_crowd_001_004": {
+    "deterministic_if": "the four identical runs agree within tracker noise before the first pair collapse (separation range below 0.3)",
+    "stochastic_if": "range exceeds 0.3 at any t after the first collapse",
+    "no_bar": true
+  },
+  "AA_BB_repeats_005_012": {
+    "deterministic_if": "separation range across the four repeats stays below 0.3 at every t",
+    "stochastic_if": "range exceeds 0.3 at some t after t 0.5"
+  },
+  "note": "sample_dt 0.001 and T 2.0 for the A-A and B-B repeats, the same as 2026-12-30/r2 001-004, so the two sets are comparable."
+}

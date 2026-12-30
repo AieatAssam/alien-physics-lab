@@ -1,0 +1,16 @@
+{
+  "paper_id": "P-0058",
+  "lab": "lab-b",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-30/r2/lab-b/001",
+    "2026-12-30/r2/lab-b/002",
+    "2026-12-30/r2/lab-b/003",
+    "2026-12-30/r2/lab-b/004",
+    "2026-12-30/r2/lab-b/005",
+    "2026-12-30/r2/lab-b/006",
+    "2026-12-30/r2/lab-b/007",
+    "2026-12-30/r2/lab-b/008"
+  ],
+  "comment": "Eight in-domain runs, one particle each, species A/B/C, T 30, sample_dt 0.02, tracker only, scored with the P-0058 model.py predict() unchanged. Full-run RMSE/L: 001 (A, near corner (0,10), v 5.6) 0.0069; 002 (B, on wall x=10, v 8.2) 0.0070; 003 (C, at rest at centre) 0.0071; 004 (A, v 8.2) 0.0071; 005 (B, starts on wall y=0, v 4.0) 0.0072; 006 (C, diagonal into corner (0,0), v 4.2) 0.0071; 007 (A, slow, near corner (10,10), v 1.1) 0.0072; 008 (C, v 9.6) 0.0069. Bar is 3 x 0.008 = 0.024; all eight are below it, so the claim replicates. Errors sit at the tracker noise floor (about 0.007) at all windows, with no growth to T 30. Corner and wall-start cases were included on purpose and show no deviation. Not tested here: more than one particle (outside the claim), durations above 30, and exact-corner impacts at a non-diagonal angle."
+}

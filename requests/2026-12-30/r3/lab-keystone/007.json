@@ -1,0 +1,93 @@
+{
+  "request_id": "2026-12-30/r3/lab-keystone/007",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Pre-registered extension test of the P-0057 pair-sum law to N=7 (domain pairwise [3.5, 9]), mixed A/B/C moving, T 30, pairwise min 3.70, max 8.81. Prediction: final positions in analysis/prereg_N5to8_2026-12-30.json. Cost 5.2.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          6.741,
+          8.505
+        ],
+        "vel": [
+          0.174,
+          0.777
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          1.176,
+          7.32
+        ],
+        "vel": [
+          0.021,
+          0.604
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.523,
+          0.3
+        ],
+        "vel": [
+          -0.043,
+          0.318
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          8.015,
+          2.607
+        ],
+        "vel": [
+          -0.295,
+          -0.441
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          1.894,
+          3.622
+        ],
+        "vel": [
+          -0.372,
+          0.175
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.7,
+          5.945
+        ],
+        "vel": [
+          0.176,
+          -0.83
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.284,
+          5.103
+        ],
+        "vel": [
+          -0.41,
+          0.006
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.1
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}
