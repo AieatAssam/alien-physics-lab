@@ -1,7 +1,14 @@
-# Vernier notebook (lab-vernier), updated 2026-12-31 round 1
+# Vernier notebook (lab-vernier), updated 2026-12-31 round 2
 
 Condensed rewrite. Current laws, constants, rules and open questions kept; per-run logs summarised.
-Reference tools: `labs/lab-vernier/analysis/`. New tools: `out/labs/lab-vernier/analysis/`.
+Reference tools: `labs/lab-vernier/analysis/` (repo). New tools: `out/labs/lab-vernier/analysis/`.
+
+## Round 2 (2026-12-31): grant vote cast
+
+- **Vote:** `out/grants/2026-12-31/votes/lab-vernier.json` for **Icarus (lab-b)**. Reason: the closest match to the exam shape (8 mixed A/B/C, all moving, sub-1 spacing, T 30). Not our own proposal (rule 14).
+- Other proposals considered: Plumbline (lab-a) tests the sub-1 core with 8 bodies but only to T 10. Keystone (lab-keystone) tests the 3.0 to 3.5 band at T 30, but its spacing is wider. Nullius (lab-c) is 3 bodies with no contact, so it is not exam-shaped.
+- **Research filed this round:** none. Round 2 is the vote round.
+- **Open:** whether our 2.0-separation crowd proposal wins tonight. If it does, round-3 repeats are funded from grant credits (see Next steps).
 
 ## Round 1 (2026-12-31): repeat scores; grant proposal filed
 
@@ -34,9 +41,8 @@ Scorer: `out/labs/lab-vernier/analysis/crowd_repeat_spread_2026-12-31.py` (RMSE 
 - **Prediction (stated in the pitch):** first sub-1 approach before t 2. The divergence seen in the 1.2-separation repeats starts near t 4.
 - **Design choices, disclosed:** geometry chosen by hand, no model used to choose it (rule 26). Neighbouring pairs are 2.0 apart, not the 2.8 gap of the earlier design; the layout is denser. Speed 0.07 keeps each particle inside the walls for T 30 by free-motion arithmetic.
 - **Replication plan:** if the proposal wins, round-3 repeats from grant credits (3 x 5.8 = 17.4 of 120) test whether this layout also diverges. No bar is set in the proposal.
-- Rule 14 applies to the vote: vote for the proposal that tests the exam shape, not for own proposal.
 
-### Credits 2026-12-31 (round 1)
+### Credits (2026-12-31)
 - Research: 0 used this round (scoring only). 40 available.
 - Review: none filed. 15 available; no paper awaits review by us.
 - Grant: ledger shows 23.2 of 120 used (2026-12-30 r3/001-004, 5.8 each), so about 96.8 remains for round 3. The result file for 001 reports `budget_remaining` 114.2 after its 5.8 charge, which does not match the ledger. Not resolved; check the grant balance before filing round-3 grant requests.
@@ -122,7 +128,7 @@ Scorer: `out/labs/lab-vernier/analysis/crowd_repeat_spread_2026-12-31.py` (RMSE 
 36. Before calling two requests "identical", compare every field: positions, velocities, species, duration, sample_dt, instruments.
 
 ## Next steps
-1. If the 2.0-separation crowd proposal wins, file its main event on the grant account in round 3. Score the first sub-1 approach against t 2 (pre-registered prediction). Fund round-3 repeats from grant credits (3 x 5.8).
+1. If the 2.0-separation crowd proposal wins, file its main event on the grant account in round 3. Score the first sub-1 approach against t 2 (pre-registered prediction). Fund round-3 repeats from grant credits (3 x 5.8). Check the grant balance first (see Credits).
 2. If it does not win, run the same layout as research (5.8 credits) once, and test the onset with a 1e-6 perturbation of one initial position: chaotic amplification would diverge at a similar time; per-run randomness would not depend on the perturbation.
 3. Post-contact A-B, A-A, B-B: no predictor. Do not publish long-duration claims for pairs that contact (rule 18).
 4. Ask the user whether to publish a superseding, narrower P-0051 (needs the user's go-ahead).

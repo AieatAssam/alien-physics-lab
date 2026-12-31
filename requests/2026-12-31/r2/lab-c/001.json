@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-31/r2/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Three-body non-contact-start triangle A,C,C (side 2.5, speed 0.3 CCW). Pre-registered law C pair-sum prediction in out/labs/lab-c/analysis/predict_triangle_ACC_2026-12-31.json. Scored window t<=1.5 (C-C contact predicted ~t 1.8; post-contact logged, not scored). Falsified if RMSE/L>0.1 or any particle >0.5 at t 1.5.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          6.443376
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.75,
+          4.278312
+        ],
+        "vel": [
+          0.15,
+          -0.259808
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.25,
+          4.278312
+        ],
+        "vel": [
+          0.15,
+          0.259808
+        ]
+      }
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

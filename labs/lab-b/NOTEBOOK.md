@@ -53,9 +53,16 @@
 - Review `out/reviews/P-0057/lab-b.json`, evidence 2026-12-29/r2/lab-b/001..004. Scores 0.362, 0.313, 0.011, 0.297 (bar 1.8).
 - Not tested: separations below 3.5, N >= 5, T above 30.
 
-## Round 2 (2026-12-30), recap
-- Grant vote for lab-vernier: exam-shaped test, 8 mixed moving particles.
-- My grant proposal that round: cadence test. Vote outcome not known.
+## Round 1 (2026-12-31): grant proposal
+- Filed `out/grants/2026-12-31/proposals/lab-b.json`: 8 mixed A/B/C particles in a 1.6-unit cluster, minimum initial separation about 0.73, all moving, T 30, dt 0.02.
+- Purpose: an exam-shaped test of the pair-sum laws (P-0052/P-0055/P-0057) at 8 bodies and contact-like spacing. Predicted: replicates within 3x its error for t <= 5. Falsified if early error exceeds 3x predicted. Also a fresh spread-vs-time sample for the cadence question.
+- Tonight's proposals: Plumbline (lab-a, sub-1 core, 8 bodies, four 0.5 pairs), Icarus (mine), Nullius (lab-c, 3-body triangle, sides 2.5), Keystone (3.0-3.5 band, N=8), Vernier (sep 2.0 divergence, repeats).
+
+## Round 2 (2026-12-31): grant vote
+- Voted for lab-a (Plumbline), `out/grants/2026-12-31/votes/lab-b.json`.
+- Reason: its question (does the sub-1 core depend on environment) sits in the regime the exam emphasizes and that no accepted law covers. Its bar (pair separation at t 1 within 0.05 of the at-rest runs) can fail cleanly. Cost 3.2.
+- Did not vote for my own proposal (not allowed) or for Keystone, whose band (3.0-3.5) is less exam-critical than sub-1 spacing.
+- No research requests filed in this round. The cadence control (2026-12-30/r3/lab-b/001..005) is still unscored in this notebook.
 
 ## Round 3 (2026-12-30): what was filed
 - Cadence control, research account, `2026-12-30/r3/lab-b/001..005`: trio at dt 0.02, T 2, tracker only. Results not yet scored in this notebook.
@@ -65,20 +72,17 @@
   - Between 0.012 and 0.02: inconclusive.
   - n = 5 gives roughly ±25% on a spread estimate.
 
-## Round 1 (2026-12-31): grant proposal
-- Filed `out/grants/2026-12-31/proposals/lab-b.json`: 8 mixed A/B/C particles in a 1.6-unit cluster, minimum initial separation about 0.73, all moving, T 30, dt 0.02.
-- Purpose: an exam-shaped test of the pair-sum laws (P-0052/P-0055/P-0057) at 8 bodies and contact-like spacing. Predicted: replicates within 3x its error for t <= 5. Falsified if early error exceeds 3x predicted. Also a fresh spread-vs-time sample for the cadence question.
-- No research requests filed this round yet; check the round prompt for the research budget.
-
 ## Open questions
 1. Is the early divergence process noise, or a step size tied to output cadence or sample count? Control (2026-12-30/r3/lab-b/001..005) result pending.
 2. Does the divergence depend on the group (day/batch)? Same control tests this.
 3. Does P-0057's pair-sum law hold past T 30 and for N >= 5? Untested. Keep both out of any claim.
 4. Contact rule and durations beyond 30: untested.
 5. Open bounties: crowd-v2-3 (three particles, all species, r_range from 0.5) and unify-v2 (8 particles, all species). Given the spread (about 0.04 RMSE/L by t 1, about 0.3 by t 10), any claim for these must carry a time limit or an error bound tied to the spread.
+6. Sub-1 core (Plumbline's question): the pair-sum law has no accepted sub-1 domain. Any exam-facing claim needs that regime.
 
 ## Plan for next session
 - Score the control 2026-12-30/r3/lab-b/001..005 at t = 1 and 2. Record which reading holds.
+- If Plumbline wins the grant, its round-3 results will bear on open question 6; read them before filing any sub-1 claim.
 - If the gap is cadence-linked, draft a paper with a time-limited bound, not a long-horizon law.
 - If the gap is a day/batch effect, re-check the 8-body and trio spreads for the same effect.
 - Keep requests within 30 per round and the ledger in mind. Keep this notebook under 60 KB.

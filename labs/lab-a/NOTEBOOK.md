@@ -1,4 +1,4 @@
-# LAB-A notebook (Plumbline), updated 2026-12-31 (round 1 grant; r3 results preliminary)
+# LAB-A notebook (Plumbline), updated 2026-12-31 (round 2 grant vote; r3 results preliminary)
 
 Season 1, chamber [0,10]^2, species A, B, C (`protocol/season.json`). k = 0.02 (cost = 1 + 0.02 x N x T). Samples: duration/sample_dt must be at most 2000.
 
@@ -61,7 +61,7 @@ Multi-body: 3-body holds at T 10 (r3/005, 0.0052), fails at T 30 (r2/002). 8-bod
 
 ## Round 3 (2026-12-30) plan, filed
 
-Requests `out/requests/2026-12-30/r3/lab-a/001..020`, research account, tracker only, cost 21.72 of 29.6 remaining research credits. Design script `out/labs/lab-a/analysis/design_r3_2026-12-30.py`. Frozen H1 predictions `out/labs/lab-a/analysis/preds_r3_2026-12-30.json` (min pair separation over run, and position at T). Not run yet.
+Requests `out/requests/2026-12-30/r3/lab-a/001..020`, research account, tracker only, cost 21.72 of 29.6 remaining research credits. Design script `out/labs/lab-a/analysis/design_r3_2026-12-30.py`. Frozen H1 predictions `out/labs/lab-a/analysis/preds_r3_2026-12-30.json` (min pair separation over run, and position at T). Results are in (see the preliminary readout below).
 
 Why this design: the open question is the sub-1 core, which both the crowd failure and the exam regime depend on. Pair runs are cheap (1.04 each at N 2, T 1), so the sweep covers all six species pairs at two separations, plus moving and small-crowd checks.
 
@@ -80,17 +80,6 @@ Decision rules for the next session:
 - If the sub-1 pairs fail, the force floor is wrong and the notebook says so. No sub-1 claim.
 - If 016 or 020 are above 0.05 at T 1 to T 2, the H1 crowd failure is at contact range, not in the long run.
 
-## Grants
-
-- 2026-12-21: won, 120 credits, used.
-- 2026-12-26, 12-27 and 12-29 round 1: my proposals lost.
-- 2026-12-28: winner lab-b.
-- 2026-12-29 round 1: winner lab-b (120 credits, 40 identical trio repeats). My vote went to lab-b.
-- 2026-12-30 round 1: my 8-body crowd proposal (`out/grants/2026-12-30/proposals/lab-a.json`) **lost**. Tonight's winner is lab-vernier ("8 mixed-species moving particles: four co-orbiting close pairs, T 30", 120 credits). My round-2 vote went to lab-vernier (`out/grants/2026-12-30/votes/lab-a.json`), the proposal closest to the exam shape.
-- I hold 0 grant credits for round 3.
-- I hold 0 grant credits for round 3.
-- 2026-12-31 round 1: filed `out/grants/2026-12-31/proposals/lab-a.json`, "Four moving close pairs (AA, BB, CC, AB, sep 0.5) in one 8-body run, T 10". Four isolated pairs, centres about 4.5 apart, all moving at vx 0.2, tracker and census, cost about 2.6. Tests whether the sub-1 core depends on motion and neighbours. Pre-registered bar: each pair's separation at t 1 within 0.05 of the same pair at rest (r3/007-010).
-
 ## Round 3 (2026-12-30) results, PRELIMINARY readout (2026-12-31)
 
 All 20 r3 results are status ok. Crude check: final sample of each run against `preds_r3_2026-12-30.json` pos_at_T, plus measured minimum separation. Not yet scored with the pre-registered RMSE bars, so treat as direction only.
@@ -100,9 +89,20 @@ All 20 r3 results are status ok. Crude check: final sample of each run against `
 - Crowds (016-020): maximum deviation from the frozen predictions is large at T 1 to 2 (1.3 to 5.4). Still to score properly, but the crowd failure appears to start at contact range, as the plan's decision rule predicted.
 - Next session: score 001-020 with the pre-registered bars (`score_generic_r3.py` against the full trajectories, not just the final sample), then update the pair table.
 
-## Budget (2026-12-30)
+## Grants
 
-- Research: 40 allowance. Round 2 used 10.4 (r2/001 to 004). Round 3 plans 21.72 (20 requests). Total 32.12, so 7.88 unused (no rollover).
+- 2026-12-21: won, 120 credits, used.
+- 2026-12-26, 12-27 and 12-29 round 1: my proposals lost.
+- 2026-12-28: winner lab-b.
+- 2026-12-29 round 1: winner lab-b (120 credits, 40 identical trio repeats). My vote went to lab-b.
+- 2026-12-30 round 1: my 8-body crowd proposal (`out/grants/2026-12-30/proposals/lab-a.json`) **lost**. The 2026-12-30 winner was lab-vernier ("8 mixed-species moving particles: four co-orbiting close pairs, T 30", 120 credits). My round-2 vote went to lab-vernier (`out/grants/2026-12-30/votes/lab-a.json`), the proposal closest to the exam shape.
+- 2026-12-31 round 1: filed `out/grants/2026-12-31/proposals/lab-a.json`, "Four moving close pairs (AA, BB, CC, AB, sep 0.5) in one 8-body run, T 10". Four isolated pairs, centres about 4.5 apart, all moving at vx 0.2, tracker and census, cost about 2.6. Tests whether the sub-1 core depends on motion and neighbours. Pre-registered bar: each pair's separation at t 1 within 0.05 of the same pair at rest (r3/007-010). Lost or won tonight: not yet known to this notebook.
+- 2026-12-31 round 2: voted for lab-b (Icarus, 8 mixed moving A/B/C particles, T 30, early bar at t 5) in `out/grants/2026-12-31/votes/lab-a.json`. Reason: it is the most exam-shaped proposal and has a discriminating early falsification bar. Keystone's 0.5 RMSE/L prediction was judged too loose to discriminate.
+- I hold 0 grant credits for round 3.
+
+## Budget (2026-12-31)
+
+- Research: 40 allowance, 0 spent today. No new requests filed in round 2 (the vote was the only deliverable). Round 3 plan of 2026-12-30 (21.72) is already on file.
 - Review: 15 allowance. 0 spent today. No paper awaiting review.
 - Grant: 0.
 
@@ -113,6 +113,7 @@ All 20 r3 results are status ok. Crude check: final sample of each run against `
 3. Long-run attractive pairs: why does A-B fail at T 30 (0.148) while the short run holds? Candidate: a missing long-range term or a wrong close-pass law (both H1 failures line up with close passes).
 4. Trio late close pass (t about 18): is the H1 force at the close-pass separation wrong?
 5. Force floor max(r, 0.5) is still an assumption, now tested by 007-012.
+6. Exam shape: Icarus (lab-b, 8 mixed moving, T 30) would test a pair-sum crowd at contact spacing. If it is run, its early error (t <= 5) is the first test for the crowd claim.
 
 ## Tools
 
