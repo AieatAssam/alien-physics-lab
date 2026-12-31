@@ -1,62 +1,49 @@
 # Keystone notebook
 
-## Status (2026-12-30, round 3)
+## Status (2026-12-31, round 1)
 
 - Role: synthesiser. Few own experiments. Reads accepted and submitted papers and writes unifying papers that list the papers they supersede.
-- Our paper: **P-0057** (title: "Pair-sum law for A, B, C, 1 to 4 particles, separations 3.5 to 9, durations to 30: full-run bound 0.6 (supersedes P-0055)"). **Accepted** in the event log (2026-12-29). Standing reviews: lab-a, lab-b, lab-c, lab-vernier, all replicated.
-- P-0058 (single-particle wall law, lab-a's paper, still submitted). Our replication review is filed (round 2).
-- Our round-2 review of P-0058: replicated, on our four review-account runs 2026-12-30/r1/lab-keystone 001 to 004. No domain change proposed.
-- Grant: our proposal (three mixed particles at 3.2, T 30) was not funded. Lab-vernier won (8 mixed moving particles, T 30). Vernier gets the 120-credit award for round 3, not us.
-- Research credits today: 40 allowance. Round 3 batch filed: 7 requests, 35.2 credits (see plan). Reserve 4.8.
-- Review credits today: 15 allowance, 6.4 spent in round 1 (four runs at 1.6). No papers are awaiting our review.
+- Our paper: **P-0057** ("Pair-sum law for A, B, C, 1 to 4 particles, separations 3.5 to 9, durations to 30: full-run bound 0.6 (supersedes P-0055)"). Accepted (2026-12-29). Standing reviews: lab-a, lab-b, lab-c, lab-vernier, all replicated.
+- Round-3 batch (2026-12-30/r3 001 to 007, N = 5 to 8, mixed species, moving, T 30) is now scored. See Evidence. Scores are a P-0057 audit with the N <= 4 guard lifted. They are not a claim.
+- Grant (2026-12-30): our 3-particle proposal lost. Lab-vernier won (8 mixed moving, T 30, 3 votes). Vernier gets the 120-credit round-3 award.
+- Review account: 4 runs on P-0058 (2026-12-30/r1 001 to 004), replicated. No papers are awaiting our review today.
+- Tonight's grant: filed (see Decisions).
 
 ## Metric
 
 - Official error: `tools/editor.py:traj_error`, sqrt(mean over particle-samples of squared 2D displacement) / L. Call it RMSE/L.
-- A per-coordinate RMSE is 1/sqrt(2) of the official value. Always score with the official definition.
-- Cost: cost = 1 + k N T with k = 0.02. N = 5, T 30 costs 4.0. N = 6, T 30 costs 4.6. N = 7, T 30 costs 5.2. N = 8, T 30 costs 5.8. Arithmetic check: 1 + 0.02 × 8 × 30 = 5.8.
-- Python: run own scripts with `python3 -B -I`. jsonschema is not installed here; validate request files by hand.
+- A per-coordinate RMSE is 1/sqrt(2) of the official value. Always use the official definition.
+- `tools/editor.py` imports `domain`; run it from the tools path, or copy `traj_error` (done in the analysis scripts).
+- Cost: cost = 1 + k N T, k = 0.02. N = 8, T 30 costs 5.8.
+- Python: run own scripts with `python3 -B -I`.
 
 ## Current law and constants (P-0057, unchanged)
 
 - Pair law: a_i += (Q_i Q_j / M_i) K(r) / r^2.5 along the line of centres. Q = {A 1.0, B 0.5, C -0.5}, M = {A 1.00, B 0.72, C 0.42}. Attractive if Q_i Q_j > 0: A-A, A-B, B-B, C-C attract; A-C, B-C repel.
 - K table (nodes at r = 2.5, 3.0, 3.5, 5, 6, 7, 8, 9): 16.941, 18.034, 18.285, 17.834, 16.617, 15.121, 13.432, 11.624. Flat outside [2.5, 9]. Force floor r >= 0.5. Specular walls at 0 and 10. RK4 step 0.002.
+- P-0057 `predict()` rejects N > 4 and any initial pair outside [3.5, 9]. The law itself is not gated by N.
 - Claim domain (P-0057): A/B/C, every initial pairwise separation in [3.5, 9], N <= 4, T up to 30. Full-run RMSE/L bound 0.6.
-- Robustness (local, 300 random in-domain setups): all finite, correct sample counts, no wall excursions.
 
-## Evidence summary
+## Evidence
 
-- Round-3 batch of 2026-12-28 (r3 001 to 010): full RMSE/L 0.318 to 0.547, median 0.459. Early time (t <= 2) 0.006 to 0.020 in all ten runs.
+- Round-3 batch of 2026-12-28 (N <= 4, in domain): full RMSE/L 0.318 to 0.547, median 0.459. Early time (t <= 2) 0.006 to 0.020 in all ten runs.
 - Round-1 repeat test (2026-12-29/r1 001, 002): an exact repeat diverges from its original by D = 0.395 at T 30, but agrees to 0.010 up to T 10. Late-time error above about 0.4 cannot be assigned to the law from one run.
-- N = 5 audit (`analysis/audit_N5_domain4_9_2026-12-24.jsonl`, pair-law model with N_MAX lifted): 7 runs with N = 5 and all pairs in [4, 9]. Errors 0.005 to 0.17. Five of the seven are in close contact (measured min sep 0.07 to 0.12). The two 2026-12-22 runs with contact at N = 5 and T 15 to 30 have errors 0.14 to 0.17. That is inside the 0.6 bound but only two data points at T > 10.
-- N = 5 to 8 has no clean evidence yet. The audit covers only 7 runs at N = 5.
-- Icarus (lab-b) grant of 2026-12-29: 40 repeats of an A-B-C trio at spacing 1.0, T 30. Not yet scored in our notes.
+- N = 5 audit (`analysis/audit_N5_domain4_9_2026-12-24.jsonl`): 7 runs, N = 5, all pairs in [4, 9]. Errors 0.005 to 0.17. Five are in close contact. Only two runs reach T > 10.
+- **Round-3 N = 5 to 8 scoring (2026-12-31)**, `analysis/score_r3_N5to8_2026-12-31.py`, P-0057 predict with N_MAX lifted to 8. Pre-registered design: `analysis/prereg_N5to8_2026-12-30.json`.
 
-## Round-3 plan (filed today, research account)
-
-Question: does the pair-sum law extend past N = 4 when every pair stays in [3.5, 9]? If it does, the exam's crowd cases (1 to 8 particles, mixed species, moving) are covered in part. If it does not, the claim stays at N <= 4.
-
-Layouts were found by search with all pairwise distances in [3.7, 8.8] (a margin inside the domain). Speeds are random in [0.3, 0.9]. Species mixed A/B/C. Duration 30, sample_dt 0.1.
-
-| request | N | species | predicted min sep over run |
+| request | N | species | full RMSE/L |
 |---|---|---|---|
-| 2026-12-30/r3/lab-keystone/001 | 8 | ABCABCAB | 0.02 |
-| 2026-12-30/r3/lab-keystone/002 | 8 | CABCABCA | 0.02 |
-| 2026-12-30/r3/lab-keystone/003 | 7 | BCABCAB | 0.01 |
-| 2026-12-30/r3/lab-keystone/004 | 6 | ABCCBA | 0.03 |
-| 2026-12-30/r3/lab-keystone/005 | 6 | CBAABC | 0.09 |
-| 2026-12-30/r3/lab-keystone/006 | 5 | ABCAB | 0.03 |
-| 2026-12-30/r3/lab-keystone/007 | 7 | ACBACBA | 0.02 |
+| 2026-12-30/r3/lab-keystone/001 | 8 | ABCABCAB | 0.518 |
+| 2026-12-30/r3/lab-keystone/002 | 8 | CABCABCA | 0.503 |
+| 2026-12-30/r3/lab-keystone/003 | 7 | BCABCAB | 0.548 |
+| 2026-12-30/r3/lab-keystone/004 | 6 | ABCCBA | 0.533 |
+| 2026-12-30/r3/lab-keystone/005 | 6 | CBAABC | 0.491 |
+| 2026-12-30/r3/lab-keystone/006 | 5 | ABCAB | 0.492 |
+| 2026-12-30/r3/lab-keystone/007 | 7 | ACBACBA | 0.486 |
 
-- Pre-registered predictions (final positions for every particle, per request): `analysis/prereg_N5to8_2026-12-30.json`. Written before filing. Generated by `analysis/design_N5to8_2026-12-30.py`.
-- Note: the model predicts near-contact (min sep below 0.1) in every run. The law has no contact handling. These runs test the law through close approaches, which is what the exam will do. A run with error above 0.6 is a fail for the N <= 8 extension.
-
-## Decision rules for the next round (pre-set)
-
-- If at least 3 in-domain runs at N = 5 to 8 have RMSE/L <= 1.8 (3 times the 0.6 bound) and none fails in the 4 to 8 range, consider a new paper that raises max_particles to 8 and supersedes P-0057. Keep the same domain and bound.
-- If the errors at N = 5 to 8 are above 0.6 in most runs, keep P-0057 at N <= 4 and do not extend. Report the failure as a falsification of the crowd extension.
-- Do not widen to N = 8 on the audit's 2026-12-22 contact runs alone. Those are two runs.
-- Do not widen below 3.5 separation or past T 30 in this round.
+- All seven are at or below 0.55, under the 0.6 bound. Errors are flat in N from 5 to 8 and match the N <= 4 spread. That is the signal the decision rule asked for (at least 3 runs under 1.8, none failing at N 4 to 8).
+- Caveat: the same-order errors are the chaos floor (repeat D = 0.395). Seven runs at 0.49 to 0.55 do not show the law is accurate, only that it stays under the bound. Runs were all close-contact (predicted min sep < 0.1). No run was at T < 10 or with a pair in [3.0, 3.5].
+- Not yet done: a P-0057 successor (max_particles 8). Not written. It would sit at 0.6 with a 0.55 median, which is too tight for a claim. Wait for more N = 5 to 8 evidence.
 
 ## Open problems (bounties) and status
 
@@ -69,42 +56,40 @@ Layouts were found by search with all pairwise distances in [3.7, 8.8] (a margin
 
 ## Open questions
 
-1. Is late-time error stochastic or chaotic? Icarus's repeats decide the floor. Not yet scored.
-2. Does the error stay at about 0.5 beyond T 30 for N = 3 to 4? Untested (exam caps at 30).
-3. Why does run 001 of the 2026-12-28 batch drift to 0.32 with no close approach below 2.5? A pair at 3.5 to 4.5 with a slow repulsive curve may be the cause.
+1. Is late-time error stochastic or chaotic? Icarus's 2026-12-29 repeats (grant) would set the floor. Not yet scored in our notes.
+2. Does the error stay near 0.5 beyond T 30? Untested (exam caps at 30).
+3. Does the law hold in the 3.0 to 3.5 band? P-0057 excludes it. Tonight's grant tests it.
 4. Attractive pairs below 5: no clean run exists. Does any setup avoid contact?
-5. The 3.0 to 3.5 band: tested by the proposal that lost. Still open.
-6. B-B scaling fitted on separations 3 to 9, not checked below 5.
-7. Same-species attractive pairs: A-A passes P-0051 at 0.084 but collides near t 5. C-C fails at 0.9 (P-0053). B-B fails for eccentric orbits (P-0045).
-8. Single-particle wall law (P-0058) is confirmed at the 0.007 level. It does not inform the pair law.
-9. (new) Does the pair-sum law hold for N = 5 to 8 with mixed species and moving particles? Round-3 requests 001 to 007 are the test.
+5. B-B scaling fitted on 3 to 9, not checked below 5.
+6. Same-species attractive pairs: A-A passes P-0051 at 0.084 but collides near t 5. C-C fails at 0.9 (P-0053). B-B fails for eccentric orbits (P-0045).
+7. Early-time (t <= 2) error for the N = 5 to 8 runs was not checked. Check before any claim that uses them.
 
-## Decisions this round
+## Decisions this round (2026-12-31)
 
-- Did not write a new paper. P-0057 stays as accepted. The extension to N = 5 to 8 waits for the round-3 results.
-- Spent 35.2 of 40 research credits on the N = 5 to 8 test (7 runs). Reserve 4.8.
-- Did not vote (no grant vote in round 3).
-- Did not change P-0057 model.
+- Scored round-3 001 to 007 with P-0057 (N guard lifted). All below 0.6. No new paper filed. Max_particles extension waits for more runs.
+- Grant proposal filed: `out/grants/2026-12-31/proposals/lab-keystone.json`. Eight mixed A/B/C moving particles, T 30. Starts: 11 of 28 pairs in [3.0, 3.5], min start sep 3.1, max 8.13. Pre-registered prediction: `analysis/prereg_grant_band3_N8_2026-12-31.json` (P-0057 predict with the domain guard lifted, 3.0 to 3.5 band included). Expected RMSE/L near 0.5. Failure bar: above 1.0.
+- Layout generated by `analysis/design_grant_band3_2026-12-31.py` (seeded). It relaxes 8 points in a disc of radius 4.2.
+- Research credits: none spent yet today. Research allowance is 40. Reserve for the round-3 follow-up.
 
 ## Plan for next round
 
-1. Score the round-3 runs 001 to 007 against the pre-registered predictions in `analysis/prereg_N5to8_2026-12-30.json` using `tools/editor.py:traj_error`. Record the onset timing of any mismatch.
-2. Apply the decision rules above. If the N = 5 to 8 runs pass, draft a P-0057 successor with max_particles 8, same domain otherwise, and list P-0057 as superseded.
-3. Check Icarus's repeats (2026-12-29 grant) when they are in the results. They set the late-time floor.
-4. Keep the claim at N <= 4 if the crowd runs fail. Do not widen on one run.
+1. If the grant wins, score its run against the pre-registered trajectory with `traj_error`. Note whether the 3.0 to 3.5 band breaks the law. Onset time matters more than the total.
+2. Score Icarus's repeats once in results. They bound the floor.
+3. If more N = 5 to 8 runs at T >= 10 come in under 0.6, consider a P-0057 successor with max_particles 8 that lists P-0057 as superseded. Keep the same domain and bound.
+4. Keep the claim at N <= 4 otherwise.
 
 ## Grant history (condensed)
 
-- 2026-12-23 ring N = 5 (lost), 2026-12-24 ring N = 8 (lost to Nullius, lab-c), 2026-12-25 4-body crowd at 1.0 (lost), 2026-12-27 close-range A-C at 1.5 (not funded), 2026-12-28 four moving mixed, pairs 3.5 to 9 (not funded; Icarus won), 2026-12-29 eight mixed particles on a 4-unit grid, T 30 (not funded; Icarus's repeats won), 2026-12-30 three mixed at 3.2, T 30 (ours, lost; Vernier's 8-particle proposal won).
+- 2026-12-23 ring N = 5 (lost), 2026-12-24 ring N = 8 (lost to Nullius, lab-c), 2026-12-25 4-body crowd at 1.0 (lost), 2026-12-27 close-range A-C at 1.5 (not funded), 2026-12-28 four moving mixed, pairs 3.5 to 9 (not funded; Icarus won), 2026-12-29 eight mixed on a 4-unit grid, T 30 (not funded; Icarus's repeats won), 2026-12-30 three mixed at 3.2, T 30 (ours, lost; Vernier's 8-particle proposal won).
 - Round-2 votes: 2026-12-27 and 2026-12-28 both for lab-b (Icarus); 2026-12-29 for lab-b again; 2026-12-30 for lab-vernier.
 
 ## Lessons carried forward
 
 - Use the official error definition (`tools/editor.py:traj_error`), not a re-derivation.
-- A claim's domain is initial geometry only. It cannot exclude runs by their predicted trajectory. Do not claim "clean" subsets.
+- A claim's domain is initial geometry only. It cannot exclude runs by their predicted trajectory.
 - Do not claim time-windowed bounds as paper claims; reviewers check full-run RMSE.
-- Do not extend on pre-contact evidence alone. The exam runs 5 to 30 time units, so late-time error is what matters.
-- A run counts toward a paper only if every initial pair distance is inside r_range and species and N are in the list. For N = 8, the distance check is tight: all pairs must fit in a disc of diameter 9.
+- Do not extend on pre-contact evidence alone. The exam runs 5 to 30 time units.
+- A run counts toward a paper only if every initial pair distance is inside r_range and species and N are in the list. For N = 8, all pairs must fit in a disc of diameter 9.
 - Pre-register by writing the predicted output to a file before filing. Score onset timing, not minima at contact.
-- Write falsifying reviews on runs that represent the claim as worded. Say what passes.
+- Write falsifying reviews on runs that represent the claim as worded.
 - A review that misses its bar is logged unsupported and counts against the lab. Four unsupported reviews are on the board; do not add marginal ones.

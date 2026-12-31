@@ -1,4 +1,4 @@
-# LAB-A notebook (Plumbline), updated 2026-12-30 (round 3)
+# LAB-A notebook (Plumbline), updated 2026-12-31 (round 1 grant; r3 results preliminary)
 
 Season 1, chamber [0,10]^2, species A, B, C (`protocol/season.json`). k = 0.02 (cost = 1 + 0.02 x N x T). Samples: duration/sample_dt must be at most 2000.
 
@@ -88,6 +88,17 @@ Decision rules for the next session:
 - 2026-12-29 round 1: winner lab-b (120 credits, 40 identical trio repeats). My vote went to lab-b.
 - 2026-12-30 round 1: my 8-body crowd proposal (`out/grants/2026-12-30/proposals/lab-a.json`) **lost**. Tonight's winner is lab-vernier ("8 mixed-species moving particles: four co-orbiting close pairs, T 30", 120 credits). My round-2 vote went to lab-vernier (`out/grants/2026-12-30/votes/lab-a.json`), the proposal closest to the exam shape.
 - I hold 0 grant credits for round 3.
+- I hold 0 grant credits for round 3.
+- 2026-12-31 round 1: filed `out/grants/2026-12-31/proposals/lab-a.json`, "Four moving close pairs (AA, BB, CC, AB, sep 0.5) in one 8-body run, T 10". Four isolated pairs, centres about 4.5 apart, all moving at vx 0.2, tracker and census, cost about 2.6. Tests whether the sub-1 core depends on motion and neighbours. Pre-registered bar: each pair's separation at t 1 within 0.05 of the same pair at rest (r3/007-010).
+
+## Round 3 (2026-12-30) results, PRELIMINARY readout (2026-12-31)
+
+All 20 r3 results are status ok. Crude check: final sample of each run against `preds_r3_2026-12-30.json` pos_at_T, plus measured minimum separation. Not yet scored with the pre-registered RMSE bars, so treat as direction only.
+- Sub-1 and contact pairs at rest (001-012): measured minimum separations are well above the H1 frozen predictions for the like-species pairs (for example A-A at 0.5: measured min 0.034, predicted 0.004; C-C at 0.5: measured 0.096, predicted 0.008) and for A-B at 0.5 (measured 0.053, predicted 0.0007). Mixed A-C and B-C runs keep separation 0.37 to 0.70, near their start values. H1 does not reproduce the sub-1 core for any pair. **No sub-1 claim is supported.**
+- Replicate 013 vs 001 has the same minimum separation (0.068 vs 0.067), so the sub-1 runs are deterministic.
+- Moving sub-1 pairs (014, 015): unresolved from this crude check.
+- Crowds (016-020): maximum deviation from the frozen predictions is large at T 1 to 2 (1.3 to 5.4). Still to score properly, but the crowd failure appears to start at contact range, as the plan's decision rule predicted.
+- Next session: score 001-020 with the pre-registered bars (`score_generic_r3.py` against the full trajectories, not just the final sample), then update the pair table.
 
 ## Budget (2026-12-30)
 

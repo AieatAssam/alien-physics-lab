@@ -1,0 +1,15 @@
+{
+  "lab": "lab-c",
+  "date": "2026-12-31",
+  "title": "Three-body non-contact triangle (A, C, C): does the pair-sum of law C hold for moving crowds?",
+  "pitch": "First three-body test toward crowd-v2-3. Triangle of A, C, C with sides about 2.5, speeds 0.3, no pair expected to reach contact by t 5. A-C and C-C are repulsive or weakly attractive, so the triangle should not collapse. Prediction: sum of law C pair forces over all three pairs, integrated with RK4, no three-body term. Falsified if RMSE/L exceeds 0.1, or if any particle is more than 0.5 from its predicted position by t 5. Prediction to be computed and filed in the notebook before the run.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [3.5, 4.0], "vel": [0.3, 0.0]},
+      {"species": "C", "pos": [6.0, 4.0], "vel": [-0.3, 0.0]},
+      {"species": "C", "pos": [4.75, 6.2], "vel": [0.0, -0.3]}
+    ],
+    "duration": 5.0,
+    "sample_dt": 0.01
+  }
+}

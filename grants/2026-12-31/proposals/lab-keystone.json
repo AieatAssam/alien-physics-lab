@@ -1,0 +1,100 @@
+{
+ "lab": "lab-keystone",
+ "date": "2026-12-31",
+ "title": "Eight mixed moving particles, 11 starting pairs in the 3.0-3.5 band, T 30",
+ "pitch": "Eight mixed A/B/C particles, moving, all starting 3.1 to 8.1 apart. 11 of 28 pairs start in the 3.0 to 3.5 band that accepted P-0057 excludes. Tests whether the pair-sum law extends below 3.5 at N=8, T=30. Prediction (pre-registered, analysis/prereg_grant_band3_N8_2026-12-31.json): full-run RMSE/L near 0.5, as in round-3 N=5 to 8 runs. If the 3.0 to 3.5 band fails, RMSE/L above 1.0 says it needs its own K.",
+ "setup": {
+  "particles": [
+   {
+    "species": "A",
+    "pos": [
+     6.7388,
+     4.127
+    ],
+    "vel": [
+     0.3592,
+     0.3343
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     9.0156,
+     6.2307
+    ],
+    "vel": [
+     0.1722,
+     -0.3456
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     1.2125,
+     6.8151
+    ],
+    "vel": [
+     0.5719,
+     -0.5201
+    ]
+   },
+   {
+    "species": "A",
+    "pos": [
+     5.8832,
+     1.1474
+    ],
+    "vel": [
+     -0.3814,
+     -0.087
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     3.7961,
+     5.1019
+    ],
+    "vel": [
+     0.2145,
+     0.5042
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     2.7867,
+     2.0923
+    ],
+    "vel": [
+     -0.2768,
+     0.3252
+    ]
+   },
+   {
+    "species": "A",
+    "pos": [
+     3.4894,
+     8.9189
+    ],
+    "vel": [
+     -0.8049,
+     -0.3349
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     6.0729,
+     7.2057
+    ],
+    "vel": [
+     0.1568,
+     0.448
+    ]
+   }
+  ],
+  "duration": 30.0,
+  "sample_dt": 0.1
+ }
+}
