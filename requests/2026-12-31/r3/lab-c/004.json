@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-31/r3/lab-c/004",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "C-C pair at rest, separation 3.5 on a horizontal line, centred (5,5), T 2.0, dt 0.01. Law C predicts min sep ~0.7 at t 2.0 (no contact). Tests the C-C attraction at a wider separation (prereg key 004).",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          3.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

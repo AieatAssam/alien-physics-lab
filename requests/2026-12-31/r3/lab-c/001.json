@@ -1,0 +1,38 @@
+{
+  "request_id": "2026-12-31/r3/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Pair-only control: the two C particles of 2026-12-31/r2/lab-c/001 at the same initial state, no A. Pre-registered law-C prediction in out/labs/lab-c/analysis/prereg_r3_2026-12-31.json (key 001). Tests whether the triangle's C-C deviation needs the A particle. Scored t <= 1.5.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          3.75,
+          4.278312
+        ],
+        "vel": [
+          0.15,
+          -0.259808
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.25,
+          4.278312
+        ],
+        "vel": [
+          0.15,
+          0.259808
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

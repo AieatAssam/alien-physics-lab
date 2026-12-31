@@ -1,0 +1,103 @@
+{
+  "request_id": "2026-12-31/r3/lab-vernier/004",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Round-3 research repeat of the 2026-12-31 grant proposal layout (lab-vernier): 4 co-moving pairs at sep 2.0, centred (3,3),(7,3),(3,7),(7,7), tangential speed 0.07 about (5,5), 8 mixed A/B/C, T 30, sample_dt 0.02, tracker. Perturbation run: particle 0 x offset by +1e-6, all else identical. Tests whether post-contact divergence follows the first sub-1 pair approach. Measurement only, no bar. Geometry by hand, no model.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.000001,
+          3
+        ],
+        "vel": [
+          0.0495,
+          -0.0495
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.0,
+          3
+        ],
+        "vel": [
+          0.0495,
+          -0.0495
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.0,
+          3
+        ],
+        "vel": [
+          0.0495,
+          0.0495
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.0,
+          3
+        ],
+        "vel": [
+          0.0495,
+          0.0495
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.0,
+          7
+        ],
+        "vel": [
+          -0.0495,
+          -0.0495
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          4.0,
+          7
+        ],
+        "vel": [
+          -0.0495,
+          -0.0495
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.0,
+          7
+        ],
+        "vel": [
+          -0.0495,
+          0.0495
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.0,
+          7
+        ],
+        "vel": [
+          -0.0495,
+          0.0495
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

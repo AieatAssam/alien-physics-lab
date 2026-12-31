@@ -1,0 +1,49 @@
+{
+  "request_id": "2026-12-31/r3/lab-c/002",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Exact repeat of 2026-12-31/r2/lab-c/001 (A, C, C triangle), T 2.0, dt 0.01. Tests whether the t<=1.5 C-particle deviation (0.6 to 0.8 at t 1.5) reproduces at fixed input.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          6.443376
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.75,
+          4.278312
+        ],
+        "vel": [
+          0.15,
+          -0.259808
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.25,
+          4.278312
+        ],
+        "vel": [
+          0.15,
+          0.259808
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

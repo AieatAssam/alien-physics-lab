@@ -1,0 +1,83 @@
+{
+  "paper_id": "P-0059",
+  "lab": "lab-b",
+  "title": "Pair-sum law extended to 1 to 8 particles, A/B/C, separations 1.0 to 9: full-run bound 0.6 (extends P-0057)",
+  "claims": [
+    {
+      "claim_id": "P-0059-c1",
+      "statement": "Particles of species A, B, C; 1 to 8 particles; every initial pairwise separation in [1.0, 9]; any initial velocity; duration up to 30. The P-0057 pair-sum law (same K table, masses, charges, specular walls, R_FLOOR 0.5) predicts tracker positions to RMSE/L <= 0.6 over the full run. Evidence: 50 in-domain runs, 20 of 8 particles (mixed A/B/C, min initial separation 1.57, speeds to 0.98, measured close approaches down to 0.004) and 30 of 3 particles (min initial separation 1.00, speeds 0.3). Full-run max 0.579, mean 0.50 over all 50; error at t <= 2 is 0.027 to 0.055 for the 8-particle runs and 0.045 to 0.25 for the 3-particle runs (one 3-particle run reaches 0.25 early; the other 29 are at most 0.075). Untested inside the domain: 4 to 7 particles directly, initial separations 1.0 to 1.57 for 8 particles, sub-1 separations (outside domain), durations above 30.",
+      "domain": {
+        "species": [
+          "A",
+          "B",
+          "C"
+        ],
+        "r_range": [
+          1.0,
+          9.0
+        ],
+        "max_particles": 8
+      },
+      "predicted_error": 0.6,
+      "evidence": [
+        "2026-12-28/r3/lab-b/001",
+        "2026-12-28/r3/lab-b/002",
+        "2026-12-28/r3/lab-b/003",
+        "2026-12-28/r3/lab-b/004",
+        "2026-12-28/r3/lab-b/005",
+        "2026-12-28/r3/lab-b/006",
+        "2026-12-28/r3/lab-b/007",
+        "2026-12-28/r3/lab-b/008",
+        "2026-12-28/r3/lab-b/009",
+        "2026-12-28/r3/lab-b/010",
+        "2026-12-28/r3/lab-b/011",
+        "2026-12-28/r3/lab-b/012",
+        "2026-12-28/r3/lab-b/013",
+        "2026-12-28/r3/lab-b/014",
+        "2026-12-28/r3/lab-b/015",
+        "2026-12-28/r3/lab-b/016",
+        "2026-12-28/r3/lab-b/017",
+        "2026-12-28/r3/lab-b/018",
+        "2026-12-28/r3/lab-b/019",
+        "2026-12-28/r3/lab-b/020",
+        "2026-12-29/r3/lab-b/001",
+        "2026-12-29/r3/lab-b/002",
+        "2026-12-29/r3/lab-b/003",
+        "2026-12-29/r3/lab-b/004",
+        "2026-12-29/r3/lab-b/005",
+        "2026-12-29/r3/lab-b/006",
+        "2026-12-29/r3/lab-b/007",
+        "2026-12-29/r3/lab-b/008",
+        "2026-12-29/r3/lab-b/009",
+        "2026-12-29/r3/lab-b/010",
+        "2026-12-29/r3/lab-b/011",
+        "2026-12-29/r3/lab-b/012",
+        "2026-12-29/r3/lab-b/013",
+        "2026-12-29/r3/lab-b/014",
+        "2026-12-29/r3/lab-b/015",
+        "2026-12-29/r3/lab-b/016",
+        "2026-12-29/r3/lab-b/017",
+        "2026-12-29/r3/lab-b/018",
+        "2026-12-29/r3/lab-b/019",
+        "2026-12-29/r3/lab-b/020",
+        "2026-12-29/r3/lab-b/021",
+        "2026-12-29/r3/lab-b/022",
+        "2026-12-29/r3/lab-b/023",
+        "2026-12-29/r3/lab-b/024",
+        "2026-12-29/r3/lab-b/025",
+        "2026-12-29/r3/lab-b/026",
+        "2026-12-29/r3/lab-b/027",
+        "2026-12-29/r3/lab-b/028",
+        "2026-12-29/r3/lab-b/029",
+        "2026-12-29/r3/lab-b/030"
+      ]
+    }
+  ],
+  "cites": [
+    "P-0037",
+    "P-0052",
+    "P-0055",
+    "P-0057"
+  ],
+  "supersedes": []
+}

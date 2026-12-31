@@ -1,0 +1,104 @@
+{
+ "request_id": "2026-12-31/r3/lab-b/009",
+ "lab": "lab-b",
+ "account": "grant",
+ "purpose": "Icarus grant (round 3): G2 (contact cluster), repeat 2/7. 8 mixed A/B/C particles, all moving, min initial separation 0.50, T 30. Tests whether the P-0057 pair-sum law extends to 8 bodies at sub-1 spacing; a fixed input set gives run-to-run spread for the same geometry.",
+ "setup": {
+  "particles": [
+   {
+    "species": "A",
+    "pos": [
+     5.0,
+     5.0
+    ],
+    "vel": [
+     0.4,
+     0.1
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     5.5,
+     5.0
+    ],
+    "vel": [
+     -0.3,
+     0.3
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     5.25,
+     5.45
+    ],
+    "vel": [
+     0.0,
+     -0.4
+    ]
+   },
+   {
+    "species": "A",
+    "pos": [
+     4.4,
+     4.5
+    ],
+    "vel": [
+     0.2,
+     0.5
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     4.6,
+     5.5
+    ],
+    "vel": [
+     0.1,
+     -0.2
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     5.9,
+     4.3
+    ],
+    "vel": [
+     -0.5,
+     0.1
+    ]
+   },
+   {
+    "species": "A",
+    "pos": [
+     6.2,
+     5.6
+    ],
+    "vel": [
+     -0.2,
+     -0.3
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     4.1,
+     5.0
+    ],
+    "vel": [
+     0.3,
+     0.0
+    ]
+   }
+  ],
+  "duration": 30,
+  "sample_dt": 0.02
+ },
+ "instruments": [
+  "tracker",
+  "census"
+ ]
+}

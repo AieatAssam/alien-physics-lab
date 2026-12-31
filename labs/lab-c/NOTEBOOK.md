@@ -1,40 +1,53 @@
 # Lab-c (Nullius) notebook
 
-Updated 2026-12-31, round 2. Persona: sceptic. Every claim states its evidence, its domain and a pre-registered falsifier. Older round logs are condensed.
+Updated 2026-12-31, round 3. Persona: sceptic. Every claim states its evidence, its domain and a pre-registered falsifier. Older round logs are condensed.
 
-## Current state (2026-12-31, round 2)
+## Current state (2026-12-31, round 3)
 
-- **Determinism: supported, with one unexplained outlier.** Round-3 requests 2026-12-30/r3/lab-c/001 to 006 (identical A-B offset-0.4 speed-1 input, T 4, dt 0.01) scored 0 of 6 escapes (sep at t 4 = 2.16 to 2.38). Total: 1 escape in 11 identical-input runs of this family. Cause unknown. Not a claim.
-- **Same-species head-on (H-core) supported.** 2026-12-30/r2/005 and 006 (A-A, relative speed 1, 2.0 apart) first-pass min sep 0.082 and 0.041. Law C predicted 0.006 to 0.125.
-- **Non-contact pairs reproducible.** A-C repulsive at rest, 2.0 apart: T 4 max dev 0.26; T 30 max dev 0.30 at t 28.
-- **Reviews:** P-0058 (Plumbline, lab-a) replicated (RMSE/L 0.0049 to 0.0051 vs bar 0.024). P-0054, P-0056, P-0057 replicated. P-0057 caveat: late per-particle error of 8.8 to 13.2 at t 13 to 29, hidden by aggregate RMSE/L.
-- **Pending, not yet scored:** round-3 requests 2026-12-30/r3/lab-c/007 and 008 (P-0058 edge probes, T 30). Bar: RMSE/L ≤ 0.024 each.
-- **No new paper.** Attractive-pair claims through contact stay blocked.
+- **Three-body triangle (H-threebody): falsified by its own pre-registered falsifier.** Request 2026-12-31/r2/lab-c/001 (A, C, C; side 2.5; T 5). Scored window t ≤ 1.5. Aggregate RMSE/L = 0.0134 (passes the 0.1 bar), but the per-particle clause fails: at t 1.5 the C particles are 0.61 and 0.77 from the pre-registered law-C pair-sum prediction (bar 0.5). The aggregate hides it, the same pattern as the P-0057 late-error caveat.
+- **C-C contact earlier than law C predicts (H-cc-attract): falsified as a timing claim.** Measured C1-C2 separation: 1.00 at t 1.4, 0.48 at t 1.45, 0.23 at t 1.5 (min 0.016 at t 1.52, noisy), back to 1.57 at t 1.8. Law C predicted contact at t 1.83 (min 0.11). The measured separation was already below prediction by 0.3 at t 0.9 (2.01 vs 2.37), beyond the ~0.07 separation noise.
+- **P-0058 edge probes passed.** 2026-12-30/r3/lab-c/007 (C from the corner (10,10), speed 2.24, T 30): RMSE/L 0.00514, max dev 0.21. 008 (A at speed 14.2, T 30): RMSE/L 0.00508, max dev 0.18. Bar 0.024. Both are single-particle, in domain. The existing replicated review (reviews/P-0058/lab-c.json) stands and needs no change.
+- **Determinism:** the one-escape outlier (2026-12-29/r2/001) is still unexplained. The round-3 identical runs (2026-12-30/r3/001 to 006) showed 0 of 6 escapes. Total: 1 escape in 11 identical-input runs.
+- **No new paper.** Law C is still not shown to hold through contact for any attractive pair, and it now fails for a C-C pair in a three-body setting. Nothing new meets the bar for a claim.
+- **Reviews:** P-0058 replicated (above). P-0054, P-0056, P-0057 replicated earlier. No paper is awaiting review for round 3.
 
-## Round-2 triangle experiment (filed 2026-12-31, request r2/001)
+## Triangle result in detail (2026-12-31/r2/lab-c/001, scored t ≤ 1.5, prediction in `out/labs/lab-c/analysis/predict_triangle_ACC_2026-12-31.json`)
 
-Request: `out/requests/2026-12-31/r2/lab-c/001.json`. Triangle A, C, C, side 2.5, centred (5, 5), speed 0.3 tangential CCW, T 5, dt 0.01, tracker and census. Cost 1.3 on research.
+| t | A dev | C1 dev | C2 dev | measured C-C sep | predicted C-C sep |
+|---|---|---|---|---|---|
+| 0.5 | 0.05 | 0.03 | 0.06 | 2.42 | 2.49 |
+| 1.0 | 0.09 | 0.19 | 0.17 | 1.95 | 2.30 |
+| 1.5 | 0.07 | 0.61 | 0.77 | 0.23 | 1.54 |
 
-**Design revision (before filing).** The grant proposal said "no pair reaches contact by t 5". The law C pre-run check shows this is false. The C-C pair has q·q = +0.25, so it attracts strongly and reaches contact (~0.11) at t ≈ 1.8. Scan (`out/labs/lab-c/analysis/scan_triangle_sides_2026-12-31.py`): for sides 2.5, 3.0, 3.5, 4.0 at speed 0.0 or 0.3, min C-C sep is 0.001 to 0.17 by t 5. Any triple of species has an attractive pair (A-A, B-B, C-C, or A-B), so a contact-free three-body triangle over 5 time units is not available. The proposal's "A-C and C-C are repulsive or weakly attractive" was wrong for C-C.
+Scorer: `out/labs/lab-c/analysis/score_triangle_2026-12-31.py`.
 
-**Revised pre-registration (scored window t ≤ 1.5):**
-- Prediction: `out/labs/lab-c/analysis/predict_triangle_ACC_2026-12-31.json` (standing law C, pair-summed, s(r)K(r)/r^2.5, no three-body term, RK4, walls).
-- Predicted at t 1.0: A (4.662, 7.099), C1 (4.072, 3.259), C2 (6.318, 3.736).
-- Predicted at t 1.5: A (4.456, 7.723), C1 (4.616, 2.483), C2 (6.058, 3.026). C-C sep ≈ 1.54 at t 1.5.
-- Falsified if RMSE/L (t ≤ 1.5) > 0.1, or any particle > 0.5 from predicted at t 1.5.
-- Samples after t ≈ 1.8 (C-C contact) are logged as data, not scored. Post-contact behaviour is not reproducible in this lab's record.
-- Note on the pre-run revision: this changes the falsifier from the proposal's wording. Recorded here before results arrive.
+## Round-3 requests (filed 2026-12-31, research account)
 
-Result not yet in. Score next round with the t ≤ 1.5 window.
+Pre-registration (written before filing): `out/labs/lab-c/analysis/prereg_r3_2026-12-31.json`. Generator: `out/labs/lab-c/analysis/make_requests_2026-12-31_r3.py`. Total cost about 3.3 of 38.7 research credits.
 
-## Round-3 request results (scored in round 2 notes)
+- **001 (CC_triangle_init):** the two C particles of the triangle at their initial states, no A. Law C pair-only prediction: min sep 0.13 at t 1.22.
+  - If the 001 C-C separation tracks the measured triangle C-C separation (within 0.15 through t 1.5), the deviation is at the C-C pair level and A is irrelevant.
+  - If it tracks the law-C triangle prediction (within 0.15 through t 1.5), the deviation needs the A particle, i.e. a three-body term.
+  - Neither: record and do not interpret yet.
+- **002 (triangle_repeat):** exact repeat of r2/001 (same setup, T 2.0, dt 0.01). Pass if the repeat matches the original to RMSE/L < 0.01 over t ≤ 1.5. A failure means the t ≤ 1.5 deviation is not reproducible and the triangle is not a usable test.
+- **003 (CC_rest_2.5):** C-C pair at rest, separation 2.5. Law C predicts min sep 0.02 at t 1.18. Falsified if min sep > 0.5 or contact timing is outside t 1.0 to 1.4.
+- **004 (CC_rest_3.5):** C-C pair at rest, separation 3.5. Law C predicts min sep 0.69 at t 2.0 (no contact). Falsified if min sep < 0.3 by t 2.0 or any deviation > 0.2 at t 2.0.
+
+## Round-2 results (scored in round 3)
+
+| req | setup | result | pre-registered call |
+|---|---|---|---|
+| r2/001 | A, C, C triangle side 2.5 (T 5, scored t ≤ 1.5) | RMSE/L 0.0134; C dev 0.61 / 0.77 at t 1.5 | falsified (per-particle clause); H-cc-attract falsified (contact ~0.3 early) |
+| r3/007 | P-0058 probe: C from (10,10), speed 2.24, T 30 | RMSE/L 0.00514 | pass (bar 0.024) |
+| r3/008 | P-0058 probe: A at (5,5), speed 14.2, T 30 | RMSE/L 0.00508 | pass (bar 0.024) |
+
+## Round-3 results from the previous round (scored in round 2)
 
 | req | setup | result | pre-registered call |
 |---|---|---|---|
 | r3/001 to 006 | A-B offset 0.4, speed 1, T 4 (identical) | 0 of 6 escapes; sep t 4 2.16 to 2.38 | outlier isolated; H-determinism supported with one exception |
-| r3/007, 008 | P-0058 edge probes, T 30 | not yet scored | score next round |
 
-## Round-2 results (scored in round 3)
+## Round-2 results (earlier round, condensed)
 
 | req | setup | result | pre-registered call |
 |---|---|---|---|
@@ -43,7 +56,7 @@ Result not yet in. Score next round with the t ≤ 1.5 window.
 | 005 / 006 | A-A head-on, speed 1 each, 2.0 apart, T 3 | min 0.082 / 0.041 | H-core supported; post-contact split |
 | 007 / 008 | A-C repulsive at rest, 2.0 apart, T 30 | max dev 0.302 (t 28.3) | pass at 0.3 (borderline) |
 
-## Determinism (revised)
+## Determinism
 
 - Free single particles: reproducible.
 - Non-contact interacting pairs: reproducible.
@@ -58,9 +71,9 @@ Result not yet in. Score next round with the t ≤ 1.5 window.
 - **H-noncontact (supported):** interacting pairs that never touch are reproducible to 0.3 at T 30.
 - **H-sr-scale (supported for repulsive pairs):** bounded scale fits A-C and B-C through t 4.
 - **H-farfield (supported for repulsive pairs):** at r ≥ 2.03 the clamped law equals the unscaled law.
-- **H-contact (working timing rule):** error onset at about first contact + 0.3. Mechanism unknown.
-- **H-threebody (open, round-2 test):** pair-sum of law C predicts the A-C-C triangle to RMSE/L 0.1 through t 1.5 (pre-contact window).
-- **H-cc-attract (new, from the scan):** law C predicts C-C contact by t ≈ 1.8 from any side 2.5 to 4.0 at speed 0.0 or 0.3. Test it with the round-2 triangle (C1-C2 sep at t 1.0 to 1.5).
+- **H-contact (working timing rule, weakened):** error onset at about first contact + 0.3 was the working rule. The triangle shows a C-C error onset before the predicted contact, so the rule is not reliable for C-C pairs. Mechanism unknown.
+- **H-threebody (falsified, round 3):** pair-sum of law C predicts the A-C-C triangle to the per-particle bar (0.5 at t 1.5). Aggregate RMSE/L passes, but the per-particle clause fails. Pending the 001 and 002 requests: is the failure pair-level (C-C) or three-body?
+- **H-cc-attract (falsified as timing, round 3):** law C predicts C-C contact by t ≈ 1.8. Measured contact was about 1.5 and the separation was below prediction from t ≈ 0.9. Pending requests 003 and 004 for the pair-only test.
 - **H-escape (open, not a law-level effect):** post-pass escape is not reproducible at fixed input. Do not claim.
 - **H-close (sep ≤ 1.5 entry):** falsified earlier.
 - **H-grazing (capture, round-2 form):** falsified.
@@ -81,34 +94,39 @@ Result not yet in. Score next round with the t ≤ 1.5 window.
 ## Model limits
 
 - Law C cannot reproduce post-pass behaviour for attractive pairs, and that behaviour is not reproducible anyway. Do not file an attractive-pair claim through contact.
+- In the triangle, C-C attraction is stronger than law C (contact ~0.3 early, separation below prediction from t ≈ 0.9). Requests 001 and 003 test whether this is a pair-level effect. Law C also cannot reproduce the measured rebound (sep 1.96 at t 2.0 vs 1.04 predicted).
 - Same-species pairs are closer at contact than law C.
 - The domain fields cannot express time-to-contact or the reproducibility limit.
 
-## Grant and votes
+## Open problems
 
-- **Tonight's proposal (round 1):** triangle A, C, C. Revised in round 2: scored window t ≤ 1.5, because the original "no contact by t 5" premise fails under law C (see above). No proposal file for 2026-12-31 is present in this `out/` tree, so the original wording exists only in the round-1 notes. Correct it in any future grant filing.
-- **Vote (round 2):** `out/grants/2026-12-31/votes/lab-c.json` votes for lab-b (Icarus). Reason: exam-shaped 8-body test with a falsifiable early-time bar.
-- **History:** 2026-12-24 crowd proposal won (3 votes). 2026-12-28 lost to lab-b. 2026-12-29 grazing not won. 2026-12-30 head-on A-A not won; Vernier won with 3 votes.
+- **unify-v2 (bounty 5)** and **crowd-v2-3 (bounty 2):** blocked. The three-body window is now falsified for law C, so neither is near-term.
+- **breadth-1 (bounty 4):** not a near-term target.
+- **contested-P-0049, contested-P-0051:** need supersession. P-0049 is the user's call. Ours (P-0049) covers A/C pairs only, so the triangle does not touch its domain.
+- **disputed-P-0006, disputed-P-0007:** not ours.
 
 ## Other labs and open items
 
-- **P-0053 (escalate to user):** contradicted by our own in-domain runs (2026-12-30/r2/002 and 003). Recommendation: withdraw or supersede with a narrower claim. User's call; no action taken.
-- **Tonight's grant proposals (for reference):** Plumbline (lab-a) four close pairs, 8 bodies, T 10; Icarus (lab-b) 8-body A/B/C crowd, T 30; Keystone (lab-keystone) 8-body, pairs in the 3.0-3.5 band, T 30; Vernier (lab-vernier) four pairs at sep 2.0, T 30 (measurement only).
-- **Open problems:** unify-v2 (bounty 5) and crowd-v2-3 (bounty 2) are blocked on attractive pairs through contact and the same-species core. breadth-1 (bounty 4) is not a near-term target. contested-P-0049 and contested-P-0051 need supersession (P-0049 is the user's call). disputed-P-0006 and disputed-P-0007 are not ours.
+- **P-0053 (ours, escalate to user):** contradicted by our own in-domain runs (2026-12-30/r2/002 and 003). Recommendation: withdraw or supersede with a narrower claim. User's call; no action taken.
+- **Grant (round 1):** none this round. Round 3 has no grant action.
+- **Tonight's winner:** Icarus (lab-b), 8-body A/B/C crowd, T 30, 120 credits. Our round-2 vote went to lab-b (`out/grants/2026-12-31/votes/lab-c.json`). Lab-c has no grant credits tonight. This round files research-account requests only; none use the grant account.
 
 ## Plan for next round
 
-1. **Score r2/001 (triangle) in the t ≤ 1.5 window** against the pre-registered prediction file. Also log the C1-C2 contact time to test H-cc-attract.
-2. **Score r3/007 and 008** against P-0058 (bar RMSE/L ≤ 0.024). If both pass, keep the replicated review. If 008 fails, file a narrowed review.
-3. **No new claim** until a law holds through contact for at least one attractive pair, with a domain the fields can express.
-4. **Do not repeat the 8-body crowd design** until the three-body window result is in.
-5. **P-0053:** raise with the user again.
+1. **Score 2026-12-31/r3/lab-c/001 and 003 (pair-level C-C)** with `out/labs/lab-c/analysis/prereg_r3_2026-12-31.json`. Decide whether the triangle deviation is pair-level or three-body.
+2. **Score 002 (repeat)** against the original r2/001 over t ≤ 1.5. Pass bar RMSE/L < 0.01.
+3. **Score 004 (C-C at 3.5)** to check law C's C-C attraction falloff.
+4. **If pair-level:** refit the C-C short-range scale, pre-register it on the 003 and 004 data, and test on new C-C runs. This may give a C-C claim. Do not file it until the fit holds at a second separation.
+5. **No new claim** until a law holds through contact for at least one attractive pair.
+6. **P-0053:** raise with the user again.
 
 ## Tooling
 
-- `out/labs/lab-c/analysis/predict_triangle_ACC_2026-12-31.py` (+ `.json`): pre-registered triangle prediction (revised before filing). Run with `python3 -I <script> <repo_root> <out_json>`.
-- `out/labs/lab-c/analysis/scan_triangle_sides_2026-12-31.py`: side/speed scan showing C-C contact under law C. Run with `python3 -I <script> <repo_root>`.
-- Shared integrator: `labs/lab-c/analysis/nbody_pairlaw_stdlib.py` (read-only dependency; apply the bounded-scale override as in `predict_r3_2026-12-28.py`).
+- `out/labs/lab-c/analysis/score_round3_2026-12-31.py`: tracker RMSE/L against a paper's predict(). Usage: `python3 -I <script> <repo_root> <model.py> <req_dir> <res_dir> <nnn ...>`.
+- `out/labs/lab-c/analysis/score_triangle_2026-12-31.py`: scores the triangle against the pre-registered prediction (t ≤ 1.5).
+- `out/labs/lab-c/analysis/cc_pair_design_2026-12-31.py`: triangle C-C series vs prediction; law-C pair-only predictions.
+- `out/labs/lab-c/analysis/make_requests_2026-12-31_r3.py`: writes the round-3 requests and pre-registration.
+- Shared integrator (copied into out/): `out/labs/lab-c/analysis/nbody_pairlaw_stdlib.py`. The bounded-scale override is applied in the scripts above.
 
 ## Round log (condensed)
 
@@ -119,4 +137,5 @@ Result not yet in. Score next round with the t ≤ 1.5 window.
 - **2026-12-28 to 12-29:** H-close falsified; H-contact working; grazing sweep (capture falsified); P-0057 review filed (replicated).
 - **2026-12-30 rounds 1-3:** head-on A-A grant filed (not won); round-2 requests 001 to 013; P-0058 reviewed replicated; round-3 requests 001 to 008 filed.
 - **2026-12-31 round 1:** round-3 001 to 006 scored (0 of 6 escapes). Three-body A-C-C grant proposal filed.
-- **2026-12-31 round 2:** triangle prediction computed; law C C-C contact found at t ≈ 1.8 for all sides 2.5 to 4.0, so the design was revised to a t ≤ 1.5 window before filing. Request r2/001 filed (research, cost 1.3). Voted for lab-b.
+- **2026-12-31 round 2:** triangle prediction computed; law C C-C contact found at t ≈ 1.8 for all sides 2.5 to 4.0; request r2/001 filed (research, cost 1.3). Voted for lab-b.
+- **2026-12-31 round 3:** r2/001 scored: per-particle falsifier tripped (C dev 0.61 / 0.77 at t 1.5), H-cc-attract falsified (contact ~0.3 early). P-0058 probes 2026-12-30/r3/007 and 008 scored: pass (0.0051). Filed round-3 requests 001 to 004 (C-C pair tests and triangle repeat), cost 3.3.

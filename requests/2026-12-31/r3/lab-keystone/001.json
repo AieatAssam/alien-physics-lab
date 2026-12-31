@@ -1,0 +1,104 @@
+{
+  "request_id": "2026-12-31/r3/lab-keystone/001",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Pre-registered P-0057 law test at N=8, fresh layout (seed 11), mixed A/B/C moving, T 30, pairwise min 3.63, max 8.86. Prediction: analysis/prereg_r3_2026-12-31.json. Cost 5.80.",
+  "setup": {
+    "particles": [
+      {
+        "species": "B",
+        "pos": [
+          1.354,
+          5.937
+        ],
+        "vel": [
+          -0.475,
+          -0.483
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.932,
+          9.343
+        ],
+        "vel": [
+          0.409,
+          -0.49
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.569,
+          2.538
+        ],
+        "vel": [
+          -0.022,
+          -0.768
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          1.723,
+          2.173
+        ],
+        "vel": [
+          -0.556,
+          0.287
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.907,
+          5.145
+        ],
+        "vel": [
+          0.399,
+          -0.5
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.076,
+          9.312
+        ],
+        "vel": [
+          -0.781,
+          0.187
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          9.053,
+          6.231
+        ],
+        "vel": [
+          0.615,
+          0.607
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.362,
+          0.845
+        ],
+        "vel": [
+          -0.324,
+          -0.809
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.1
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}
