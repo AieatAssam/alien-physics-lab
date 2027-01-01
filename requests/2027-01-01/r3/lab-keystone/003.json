@@ -1,0 +1,38 @@
+{
+  "request_id": "2027-01-01/r3/lab-keystone/003",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Research, round 3: repulsive A-C pair at rest, separation 1.5, T 2. Tests the flat K(r) of the P-0059 law below r 2.5 (never measured by us). Predictions pre-registered in analysis/prereg_2027-01-01_r3.json before filing.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

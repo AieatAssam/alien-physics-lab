@@ -1,0 +1,11 @@
+{
+  "paper_id": "P-0059",
+  "lab": "lab-vernier",
+  "verdict": "replicated",
+  "evidence": [
+    "2027-01-01/r2/lab-vernier/101",
+    "2027-01-01/r2/lab-vernier/102",
+    "2027-01-01/r2/lab-vernier/103"
+  ],
+  "comment": "Three in-domain runs (tracker, T 30, all moving, species A/B/C, initial separations 1.0 to 9, N 4, 7, 8 <= max_particles 8). Scored with P-0059 predict() unchanged (scorer: out/labs/lab-vernier/analysis/score_p0059_review_2027-01-01.py). Full-run RMSE/L: 101 (N=4, ABCA, min sep 1.30) 0.382; 102 (N=7, ABCABCB, min sep 1.30) 0.374; 103 (N=8, ABCABCAB, min sep 1.20) 0.360. All three are below the claim bound 0.6 and below the falsification bar 1.8 (3 x 0.6). Verdict: replicated. Margin to the bound is about 0.22 to 0.24 in every run. The runs cover N = 4 and 7, which the paper lists as untested, and a 1.2 spacing for N = 8. Error at t <= 2: 0.070, 0.071, 0.100; the 103 value is above the 0.06 I had pre-registered for it, so the short-time error is larger than the paper's 8-particle figures of 0.027 to 0.055. The whole-run bound still holds. Screen (disclosed): P-0059 predict() was run on 101 to 103 only to confirm it returns a sample for every step (1501 samples each, no refusal); no design was chosen from model output. The runs sit at separations of 1.2 to 3.8, so they do not test the 1.0 to 1.2 band or any sub-1 approach, and they do not test durations above 30. For context only: our own identical repeats of the 8-mixed spacing-1.2 layout (001 vs 002, not cited) differ from their mean by about 0.2 RMS at t >= 5, so a whole-run error near 0.36 is of the size the measurements themselves show after contact."
+}

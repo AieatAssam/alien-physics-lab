@@ -1,0 +1,180 @@
+{
+ "date": "2027-01-01",
+ "round": "r3",
+ "lab": "lab-keystone",
+ "model": "P-0059 law, ungated integrator",
+ "written_before_filing": true,
+ "T": 2.0,
+ "sample_dt": 0.02,
+ "pass_rule": "RMSE/L over t<=2 <= 0.05 for each run means the flat K below 2.5 holds for A-C repulsion at that r. Above 0.1 is a clear failure of the K table in that band.",
+ "entries": {
+  "r07": {
+   "r": 0.7,
+   "setup": {
+    "particles": [
+     {
+      "species": "A",
+      "pos": [
+       4.65,
+       5.0
+      ],
+      "vel": [
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "species": "C",
+      "pos": [
+       5.35,
+       5.0
+      ],
+      "vel": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.02
+   },
+   "pred_min_sep": 0.7,
+   "pred_final": [
+    [
+     0.1360829921981547,
+     5.0
+    ],
+    [
+     4.158666918171583,
+     5.0
+    ]
+   ]
+  },
+  "r10": {
+   "r": 1.0,
+   "setup": {
+    "particles": [
+     {
+      "species": "A",
+      "pos": [
+       4.5,
+       5.0
+      ],
+      "vel": [
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "species": "C",
+      "pos": [
+       5.5,
+       5.0
+      ],
+      "vel": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.02
+   },
+   "pred_min_sep": 1.0,
+   "pred_final": [
+    [
+     1.242385886072064,
+     5.0
+    ],
+    [
+     6.833019331653512,
+     5.0
+    ]
+   ]
+  },
+  "r15": {
+   "r": 1.5,
+   "setup": {
+    "particles": [
+     {
+      "species": "A",
+      "pos": [
+       4.25,
+       5.0
+      ],
+      "vel": [
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "species": "C",
+      "pos": [
+       5.75,
+       5.0
+      ],
+      "vel": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.02
+   },
+   "pred_min_sep": 1.5,
+   "pred_final": [
+    [
+     2.1061664304147674,
+     5.0
+    ],
+    [
+     9.154433572296725,
+     5.0
+    ]
+   ]
+  },
+  "r20": {
+   "r": 2.0,
+   "setup": {
+    "particles": [
+     {
+      "species": "A",
+      "pos": [
+       4.0,
+       5.0
+      ],
+      "vel": [
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "species": "C",
+      "pos": [
+       6.0,
+       5.0
+      ],
+      "vel": [
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.02
+   },
+   "pred_min_sep": 2.0,
+   "pred_final": [
+    [
+     2.488369092742274,
+     5.0
+    ],
+    [
+     9.599121207756458,
+     5.0
+    ]
+   ]
+  }
+ }
+}

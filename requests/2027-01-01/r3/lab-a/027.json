@@ -1,0 +1,70 @@
+{
+ "request_id": "2027-01-01/r3/lab-a/027",
+ "lab": "lab-a",
+ "account": "grant",
+ "purpose": "Grant main event: 5 moving particles (trio A,B,C at side 0.9 spinning, pair BB at 0.7 closing), sub-1 separations, T 20, geometry G3, repeat 1 of 2. Measurement only; H1 predictions (P-0059 pair-sum law) are pre-registered in analysis/prereg_grant_2027-01-01.json.",
+ "setup": {
+  "particles": [
+   {
+    "species": "A",
+    "pos": [
+     5.0,
+     5.519615
+    ],
+    "vel": [
+     -0.15,
+     0.0
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     4.55,
+     4.740192
+    ],
+    "vel": [
+     0.075,
+     -0.129904
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     5.45,
+     4.740192
+    ],
+    "vel": [
+     0.075,
+     0.129904
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     7.6,
+     6.5
+    ],
+    "vel": [
+     -0.25,
+     0.0
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     8.1,
+     6.5
+    ],
+    "vel": [
+     0.25,
+     0.0
+    ]
+   }
+  ],
+  "duration": 20.0,
+  "sample_dt": 0.01
+ },
+ "instruments": [
+  "tracker"
+ ]
+}

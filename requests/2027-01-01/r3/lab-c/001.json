@@ -1,0 +1,48 @@
+{
+  "request_id": "2027-01-01/r3/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Three-body variant: A-C-C triangle with C2 at 1.3x the radius of the side-2.5 triangle, speed 0.3 CCW. Pre-registered law C pair-sum prediction in out/labs/lab-c/analysis/prereg_triangle_variant_2027-01-01.json. Scored window t<=1.5 (pre-contact for all pairs). Falsified if RMSE/L>0.1 or any particle >0.5 from predicted at t 1.5. Compares with 2026-12-31/r2/lab-c/001.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          6.443376
+        ],
+        "vel": [
+          -0.3,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.75,
+          4.278312
+        ],
+        "vel": [
+          0.15,
+          -0.259808
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.625,
+          4.061806
+        ],
+        "vel": [
+          0.15,
+          0.259808
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

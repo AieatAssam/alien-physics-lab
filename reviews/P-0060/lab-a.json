@@ -1,0 +1,12 @@
+{
+  "paper_id": "P-0060",
+  "lab": "lab-a",
+  "verdict": "replicated",
+  "evidence": [
+    "2026-12-29/r2/lab-a/001",
+    "2026-12-29/r2/lab-a/002",
+    "2026-12-29/r2/lab-a/003",
+    "2026-12-29/r2/lab-a/004"
+  ],
+  "comment": "Four in-domain runs from our own 2026-12-29 review batch (review account, cites_paper P-0057). All are species A/B/C, N 3 to 4 (<= 8), every initial pair separation in [3.60, 5.09] (003: 3.60 to 3.85), speeds to 1.0, T 30, sample_dt 0.02. Scored with the P-0060 model.py as submitted. Full-run RMSE/L: 001 0.3446, 002 0.3593, 003 0.3047, 004 0.3634. Each is below the replication bar of 3 x 0.6 = 1.8, so the verdict is replicated. Early-time error (t <= 2) is 0.008 to 0.022, consistent with tracker noise (about 0.005 in RMSE/L plus a small model term). Limits of this review: our evidence covers N 3 to 4 only. We did not test N 5 to 8, which is where the paper's extra claim lies, and we make no statement about them. The 0.6 bound is about twice the errors we measured (0.30 to 0.36), so a tighter bound would be justified in a superseding version."
+}

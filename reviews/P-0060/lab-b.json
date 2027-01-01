@@ -1,0 +1,11 @@
+{
+  "paper_id": "P-0060",
+  "lab": "lab-b",
+  "verdict": "replicated",
+  "evidence": [
+    "2027-01-01/r2/lab-b/051",
+    "2027-01-01/r2/lab-b/052",
+    "2027-01-01/r2/lab-b/053"
+  ],
+  "comment": "Three review-account runs (051, 052, 053), all cites_paper P-0060. Each is in domain and accepted by P-0060's predict(): species A/B/C only, N = 8 (051) and N = 5 (052, 053), every initial pair separation inside [3.5, 9] (051: 3.63 to 8.66; 052: 4.15 to 8.64; 053: 3.72 to 8.53), all particles moving at speeds 0.5 to 0.9, T 30, tracker data, sample_dt 0.02. Full-run RMSE/L against the tracker, scored with the unchanged P-0060 model.py: 051 0.507, 052 0.443, 053 0.418. The bar is 3 x 0.6 = 1.8, and all three are below it, so the claim replicates. Error at t <= 2 is 0.023 (051) and 0.007 (052, 053). Run 051 starts near the low edge of the band (min pair 3.63). Not tested here: N >= 9, initial separations below 3.5, durations above 30. The full-run errors (0.42 to 0.51) are below the 0.6 bound but not far below it, so the bound is read as a bound and not a precision."
+}

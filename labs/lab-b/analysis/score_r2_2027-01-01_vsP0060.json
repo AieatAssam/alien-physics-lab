@@ -1,0 +1,41 @@
+[
+ {
+  "rid": "2027-01-01/r2/lab-b/051",
+  "n": 8,
+  "species": "ABCABCAB",
+  "T": 30.0,
+  "min_init_sep": 3.627,
+  "vmax": 0.894,
+  "err_t2": 0.0233,
+  "err_t10": 0.3557,
+  "err_full": 0.5066,
+  "min_measured_pair": 0.018,
+  "t_min_pair": 16.84
+ },
+ {
+  "rid": "2027-01-01/r2/lab-b/052",
+  "n": 5,
+  "species": "ABCAB",
+  "T": 30.0,
+  "min_init_sep": 4.149,
+  "vmax": 0.833,
+  "err_t2": 0.0069,
+  "err_t10": 0.1682,
+  "err_full": 0.4432,
+  "min_measured_pair": 0.02,
+  "t_min_pair": 27.92
+ },
+ {
+  "rid": "2027-01-01/r2/lab-b/053",
+  "n": 5,
+  "species": "ABCAB",
+  "T": 30.0,
+  "min_init_sep": 3.717,
+  "vmax": 0.85,
+  "err_t2": 0.007,
+  "err_t10": 0.2539,
+  "err_full": 0.4181,
+  "min_measured_pair": 0.032,
+  "t_min_pair": 18.48
+ }
+]

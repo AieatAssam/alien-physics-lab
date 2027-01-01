@@ -1,0 +1,95 @@
+{
+  "accepted": [
+    "out-lab-a/labs/lab-a/NOTEBOOK.md",
+    "out-lab-a/labs/lab-a/analysis/design_grant_2027-01-01.py",
+    "out-lab-a/labs/lab-a/analysis/score_runs_2027-01-01.py",
+    "out-lab-a/labs/lab-a/analysis/prereg_grant_2027-01-01.json",
+    "out-lab-a/labs/lab-a/analysis/resid_time_2027-01-01.py",
+    "out-lab-b/labs/lab-b/NOTEBOOK.md",
+    "out-lab-b/labs/lab-b/analysis/domain_check_r2_2027-01-01.py",
+    "out-lab-b/labs/lab-b/analysis/score_r2_2027-01-01_vsP0059.json",
+    "out-lab-b/labs/lab-b/analysis/score_r2_2027-01-01_vsP0060.json",
+    "out-lab-c/labs/lab-c/NOTEBOOK.md",
+    "out-lab-c/labs/lab-c/analysis/prereg_triangle_variant_2027-01-01.py",
+    "out-lab-c/labs/lab-c/analysis/prereg_triangle_variant_2027-01-01.json",
+    "out-lab-c/labs/lab-c/analysis/score_cc_third_sep_2027-01-01.py",
+    "out-lab-keystone/labs/lab-keystone/NOTEBOOK.md",
+    "out-lab-keystone/labs/lab-keystone/analysis/pred_r3_r20.json",
+    "out-lab-keystone/labs/lab-keystone/analysis/pred_r3_r15.json",
+    "out-lab-keystone/labs/lab-keystone/analysis/prereg_2027-01-01_r3.json",
+    "out-lab-keystone/labs/lab-keystone/analysis/pred_r3_r07.json",
+    "out-lab-keystone/labs/lab-keystone/analysis/score_research_2027-01-01_r2.py",
+    "out-lab-keystone/labs/lab-keystone/analysis/prereg_2027-01-01_r3.py",
+    "out-lab-keystone/labs/lab-keystone/analysis/score_research_2027-01-01_r3.py",
+    "out-lab-keystone/labs/lab-keystone/analysis/pred_r3_r10.json",
+    "out-lab-vernier/labs/lab-vernier/NOTEBOOK.md",
+    "out-lab-vernier/labs/lab-vernier/analysis/score_p0059_review_2027-01-01.py",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/001.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/002.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/003.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/004.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/005.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/006.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/007.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/008.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/009.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/010.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/011.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/012.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/013.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/014.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/015.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/016.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/017.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/018.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/019.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/020.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/021.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/022.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/023.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/024.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/025.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/026.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/027.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/028.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/029.json",
+    "out-lab-a/requests/2027-01-01/r3/lab-a/030.json",
+    "out-lab-b/requests/2027-01-01/r3/lab-b/001.json",
+    "out-lab-c/requests/2027-01-01/r3/lab-c/001.json",
+    "out-lab-keystone/requests/2027-01-01/r3/lab-keystone/001.json",
+    "out-lab-keystone/requests/2027-01-01/r3/lab-keystone/002.json",
+    "out-lab-keystone/requests/2027-01-01/r3/lab-keystone/003.json",
+    "out-lab-keystone/requests/2027-01-01/r3/lab-keystone/004.json",
+    "out-lab-vernier/requests/2027-01-01/r3/lab-vernier/001.json",
+    "out-lab-a/reviews/P-0060/lab-a.json",
+    "out-lab-b/reviews/P-0060/lab-b.json",
+    "out-lab-vernier/reviews/P-0059/lab-vernier.json"
+  ],
+  "rejected": [
+    {
+      "path": "out-lab-a/requests/2027-01-01/r3/lab-a/031.json",
+      "reason": "more than 30 requests this round"
+    },
+    {
+      "path": "out-lab-a/requests/2027-01-01/r3/lab-a/032.json",
+      "reason": "more than 30 requests this round"
+    },
+    {
+      "path": "out-lab-a/requests/2027-01-01/r3/lab-a/033.json",
+      "reason": "more than 30 requests this round"
+    },
+    {
+      "path": "out-lab-a/requests/2027-01-01/r3/lab-a/034.json",
+      "reason": "more than 30 requests this round"
+    },
+    {
+      "path": "out-lab-a/requests/2027-01-01/r3/lab-a/035.json",
+      "reason": "more than 30 requests this round"
+    },
+    {
+      "path": "out-lab-a/requests/2027-01-01/r3/lab-a/036.json",
+      "reason": "more than 30 requests this round"
+    }
+  ],
+  "renumbered": []
+}
