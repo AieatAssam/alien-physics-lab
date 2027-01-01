@@ -1,0 +1,104 @@
+{
+  "request_id": "2027-01-01/r1/lab-a/001",
+  "lab": "lab-a",
+  "account": "review",
+  "purpose": "Edge-of-domain 8-particle mixed moving crowd (min sep 1.2, T 30) to test P-0059 claim c1 at its full-run bound.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.6,
+          0.2
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.2,
+          2.0
+        ],
+        "vel": [
+          -0.4,
+          0.5
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.0,
+          3.3
+        ],
+        "vel": [
+          0.3,
+          -0.6
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.3,
+          3.4
+        ],
+        "vel": [
+          -0.5,
+          -0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          6.0
+        ],
+        "vel": [
+          0.2,
+          0.4
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.1,
+          6.2
+        ],
+        "vel": [
+          -0.6,
+          -0.1
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.5,
+          4.5
+        ],
+        "vel": [
+          -0.3,
+          0.6
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.8,
+          4.3
+        ],
+        "vel": [
+          0.5,
+          0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0059"
+}

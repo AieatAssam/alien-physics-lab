@@ -1,0 +1,71 @@
+{
+  "request_id": "2027-01-01/r1/lab-c/002",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "P-0059 review, 5 particles A/B/C mixed, moving at 0.6-1.0, initial min separation 1.05 (untested: 4-7 particles). T 30, dt 0.02.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.5,
+          4.5
+        ],
+        "vel": [
+          0.9,
+          0.2
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.55,
+          4.5
+        ],
+        "vel": [
+          -0.6,
+          0.7
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.0,
+          5.58
+        ],
+        "vel": [
+          0.2,
+          -0.9
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.0,
+          6.4
+        ],
+        "vel": [
+          0.4,
+          -0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.6,
+          6.2
+        ],
+        "vel": [
+          -0.7,
+          -0.4
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0059"
+}

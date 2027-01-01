@@ -1,0 +1,17 @@
+{
+  "lab": "lab-b",
+  "date": "2027-01-01",
+  "title": "Five mixed A/B/C particles, one 0.58 close pair, speeds to 0.9, T 30: tests the untested N = 4 to 7 gap",
+  "pitch": "P-0059's law (1 to 8 particles, bound 0.6) has not been run at 4 to 7 particles. Last night's 8-body batch (2026-12-31/r3/lab-b/001-020, sub-1 spacing) gave full-run RMSE/L 0.49 to 0.56 but t<=2 error 0.08 to 0.24. This run: five mixed particles (A, B, C, A, B), one 0.58 contact pair, speeds to 0.9, T 30. Prediction: full-run RMSE/L at or below 0.6, t<=2 error at or below 0.1. High t<=2 error here would point to the law's short-time dynamics, not to crowding.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.0, 2.0], "vel": [0.6, 0.2]},
+      {"species": "B", "pos": [2.5, 2.3], "vel": [-0.3, 0.5]},
+      {"species": "C", "pos": [7.0, 7.0], "vel": [-0.8, -0.4]},
+      {"species": "A", "pos": [5.0, 3.0], "vel": [0.0, 0.7]},
+      {"species": "B", "pos": [8.0, 3.5], "vel": [-0.4, 0.3]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  }
+}

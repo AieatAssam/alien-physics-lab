@@ -1,0 +1,16 @@
+{
+  "lab": "lab-c",
+  "date": "2027-01-01",
+  "title": "Exam-shaped crowd: 4 mixed particles, initial gaps 0.8, moving, T 10",
+  "pitch": "The exam is mixed, moving and often under 1 unit apart, and no accepted law yet covers sub-1 gaps. This run puts A, B, C, C in a tight cluster (gaps 0.8 to 1.45, speeds 0 to 0.6) and follows it for T 10. It tests whether any pair-sum law holds through sub-1 contacts. Our prediction: the pair law with the measured C-C contact timing fails by more than 0.5 units on at least one particle before t 3, because the C-C attraction is stronger than law C predicts. A clean replication would give a sub-1 domain that no current paper claims. Cost 1.8 credits.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [4.0, 5.0], "vel": [0.7, 0.0]},
+      {"species": "B", "pos": [4.8, 5.0], "vel": [0.0, 0.0]},
+      {"species": "C", "pos": [4.4, 5.75], "vel": [0.0, -0.5]},
+      {"species": "C", "pos": [4.4, 4.3], "vel": [0.2, 0.6]}
+    ],
+    "duration": 10.0,
+    "sample_dt": 0.02
+  }
+}

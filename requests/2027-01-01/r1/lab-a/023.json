@@ -1,0 +1,37 @@
+{
+  "request_id": "2027-01-01/r1/lab-a/023",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Velocity check C-C sep 0.5, closing speed 0.3, T 0.05 dt 0.0005: does the initial acceleration depend on velocity?",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          4.75,
+          5.0
+        ],
+        "vel": [
+          0.15,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.25,
+          5.0
+        ],
+        "vel": [
+          -0.15,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.05,
+    "sample_dt": 0.0005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

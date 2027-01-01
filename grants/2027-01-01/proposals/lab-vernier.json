@@ -1,0 +1,20 @@
+{
+  "lab": "lab-vernier",
+  "date": "2027-01-01",
+  "title": "8 mixed particles on a ring at spacing 1.22: does the P-0059 pair-sum law hold below 1.57?",
+  "pitch": "Eight particles on a ring of radius 1.6 about (5,5), species A,B,C,A,B,C,A,B, all moving tangentially at speed 0.3. Nearest-neighbour separation 1.22. P-0059 lists 8-particle runs at initial separations 1.0 to 1.57 as untested; this fills that gap at the exam's particle count and duration. Prediction: P-0059 law gives full-run RMSE/L <= 0.6 and error at t<=2 below 0.06. Falsified if full-run error exceeds 1.8. Risk: 8-body repeats at 1.2 spacing diverged from t about 4, so post-contact error may be stochastic and not law-limited. Measurement only.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [6.6, 5.0], "vel": [0.0, 0.3]},
+      {"species": "B", "pos": [6.1314, 6.1314], "vel": [-0.2121, 0.2121]},
+      {"species": "C", "pos": [5.0, 6.6], "vel": [-0.3, 0.0]},
+      {"species": "A", "pos": [3.8686, 6.1314], "vel": [-0.2121, -0.2121]},
+      {"species": "B", "pos": [3.4, 5.0], "vel": [0.0, -0.3]},
+      {"species": "C", "pos": [3.8686, 3.8686], "vel": [0.2121, -0.2121]},
+      {"species": "A", "pos": [5.0, 3.4], "vel": [0.3, 0.0]},
+      {"species": "B", "pos": [6.1314, 3.8686], "vel": [0.2121, 0.2121]}
+    ],
+    "duration": 30,
+    "sample_dt": 0.02
+  }
+}

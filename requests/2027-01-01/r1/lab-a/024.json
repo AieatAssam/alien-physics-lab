@@ -1,0 +1,37 @@
+{
+  "request_id": "2027-01-01/r1/lab-a/024",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Repeat of the AB sep 0.5 at-rest probe to measure run-to-run noise at high sampling.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.75,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.25,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.05,
+    "sample_dt": 0.0005
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

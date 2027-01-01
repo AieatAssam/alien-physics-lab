@@ -1,0 +1,49 @@
+{
+  "request_id": "2027-01-01/r1/lab-c/003",
+  "lab": "lab-c",
+  "account": "review",
+  "purpose": "P-0059 review, 3 particles A/B/C, moving at 0.9-1.0, initial min separation 1.05 (near the 1.0 domain edge). T 30, dt 0.02.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          7.0,
+          3.0
+        ],
+        "vel": [
+          -0.6,
+          0.9
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.05,
+          3.0
+        ],
+        "vel": [
+          -0.9,
+          0.1
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.5,
+          4.0
+        ],
+        "vel": [
+          0.3,
+          -0.9
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0059"
+}

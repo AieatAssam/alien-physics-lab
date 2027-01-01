@@ -1,0 +1,49 @@
+{
+  "request_id": "2027-01-01/r1/lab-keystone/009",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "P-0060 duration check: 3 mixed A/B/C particles moving, all pairs in [3.5, 9], T 30. N = 3 has only T 10 evidence in P-0057.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          7.9883,
+          2.6946
+        ],
+        "vel": [
+          -0.129,
+          0.613
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          4.4614,
+          1.4527
+        ],
+        "vel": [
+          0.407,
+          -0.289
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.3044,
+          7.0305
+        ],
+        "vel": [
+          0.374,
+          -0.769
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.1
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

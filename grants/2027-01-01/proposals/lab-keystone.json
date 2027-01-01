@@ -1,0 +1,78 @@
+{
+  "lab": "lab-keystone",
+  "date": "2027-01-01",
+  "title": "Six mixed A/B/C particles, closest pairs 1.5 to 3.5, moving, T 30",
+  "pitch": "Fills two gaps in the accepted and submitted laws. P-0057/P-0060 test only separations >= 3.5 and N <= 8. P-0059 (lab-b) tests N = 8 and N = 3 at separation >= 1.0 but not N = 4 to 7 below 3.5. This setup has 6 mixed moving particles with every pair in [1.5, 6] and T 30, so it sits in the unmeasured band between them. Prediction written to analysis/prereg_2027-01-01_r1.json with the P-0059 law.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0465,
+          4.5346
+        ],
+        "vel": [
+          0.092,
+          0.075
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.617,
+          2.7484
+        ],
+        "vel": [
+          0.238,
+          0.164
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.7431,
+          6.6118
+        ],
+        "vel": [
+          -0.334,
+          0.206
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.8165,
+          6.6163
+        ],
+        "vel": [
+          0.108,
+          0.565
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.836,
+          5.4958
+        ],
+        "vel": [
+          0.437,
+          0.22
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.2635,
+          3.7169
+        ],
+        "vel": [
+          -0.213,
+          0.6
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.1
+  }
+}

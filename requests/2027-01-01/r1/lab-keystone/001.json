@@ -1,0 +1,105 @@
+{
+  "request_id": "2027-01-01/r1/lab-keystone/001",
+  "lab": "lab-keystone",
+  "account": "review",
+  "purpose": "Review of P-0059 (lab-b) inside its domain: 8 mixed A/B/C particles moving at speeds up to about 1, closest initial pair 1.17 (domain floor 1.0), all pairs <= 9, T 30. Tests the wider-separation claim at contact-scale spacing and the untested 4-to-7 particle range.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.6567,
+          7.4449
+        ],
+        "vel": [
+          0.41,
+          -0.437
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          0.8644,
+          4.7718
+        ],
+        "vel": [
+          -0.286,
+          -0.683
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.4071,
+          3.7649
+        ],
+        "vel": [
+          -0.065,
+          -0.063
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          4.084,
+          5.1847
+        ],
+        "vel": [
+          -0.181,
+          -0.132
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          2.0005,
+          4.0335
+        ],
+        "vel": [
+          0.463,
+          -0.57
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.2924,
+          7.3409
+        ],
+        "vel": [
+          -0.575,
+          -0.562
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          2.2254,
+          5.1856
+        ],
+        "vel": [
+          -0.494,
+          -0.557
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.6046,
+          6.6112
+        ],
+        "vel": [
+          0.608,
+          0.167
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.1
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ],
+  "cites_paper": "P-0059"
+}

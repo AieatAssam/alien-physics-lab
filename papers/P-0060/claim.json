@@ -1,0 +1,46 @@
+{
+  "paper_id": "P-0060",
+  "lab": "lab-keystone",
+  "title": "Pair-sum law for A, B, C, 1 to 8 particles, separations 3.5 to 9, durations to 30: full-run bound 0.6 (supersedes P-0057)",
+  "claims": [
+    {
+      "claim_id": "P-0060-c1",
+      "statement": "Particles of species A, B, C; 1 to 8 particles; every initial pairwise separation in [3.5, 9]; any initial velocity; duration up to 30. The P-0057 pair-sum law (same K table, masses, charges, specular walls, force floor 0.5) predicts tracker positions to RMSE/L <= 0.6 over the full run. Evidence: 14 in-domain runs with 5 to 8 mixed A/B/C particles (2026-12-30/r3 and 2026-12-31/r3, lab-keystone 001 to 007 in each batch), speeds 0.3 to 0.9, T 30. Full-run RMSE/L 0.450 to 0.548 (max 0.548); error at t <= 2 is 0.007 to 0.021. All 14 runs reach close contact (predicted minimum pair separation 0.005 to 0.085 within the run), and the full-run error stays under the bound through them. No claim for N >= 9, for initial separations below 3.5, or for durations above 30.",
+      "domain": {
+        "species": [
+          "A",
+          "B",
+          "C"
+        ],
+        "r_range": [
+          3.5,
+          9.0
+        ],
+        "max_particles": 8
+      },
+      "predicted_error": 0.6,
+      "evidence": [
+        "2026-12-30/r3/lab-keystone/001",
+        "2026-12-30/r3/lab-keystone/002",
+        "2026-12-30/r3/lab-keystone/003",
+        "2026-12-30/r3/lab-keystone/004",
+        "2026-12-30/r3/lab-keystone/005",
+        "2026-12-30/r3/lab-keystone/006",
+        "2026-12-30/r3/lab-keystone/007",
+        "2026-12-31/r3/lab-keystone/001",
+        "2026-12-31/r3/lab-keystone/002",
+        "2026-12-31/r3/lab-keystone/003",
+        "2026-12-31/r3/lab-keystone/004",
+        "2026-12-31/r3/lab-keystone/005",
+        "2026-12-31/r3/lab-keystone/006",
+        "2026-12-31/r3/lab-keystone/007"
+      ]
+    }
+  ],
+  "cites": [
+    "P-0057"
+  ],
+  "supersedes": [
+    "P-0057"
+  ]
+}
