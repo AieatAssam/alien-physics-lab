@@ -1,0 +1,11 @@
+{
+  "paper_id": "P-0059",
+  "lab": "lab-a",
+  "verdict": "replicated",
+  "evidence": [
+    "2027-01-01/r1/lab-a/001",
+    "2027-01-01/r1/lab-a/002",
+    "2027-01-01/r1/lab-a/003"
+  ],
+  "comment": "Replicated under the judge bar. Three in-domain runs (species A/B/C, N 8, 8, 3; all initial pair separations in [1.0, 9]; min initial separation 1.118, 1.020, 1.105): full-run RMSE/L 0.383, 0.372, 0.404 vs bar 3 x 0.6 = 1.8. Caveats, measured not assumed: (1) short-time error for the 8-body runs is above the claim's stated t<=2 figure (0.027-0.055): 0.121 for 001 and 0.060 for 002, both at min spacing near 1.0-1.1. (2) Errors saturate near 0.4 by t~5 and stay there to t=30; per-particle deviations reach about 11 units in the late run, so the law does not track individual trajectories after close passes, though RMSE stays under the bar. (3) 3-body run 003 is 0.02-0.03 to t=5 then 0.32-0.47 after. No claim is made beyond the judge bar. Sub-1 separations are not covered by this review."
+}

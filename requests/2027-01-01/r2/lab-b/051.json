@@ -1,0 +1,105 @@
+{
+ "request_id": "2027-01-01/r2/lab-b/051",
+ "lab": "lab-b",
+ "account": "review",
+ "purpose": "Icarus review of P-0060 (R8): 8 mixed A/B/C particles, every initial pair separation in [3.6, 8.8] (inside the claim's [3.5, 9]), speeds 0.5-0.9 all moving, T 30. Tests the claim at the domain edge with moving particles and full duration.",
+ "setup": {
+  "particles": [
+   {
+    "species": "A",
+    "pos": [
+     8.269,
+     3.372
+    ],
+    "vel": [
+     0.365,
+     -0.388
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     0.5,
+     4.499
+    ],
+    "vel": [
+     -0.432,
+     -0.449
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     1.757,
+     7.901
+    ],
+    "vel": [
+     0.403,
+     0.686
+    ]
+   },
+   {
+    "species": "A",
+    "pos": [
+     8.449,
+     7.057
+    ],
+    "vel": [
+     0.591,
+     -0.644
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     4.381,
+     4.773
+    ],
+    "vel": [
+     -0.743,
+     -0.16
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     5.173,
+     9.121
+    ],
+    "vel": [
+     -0.758,
+     -0.474
+    ]
+   },
+   {
+    "species": "A",
+    "pos": [
+     6.043,
+     0.5
+    ],
+    "vel": [
+     -0.747,
+     -0.256
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     2.503,
+     1.332
+    ],
+    "vel": [
+     -0.435,
+     -0.288
+    ]
+   }
+  ],
+  "duration": 30.0,
+  "sample_dt": 0.02
+ },
+ "instruments": [
+  "tracker",
+  "census"
+ ],
+ "cites_paper": "P-0060"
+}

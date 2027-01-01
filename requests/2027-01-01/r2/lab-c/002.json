@@ -1,0 +1,37 @@
+{
+  "request_id": "2027-01-01/r2/lab-c/002",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "C-C pair at rest, separation 3.0, T 2: third separation for the C-C shape test (pre-registered). Law C: first sep<0.3 at t 1.55, min 0.035 at t 1.57. Falsified if first sep<0.3 differs from law C by >0.3 or min sep by >0.3.",
+  "setup": {
+    "particles": [
+      {
+        "species": "C",
+        "pos": [
+          3.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.5,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

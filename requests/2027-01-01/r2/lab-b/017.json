@@ -1,0 +1,49 @@
+{
+ "request_id": "2027-01-01/r2/lab-b/017",
+ "lab": "lab-b",
+ "account": "research",
+ "purpose": "Icarus sub-1 trio, T 30, speeds 0.2-0.6, min initial separation 0.6-0.95. Outside P-0059's domain; measures the sub-1 regime for A/B/C trios. Repeat 2/2.",
+ "setup": {
+  "particles": [
+   {
+    "species": "A",
+    "pos": [
+     3.197,
+     3.912
+    ],
+    "vel": [
+     0.233,
+     0.216
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     6.018,
+     3.277
+    ],
+    "vel": [
+     -0.368,
+     -0.173
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     6.609,
+     3.653
+    ],
+    "vel": [
+     -0.371,
+     0.293
+    ]
+   }
+  ],
+  "duration": 30.0,
+  "sample_dt": 0.02
+ },
+ "instruments": [
+  "tracker",
+  "census"
+ ]
+}

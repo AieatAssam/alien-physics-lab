@@ -1,0 +1,82 @@
+{
+  "request_id": "2027-01-01/r2/lab-keystone/002",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Research, round 2: 6 mixed A/B/C particles, all pairs in [1.0, 3.5] (min ~1.1), moving, T 30. Tests P-0059 at N=6 in the sub-3.5 band. Pre-registered (analysis/prereg_2027-01-01_r2.json) before filing.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.8729,
+          5.7874
+        ],
+        "vel": [
+          0.272,
+          0.561
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.8321,
+          3.213
+        ],
+        "vel": [
+          0.572,
+          0.196
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.5543,
+          4.3738
+        ],
+        "vel": [
+          -0.172,
+          -0.164
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          4.185,
+          4.5231
+        ],
+        "vel": [
+          0.228,
+          0.209
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.4799,
+          4.8838
+        ],
+        "vel": [
+          -0.463,
+          -0.318
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.4229,
+          2.6525
+        ],
+        "vel": [
+          -0.164,
+          0.014
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.1
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

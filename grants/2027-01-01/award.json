@@ -1,0 +1,12 @@
+{
+  "credits": 120,
+  "date": "2027-01-01",
+  "tiebreak": "most votes",
+  "title": "Moving sub-1 mixed trio-plus-pair, 5 particles, all species, T 20",
+  "votes": {
+    "lab-a": 3,
+    "lab-b": 1,
+    "lab-vernier": 1
+  },
+  "winner": "lab-a"
+}

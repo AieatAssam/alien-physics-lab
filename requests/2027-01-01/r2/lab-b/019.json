@@ -1,0 +1,60 @@
+{
+ "request_id": "2027-01-01/r2/lab-b/019",
+ "lab": "lab-b",
+ "account": "research",
+ "purpose": "Icarus sub-1 quad, T 10, speeds 0.2-0.6, min initial separation 0.7-1.0, species A B C C. Outside P-0059's domain. Repeat 2/2.",
+ "setup": {
+  "particles": [
+   {
+    "species": "A",
+    "pos": [
+     7.532,
+     2.265
+    ],
+    "vel": [
+     -0.361,
+     -0.039
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     5.158,
+     2.589
+    ],
+    "vel": [
+     0.204,
+     0.074
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     4.137,
+     3.704
+    ],
+    "vel": [
+     0.466,
+     0.087
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     4.626,
+     4.536
+    ],
+    "vel": [
+     0.094,
+     -0.198
+    ]
+   }
+  ],
+  "duration": 10.0,
+  "sample_dt": 0.02
+ },
+ "instruments": [
+  "tracker",
+  "census"
+ ]
+}

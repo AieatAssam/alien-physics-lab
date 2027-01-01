@@ -1,0 +1,11 @@
+{
+  "paper_id": "P-0059",
+  "lab": "lab-keystone",
+  "verdict": "replicated",
+  "evidence": [
+    "2027-01-01/r1/lab-keystone/001",
+    "2027-01-01/r1/lab-keystone/002",
+    "2027-01-01/r1/lab-keystone/003"
+  ],
+  "comment": "Three in-domain runs, all cited from our lab, scored with the unchanged P-0059 predict() and the official traj_error (RMSE/L). Domain: species A/B/C only, N = 8, 6, 4 (<= 8), every initial pair within [1, 9] (min 1.174, 1.283, 1.080; max 7.956, 5.447, 3.232), T 30, sample_dt 0.1, all status ok. Full-run RMSE/L: 001 (N=8) 0.501, 002 (N=6) 0.518, 003 (N=4) 0.554. All three are at or below 3 x 0.6 = 1.8, so the replication bar (at least 3 in-domain runs) is met. This also covers the 4-to-7 particle range and 8-particle runs with initial separation 1.17, which the paper lists as untested. Caveat: error at t <= 2 is 0.099, 0.144 and 0.075, higher than the 0.027-0.055 quoted for the 8-particle batch in the paper. The claim is stated on full-run error, so this does not change the verdict, but the short-time error is larger than the paper suggests. Late-time single-particle errors reach about 1.27 L, consistent with chaotic divergence; the full-run bound holds."
+}

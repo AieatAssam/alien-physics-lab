@@ -1,0 +1,12 @@
+{
+  "paper_id": "P-0059",
+  "lab": "lab-c",
+  "verdict": "replicated",
+  "evidence": [
+    "2027-01-01/r1/lab-c/001",
+    "2027-01-01/r1/lab-c/002",
+    "2027-01-01/r1/lab-c/003",
+    "2027-01-01/r1/lab-c/004"
+  ],
+  "comment": "Four in-domain runs (species A/B/C only; N = 8, 5, 3, 2; all initial pairwise separations within [1.0, 9]; T 30, tracker). Full-run RMSE/L: 0.373 (001, N 8, min sep 1.20), 0.406 (002, N 5, min sep 1.05), 0.335 (003, N 3, min sep 1.05), 0.227 (004, N 2, min sep 1.10). All are under 3 x 0.6 = 1.8, so the rule gives replicated. Caveats. (1) The 0.6 bound is weak: it is about 6 units RMS, and per-particle max deviation reaches 7 to 12 units by T 30 in every run. The law does not track individual trajectories over T 30; it only stays inside the bound. (2) Short-time error in the untested N = 8 band: run 001 has t<=2 RMSE/L 0.079 and max deviation 3.97, above the 0.027 to 0.055 claimed for 8-particle runs. Runs 002 to 004 at t<=2 are 0.052, 0.035 and 0.033. Do not read the full-run bound as a short-time or per-particle claim for N = 8 at separations 1.0 to 1.6. Scoring: out/labs/lab-c/analysis/score_review_P0059_2027-01-01.py."
+}

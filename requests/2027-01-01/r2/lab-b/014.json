@@ -1,0 +1,82 @@
+{
+ "request_id": "2027-01-01/r2/lab-b/014",
+ "lab": "lab-b",
+ "account": "research",
+ "purpose": "Icarus P-0059 band check, N6: 6 mixed A/B/C particles, all moving (speeds 0.3-0.9), min initial separation 1.0-2.0, T 30. Tests the 4-7 particle gap in P-0059's 1-8 particle claim.",
+ "setup": {
+  "particles": [
+   {
+    "species": "A",
+    "pos": [
+     7.684,
+     7.955
+    ],
+    "vel": [
+     -0.311,
+     -0.147
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     8.779,
+     5.709
+    ],
+    "vel": [
+     -0.51,
+     -0.682
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     3.538,
+     5.499
+    ],
+    "vel": [
+     -0.164,
+     -0.32
+    ]
+   },
+   {
+    "species": "A",
+    "pos": [
+     5.163,
+     7.807
+    ],
+    "vel": [
+     -0.776,
+     -0.346
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     5.523,
+     4.412
+    ],
+    "vel": [
+     0.391,
+     -0.556
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     3.077,
+     4.506
+    ],
+    "vel": [
+     -0.061,
+     -0.717
+    ]
+   }
+  ],
+  "duration": 30.0,
+  "sample_dt": 0.02
+ },
+ "instruments": [
+  "tracker",
+  "census"
+ ]
+}

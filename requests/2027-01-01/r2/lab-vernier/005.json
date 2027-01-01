@@ -1,0 +1,70 @@
+{
+  "request_id": "2027-01-01/r2/lab-vernier/005",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Round-2 research repeat 1 of 2: 5 mixed A/B/C on a pentagon of radius 1.3, tangential 0.3, T 30, tracker. Fills N = 5 of the 4 to 7 gap. Measurement only. Geometry by hand.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          6.3,
+          5.0
+        ],
+        "vel": [
+          -0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.4017,
+          6.2364
+        ],
+        "vel": [
+          -0.2853,
+          0.0927
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.9483,
+          5.7641
+        ],
+        "vel": [
+          -0.1763,
+          -0.2427
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          3.9483,
+          4.2359
+        ],
+        "vel": [
+          0.1763,
+          -0.2427
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.4017,
+          3.7636
+        ],
+        "vel": [
+          0.2853,
+          0.0927
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

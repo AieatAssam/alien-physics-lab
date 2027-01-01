@@ -1,0 +1,37 @@
+{
+  "request_id": "2027-01-01/r2/lab-a/011",
+  "lab": "lab-a",
+  "account": "research",
+  "purpose": "Sub-1 two-body full-trajectory probe: pair AC, separation 0.8, closing, T 0.3. Tests the pair-sum core over the full trajectory (collision and rebound) rather than the t<0.05 window of round 1. Measurement only; predictions are scored afterwards with the P-0059 pair law.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.6,
+          5.0
+        ],
+        "vel": [
+          0.15,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.3999999999999995,
+          5.0
+        ],
+        "vel": [
+          -0.15,
+          0.0
+        ]
+      }
+    ],
+    "duration": 0.3,
+    "sample_dt": 0.002
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+ "request_id": "2027-01-01/r2/lab-b/002",
+ "lab": "lab-b",
+ "account": "research",
+ "purpose": "Icarus t<=2 split (open question 2), cell sub1_v03: 5 mixed A/B/C, min initial sep in [0.6,0.9], speed 0.3, repeat 2/3, T 2. Identical inputs within a cell; separates separation from speed effects on early error.",
+ "setup": {
+  "particles": [
+   {
+    "species": "A",
+    "pos": [
+     7.683,
+     7.271
+    ],
+    "vel": [
+     0.032,
+     0.298
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     7.414,
+     2.974
+    ],
+    "vel": [
+     -0.241,
+     -0.178
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     4.876,
+     7.053
+    ],
+    "vel": [
+     0.168,
+     0.249
+    ]
+   },
+   {
+    "species": "A",
+    "pos": [
+     7.52,
+     3.829
+    ],
+    "vel": [
+     0.25,
+     -0.166
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     5.952,
+     3.066
+    ],
+    "vel": [
+     0.2,
+     -0.224
+    ]
+   }
+  ],
+  "duration": 2.0,
+  "sample_dt": 0.02
+ },
+ "instruments": [
+  "tracker",
+  "census"
+ ]
+}

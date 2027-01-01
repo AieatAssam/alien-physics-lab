@@ -1,0 +1,60 @@
+{
+  "request_id": "2027-01-01/r2/lab-vernier/101",
+  "lab": "lab-vernier",
+  "account": "review",
+  "purpose": "Review of P-0059 (lab-b, pair-sum law, 1 to 8 particles, r 1.0 to 9, bound 0.6): 4 mixed A/B/C on a square of side 1.3, moving tangentially at 0.4, T 30 (the untested N = 4 case). Geometry by hand; predict() screened for no-refusal only.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.9192,
+          5.0
+        ],
+        "vel": [
+          -0.0,
+          0.4
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.0,
+          5.9192
+        ],
+        "vel": [
+          -0.4,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.0808,
+          5.0
+        ],
+        "vel": [
+          -0.0,
+          -0.4
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          4.0808
+        ],
+        "vel": [
+          0.4,
+          -0.0
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker"
+  ],
+  "cites_paper": "P-0059"
+}
