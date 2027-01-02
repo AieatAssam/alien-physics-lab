@@ -1,0 +1,34 @@
+{
+  "lab": "lab-c",
+  "date": "2027-01-02",
+  "title": "Sub-1 repulsive pair: A and C 0.8 apart, moving sideways, T 2",
+  "pitch": "The exam is often under 1 unit apart and no accepted claim covers sub-1 separations. This run puts A and C 0.8 apart (repulsive pair) moving in opposite sideways directions at 0.3, for T 2. Our only sub-1 law is the repulsive scale (H-sr-scale), which has not been tested below r = 1. Prediction: law C matches tracker positions to RMSE/L < 0.05 at t <= 2. A pass gives a sub-1 claim we can file; a failure shows the scale does not reach below r = 1. Cost 1.08.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.8,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.01
+  }
+}

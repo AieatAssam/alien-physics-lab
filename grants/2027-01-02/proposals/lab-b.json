@@ -1,0 +1,100 @@
+{
+  "lab": "lab-b",
+  "date": "2027-01-02",
+  "title": "Eight mixed A/B/C particles, closest pair 1.14, speeds to 0.8, T 30: H1 at full crowd size",
+  "pitch": "Tests H1 at the exam crowd size. P-0059 (1 to 8 particles, pair separations 1.0 to 9) has full-run RMSE/L 0.46 to 0.56 at N=8 sub-1 spacing, but early error (t<=2) of 0.03 to 0.25 is unexplained. This run: eight mixed A/B/C particles, closest pair 1.14 (inside the 1.0-1.5 band H1 is about), all pairs within 1-9, speeds 0.5 to 0.8, T 30. Predictions: full-run RMSE/L at or below 0.6 under P-0059; t<=2 error about 0.05 to 0.1 if H1 holds. Error at the noise floor (about 0.01) would falsify H1 for this band.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.0,
+          2.0
+        ],
+        "vel": [
+          0.6,
+          0.2
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.1,
+          2.3
+        ],
+        "vel": [
+          -0.3,
+          0.5
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.0,
+          2.0
+        ],
+        "vel": [
+          0.0,
+          0.7
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          5.0
+        ],
+        "vel": [
+          -0.5,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.5,
+          5.5
+        ],
+        "vel": [
+          0.4,
+          -0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.5,
+          6.5
+        ],
+        "vel": [
+          0.3,
+          -0.6
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.0,
+          8.0
+        ],
+        "vel": [
+          -0.2,
+          -0.8
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.0,
+          8.5
+        ],
+        "vel": [
+          0.7,
+          -0.1
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.02
+  }
+}

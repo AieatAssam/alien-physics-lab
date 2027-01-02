@@ -1,0 +1,104 @@
+{
+  "request_id": "2027-01-02/r1/lab-c/002",
+  "lab": "lab-c",
+  "account": "review",
+  "cites_paper": "P-0060",
+  "purpose": "Review of P-0060 (lab-keystone). In-domain run, N=8, species A/B/C, all initial pair separations in [3.6, 8.8] (inside [3.5, 9]), speeds 0.3 to 0.9, T 30, tracker. Rule: replicated if at least 3 in-domain cited runs have full-run RMSE/L <= 1.8; falsified if all exceed 1.8. Designs fixed in out/labs/lab-c/analysis/design_review_P0060_2027-01-02.json.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          2.4364,
+          0.9277
+        ],
+        "vel": [
+          0.7319,
+          -0.1666
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          0.5,
+          7.5625
+        ],
+        "vel": [
+          -0.7129,
+          -0.4949
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          7.6672,
+          8.0043
+        ],
+        "vel": [
+          -0.0853,
+          0.775
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.0303,
+          0.7174
+        ],
+        "vel": [
+          -0.316,
+          -0.5623
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          8.1743,
+          4.4402
+        ],
+        "vel": [
+          -0.4723,
+          -0.2851
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.4156,
+          3.9349
+        ],
+        "vel": [
+          0.293,
+          -0.4499
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          0.5,
+          3.9625
+        ],
+        "vel": [
+          0.4935,
+          -0.7451
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.0998,
+          7.521
+        ],
+        "vel": [
+          -0.489,
+          -0.4631
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

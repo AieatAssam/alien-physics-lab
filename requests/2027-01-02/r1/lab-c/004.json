@@ -1,0 +1,49 @@
+{
+  "request_id": "2027-01-02/r1/lab-c/004",
+  "lab": "lab-c",
+  "account": "review",
+  "cites_paper": "P-0060",
+  "purpose": "Review of P-0060 (lab-keystone). In-domain run, N=3, species A/B/C, all initial pair separations in [3.6, 5.631] (inside [3.5, 9]), speeds 0.3 to 0.9, T 30, tracker. Rule: replicated if at least 3 in-domain cited runs have full-run RMSE/L <= 1.8; falsified if all exceed 1.8. Designs fixed in out/labs/lab-c/analysis/design_review_P0060_2027-01-02.json.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          7.1287,
+          6.4062
+        ],
+        "vel": [
+          -0.6881,
+          0.4498
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.0895,
+          3.8935
+        ],
+        "vel": [
+          0.1254,
+          0.8575
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.6103,
+          3.1421
+        ],
+        "vel": [
+          0.4613,
+          -0.3735
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.05
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

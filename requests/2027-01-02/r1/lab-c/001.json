@@ -1,0 +1,48 @@
+{
+  "request_id": "2027-01-02/r1/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "A-C-C triangle AT REST (side 2.5, same geometry as 2026-12-31/r2/lab-c/001 with zero velocity). Pre-registered law C pair-sum prediction in out/labs/lab-c/analysis/prereg_triangle_rest_2027-01-02.json. Scored window t<=1.5 (pre-contact; min C-C about 1.34 in window). Tests whether the three-body deviation depends on motion. Falsified if RMSE/L>0.1 or any particle >0.5 from predicted at t 1.5.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          6.4433756729740645
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.7499999999999996,
+          4.278312163512968
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.25,
+          4.278312163512968
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

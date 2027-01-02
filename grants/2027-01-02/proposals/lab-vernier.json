@@ -1,0 +1,100 @@
+{
+  "lab": "lab-vernier",
+  "date": "2027-01-02",
+  "title": "Eight moving mixed particles, 4x2 grid at spacing 1.6: does the pair law hold before first sub-1 approach?",
+  "pitch": "Eight moving mixed particles on a 4x2 grid, spacing 1.6 (none sub-1 at start). Rows slide past each other at speed 0.12. Tests the frozen charge-mass pair law at N=8 with motion and mixed species at sub-2 spacing. Prediction, written before results: integrate the charge-mass law (Q A 1, B 0.5, C -0.5; M 1, 0.72, 0.42; K table; specular walls) from the given state. Window = samples before any pair's fitted separation drops below 1.0. Pass: window RMSE/L <= 0.01. Falsified: window RMSE/L > 0.02 over a window of at least 1.0. Geometry checked by hand. Tracker, T 12.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          4.2
+        ],
+        "vel": [
+          0.12,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.6,
+          4.2
+        ],
+        "vel": [
+          0.12,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.2,
+          4.2
+        ],
+        "vel": [
+          0.12,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.8,
+          4.2
+        ],
+        "vel": [
+          0.12,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          5.8
+        ],
+        "vel": [
+          -0.12,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.6,
+          5.8
+        ],
+        "vel": [
+          -0.12,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.2,
+          5.8
+        ],
+        "vel": [
+          -0.12,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.8,
+          5.8
+        ],
+        "vel": [
+          -0.12,
+          0.0
+        ]
+      }
+    ],
+    "duration": 12.0,
+    "sample_dt": 0.006
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "lab": "lab-keystone",
+  "date": "2027-01-02",
+  "title": "Eight mixed A/B/C particles, closest pair 0.9, moving, T 30: the sub-1 gap",
+  "pitch": "Tests the weakest part of our law: separations below 1. Round-3 runs (A-C at rest, T 2) pass the flat-K rule at r 1.0 to 2.0 (RMSE/L 0.008 to 0.039) but r 0.7 is marginal (0.079). This setup has 8 mixed moving particles, one pair at 0.9 and all other pairs at 1.8 or more, T 30, the crowd size and duration the exam uses. If the P-0059 law holds, full-run error stays under the 0.6 bound. Failure would show the K table is wrong below 1 and cap our claims at r >= 1. Prediction to be written to analysis before the run.",
+  "setup": {
+    "particles": [
+      {"species": "A", "pos": [2.0, 2.0], "vel": [0.10, 0.05]},
+      {"species": "C", "pos": [2.9, 2.0], "vel": [-0.05, 0.10]},
+      {"species": "B", "pos": [6.0, 2.5], "vel": [0.0, 0.15]},
+      {"species": "A", "pos": [7.5, 4.0], "vel": [-0.12, 0.0]},
+      {"species": "C", "pos": [5.5, 6.5], "vel": [0.08, -0.08]},
+      {"species": "B", "pos": [7.0, 7.5], "vel": [-0.10, -0.05]},
+      {"species": "A", "pos": [2.5, 7.0], "vel": [0.05, -0.12]},
+      {"species": "B", "pos": [4.0, 5.0], "vel": [0.0, 0.0]}
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.1
+  }
+}
