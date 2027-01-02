@@ -1,0 +1,38 @@
+{
+ "request_id": "2027-01-02/r3/lab-b/003",
+ "lab": "lab-b",
+ "account": "research",
+ "purpose": "Icarus sub-1 pair: 2 particles (A, C) at separation 0.55, speed 0.5 each, T 30. Lowest-N check of the sub-1 gap, near the R_FLOOR 0.5 of the P-0057 law.",
+ "setup": {
+  "particles": [
+   {
+    "species": "A",
+    "pos": [
+     4.0,
+     4.0
+    ],
+    "vel": [
+     0.5,
+     0.0
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     4.55,
+     4.0
+    ],
+    "vel": [
+     -0.5,
+     0.0
+    ]
+   }
+  ],
+  "duration": 30.0,
+  "sample_dt": 0.02
+ },
+ "instruments": [
+  "tracker",
+  "census"
+ ]
+}

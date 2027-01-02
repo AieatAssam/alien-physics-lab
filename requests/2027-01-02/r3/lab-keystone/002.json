@@ -1,0 +1,38 @@
+{
+  "request_id": "2027-01-02/r3/lab-keystone/002",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Research: repulsive A-C pair at rest, separation 0.85, T 2. Edge of the short-range band (0.7 marginal, 1.0 pass). Pre-registered against the P-0059 K table.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.575,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.425,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

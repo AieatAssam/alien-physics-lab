@@ -1,0 +1,11 @@
+{
+  "paper_id": "P-0060",
+  "lab": "lab-vernier",
+  "verdict": "replicated",
+  "evidence": [
+    "2027-01-02/r2/lab-vernier/002",
+    "2027-01-02/r2/lab-vernier/003",
+    "2027-01-02/r2/lab-vernier/004"
+  ],
+  "comment": "Three in-domain tracker runs, all moving, T 30, species A/B/C, all initial pair separations inside [3.5, 9] (002: 3.55 to 8.72; 003: 3.60 to 8.86; 004: 3.60 to 5.79), N = 8, 8, 3 (<= 8). Scored with P-0060 predict() unchanged (out/labs/lab-vernier/analysis/score_p0060_review_2027-01-02.py), using the official traj_error definition (2-D RMSE over matched (t, id) pairs, divided by L = 10). Full-run RMSE/L: 002 0.464 (ABCABCAB, predicted min pair separation 0.011); 003 0.488 (CABBCAAC, min 0.020); 004 0.573 (ABC, min 0.079). All three are under the 0.6 bound and under the 1.8 falsification bar. Verdict: replicated. Margins to 0.6: 0.136, 0.112, 0.027. Caveats: (1) 004 (N = 3) is close to the bound and has larger early error (t <= 2: 0.091, against 0.009 and 0.008 for the 8-particle runs; bin t 0-5: 0.26 against 0.11 and 0.13). The bound holds, but the paper's 5-8 particle early-time figures do not transfer to N = 3. (2) Error grows after t of about 5 (per-bin 0.39 to 0.52 at t 5-10, 0.5 to 0.7 later), so the 0.6 figure is a chaos-level bound, not a precision. Not tested: separations below 3.5, N above 8, durations above 30. Review account is exhausted for today (0.6 credits left, below any run's cost)."
+}

@@ -1,0 +1,38 @@
+{
+  "request_id": "2027-01-02/r3/lab-keystone/003",
+  "lab": "lab-keystone",
+  "account": "research",
+  "purpose": "Research: repeat of round-3 001 (A-C at rest, separation 0.7, T 2). Checks whether the 0.079 marginal result reproduces.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.65,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.35,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.02
+  },
+  "instruments": [
+    "tracker",
+    "census"
+  ]
+}

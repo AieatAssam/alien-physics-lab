@@ -1,0 +1,48 @@
+{
+  "request_id": "2027-01-02/r3/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Three mixed-species moving particles (A, C, B), closest pair A-C 0.9 (repulsive), T 3, tracker. Pre-registered law C pair-sum prediction in out/labs/lab-c/analysis/prereg_mixed3_M1_2027-01-02.json (script prereg_mixed3_2027-01-02.py). Falsifiers: RMSE/L (t<=3) >= 0.03, or any particle > 0.3 from prediction at t=3. Pre-contact rule: predicted min sep >= 0.8.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          5.0
+        ],
+        "vel": [
+          0.25,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          3.9,
+          5.0
+        ],
+        "vel": [
+          -0.25,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          5.5,
+          7.0
+        ],
+        "vel": [
+          0.0,
+          -0.2
+        ]
+      }
+    ],
+    "duration": 3.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

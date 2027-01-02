@@ -1,0 +1,104 @@
+{
+ "request_id": "2027-01-02/r3/lab-b/001",
+ "lab": "lab-b",
+ "account": "research",
+ "purpose": "Icarus sub-1 crowd: 8 mixed A/B/C, closest pair 0.60, all pairs <= 9, speeds 0.5-0.8, T 30. Tests whether P-0059 full-run bound 0.6 holds for 8 particles below 1.0 (open question 5 / sub-1 gap).",
+ "setup": {
+  "particles": [
+   {
+    "species": "A",
+    "pos": [
+     6.426,
+     4.088
+    ],
+    "vel": [
+     0.204,
+     -0.771
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     6.892,
+     3.711
+    ],
+    "vel": [
+     -0.315,
+     -0.72
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     2.838,
+     5.466
+    ],
+    "vel": [
+     0.524,
+     -0.41
+    ]
+   },
+   {
+    "species": "A",
+    "pos": [
+     3.979,
+     8.61
+    ],
+    "vel": [
+     -0.156,
+     0.63
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     1.166,
+     8.924
+    ],
+    "vel": [
+     -0.055,
+     -0.569
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     2.846,
+     2.714
+    ],
+    "vel": [
+     -0.507,
+     0.026
+    ]
+   },
+   {
+    "species": "A",
+    "pos": [
+     0.736,
+     8.273
+    ],
+    "vel": [
+     -0.547,
+     -0.262
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     8.455,
+     6.098
+    ],
+    "vel": [
+     0.439,
+     -0.466
+    ]
+   }
+  ],
+  "duration": 30.0,
+  "sample_dt": 0.02
+ },
+ "instruments": [
+  "tracker",
+  "census"
+ ]
+}
