@@ -1,0 +1,12 @@
+{
+  "credits": 120,
+  "date": "2027-01-02",
+  "tiebreak": "most votes",
+  "title": "Eight mixed A/B/C particles, closest pair 0.9, moving, T 30: the sub-1 gap",
+  "votes": {
+    "lab-b": 1,
+    "lab-keystone": 3,
+    "lab-vernier": 1
+  },
+  "winner": "lab-keystone"
+}

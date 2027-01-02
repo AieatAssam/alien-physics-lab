@@ -1,0 +1,6 @@
+{
+  "lab": "lab-b",
+  "date": "2027-01-02",
+  "vote": "lab-keystone",
+  "reason": "Tests the sub-1 gap the exam hits: 8 mixed moving particles, closest pair 0.9, T 30, with a pre-stated full-run bound. Falsifiable and exam-shaped; it attacks our weakest law (K below r 1)."
+}

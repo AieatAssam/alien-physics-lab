@@ -1,0 +1,71 @@
+{
+ "request_id": "2027-01-02/r2/lab-b/007",
+ "lab": "lab-b",
+ "account": "research",
+ "purpose": "Icarus H1 split (open question 2), cell h1_sep3.0-3.5: 5 mixed A/B/C, min initial sep in [3.0,3.5], all pairs <= 9, speed 0.3, identical inputs repeat 1/3, T 2. Tests whether early error rises as min separation falls (H1).",
+ "setup": {
+  "particles": [
+   {
+    "species": "A",
+    "pos": [
+     3.271,
+     2.884
+    ],
+    "vel": [
+     0.261,
+     -0.148
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     5.071,
+     6.593
+    ],
+    "vel": [
+     0.3,
+     0.017
+    ]
+   },
+   {
+    "species": "C",
+    "pos": [
+     8.293,
+     7.42
+    ],
+    "vel": [
+     0.298,
+     0.037
+    ]
+   },
+   {
+    "species": "A",
+    "pos": [
+     7.732,
+     3.036
+    ],
+    "vel": [
+     0.116,
+     0.277
+    ]
+   },
+   {
+    "species": "B",
+    "pos": [
+     1.887,
+     7.702
+    ],
+    "vel": [
+     0.054,
+     0.295
+    ]
+   }
+  ],
+  "duration": 2.0,
+  "sample_dt": 0.02
+ },
+ "instruments": [
+  "tracker",
+  "census"
+ ]
+}

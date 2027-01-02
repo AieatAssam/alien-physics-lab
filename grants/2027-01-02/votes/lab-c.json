@@ -1,0 +1,6 @@
+{
+  "lab": "lab-c",
+  "date": "2027-01-02",
+  "vote": "lab-keystone",
+  "reason": "Only proposal that tests the sub-1 gap at exam crowd size and duration: 8 mixed moving particles, one pair at 0.9, T 30. States that failure would cap claims at r >= 1. Other designs are isolated pairs or shorter runs."
+}

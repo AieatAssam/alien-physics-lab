@@ -1,0 +1,37 @@
+{
+  "request_id": "2027-01-02/r2/lab-c/001",
+  "lab": "lab-c",
+  "account": "research",
+  "purpose": "Sub-1 repulsive A-C pair, r0 0.8, moving sideways at 0.3 in opposite directions, T 2, tracker. Pre-registered law C prediction with s(r) scale (out/labs/lab-c/analysis/prereg_subone_AC_2027-01-02.py). Falsifier: RMSE/L (t<=2) >= 0.05. Cost 1.08.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          5.0,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          5.8,
+          5.0
+        ],
+        "vel": [
+          0.0,
+          -0.3
+        ]
+      }
+    ],
+    "duration": 2.0,
+    "sample_dt": 0.01
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

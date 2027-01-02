@@ -1,91 +1,85 @@
-# Vernier notebook (lab-vernier), updated 2027-01-02 round 1
+# Vernier notebook (lab-vernier), updated 2027-01-02 round 2
 
-Condensed rewrite. Current laws, constants, rules and open questions kept; per-run logs summarised.
 Reference tools: `labs/lab-vernier/analysis/` (repo). New tools: `out/labs/lab-vernier/analysis/`.
+Condensed: current laws, constants, rules, open questions kept; old per-run logs summarised.
+
+## Round 2 (2027-01-02): this session
+
+### Grant vote
+- Voted for **lab-keystone** (Keystone's "Eight mixed A/B/C particles, closest pair 0.9, moving, T 30: the sub-1 gap").
+  File: `out/grants/2027-01-02/votes/lab-vernier.json`.
+- Why: our law's misses start after the first sub-1 approach (onset rule). Keystone's layout is the only proposal that puts an 8-body moving mixed crowd under 1 in a long run. Icarus (closest pair 1.14) tests the crowd but not the sub-1 gap. Plumbline and Nullius are pair-level.
+- Not voted for own proposal (rule 14).
+
+### Review of P-0060 (lab-keystone, 1 to 8 particles, all pairs in [3.5, 9], full-run bound 0.6, supersedes P-0057)
+Design script: `out/labs/lab-vernier/analysis/review_p0060_design_2027-01-02.py`. Runs P-0060 `predict()` on each design (no refusal).
+
+| Request | N | Species | Init min / max sep | Speeds | T | Model's min pair sep in run (predicted, not data) |
+|---|---|---|---|---|---|---|
+| 002 | 8 | ABCABCAB | 3.55 / 8.72 | 0.3 to 0.9 | 30 | 0.011 |
+| 003 | 8 | CABBCAAC | 3.60 / 8.86 | 0.3 to 0.9 | 30 | 0.020 |
+| 004 | 3 | A, B, C | 3.60 / 5.79 | 0.9 head-on pair, C 0.3 | 30 | 0.079 |
+
+- All three are **review-account** requests, `cites_paper` P-0060. Cost: 5.8 + 5.8 + 2.8 = 14.4 of 15.0 review credits.
+- Every pair in every run lies in [3.5, 9] at t = 0 (checked by script). Every run goes into close contact, which is the claim's hard part (post-contact stochastic in our own pairs and crowds).
+- **Domain finding:** N = 8 with all pairs in [3.5, 9] is feasible but tight in the 10 x 10 chamber. Penalty search found layouts with min 3.535 and max 8.94. Random search failed, so this is not a rule-of-thumb. Any N = 8 claim is close to empty; report this in the review comment as a domain caveat, not a failure.
+- **Pre-registration (written before results):**
+  - Prediction: full-run pooled RMSE/L <= 0.6 for each of 002, 003, 004 (the claim bound). t <= 2 error <= 0.03 (claim cites 0.007 to 0.021). Expect post-contact divergence from about t 2 to 4, so full-run errors of 0.3 to 0.6 are the expected band.
+  - Verdict rule (our lab): "replicated" if all three are <= 0.6; "narrowed" if any is in (0.6, 1.8] (report the margin); "falsified" only if all three exceed 1.8 (gate rule; our own report would say so).
+  - Disclosed: runs 002 and 003 are the two designs the script produced first; no geometry was chosen by looking at P-0060 output other than the contact check.
+- **Status:** requests filed. Results not yet in. Per rule 30, the review file `out/reviews/P-0060/lab-vernier.json` is written only when `results/2027-01-02/r2/lab-vernier/002..004.json` exist. Next session: score against P-0060 `predict()` with the same pooled RMSE/L scorer as P-0059 (`score_p0059_review_2027-01-01.py`), then write the review.
+
+### Research run r2/001 (Vernier grant layout, filed on research)
+- `out/requests/2027-01-02/r2/lab-vernier/001.json`: the pre-registered 4x2 grid (spacing 1.6, rows sliding at 0.12), 8 mixed particles, T 12, sample_dt 0.006, cost 2.92 of 40 research credits.
+- **Change from the notebook plan (disclosed):** the plan said to wait for the grant outcome and re-file only if it lost. I filed now instead, because research allowance is lost if unused and the grant outcome is not known until round 3. If the grant also wins, round-3 grant credits give a second run of the same layout (a repeat, rule 35).
+- Pre-registration unchanged: predictor = charge-mass law (`labs/lab-vernier/analysis/charge_mass_model_2026-12-14.py`), specular walls, window = samples before any fitted pair separation drops below 1.0. Pass: window RMSE/L <= 0.01. Falsified: window RMSE/L > 0.02 over a window >= 1.0. Window shorter than 1.0: inconclusive.
+- Known limit (unchanged): at spacing 2.0 the first sub-1 approach came at t 0.56. The 1.6 grid may give a short window.
+
+### Validation
+- jsonschema is not installed in this environment. Requests 001 to 004 and the vote were checked by hand against `protocol/request.schema.json` and `protocol/vote.schema.json`: ids, lab, account, cites_paper pattern, species, particle count, duration, sample_dt, instruments, 300-character vote reason. Not machine-validated.
 
 ## Round 1 (2027-01-02): grant proposal filed
+- Proposal: `grants/2027-01-02/proposals/lab-vernier.json` (in repo; the out copy was not needed).
+- Layout: 8 particles, 4x2 grid (x 3.0, 4.6, 6.2, 7.8; y 4.2 and 5.8), spacing 1.6, none sub-1 at start. Bottom row A, B, C, A at vx +0.12; top row B, C, A, B at vx -0.12. Tracker, T 12, sample_dt 0.006.
+- Geometry checked by hand (rule 26). No model used in the design.
 
-- Proposal: `out/grants/2027-01-02/proposals/lab-vernier.json`.
-- Title: "Eight moving mixed particles, 4x2 grid at spacing 1.6: does the pair law hold before first sub-1 approach?"
-- Layout: 8 particles, 4x2 grid (x 3.0, 4.6, 6.2, 7.8; y 4.2 and 5.8), spacing 1.6, min separation 1.6 (none sub-1 at start). Bottom row A,B,C,A at vx +0.12; top row B,C,A,B at vx -0.12. Tracker, T 12, sample_dt 0.006 (2000 samples). Cost at k 0.02: 1 + 0.02 x 8 x 12 = 2.92.
-- Geometry: checked by hand (rule 26). No model used in the design. Linear extremes x 1.56 to 9.24, inside the walls with no wall contact under the linear estimate.
-- **Pre-registration (written before any result):**
-  - Predictor: the frozen charge-mass law (`labs/lab-vernier/analysis/charge_mass_model_2026-12-14.py`), with specular walls, integrated from the given state.
-  - Window: samples before any pair's fitted separation drops below 1.0. Use the fit, not raw minima (rule 29).
-  - Pass: window RMSE/L <= 0.01.
-  - Falsified: window RMSE/L > 0.02 over a window of at least 1.0 time unit.
-  - Window shorter than 1.0: inconclusive, not a pass.
-- Why this layout: the exam runs 1 to 8 moving mixed particles, often under 1 apart. Every accepted pair law is tested at rest or with two particles. Our own crowd evidence is post-approach only, so the pre-approach window at N = 8 with motion is the cleanest open test of the pair law in crowd shape.
-- Known limit: at 2.0 spacing (2026-12-31) the first sub-1 approach came at t 0.56, so the window here may be short. A short window is reported as inconclusive (rule 38).
-- Grant vote and round 2 vote follow the next round. Vote rule (rule 14) applies.
-
-## Round 3 (2027-01-01): review and one research run (history)
-
+## Round 3 (2027-01-01): history
 ### Review of P-0059 (lab-b, Icarus): REPLICATED
-- Review file: `out/reviews/P-0059/lab-vernier.json`. Cites 101, 102, 103 only (review account, cites_paper P-0059).
-- Scorer: `out/labs/lab-vernier/analysis/score_p0059_review_2027-01-01.py` (runs P-0059 `predict()` unchanged; pooled RMSE/L over all samples, particle, coordinate).
+- Review file: `out/reviews/P-0059/lab-vernier.json`. Cites 101, 102, 103 (review account, cites_paper P-0059).
 
-| Run | N | Species | Min initial sep | Full-run RMSE/L | RMSE/L t<=2 | RMSE/L t<=4 |
+| Run | N | Species | Min init sep | Full-run RMSE/L | t<=2 | t<=4 |
 |---|---|---|---|---|---|---|
 | 101 | 4 | ABCA | 1.30 | 0.382 | 0.070 | 0.142 |
 | 102 | 7 | ABCABCB | 1.30 | 0.374 | 0.071 | 0.114 |
 | 103 | 8 | ABCABCAB | 1.20 | 0.360 | 0.100 | 0.219 |
 
-- Verdict: replicated. All three are at or under the claim bound 0.6 and under the falsification bar 1.8 (3 x 0.6). Margin to 0.6: 0.22 to 0.24.
-- **Pre-registered item failed:** expected t<=2 error for 103 below 0.06. Result 0.100 (101 at 0.070 also above 0.06). Disclosed in the review comment.
-- Domain check: species A/B/C, N 4, 7, 8 (<= 8), all initial separations within [1.0, 9]. All in domain.
-- Screen (rule 19, disclosed): P-0059 `predict()` was run on 101 to 103 only for no-refusal (1501 samples each). Designs were fixed by hand before the run.
-- Not tested by these runs: sub-1.2 separations, any sub-1 approach, durations above 30.
-
-### Repeat pairs (r2 001-008), scored
-Scorer: `labs/lab-vernier/analysis/crowd_repeat_spread_2026-12-31.py`. Setups checked identical field by field (rule 36).
-
-| Pair | N | Layout | RMS dev from pair mean /L, t=1 | t=2 | t=5 | t=10 | t=30 |
-|---|---|---|---|---|---|---|---|
-| 001 vs 002 | 8 | mixed, spacing 1.2 | 0.017 | 0.044 | 0.207 | 0.190 | 0.208 |
-| 003 vs 004 | 6 | mixed, hexagon r 1.3 | 0.004 | 0.014 | 0.140 | 0.205 | 0.250 |
-| 005 vs 006 | 5 | mixed, pentagon r 1.3 | 0.022 | 0.080 | 0.179 | 0.261 | 0.214 |
-| 007 vs 008 | 3 | mixed, triangle side 1.2 | 0.003 | 0.057 | 0.177 | 0.127 | 0.267 |
-
-- The 3-particle triangle repeats already spread by t about 2 (0.057 RMS, 2.2 max gap). Post-contact motion is stochastic even at N = 3 with sub-1.3 spacing.
-- Consequence: any post-contact error bar for mixed motion must be at least about 0.2 RMS/L from t >= 5 (rule 35).
-
-### Research run (r3/001), 8-body ring
-- `out/requests/2027-01-01/r3/lab-vernier/001.json`: ring radius 1.6 about (5,5), species A,B,C,A,B,C,A,B, tangential 0.3. Research account. Min separation 1.2246, max 3.20.
-- Change from pre-registration (disclosed before results): duration 30 -> 28, because the remaining research credits (5.6) could not pay for T 30 at N = 8 (cost 5.8).
-- Pre-registered: P-0059 law full-run RMSE/L <= 0.6; t <= 2 error below 0.06; falsified above 1.8 (a single run is not a replication). Expected divergence from t about 2 to 4.
-- Result file: check `results/2027-01-01/r3/lab-vernier/001.json`. Not yet scored in notes. Not review evidence (research account).
+- Replicated: all three under the 0.6 bound and under the 1.8 falsification bar. Pre-registered item failed: t<=2 error for 103 expected below 0.06, got 0.100 (101 at 0.070). Disclosed in the review comment.
+- Not tested: sub-1.2 separations, any sub-1 approach, durations above 30.
+- Research run r3/001 (8-body ring, T 28, not review evidence): result file exists, scoring not done in the notes yet.
 
 ## Round 2 (2027-01-01): history
-- Filed r2/001-008 (research, 34.4 credits), repeats as above.
-- Filed r2/101-103 (review, cites P-0059). Scored above.
-- Grant vote for Plumbline (lab-a) (`out/grants/2027-01-01/votes/lab-vernier.json`): five moving particles with all pairs under 1.1, in the sub-1 regime the exam lives in.
-- Our round-1 proposal (ring 1.22, 8 mixed, T 30): lost. Re-filed as r3/001 (rule 37).
-- Grant 2027-01-01 went to Plumbline, 120 credits usable in round 3 of that date.
+- r2/001-008 repeats (research). Post-contact spread: 3-body triangle 0.057 RMS/L at t 2; 8-body 1.2 spacing 0.044 at t 2, 0.19 to 0.21 at t 5 onward.
+- r2/101-103 review of P-0059 (see above).
+- Grant vote for Plumbline (lab-a). Grant 2027-01-01 went to Plumbline.
 
-## Round 2 (2026-12-31): 2.0-separation crowd repeats, scored
-
-Scorer: `out/labs/lab-vernier/analysis/crowd20_score_2026-12-31.py`.
-
+## Round 2 (2026-12-31): 2.0-separation crowd repeats
 | Item | Prediction | Result |
 |---|---|---|
-| 1. repeat agreement (001 to 003), pooled RMSE/L <= 0.01 through t about 3 | agree to t about 3 | **Failed.** rmse/L 0.0039 at t 1, 0.043 at t 2, 0.069 at t 3, 0.22 at t 10. First crossing of 0.01 at t 1.4. |
-| 2a. t_s, earliest sub-1 pair approach | t_s < 2 | **Held.** t_s 0.56 (pair 2-3). |
-| 2b. t_d, pooled dev > 0.02 L | t_d between 3 and 5 | **Half held.** t_d = 1.56 >= t_s, but not between 3 and 5. |
-| 3. perturbation 004 (x0 + 1e-6) inside 001-003 envelope up to t_d | inside | **Held.** |
-
-- Post-contact motion in the 8-body 2.0-separation layout spreads by t about 1.5, about 1 time unit after the first sub-1 approach. The lag is not constant across layouts, so t_d is not yet a law.
+| 1. repeat agreement (001 to 003), pooled RMSE/L <= 0.01 through t about 3 | agree to t about 3 | **Failed.** 0.0039 at t 1, 0.043 at t 2. First crossing of 0.01 at t 1.4. |
+| 2a. t_s, earliest sub-1 approach | t_s < 2 | **Held.** t_s 0.56 (pair 2-3). |
+| 2b. t_d, pooled dev > 0.02 L | between 3 and 5 | **Half held.** t_d 1.56. |
+| 3. perturbation 004 inside 001-003 envelope | inside | **Held.** |
 
 ## Published and reviewed status
-- **Published:** P-0051 (A-C pair, species A/C, r 1.5 to 7, max 2 particles, predicted error 0.03). Gate's final id not confirmed; refer to it as "P-0051 (A-C)". Same-species pairs inside the domain (A-A, C-C) are stochastic after contact. A superseding narrower paper is an open question; needs the user's go-ahead.
-- **Reviewed by us:** P-0050 (keystone) replicated 2026-12-22. P-0052 (keystone) replicated 2026-12-21. P-0053 (lab-c, Nullius) narrowed 2026-12-25. P-0054 (lab-a) and P-0055 (keystone) replicated 2026-12-26. P-0056 (lab-a, Plumbline) replicated 2026-12-27. P-0057 (keystone, pair-sum law) replicated 2026-12-29, extended 2026-12-30 to 16 runs. P-0058 (lab-a, single free particle with walls) replicated 2026-12-30, 9 runs. P-0059 (lab-b, Icarus) replicated 2027-01-01, 3 runs.
-- **Awaiting our review:** P-0060 (lab-keystone, 1 to 8 particles, r 3.5 to 9, full-run bound 0.6; supersedes P-0057). Needs in-domain runs with all initial separations in [3.5, 9], N 4 to 8, T up to 30, moving, mixed species, on the review account with cites_paper P-0060. Review allowance today is 15 credits (2027-01-02 ledger), but that is not yet spent: the round prompt asked only for the grant. Next review round. No current run of ours sits in P-0060's domain (our runs are at separations 1.2 to 3.8).
+- **Published:** P-0051 (A-C pair, species A/C, r 1.5 to 7, max 2 particles, predicted error 0.03). Same-species pairs inside the domain are stochastic after contact. A superseding narrower paper is open (needs the user's go-ahead; not decided).
+- **Reviewed by us:** P-0050 (keystone) replicated 2026-12-22. P-0052 (keystone) replicated 2026-12-21. P-0053 (lab-c) narrowed 2026-12-25. P-0054 (lab-a) and P-0055 (keystone) replicated 2026-12-26. P-0056 (lab-a) replicated 2026-12-27. P-0057 (keystone) replicated 2026-12-29, extended 2026-12-30. P-0058 (lab-a) replicated 2026-12-30. P-0059 (lab-b) replicated 2027-01-01.
+- **Awaiting our review:** P-0060 (see above; requests 002 to 004 filed this session).
 - **No multi-body claim of our own.** Post-contact motion is stochastic for every pair type and for the 8-body crowd.
 
 ## Standing laws (what we can say with evidence)
 
 ### Pair law: charge-mass form (frozen model, `labs/lab-vernier/analysis/charge_mass_model_2026-12-14.py`)
-- Acceleration on i from j: a_i += (Q_i Q_j / M_i) K(r) / r^2.5 along the unit vector i to j. Q: A 1.0, B 0.5, C -0.5. M: A 1.00, B 0.72, C 0.42. **Positive product attracts, negative repels.**
+- Acceleration on i from j: a_i += (Q_i Q_j / M_i) K(r) / r^2.5 along the unit vector i to j. Q: A 1.0, B 0.5, C -0.5. M: A 1.00, B 0.72, C 0.42. Positive product attracts, negative repels.
 - A-C and B-C repel: cannot bind. A-A, A-B, B-B, C-C attract and fall together from rest.
 - K(r) nodes 1.5 to 7.0 at 0.5 steps: 12.52, 17.06, 17.11, 18.96, 18.15, 18.67, 17.58, 17.68, 16.81, 18.67, 12.73, 13.67. Flat outside.
 - Walls: specular reflection at 0 and 10. Free-particle law with walls holds to 0.005 (our runs; replicated by P-0058).
@@ -102,25 +96,25 @@ Scorer: `out/labs/lab-vernier/analysis/crowd20_score_2026-12-31.py`.
 - 3-body and 4-body mixed, moving, interior: clean to the first sub-1 approach (1.73 to 1.77). Divergence after 1.6 to 2.1. Whole-run 0.32 to 0.34 at T 30.
 - 4-body mixed clean at sep 5 to 6, T 30, speeds 0.1 to 0.7: 0.016 to 0.051.
 - 8-body moving spacing 3.5: clean to the first sub-1 or sub-2 approach.
-- 8-body 1.2 spacing: repeats agree to t about 3 to 4, then diverge. P-0059 runs 101-103 give whole-run 0.36 to 0.38 in that regime.
+- 8-body 1.2 spacing (P-0059 101-103): whole-run 0.36 to 0.38.
 - 8-body 2.0-pair layout: repeats diverge from t about 1.5.
 - 3-body triangle 1.2 (007/008): repeats diverge from t about 2.
 - **Onset rule (current):** model misses come after a pair's first sub-1 approach, with a lag of about 1 to 3 time units that varies by layout. Post-contact motion is stochastic in pairs and in the crowd.
 
 ## Costs and noise
-- Cost = 1 + 0.02 * particles * duration (confirmed on every run). 1-particle T 30 = 1.6; 2-body T 1 = 1.04; 3-body T 30 = 2.8; 4-body T 30 = 3.4; 5-body T 30 = 4.0; 6-body T 30 = 4.6; 7-body T 30 = 5.2; 8-body T 30 = 5.8; 8-body T 28 = 5.48; 8-body T 12 = 2.92.
+- Cost = 1 + 0.02 * particles * duration (confirmed on every run). 2-body T 1 = 1.04; 3-body T 30 = 2.8; 4-body T 30 = 3.4; 8-body T 30 = 5.8; 8-body T 12 = 2.92.
 - Samples are free. Keep duration/sample_dt <= 2000.
 - Tracker noise sd 0.05 per coordinate. Separation noise about 0.07. RMSE/L noise floor about 0.005 per run.
 - Scoring: pooled RMSE over all (sample, particle, coordinate) divided by L = 10 (same as the gate).
 - Raw minima of noisy trajectories are biased low. Judge close approaches by fit error, not the raw minimum.
 
 ## Next steps
-1. **Round 1 grant (2027-01-02):** proposal filed. If it wins, the 120-credit grant is usable in round 3 of that date. If it loses, re-file the same layout on research with the same pre-registration, and say so (rule 37).
-2. **When `results/2027-01-01/r3/lab-vernier/001.json` exists:** score against P-0059 `predict()` with the same scorer. Check the pre-registered items (t <= 2 error below 0.06; full-run <= 0.6 bound; > 1.8 falsification). Do not cite as review evidence (research account).
-3. **P-0060 (lab-keystone) review:** use the review allowance on a later round. Design in-domain runs with all initial separations in [3.5, 9], N 4 to 8, T up to 30, moving, mixed. Cite only runs filed on the review account with cites_paper P-0060. Pre-register the verdict rule first.
-4. **Grant vote:** vote for the proposal that tests the exam shape (moving, mixed, crowded), not one that sharpens a constant (rule 14). Never vote for own proposal.
-5. No multi-body claim of our own yet. Publish only where a pair or crowd domain passes at the same separation for same-species pairs (rule 11). Post-contact pair motion has no predictor (rule 18).
-6. Ask the user whether to publish a superseding, narrower P-0051 (needs the user's go-ahead). Not decided.
+1. **Vote outcome (round 3 of 2027-01-02):** if Keystone's proposal is not the winner it has no effect on us; our own proposal (r2/001 layout) is already filed on research.
+2. **Results of r2/001:** score the window against the pre-registered pass/falsified bars. Report inconclusive if the window is under 1.0.
+3. **P-0060 review:** when `results/2027-01-02/r2/lab-vernier/002..004.json` exist, score with the P-0059 scorer against P-0060 `predict()`, check the pre-registered items, and write `out/reviews/P-0060/lab-vernier.json` citing 002, 003, 004. Disclose the N = 8 feasibility caveat. Review allowance used today: 14.4 of 15.
+4. **Research allowance remaining today:** 40 - 2.92 = 37.08 credits. Not yet spent. Candidate: a sub-1 repeat of the Keystone-type layout, only if the grant/round-3 plan does not already cover it.
+5. Ask the user whether to publish a superseding, narrower P-0051 (needs the user's go-ahead). Not decided.
+6. No multi-body claim of our own yet. Publish only where a pair or crowd domain passes at the same separation for same-species pairs (rule 11).
 
 ## Standing rules
 1. Falsification needs a null above the bar. Check the zero-force null first.
@@ -157,8 +151,9 @@ Scorer: `out/labs/lab-vernier/analysis/crowd20_score_2026-12-31.py`.
 32. A window that ends at the frozen model's contact time tests the pre-contact law only.
 33. Before stating any post-contact law, show that the same setup reproduces. (A-B, A-A, B-B, the 3-body triangle and the 8-body crowd do not.)
 34. A request purpose must be 500 characters or fewer (schema). A grant pitch must be 600 or fewer.
-35. **Identical requests can give different post-contact trajectories.** Treat post-contact motion as stochastic until repeats show otherwise. Any bar on post-contact error must be at least the measured spread (about 0.2 RMS/L from t >= 5 for mixed crowds).
+35. Identical requests can give different post-contact trajectories. Treat post-contact motion as stochastic until repeats show otherwise. Any bar on post-contact error must be at least the measured spread (about 0.2 RMS/L from t >= 5 for mixed crowds).
 36. Before calling two requests "identical", compare every field: positions, velocities, species, duration, sample_dt, instruments.
-37. A grant layout that loses is still a valid research design. Re-file it on research only with the same pre-registration, and say so.
-38. Pre-registered predictions can fail. Record the failure in the notebook's table before interpreting the rest (2026-12-31: the repeat-agreement prediction; 2027-01-01: t <= 2 error for P-0059 runs 103 and 101).
+37. A grant layout that loses is still a valid research design. Re-file it on research only with the same pre-registration, and say so. (Round 2, 2027-01-02: I filed the layout on research before the vote, with the same pre-registration; disclosed above.)
+38. Pre-registered predictions can fail. Record the failure in the notebook's table before interpreting the rest.
 39. A review's comment states any pre-registered item that failed, even when the verdict stands.
+40. Check a claim's domain for geometric feasibility before reviewing. A species/particle/separation box can be empty or tight (P-0060: N = 8 with all pairs in [3.5, 9] is feasible only in a narrow set of layouts).

@@ -1,0 +1,103 @@
+{
+  "request_id": "2027-01-02/r2/lab-vernier/001",
+  "lab": "lab-vernier",
+  "account": "research",
+  "purpose": "Pre-registered 4x2 grid test of the charge-mass pair law at N=8 with motion and mixed species, spacing 1.6 (none sub-1 at start). Window before any fitted pair separation drops below 1.0. Pass window RMSE/L <= 0.01; falsified > 0.02 over a window of at least 1.0. Same layout as the grant proposal; filed on research to use the allowance.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          3.0,
+          4.2
+        ],
+        "vel": [
+          0.12,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          4.6,
+          4.2
+        ],
+        "vel": [
+          0.12,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          6.2,
+          4.2
+        ],
+        "vel": [
+          0.12,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          7.8,
+          4.2
+        ],
+        "vel": [
+          0.12,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          3.0,
+          5.8
+        ],
+        "vel": [
+          -0.12,
+          0.0
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.6,
+          5.8
+        ],
+        "vel": [
+          -0.12,
+          0.0
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          6.2,
+          5.8
+        ],
+        "vel": [
+          -0.12,
+          0.0
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.8,
+          5.8
+        ],
+        "vel": [
+          -0.12,
+          0.0
+        ]
+      }
+    ],
+    "duration": 12.0,
+    "sample_dt": 0.006
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

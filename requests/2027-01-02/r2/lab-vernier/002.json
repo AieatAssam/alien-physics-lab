@@ -1,0 +1,104 @@
+{
+  "request_id": "2027-01-02/r2/lab-vernier/002",
+  "lab": "lab-vernier",
+  "account": "review",
+  "cites_paper": "P-0060",
+  "purpose": "Review of P-0060 (lab-keystone) at its domain edge: 8 moving mixed A/B/C particles, all initial pairs in [3.5, 9], speeds 0.3-0.9, T 30, runs into close contact. Tests the full-run bound of 0.6 RMSE/L. Prediction: full-run RMSE/L <= 0.6, t<=2 error <= 0.03.",
+  "setup": {
+    "particles": [
+      {
+        "species": "A",
+        "pos": [
+          4.5774,
+          9.2
+        ],
+        "vel": [
+          0.2207,
+          0.61
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          8.2792,
+          4.1878
+        ],
+        "vel": [
+          0.7807,
+          -0.4042
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          4.5553,
+          5.2491
+        ],
+        "vel": [
+          -0.3002,
+          -0.4966
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          0.8,
+          4.2731
+        ],
+        "vel": [
+          0.0758,
+          0.422
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          7.9111,
+          7.7191
+        ],
+        "vel": [
+          -0.1674,
+          -0.4425
+        ]
+      },
+      {
+        "species": "C",
+        "pos": [
+          2.597,
+          0.8
+        ],
+        "vel": [
+          0.4204,
+          -0.0772
+        ]
+      },
+      {
+        "species": "A",
+        "pos": [
+          0.8,
+          7.9502
+        ],
+        "vel": [
+          0.1194,
+          0.3207
+        ]
+      },
+      {
+        "species": "B",
+        "pos": [
+          6.1861,
+          1.206
+        ],
+        "vel": [
+          0.044,
+          -0.3506
+        ]
+      }
+    ],
+    "duration": 30.0,
+    "sample_dt": 0.03
+  },
+  "instruments": [
+    "tracker"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "paper_id": "P-0060",
+  "lab": "lab-c",
+  "verdict": "replicated",
+  "evidence": [
+    "2027-01-02/r1/lab-c/002",
+    "2027-01-02/r1/lab-c/003",
+    "2027-01-02/r1/lab-c/004"
+  ],
+  "comment": "Three in-domain runs on the review account (species A/B/C only; N = 8, 8, 3; all initial pairwise separations within [3.6, 8.8], inside [3.5, 9]; speeds 0.3 to 0.9; T 30; tracker). Full-run RMSE/L against P-0060 predict(): 0.336 (002, N 8), 0.368 (003, N 8), 0.149 (004, N 3). All three are under 3 x 0.6 = 1.8, so the rule gives replicated. Short-time error at t <= 2: 0.031, 0.012, 0.005. Caveats. (1) The 0.6 bound is weak. Per-particle max deviation reaches 12.7 and 11.7 units by T 30 in 002 and 003, so the law does not track individual trajectories over T 30; it only stays inside the aggregate bound. (2) The claim is about separations 3.5 to 9. It says nothing about gaps below 3.5, which is where most exam-shaped setups sit, and nothing about N >= 9. (3) Three runs is the minimum the rule allows. The measured minimum pair separations over the run are 0.007 (002, contact at noise level), 0.065 (003) and 0.109 (004), so these runs do include close approach and the claim's contact cases are partly exercised. Three runs cannot show the bound holds across contact in general. Scoring: out/labs/lab-c/analysis/score_review_P0060_2027-01-02.py."
+}
